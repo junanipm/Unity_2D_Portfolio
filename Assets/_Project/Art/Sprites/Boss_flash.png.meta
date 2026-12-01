@@ -1,0 +1,401 @@
+fileFormatVersion: 2
+guid: 8ab0335e873ba2145b3f92441466c49b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 17355766004791782
+    second: Boss_flash_0
+  - first:
+      213: -5530914885002660804
+    second: Boss_flash_1
+  - first:
+      213: -9188221438026941445
+    second: Boss_flash_2
+  - first:
+      213: 4707698878592301530
+    second: Boss_flash_3
+  - first:
+      213: 1349535793186306804
+    second: Boss_flash_4
+  - first:
+      213: 6499247147462098019
+    second: Boss_flash_5
+  - first:
+      213: 693756456570035074
+    second: Boss_flash_6
+  - first:
+      213: -671869107363379319
+    second: Boss_flash_7
+  - first:
+      213: -2842742605862139571
+    second: Boss_flash_8
+  - first:
+      213: -6933078065048287890
+    second: Boss_flash_9
+  - first:
+      213: 7075612707581164469
+    second: Boss_flash_10
+  - first:
+      213: -2827440554082570643
+    second: Boss_flash_11
+  - first:
+      213: 3639456345992446085
+    second: Boss_flash_12
+  - first:
+      213: 8759410681445983079
+    second: Boss_flash_13
+  - first:
+      213: 6781146934190965277
+    second: Boss_flash_14
+  - first:
+      213: 7955294948039128767
+    second: Boss_flash_15
+  - first:
+      213: 6137742930745803953
+    second: Boss_flash_16
+  - first:
+      213: -909581593899318084
+    second: Boss_flash_17
+  - first:
+      213: 4564897349461037118
+    second: Boss_flash_18
+  - first:
+      213: -7062973025090557790
+    second: Boss_flash_19
+  - first:
+      213: 6252078200810172730
+    second: Boss_flash_20
+  - first:
+      213: -153372888487251900
+    second: Boss_flash_21
+  - first:
+      213: 4517498859820333663
+    second: Boss_flash_22
+  - first:
+      213: 8708045364508629753
+    second: Boss_flash_23
+  - first:
+      213: -7096316121422372399
+    second: Boss_flash_24
+  - first:
+      213: 9060617513909293700
+    second: Boss_flash_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 400
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_flash_0
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 2185
+        width: 3200
+        height: 670
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9358b2af8ad3000800000000000000
+      internalID: 17355766004791782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_flash_1
+      rect:
+        serializedVersion: 2
+        x: 3775
+        y: 2185
+        width: 3200
+        height: 670
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34fe74573e3e33b0800000000000000
+      internalID: -5530914885002660804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_flash_2
+      rect:
+        serializedVersion: 2
+        x: 7370
+        y: 2185
+        width: 3200
+        height: 670
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb76cc8841ec7080800000000000000
+      internalID: -9188221438026941445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_flash_12
+      rect:
+        serializedVersion: 2
+        x: 10999
+        y: 2185
+        width: 3200
+        height: 670
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580cb669342f18230800000000000000
+      internalID: 3639456345992446085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_flash_22
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 176
+        width: 3200
+        height: 670
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ab2dc374161be30800000000000000
+      internalID: 4517498859820333663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_flash_24
+      rect:
+        serializedVersion: 2
+        x: 3775
+        y: 171
+        width: 3200
+        height: 670
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d1edb0e512d48d90800000000000000
+      internalID: -7096316121422372399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_flash_25
+      rect:
+        serializedVersion: 2
+        x: 7370
+        y: 171
+        width: 3200
+        height: 670
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4821f3aaf97cdbd70800000000000000
+      internalID: 9060617513909293700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d8ae7f1dd65b0e24f99cda935a4cf879
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_flash_0: 17355766004791782
+      Boss_flash_1: -5530914885002660804
+      Boss_flash_10: 7075612707581164469
+      Boss_flash_11: -2827440554082570643
+      Boss_flash_12: 3639456345992446085
+      Boss_flash_13: 8759410681445983079
+      Boss_flash_14: 6781146934190965277
+      Boss_flash_15: 7955294948039128767
+      Boss_flash_16: 6137742930745803953
+      Boss_flash_17: -909581593899318084
+      Boss_flash_18: 4564897349461037118
+      Boss_flash_19: -7062973025090557790
+      Boss_flash_2: -9188221438026941445
+      Boss_flash_20: 6252078200810172730
+      Boss_flash_21: -153372888487251900
+      Boss_flash_22: 4517498859820333663
+      Boss_flash_23: 8708045364508629753
+      Boss_flash_24: -7096316121422372399
+      Boss_flash_25: 9060617513909293700
+      Boss_flash_3: 4707698878592301530
+      Boss_flash_4: 1349535793186306804
+      Boss_flash_5: 6499247147462098019
+      Boss_flash_6: 693756456570035074
+      Boss_flash_7: -671869107363379319
+      Boss_flash_8: -2842742605862139571
+      Boss_flash_9: -6933078065048287890
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
