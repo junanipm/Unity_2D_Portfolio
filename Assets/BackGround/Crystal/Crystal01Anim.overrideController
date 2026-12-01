@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Crystal01Anim
+  m_Controller: {fileID: 9100000, guid: 0d35fb01e71f7fa49b03c8f98468dff2, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: fd66e0d4e9bb0624881fe05a1fb95c7b, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: bc3d9bf03d9e1a94fa6758c24d279727, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: f577207176a18484491c6991c99922f5, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 2ed815f090328cc43b21f6c8cfc5bf64, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 9641d8d118cdaaf4d88f1682b90661f6, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 7ea809f1238543542ad31b361ce9689e, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: bd4590b4ccf6e3f48ab77ed59c928eb5, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: fd45df827e11afd4c9d43a508b1a5acc, type: 2}

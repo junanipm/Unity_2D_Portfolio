@@ -1,0 +1,322 @@
+fileFormatVersion: 2
+guid: 3e15a1c5f1264c24e84b85ebe85a1d56
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5922742444214496804
+    second: Mon2_Fire ball_0
+  - first:
+      213: -5016787361886175632
+    second: Mon2_Fire ball_1
+  - first:
+      213: 2875465810369690270
+    second: Mon2_Fire ball_2
+  - first:
+      213: -8792916063928116799
+    second: Mon2_Fire ball_3
+  - first:
+      213: 1139837185241804014
+    second: Mon2_Fire ball_4
+  - first:
+      213: -2161930485694666468
+    second: Mon2_Fire ball_5
+  - first:
+      213: -6472640456697656417
+    second: Mon2_Fire ball_6
+  - first:
+      213: 4627118436642542617
+    second: Mon2_Fire ball_7
+  - first:
+      213: 1552644018495859770
+    second: Mon2_Fire ball_8
+  - first:
+      213: -9088859074022015621
+    second: Mon2_Fire ball_9
+  - first:
+      213: -7595784770382893690
+    second: Mon2_Fire ball_10
+  - first:
+      213: -6421340875455638517
+    second: Mon2_Fire ball_11
+  - first:
+      213: -5784401616957059795
+    second: Mon2_Fire ball_12
+  - first:
+      213: -3075519034111105521
+    second: Mon2_Fire ball_13
+  - first:
+      213: 6662175251142481681
+    second: Mon2_Fire ball_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mon2_Fire ball_0
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 1431
+        width: 520
+        height: 205
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ea88b7fdec13250800000000000000
+      internalID: 5922742444214496804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon2_Fire ball_5
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 1424
+        width: 664
+        height: 209
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19e41b7da74ff1e0800000000000000
+      internalID: -2161930485694666468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon2_Fire ball_9
+      rect:
+        serializedVersion: 2
+        x: 2248
+        y: 1428
+        width: 640
+        height: 209
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7df457b3d2edd180800000000000000
+      internalID: -9088859074022015621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon2_Fire ball_10
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 400
+        width: 568
+        height: 222
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d610bdef9569690800000000000000
+      internalID: -7595784770382893690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon2_Fire ball_11
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 401
+        width: 515
+        height: 214
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0455c8de70d2e6a0800000000000000
+      internalID: -6421340875455638517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon2_Fire ball_14
+      rect:
+        serializedVersion: 2
+        x: 2317
+        y: 403
+        width: 568
+        height: 206
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1171fbbd71dc47c50800000000000000
+      internalID: 6662175251142481681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: aa53db7659887c34db8b7c017f2e961b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mon2_Fire ball_0: 5922742444214496804
+      Mon2_Fire ball_1: -5016787361886175632
+      Mon2_Fire ball_10: -7595784770382893690
+      Mon2_Fire ball_11: -6421340875455638517
+      Mon2_Fire ball_12: -5784401616957059795
+      Mon2_Fire ball_13: -3075519034111105521
+      Mon2_Fire ball_14: 6662175251142481681
+      Mon2_Fire ball_2: 2875465810369690270
+      Mon2_Fire ball_3: -8792916063928116799
+      Mon2_Fire ball_4: 1139837185241804014
+      Mon2_Fire ball_5: -2161930485694666468
+      Mon2_Fire ball_6: -6472640456697656417
+      Mon2_Fire ball_7: 4627118436642542617
+      Mon2_Fire ball_8: 1552644018495859770
+      Mon2_Fire ball_9: -9088859074022015621
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

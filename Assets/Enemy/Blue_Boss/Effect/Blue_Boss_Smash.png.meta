@@ -1,0 +1,397 @@
+fileFormatVersion: 2
+guid: 134d254eeaed1d242a32c65aeb5d1c77
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4205330062312647211
+    second: Blue_Boss_Smash_0
+  - first:
+      213: 5761266423916523457
+    second: Blue_Boss_Smash_1
+  - first:
+      213: -805901653979458111
+    second: Blue_Boss_Smash_2
+  - first:
+      213: -9107396380000403379
+    second: Blue_Boss_Smash_3
+  - first:
+      213: 7198566533203904272
+    second: Blue_Boss_Smash_4
+  - first:
+      213: 9198889087214894158
+    second: Blue_Boss_Smash_5
+  - first:
+      213: -458092946176219943
+    second: Blue_Boss_Smash_6
+  - first:
+      213: -663674682138303274
+    second: Blue_Boss_Smash_7
+  - first:
+      213: 4509727959867829815
+    second: Blue_Boss_Smash_8
+  - first:
+      213: -8166785923426548445
+    second: Blue_Boss_Smash_9
+  - first:
+      213: -7014754722167091399
+    second: Blue_Boss_Smash_10
+  - first:
+      213: 3834566371722758020
+    second: Blue_Boss_Smash_11
+  - first:
+      213: -3271811134285891572
+    second: Blue_Boss_Smash_12
+  - first:
+      213: 6748834575041748109
+    second: Blue_Boss_Smash_13
+  - first:
+      213: -2043326678264593591
+    second: Blue_Boss_Smash_14
+  - first:
+      213: -7059166682146197678
+    second: Blue_Boss_Smash_15
+  - first:
+      213: -4079275098805089968
+    second: Blue_Boss_Smash_16
+  - first:
+      213: 6180964450050323792
+    second: Blue_Boss_Smash_17
+  - first:
+      213: 7710442632166652102
+    second: Blue_Boss_Smash_18
+  - first:
+      213: -8591181860327373944
+    second: Blue_Boss_Smash_19
+  - first:
+      213: 6180384291801677984
+    second: Blue_Boss_Smash_20
+  - first:
+      213: -8245089060292075801
+    second: Blue_Boss_Smash_21
+  - first:
+      213: -4538701465632844551
+    second: Blue_Boss_Smash_22
+  - first:
+      213: -938696740846641392
+    second: Blue_Boss_Smash_23
+  - first:
+      213: 3887092884198566757
+    second: Blue_Boss_Smash_24
+  - first:
+      213: -8884057550093264306
+    second: Blue_Boss_Smash_25
+  - first:
+      213: 8790308707762979927
+    second: Blue_Boss_Smash_26
+  - first:
+      213: -7227242024588378479
+    second: Blue_Boss_Smash_27
+  - first:
+      213: 3105156717013871880
+    second: Blue_Boss_Smash_28
+  - first:
+      213: 3949519016427167627
+    second: Blue_Boss_Smash_29
+  - first:
+      213: -2640841234763626624
+    second: Blue_Boss_Smash_30
+  - first:
+      213: 6640950807836515728
+    second: Blue_Boss_Smash_31
+  - first:
+      213: -5299309429396016684
+    second: Blue_Boss_Smash_32
+  - first:
+      213: -1868275943764378345
+    second: Blue_Boss_Smash_33
+  - first:
+      213: 5357189838751595657
+    second: Blue_Boss_Smash_34
+  - first:
+      213: 6376864961952275669
+    second: Blue_Boss_Smash_35
+  - first:
+      213: -7401468879339233328
+    second: Blue_Boss_Smash_36
+  - first:
+      213: 9039982887937242925
+    second: Blue_Boss_Smash_37
+  - first:
+      213: -5227568392285820904
+    second: Blue_Boss_Smash_38
+  - first:
+      213: -5569943430467318360
+    second: Blue_Boss_Smash_39
+  - first:
+      213: 1920790581508694949
+    second: Blue_Boss_Smash_40
+  - first:
+      213: -4519971380013123254
+    second: Blue_Boss_Smash_41
+  - first:
+      213: -131919251096995070
+    second: Blue_Boss_Smash_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Blue_Boss_Smash_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2500
+        width: 5000
+        height: 2500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d90d49ae3a7643d4db79bd03bb6f5c9c
+      internalID: 670022360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Boss_Smash_1
+      rect:
+        serializedVersion: 2
+        x: 5000
+        y: 2500
+        width: 5000
+        height: 2500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90f8b22687e1c8a42b8da76b847b9eec
+      internalID: -2111002985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Boss_Smash_3
+      rect:
+        serializedVersion: 2
+        x: 10000
+        y: 2500
+        width: 5000
+        height: 2500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf5d181e555f7bd4393749fe8ee4e679
+      internalID: -1455922347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Boss_Smash_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 5000
+        height: 2500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0071a75a7dd80ea409977ead597e619d
+      internalID: -2063648598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Boss_Smash_2
+      rect:
+        serializedVersion: 2
+        x: 4987
+        y: 0
+        width: 5000
+        height: 2500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f495efc42af3cc479210815242998d3
+      internalID: -1131930583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Boss_Smash_5
+      rect:
+        serializedVersion: 2
+        x: 10000
+        y: 0
+        width: 5000
+        height: 2500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec8f4a72460e54b48add1f60787f881a
+      internalID: 888050397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dd10127318fceff4198a1a039bc24b39
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Blue_Boss_Smash_0: 670022360
+      Blue_Boss_Smash_1: -2111002985
+      Blue_Boss_Smash_2: -1131930583
+      Blue_Boss_Smash_3: -1455922347
+      Blue_Boss_Smash_4: -2063648598
+      Blue_Boss_Smash_5: 888050397
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

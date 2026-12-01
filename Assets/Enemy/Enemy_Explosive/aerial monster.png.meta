@@ -1,0 +1,1010 @@
+fileFormatVersion: 2
+guid: 7872b4aa0a263da49b708d55e9555f11
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4005599986669226100
+    second: aerial monster_0
+  - first:
+      213: -539346171187959107
+    second: aerial monster_1
+  - first:
+      213: 597379865512007495
+    second: aerial monster_2
+  - first:
+      213: 5582866500892822399
+    second: aerial monster_3
+  - first:
+      213: 7747115224665426516
+    second: aerial monster_4
+  - first:
+      213: -4043815223820396616
+    second: aerial monster_5
+  - first:
+      213: -563429904561054652
+    second: aerial monster_6
+  - first:
+      213: -1903381442897337903
+    second: aerial monster_7
+  - first:
+      213: -2247936705605260496
+    second: aerial monster_8
+  - first:
+      213: 328615249595195669
+    second: aerial monster_9
+  - first:
+      213: 4126222069531076759
+    second: aerial monster_10
+  - first:
+      213: -4077346301741125744
+    second: aerial monster_11
+  - first:
+      213: -3532302822154760466
+    second: aerial monster_12
+  - first:
+      213: 7921371343407735405
+    second: aerial monster_13
+  - first:
+      213: -9052455300799588486
+    second: aerial monster_14
+  - first:
+      213: -2101971849388161624
+    second: aerial monster_15
+  - first:
+      213: -2896250359405973727
+    second: aerial monster_16
+  - first:
+      213: 3336024971326479426
+    second: aerial monster_17
+  - first:
+      213: 7089701530471737404
+    second: aerial monster_18
+  - first:
+      213: 2915224205868427165
+    second: aerial monster_19
+  - first:
+      213: -8650219887522370277
+    second: aerial monster_20
+  - first:
+      213: -3301504778600795552
+    second: aerial monster_21
+  - first:
+      213: -6572020110907526805
+    second: aerial monster_22
+  - first:
+      213: -3741306733855335510
+    second: aerial monster_23
+  - first:
+      213: 1772954343094682544
+    second: aerial monster_24
+  - first:
+      213: 8908579043748427570
+    second: aerial monster_25
+  - first:
+      213: -3877659878505739546
+    second: aerial monster_26
+  - first:
+      213: 657608091890825692
+    second: aerial monster_27
+  - first:
+      213: 5283863735898042344
+    second: aerial monster_28
+  - first:
+      213: 9151578764983957080
+    second: aerial monster_29
+  - first:
+      213: -2868218389780754766
+    second: aerial monster_30
+  - first:
+      213: -1399111969994668961
+    second: aerial monster_31
+  - first:
+      213: -3737104113132321694
+    second: aerial monster_32
+  - first:
+      213: 3424612270395793047
+    second: aerial monster_33
+  - first:
+      213: -5510610763253805507
+    second: aerial monster_34
+  - first:
+      213: 4668680234173756275
+    second: aerial monster_35
+  - first:
+      213: -6082751325938041059
+    second: aerial monster_36
+  - first:
+      213: -508586676861894150
+    second: aerial monster_37
+  - first:
+      213: 1598098244514810551
+    second: aerial monster_38
+  - first:
+      213: 2154535100241906793
+    second: aerial monster_39
+  - first:
+      213: -4530217474761581568
+    second: aerial monster_40
+  - first:
+      213: 5136892600534541998
+    second: aerial monster_41
+  - first:
+      213: -8381591042256306204
+    second: aerial monster_42
+  - first:
+      213: 108964169750819920
+    second: aerial monster_43
+  - first:
+      213: 2741881324632679270
+    second: aerial monster_44
+  - first:
+      213: 3170505835834032997
+    second: aerial monster_45
+  - first:
+      213: 7637895342579026648
+    second: aerial monster_46
+  - first:
+      213: 1956106130020089893
+    second: aerial monster_47
+  - first:
+      213: -8051909943610785963
+    second: aerial monster_48
+  - first:
+      213: -3039664010255977364
+    second: aerial monster_49
+  - first:
+      213: 1763571551335197677
+    second: aerial monster_50
+  - first:
+      213: 3143251343338436080
+    second: aerial monster_51
+  - first:
+      213: -8228044034413290727
+    second: aerial monster_52
+  - first:
+      213: -7491264511337718017
+    second: aerial monster_53
+  - first:
+      213: -8956821212261190014
+    second: aerial monster_54
+  - first:
+      213: -2561629450661654671
+    second: aerial monster_55
+  - first:
+      213: -7824468830797036204
+    second: aerial monster_56
+  - first:
+      213: -7357407505142589986
+    second: aerial monster_57
+  - first:
+      213: -4966875568046220483
+    second: aerial monster_58
+  - first:
+      213: -84794718036014192
+    second: aerial monster_59
+  - first:
+      213: -1216082992643623325
+    second: aerial monster_60
+  - first:
+      213: 6660014759852312870
+    second: aerial monster_61
+  - first:
+      213: -1168935143841149960
+    second: aerial monster_62
+  - first:
+      213: -7098526374156170928
+    second: aerial monster_63
+  - first:
+      213: -4043680011108983281
+    second: aerial monster_64
+  - first:
+      213: -3245090894024958562
+    second: aerial monster_65
+  - first:
+      213: -3452786422307912968
+    second: aerial monster_66
+  - first:
+      213: 3816918831928336436
+    second: aerial monster_67
+  - first:
+      213: 660279764420044474
+    second: aerial monster_68
+  - first:
+      213: 3135351976004130748
+    second: aerial monster_69
+  - first:
+      213: 1548713056053973579
+    second: aerial monster_70
+  - first:
+      213: 1051856789952839031
+    second: aerial monster_71
+  - first:
+      213: -7136442204723022372
+    second: aerial monster_72
+  - first:
+      213: -6620488225054236033
+    second: aerial monster_73
+  - first:
+      213: 3302691474003579779
+    second: aerial monster_74
+  - first:
+      213: -4177076541978382410
+    second: aerial monster_75
+  - first:
+      213: 4676198330393215377
+    second: aerial monster_76
+  - first:
+      213: -5028774744036190197
+    second: aerial monster_77
+  - first:
+      213: 9050262739936354614
+    second: aerial monster_78
+  - first:
+      213: 5429357730143550948
+    second: aerial monster_79
+  - first:
+      213: -7482071875623113105
+    second: aerial monster_80
+  - first:
+      213: -6256907592247002280
+    second: aerial monster_81
+  - first:
+      213: -1416434288054573847
+    second: aerial monster_82
+  - first:
+      213: -2047724649142525331
+    second: aerial monster_83
+  - first:
+      213: 2338352629077464432
+    second: aerial monster_84
+  - first:
+      213: 3094692040175262431
+    second: aerial monster_85
+  - first:
+      213: -5131175814197265709
+    second: aerial monster_86
+  - first:
+      213: 1590456431645871178
+    second: aerial monster_87
+  - first:
+      213: 4857131429861146127
+    second: aerial monster_88
+  - first:
+      213: 8593186891941629304
+    second: aerial monster_89
+  - first:
+      213: 430597707851714874
+    second: aerial monster_90
+  - first:
+      213: 7828111587990700723
+    second: aerial monster_91
+  - first:
+      213: -4293386711119068830
+    second: aerial monster_92
+  - first:
+      213: 4861420836187693303
+    second: aerial monster_93
+  - first:
+      213: -2139299248591617532
+    second: aerial monster_94
+  - first:
+      213: 2724191381360256511
+    second: aerial monster_95
+  - first:
+      213: 1692908380984412408
+    second: aerial monster_96
+  - first:
+      213: 600758772937760547
+    second: aerial monster_97
+  - first:
+      213: 3472005544213936689
+    second: aerial monster_98
+  - first:
+      213: -4699653530834942485
+    second: aerial monster_99
+  - first:
+      213: -1313112736156558324
+    second: aerial monster_100
+  - first:
+      213: -8604933040677766588
+    second: aerial monster_101
+  - first:
+      213: -3930189250546783921
+    second: aerial monster_102
+  - first:
+      213: -6503232809298109424
+    second: aerial monster_103
+  - first:
+      213: -8102240205727010883
+    second: aerial monster_104
+  - first:
+      213: -8083927812854392268
+    second: aerial monster_105
+  - first:
+      213: 6825800975313587866
+    second: aerial monster_106
+  - first:
+      213: 7676689490633009267
+    second: aerial monster_107
+  - first:
+      213: -1700429052870825121
+    second: aerial monster_108
+  - first:
+      213: 4542672048342959290
+    second: aerial monster_109
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 768
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Explosive_02
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 2053
+        width: 521
+        height: 892
+      alignment: 9
+      pivot: {x: 0.51553196, y: 0.20970011}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1da537d7de34f780800000000000000
+      internalID: -8650219887522370277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosive_01
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 2050
+        width: 517
+        height: 891
+      alignment: 9
+      pivot: {x: 0.507826, y: 0.20710386}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85670ec4660f00f70800000000000000
+      internalID: 9151578764983957080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosive_00
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 2052
+        width: 517
+        height: 886
+      alignment: 9
+      pivot: {x: 0.51173913, y: 0.21001743}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f3d6895e9b59ba0800000000000000
+      internalID: -6082751325938041059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosive_03
+      rect:
+        serializedVersion: 2
+        x: 2510
+        y: 2052
+        width: 512
+        height: 908
+      alignment: 9
+      pivot: {x: 0.47195768, y: 0.20590357}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0543e37c55e138100800000000000000
+      internalID: 108964169750819920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosive_04
+      rect:
+        serializedVersion: 2
+        x: 3216
+        y: 2029
+        width: 499
+        height: 934
+      alignment: 9
+      pivot: {x: 0.479729, y: 0.22058837}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6632203a98e1d0620800000000000000
+      internalID: 2741881324632679270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosive_05
+      rect:
+        serializedVersion: 2
+        x: 3892
+        y: 2032
+        width: 506
+        height: 938
+      alignment: 9
+      pivot: {x: 0.4796064, y: 0.22393656}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563c0377246effb20800000000000000
+      internalID: 3170505835834032997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosive_06
+      rect:
+        serializedVersion: 2
+        x: 4601
+        y: 2028
+        width: 585
+        height: 897
+      alignment: 9
+      pivot: {x: 0.39629656, y: 0.23161596}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520cfce492c752b10800000000000000
+      internalID: 1956106130020089893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosive_07
+      rect:
+        serializedVersion: 2
+        x: 5341
+        y: 2008
+        width: 613
+        height: 927
+      alignment: 9
+      pivot: {x: 0.36369386, y: 0.25212535}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55fb4af219ed14090800000000000000
+      internalID: -8051909943610785963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosive_08
+      rect:
+        serializedVersion: 2
+        x: 6184
+        y: 2007
+        width: 630
+        height: 925
+      alignment: 9
+      pivot: {x: 0.35231352, y: 0.2568003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64372000b1f0d5d0800000000000000
+      internalID: -3039664010255977364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosive_09
+      rect:
+        serializedVersion: 2
+        x: 7005
+        y: 2032
+        width: 586
+        height: 895
+      alignment: 9
+      pivot: {x: 0.41916862, y: 0.2354825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deba15d6bf6797810800000000000000
+      internalID: 1763571551335197677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosive_Attack_00
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 946
+        width: 665
+        height: 902
+      alignment: 9
+      pivot: {x: 0.34375, y: 0.18133342}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bfe2c3240b0806c0800000000000000
+      internalID: -4177076541978382410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosive_Attack_01
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 944
+        width: 681
+        height: 912
+      alignment: 9
+      pivot: {x: 0.34055287, y: 0.18636537}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191cc5e1b9135e040800000000000000
+      internalID: 4676198330393215377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosive_Attack_08
+      rect:
+        serializedVersion: 2
+        x: 7624
+        y: 920
+        width: 712
+        height: 934
+      alignment: 9
+      pivot: {x: 0.33763894, y: 0.20887895}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cccfea2bf621610800000000000000
+      internalID: 1590456431645871178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosive_Attack_02
+      rect:
+        serializedVersion: 2
+        x: 2099
+        y: 937
+        width: 674
+        height: 923
+      alignment: 9
+      pivot: {x: 0.33608434, y: 0.18382487}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5a822c0a54ec520800000000000000
+      internalID: 2724191381360256511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosive_Attack_05
+      rect:
+        serializedVersion: 2
+        x: 4728
+        y: 932
+        width: 694
+        height: 941
+      alignment: 9
+      pivot: {x: 0.35179326, y: 0.18449356}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be54c27730a77ceb0800000000000000
+      internalID: -4699653530834942485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosive_Attack_06
+      rect:
+        serializedVersion: 2
+        x: 5667
+        y: 924
+        width: 653
+        height: 940
+      alignment: 9
+      pivot: {x: 0.37247306, y: 0.1919648}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0cd8537ce2e6cde0800000000000000
+      internalID: -1313112736156558324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosive_Attack_07
+      rect:
+        serializedVersion: 2
+        x: 6616
+        y: 921
+        width: 720
+        height: 949
+      alignment: 9
+      pivot: {x: 0.34635806, y: 0.19932431}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49a91d13b92579c0800000000000000
+      internalID: -3930189250546783921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosive_Attack_03
+      rect:
+        serializedVersion: 2
+        x: 2930
+        y: 933
+        width: 671
+        height: 915
+      alignment: 9
+      pivot: {x: 0.3300378, y: 0.18487528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ec41982dd1abe50800000000000000
+      internalID: 6825800975313587866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosive_Attack_04
+      rect:
+        serializedVersion: 2
+        x: 3821
+        y: 933
+        width: 683
+        height: 904
+      alignment: 9
+      pivot: {x: 0.34287843, y: 0.19020256}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378a72c3b64198a60800000000000000
+      internalID: 7676689490633009267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosive_10
+      rect:
+        serializedVersion: 2
+        x: 7854
+        y: 2029
+        width: 598
+        height: 903
+      alignment: 9
+      pivot: {x: 0.42151082, y: 0.23652603}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cebeff44a49a577479453b39ea569b99
+      internalID: 193445051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 07e2d7cc7d6b31d429bb548be9024504
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Explosive_00: -6082751325938041059
+      Explosive_01: 9151578764983957080
+      Explosive_02: -8650219887522370277
+      Explosive_03: 108964169750819920
+      Explosive_04: 2741881324632679270
+      Explosive_05: 3170505835834032997
+      Explosive_06: 1956106130020089893
+      Explosive_07: -8051909943610785963
+      Explosive_08: -3039664010255977364
+      Explosive_09: 1763571551335197677
+      Explosive_10: -4005599986669226100
+      Explosive_Attack_00: -4177076541978382410
+      Explosive_Attack_01: 4676198330393215377
+      Explosive_Attack_02: 2724191381360256511
+      Explosive_Attack_03: 6825800975313587866
+      Explosive_Attack_04: 7676689490633009267
+      Explosive_Attack_05: -4699653530834942485
+      Explosive_Attack_06: -1313112736156558324
+      Explosive_Attack_07: -3930189250546783921
+      Explosive_Attack_08: 1590456431645871178
+      aerial monster_1: -539346171187959107
+      aerial monster_10: 4126222069531076759
+      aerial monster_101: -8604933040677766588
+      aerial monster_103: -6503232809298109424
+      aerial monster_104: -8102240205727010883
+      aerial monster_105: -8083927812854392268
+      aerial monster_108: -1700429052870825121
+      aerial monster_109: 4542672048342959290
+      aerial monster_11: -4077346301741125744
+      aerial monster_12: -3532302822154760466
+      aerial monster_13: 7921371343407735405
+      aerial monster_14: -9052455300799588486
+      aerial monster_15: -2101971849388161624
+      aerial monster_16: -2896250359405973727
+      aerial monster_17: 3336024971326479426
+      aerial monster_18: 7089701530471737404
+      aerial monster_19: 2915224205868427165
+      aerial monster_2: 597379865512007495
+      aerial monster_21: -3301504778600795552
+      aerial monster_22: -6572020110907526805
+      aerial monster_23: -3741306733855335510
+      aerial monster_24: 1772954343094682544
+      aerial monster_25: 8908579043748427570
+      aerial monster_26: -3877659878505739546
+      aerial monster_27: 657608091890825692
+      aerial monster_28: 5283863735898042344
+      aerial monster_3: 5582866500892822399
+      aerial monster_30: -2868218389780754766
+      aerial monster_31: -1399111969994668961
+      aerial monster_32: -3737104113132321694
+      aerial monster_33: 3424612270395793047
+      aerial monster_34: -5510610763253805507
+      aerial monster_35: 4668680234173756275
+      aerial monster_37: -508586676861894150
+      aerial monster_38: 1598098244514810551
+      aerial monster_39: 2154535100241906793
+      aerial monster_4: 7747115224665426516
+      aerial monster_40: -4530217474761581568
+      aerial monster_41: 5136892600534541998
+      aerial monster_42: -8381591042256306204
+      aerial monster_46: 7637895342579026648
+      aerial monster_5: -4043815223820396616
+      aerial monster_51: 3143251343338436080
+      aerial monster_52: -8228044034413290727
+      aerial monster_53: -7491264511337718017
+      aerial monster_54: -8956821212261190014
+      aerial monster_55: -2561629450661654671
+      aerial monster_56: -7824468830797036204
+      aerial monster_57: -7357407505142589986
+      aerial monster_58: -4966875568046220483
+      aerial monster_59: -84794718036014192
+      aerial monster_6: -563429904561054652
+      aerial monster_60: -1216082992643623325
+      aerial monster_61: 6660014759852312870
+      aerial monster_62: -1168935143841149960
+      aerial monster_63: -7098526374156170928
+      aerial monster_64: -4043680011108983281
+      aerial monster_65: -3245090894024958562
+      aerial monster_66: -3452786422307912968
+      aerial monster_67: 3816918831928336436
+      aerial monster_68: 660279764420044474
+      aerial monster_69: 3135351976004130748
+      aerial monster_7: -1903381442897337903
+      aerial monster_70: 1548713056053973579
+      aerial monster_71: 1051856789952839031
+      aerial monster_72: -7136442204723022372
+      aerial monster_73: -6620488225054236033
+      aerial monster_74: 3302691474003579779
+      aerial monster_77: -5028774744036190197
+      aerial monster_78: 9050262739936354614
+      aerial monster_79: 5429357730143550948
+      aerial monster_8: -2247936705605260496
+      aerial monster_80: -7482071875623113105
+      aerial monster_81: -6256907592247002280
+      aerial monster_82: -1416434288054573847
+      aerial monster_83: -2047724649142525331
+      aerial monster_84: 2338352629077464432
+      aerial monster_85: 3094692040175262431
+      aerial monster_86: -5131175814197265709
+      aerial monster_88: 4857131429861146127
+      aerial monster_89: 8593186891941629304
+      aerial monster_9: 328615249595195669
+      aerial monster_90: 430597707851714874
+      aerial monster_91: 7828111587990700723
+      aerial monster_92: -4293386711119068830
+      aerial monster_93: 4861420836187693303
+      aerial monster_94: -2139299248591617532
+      aerial monster_96: 1692908380984412408
+      aerial monster_97: 600758772937760547
+      aerial monster_98: 3472005544213936689
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

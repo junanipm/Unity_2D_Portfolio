@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: 5a5cfa83515b1064cabfdc00c66b3db4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3275283840273960683
+    second: crossbow Emission_0
+  - first:
+      213: -3241730649163289934
+    second: crossbow Emission_1
+  - first:
+      213: -1660370229610787888
+    second: crossbow Emission_2
+  - first:
+      213: -7979710130299958775
+    second: crossbow Emission_3
+  - first:
+      213: 6845386754766310201
+    second: crossbow Emission_4
+  - first:
+      213: 8181125240836883811
+    second: crossbow Emission_5
+  - first:
+      213: -3519127906397463713
+    second: crossbow Emission_6
+  - first:
+      213: -2868867545337014475
+    second: crossbow Emission_7
+  - first:
+      213: -3682916396405153065
+    second: crossbow Emission_8
+  - first:
+      213: 4083866647220645218
+    second: crossbow Emission_9
+  - first:
+      213: -2376528352135948699
+    second: crossbow Emission_10
+  - first:
+      213: -1625281203229518638
+    second: crossbow Emission_11
+  - first:
+      213: -6327825917074703528
+    second: crossbow Emission_12
+  - first:
+      213: -3554185645272132340
+    second: crossbow Emission_13
+  - first:
+      213: 7416172736108411907
+    second: crossbow Emission_14
+  - first:
+      213: -3646733109178194498
+    second: crossbow Emission_15
+  - first:
+      213: -7223752742451319513
+    second: crossbow Emission_16
+  - first:
+      213: -1386827576017319731
+    second: crossbow Emission_17
+  - first:
+      213: -4906998225080141791
+    second: crossbow Emission_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 600
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: crossbow Emission_0
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 3015
+        width: 623
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511b4e153badb82d0800000000000000
+      internalID: -3275283840273960683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crossbow Emission_1
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 3015
+        width: 623
+        height: 898
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba2027662f0303d0800000000000000
+      internalID: -3241730649163289934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crossbow Emission_2
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 3015
+        width: 623
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db4a6cb21e25f8e0800000000000000
+      internalID: -1660370229610787888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crossbow Emission_3
+      rect:
+        serializedVersion: 2
+        x: 2375
+        y: 3015
+        width: 623
+        height: 909
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a82e03aef524190800000000000000
+      internalID: -7979710130299958775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crossbow Emission_4
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 1763
+        width: 621
+        height: 901
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b820c2cf2bffe50800000000000000
+      internalID: 6845386754766310201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crossbow Emission_5
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 1754
+        width: 622
+        height: 904
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3658013af02398170800000000000000
+      internalID: 8181125240836883811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crossbow Emission_6
+      rect:
+        serializedVersion: 2
+        x: 1563
+        y: 1758
+        width: 624
+        height: 906
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5bd30470db892fc0800000000000000
+      internalID: -3519127906397463713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crossbow Emission_7
+      rect:
+        serializedVersion: 2
+        x: 2256
+        y: 1764
+        width: 625
+        height: 908
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5375a8cda2cbf28d0800000000000000
+      internalID: -2868867545337014475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crossbow Emission_8
+      rect:
+        serializedVersion: 2
+        x: 2948
+        y: 1759
+        width: 625
+        height: 906
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d22fc6ec07a3ecc0800000000000000
+      internalID: -3682916396405153065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crossbow Emission_9
+      rect:
+        serializedVersion: 2
+        x: 3652
+        y: 1750
+        width: 624
+        height: 906
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26de6a1141fcca830800000000000000
+      internalID: 4083866647220645218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crossbow Emission_10
+      rect:
+        serializedVersion: 2
+        x: 4316
+        y: 1750
+        width: 623
+        height: 914
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566da4c1e00e40fd0800000000000000
+      internalID: -2376528352135948699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crossbow Emission_11
+      rect:
+        serializedVersion: 2
+        x: 5014
+        y: 1752
+        width: 623
+        height: 920
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d492655b57d179e0800000000000000
+      internalID: -1625281203229518638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crossbow Emission_12
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 391
+        width: 619
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b704ccadb0f28a0800000000000000
+      internalID: -6327825917074703528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crossbow Emission_13
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 391
+        width: 647
+        height: 904
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0513cb8cfefcaec0800000000000000
+      internalID: -3554185645272132340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crossbow Emission_14
+      rect:
+        serializedVersion: 2
+        x: 1696
+        y: 382
+        width: 656
+        height: 876
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30cbda89fc98be660800000000000000
+      internalID: 7416172736108411907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crossbow Emission_15
+      rect:
+        serializedVersion: 2
+        x: 2474
+        y: 382
+        width: 660
+        height: 876
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb527c4fe83346dc0800000000000000
+      internalID: -3646733109178194498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crossbow Emission_16
+      rect:
+        serializedVersion: 2
+        x: 3311
+        y: 382
+        width: 647
+        height: 876
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d6fe0672310cb90800000000000000
+      internalID: -7223752742451319513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crossbow Emission_17
+      rect:
+        serializedVersion: 2
+        x: 4115
+        y: 382
+        width: 647
+        height: 876
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc885c6daaff0cce0800000000000000
+      internalID: -1386827576017319731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crossbow Emission_18
+      rect:
+        serializedVersion: 2
+        x: 4937
+        y: 391
+        width: 619
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12830a8dc17d6ebb0800000000000000
+      internalID: -4906998225080141791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      crossbow Emission_0: -3275283840273960683
+      crossbow Emission_1: -3241730649163289934
+      crossbow Emission_10: -2376528352135948699
+      crossbow Emission_11: -1625281203229518638
+      crossbow Emission_12: -6327825917074703528
+      crossbow Emission_13: -3554185645272132340
+      crossbow Emission_14: 7416172736108411907
+      crossbow Emission_15: -3646733109178194498
+      crossbow Emission_16: -7223752742451319513
+      crossbow Emission_17: -1386827576017319731
+      crossbow Emission_18: -4906998225080141791
+      crossbow Emission_2: -1660370229610787888
+      crossbow Emission_3: -7979710130299958775
+      crossbow Emission_4: 6845386754766310201
+      crossbow Emission_5: 8181125240836883811
+      crossbow Emission_6: -3519127906397463713
+      crossbow Emission_7: -2868867545337014475
+      crossbow Emission_8: -3682916396405153065
+      crossbow Emission_9: 4083866647220645218
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

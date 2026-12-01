@@ -1,0 +1,2860 @@
+fileFormatVersion: 2
+guid: 3ecdd3b7df65e374d8147e2350b58ff8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8293062019812427066
+    second: Yellow_Teleport_0
+  - first:
+      213: 556319333614734964
+    second: Yellow_Teleport_1
+  - first:
+      213: -8156475347142241709
+    second: Yellow_Teleport_2
+  - first:
+      213: 4197435433971220439
+    second: Yellow_Teleport_3
+  - first:
+      213: -3072410353740126980
+    second: Yellow_Teleport_4
+  - first:
+      213: 2549448576198053823
+    second: Yellow_Teleport_5
+  - first:
+      213: 3287685239109840407
+    second: Yellow_Teleport_6
+  - first:
+      213: 4710090953057662231
+    second: Yellow_Teleport_7
+  - first:
+      213: -138476285556071998
+    second: Yellow_Teleport_8
+  - first:
+      213: 5826030189108310248
+    second: Yellow_Teleport_9
+  - first:
+      213: -1278847074217764983
+    second: Yellow_Teleport_10
+  - first:
+      213: 8730298110730911054
+    second: Yellow_Teleport_11
+  - first:
+      213: 8050363526630722998
+    second: Yellow_Teleport_12
+  - first:
+      213: 8039539791892706606
+    second: Yellow_Teleport_13
+  - first:
+      213: -8909292264158516464
+    second: Yellow_Teleport_14
+  - first:
+      213: 7695056665108632221
+    second: Yellow_Teleport_15
+  - first:
+      213: -2404005743487807178
+    second: Yellow_Teleport_16
+  - first:
+      213: -5317198231898686434
+    second: Yellow_Teleport_17
+  - first:
+      213: 2665110014481998147
+    second: Yellow_Teleport_18
+  - first:
+      213: 3138224741704908350
+    second: Yellow_Teleport_19
+  - first:
+      213: 2543386088531946733
+    second: Yellow_Teleport_20
+  - first:
+      213: -3138686538695550591
+    second: Yellow_Teleport_21
+  - first:
+      213: 5557575697415866725
+    second: Yellow_Teleport_22
+  - first:
+      213: -3935172155634240597
+    second: Yellow_Teleport_23
+  - first:
+      213: -5130591746190661398
+    second: Yellow_Teleport_24
+  - first:
+      213: 2331216288616892349
+    second: Yellow_Teleport_25
+  - first:
+      213: -8877359019392782158
+    second: Yellow_Teleport_26
+  - first:
+      213: -486122174285412702
+    second: Yellow_Teleport_27
+  - first:
+      213: 8001519043580174949
+    second: Yellow_Teleport_28
+  - first:
+      213: -3930548188393538782
+    second: Yellow_Teleport_29
+  - first:
+      213: 4733925058371292836
+    second: Yellow_Teleport_30
+  - first:
+      213: 3196673110343139881
+    second: Yellow_Teleport_31
+  - first:
+      213: 3517167809984093274
+    second: Yellow_Teleport_32
+  - first:
+      213: -6155422466538991550
+    second: Yellow_Teleport_33
+  - first:
+      213: -6931766090270688197
+    second: Yellow_Teleport_34
+  - first:
+      213: 1825219364550517727
+    second: Yellow_Teleport_35
+  - first:
+      213: 4753808474194169771
+    second: Yellow_Teleport_36
+  - first:
+      213: -2392466423802488631
+    second: Yellow_Teleport_37
+  - first:
+      213: -1003821009896172276
+    second: Yellow_Teleport_38
+  - first:
+      213: 1539296464225080163
+    second: Yellow_Teleport_39
+  - first:
+      213: 113405494510950854
+    second: Yellow_Teleport_40
+  - first:
+      213: 3262446257720626369
+    second: Yellow_Teleport_41
+  - first:
+      213: -8428190823948360743
+    second: Yellow_Teleport_42
+  - first:
+      213: -2838811468253571228
+    second: Yellow_Teleport_43
+  - first:
+      213: -313410621292028581
+    second: Yellow_Teleport_44
+  - first:
+      213: -8945004329583302644
+    second: Yellow_Teleport_45
+  - first:
+      213: 430718994797915869
+    second: Yellow_Teleport_46
+  - first:
+      213: -3039810505014033827
+    second: Yellow_Teleport_47
+  - first:
+      213: -5028305448293452479
+    second: Yellow_Teleport_48
+  - first:
+      213: -8281648972944945573
+    second: Yellow_Teleport_49
+  - first:
+      213: 5899809720706719399
+    second: Yellow_Teleport_50
+  - first:
+      213: 4617737920518010073
+    second: Yellow_Teleport_51
+  - first:
+      213: -2013080597869336151
+    second: Yellow_Teleport_52
+  - first:
+      213: 8358935454736736913
+    second: Yellow_Teleport_53
+  - first:
+      213: 4455036300009701915
+    second: Yellow_Teleport_54
+  - first:
+      213: -8284333780271107961
+    second: Yellow_Teleport_55
+  - first:
+      213: 4738882545467801150
+    second: Yellow_Teleport_56
+  - first:
+      213: -1126087129729000349
+    second: Yellow_Teleport_57
+  - first:
+      213: 4854868913321730761
+    second: Yellow_Teleport_58
+  - first:
+      213: -435941058801061352
+    second: Yellow_Teleport_59
+  - first:
+      213: -1161742340092645989
+    second: Yellow_Teleport_60
+  - first:
+      213: -2647596876943944651
+    second: Yellow_Teleport_61
+  - first:
+      213: -7712927323795949152
+    second: Yellow_Teleport_62
+  - first:
+      213: -4935645421669576252
+    second: Yellow_Teleport_63
+  - first:
+      213: -7683891070565373421
+    second: Yellow_Teleport_64
+  - first:
+      213: -1658837119461073079
+    second: Yellow_Teleport_65
+  - first:
+      213: -1867280985139117
+    second: Yellow_Teleport_66
+  - first:
+      213: -5057016135403647092
+    second: Yellow_Teleport_67
+  - first:
+      213: -4246386010222983786
+    second: Yellow_Teleport_68
+  - first:
+      213: -3561926350226342104
+    second: Yellow_Teleport_69
+  - first:
+      213: 5837483548451530903
+    second: Yellow_Teleport_70
+  - first:
+      213: -4471678698485202672
+    second: Yellow_Teleport_71
+  - first:
+      213: 5733548867532284435
+    second: Yellow_Teleport_72
+  - first:
+      213: 7173537551554712370
+    second: Yellow_Teleport_73
+  - first:
+      213: -5693362641443746038
+    second: Yellow_Teleport_74
+  - first:
+      213: -4650425429782500191
+    second: Yellow_Teleport_75
+  - first:
+      213: 5145196526424299861
+    second: Yellow_Teleport_76
+  - first:
+      213: 5786268535400227129
+    second: Yellow_Teleport_77
+  - first:
+      213: -5304951762217357234
+    second: Yellow_Teleport_78
+  - first:
+      213: 4053430932521640714
+    second: Yellow_Teleport_79
+  - first:
+      213: 1199284893495948720
+    second: Yellow_Teleport_80
+  - first:
+      213: 6519218421526863487
+    second: Yellow_Teleport_81
+  - first:
+      213: 8571611995796508835
+    second: Yellow_Teleport_82
+  - first:
+      213: -5557051531968392881
+    second: Yellow_Teleport_83
+  - first:
+      213: 2981638118490172055
+    second: Yellow_Teleport_84
+  - first:
+      213: 5362831479336962565
+    second: Yellow_Teleport_85
+  - first:
+      213: -6654840376802431088
+    second: Yellow_Teleport_86
+  - first:
+      213: -7316968302745514297
+    second: Yellow_Teleport_87
+  - first:
+      213: -7531426884370623743
+    second: Yellow_Teleport_88
+  - first:
+      213: -5533614560286745158
+    second: Yellow_Teleport_89
+  - first:
+      213: 8583403049134268108
+    second: Yellow_Teleport_90
+  - first:
+      213: 3642110244761150847
+    second: Yellow_Teleport_91
+  - first:
+      213: -6152608905341950612
+    second: Yellow_Teleport_92
+  - first:
+      213: -8378393480022019512
+    second: Yellow_Teleport_93
+  - first:
+      213: 493978562678774494
+    second: Yellow_Teleport_94
+  - first:
+      213: 1395043599273990145
+    second: Yellow_Teleport_95
+  - first:
+      213: -1703501688997841070
+    second: Yellow_Teleport_96
+  - first:
+      213: -4350794179642244920
+    second: Yellow_Teleport_97
+  - first:
+      213: 531394418051180978
+    second: Yellow_Teleport_98
+  - first:
+      213: -3334979857944115400
+    second: Yellow_Teleport_99
+  - first:
+      213: -3590233609895445476
+    second: Yellow_Teleport_100
+  - first:
+      213: -8100749179713505677
+    second: Yellow_Teleport_101
+  - first:
+      213: 2258845161952805627
+    second: Yellow_Teleport_102
+  - first:
+      213: 1941164052053947140
+    second: Yellow_Teleport_103
+  - first:
+      213: -6583894004672345744
+    second: Yellow_Teleport_104
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Yellow_Teleport_0
+      rect:
+        serializedVersion: 2
+        x: 2776
+        y: 1638
+        width: 38
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cafbc0180029ec80800000000000000
+      internalID: -8293062019812427066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_1
+      rect:
+        serializedVersion: 2
+        x: 3262
+        y: 1728
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ec9c58c7178b700800000000000000
+      internalID: 556319333614734964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_2
+      rect:
+        serializedVersion: 2
+        x: 3394
+        y: 1698
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3521b5af2e06ece80800000000000000
+      internalID: -8156475347142241709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_3
+      rect:
+        serializedVersion: 2
+        x: 3774
+        y: 1587
+        width: 47
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dffd79c949404a30800000000000000
+      internalID: 4197435433971220439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_4
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 1642
+        width: 17
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf46615cf0b9c55d0800000000000000
+      internalID: -3072410353740126980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_5
+      rect:
+        serializedVersion: 2
+        x: 3877
+        y: 1700
+        width: 47
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf0965f8f5716320800000000000000
+      internalID: 2549448576198053823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_6
+      rect:
+        serializedVersion: 2
+        x: 2364
+        y: 1624
+        width: 12
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71eef6a5e4430ad20800000000000000
+      internalID: 3287685239109840407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_7
+      rect:
+        serializedVersion: 2
+        x: 2882
+        y: 1696
+        width: 6
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71578c444ca9d5140800000000000000
+      internalID: 4710090953057662231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_8
+      rect:
+        serializedVersion: 2
+        x: 3283
+        y: 1584
+        width: 29
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c16d9d4d88041ef0800000000000000
+      internalID: -138476285556071998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_9
+      rect:
+        serializedVersion: 2
+        x: 3314
+        y: 1640
+        width: 13
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0b080e6973ad050800000000000000
+      internalID: 5826030189108310248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_10
+      rect:
+        serializedVersion: 2
+        x: 1781
+        y: 1637
+        width: 9
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987d3339c5f904ee0800000000000000
+      internalID: -1278847074217764983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_11
+      rect:
+        serializedVersion: 2
+        x: 2292
+        y: 1637
+        width: 8
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d316960ef382970800000000000000
+      internalID: 8730298110730911054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_12
+      rect:
+        serializedVersion: 2
+        x: 2773
+        y: 1582
+        width: 11
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bdc59d89f2a8bf60800000000000000
+      internalID: 8050363526630722998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_13
+      rect:
+        serializedVersion: 2
+        x: 2845
+        y: 1556
+        width: 18
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25f16d68de229f60800000000000000
+      internalID: 8039539791892706606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_14
+      rect:
+        serializedVersion: 2
+        x: 2875
+        y: 1625
+        width: 7
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b22b2a3e5db5480800000000000000
+      internalID: -8909292264158516464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_15
+      rect:
+        serializedVersion: 2
+        x: 3349
+        y: 1558
+        width: 27
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d925d4a44455aca60800000000000000
+      internalID: 7695056665108632221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_16
+      rect:
+        serializedVersion: 2
+        x: 3386
+        y: 1626
+        width: 10
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6311965638143aed0800000000000000
+      internalID: -2404005743487807178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_17
+      rect:
+        serializedVersion: 2
+        x: 3863
+        y: 1596
+        width: 36
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1cf75b31648536b0800000000000000
+      internalID: -5317198231898686434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_18
+      rect:
+        serializedVersion: 2
+        x: 3896
+        y: 1626
+        width: 13
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3412984107f5cf420800000000000000
+      internalID: 2665110014481998147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_19
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 1550
+        width: 80
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3eb9aa86c63d8b20800000000000000
+      internalID: 3138224741704908350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_20
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 1551
+        width: 105
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deced9d0c2ceb4320800000000000000
+      internalID: 2543386088531946733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_21
+      rect:
+        serializedVersion: 2
+        x: 1751
+        y: 1578
+        width: 7
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18950c7f8352174d0800000000000000
+      internalID: -3138686538695550591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_22
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 1552
+        width: 35
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56901d8c6a9702d40800000000000000
+      internalID: 5557575697415866725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_23
+      rect:
+        serializedVersion: 2
+        x: 2262
+        y: 1580
+        width: 9
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3b96d16c57369c0800000000000000
+      internalID: -3935172155634240597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_24
+      rect:
+        serializedVersion: 2
+        x: 2335
+        y: 1554
+        width: 13
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae821c86df97cc8b0800000000000000
+      internalID: -5130591746190661398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_25
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 1550
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db74d99fcd42a5020800000000000000
+      internalID: 2331216288616892349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_26
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 1206
+        width: 21
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0bb7191094dc480800000000000000
+      internalID: -8877359019392782158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_27
+      rect:
+        serializedVersion: 2
+        x: 2257
+        y: 1294
+        width: 48
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a607444572f049f0800000000000000
+      internalID: -486122174285412702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_28
+      rect:
+        serializedVersion: 2
+        x: 2772
+        y: 1348
+        width: 14
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562ae102d2b1b0f60800000000000000
+      internalID: 8001519043580174949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_29
+      rect:
+        serializedVersion: 2
+        x: 3285
+        y: 1390
+        width: 11
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b7f326f33e379c0800000000000000
+      internalID: -3930548188393538782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_30
+      rect:
+        serializedVersion: 2
+        x: 3313
+        y: 1133
+        width: 80
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae8a8952c742b140800000000000000
+      internalID: 4733925058371292836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_31
+      rect:
+        serializedVersion: 2
+        x: 3798
+        y: 1419
+        width: 9
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922cb05d14ddc5c20800000000000000
+      internalID: 3196673110343139881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_32
+      rect:
+        serializedVersion: 2
+        x: 3830
+        y: 1240
+        width: 51
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c5a890d7d7fc030800000000000000
+      internalID: 3517167809984093274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_33
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 1186
+        width: 17
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2401c7721eb839aa0800000000000000
+      internalID: -6155422466538991550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_34
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 1196
+        width: 38
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c315b877b6dcf90800000000000000
+      internalID: -6931766090270688197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_35
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 1254
+        width: 14
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd3a235775b745910800000000000000
+      internalID: 1825219364550517727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_36
+      rect:
+        serializedVersion: 2
+        x: 2368
+        y: 1300
+        width: 11
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bafc59ade9be8f140800000000000000
+      internalID: 4753808474194169771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_37
+      rect:
+        serializedVersion: 2
+        x: 2807
+        y: 1126
+        width: 74
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c81430a6704cced0800000000000000
+      internalID: -2392466423802488631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_38
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 1335
+        width: 10
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0590172c16b112f0800000000000000
+      internalID: -1003821009896172276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_39
+      rect:
+        serializedVersion: 2
+        x: 3874
+        y: 1336
+        width: 11
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363962a8afdac5510800000000000000
+      internalID: 1539296464225080163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_40
+      rect:
+        serializedVersion: 2
+        x: 3904
+        y: 1376
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c917e742b5e29100800000000000000
+      internalID: 113405494510950854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_41
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 1157
+        width: 41
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc8d321699864d20800000000000000
+      internalID: 3262446257720626369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_42
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 1192
+        width: 23
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3e95f991d090b80800000000000000
+      internalID: -8428190823948360743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_43
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 1248
+        width: 23
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467d072a2048a98d0800000000000000
+      internalID: -2838811468253571228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_44
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 1293
+        width: 11
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ddd0153ba86abf0800000000000000
+      internalID: -313410621292028581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_45
+      rect:
+        serializedVersion: 2
+        x: 2198
+        y: 1221
+        width: 51
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c082bd474f5fcd380800000000000000
+      internalID: -8945004329583302644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_46
+      rect:
+        serializedVersion: 2
+        x: 2336
+        y: 1294
+        width: 15
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde61fac4a83af500800000000000000
+      internalID: 430718994797915869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_47
+      rect:
+        serializedVersion: 2
+        x: 2716
+        y: 1222
+        width: 65
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d524328837c60d5d0800000000000000
+      internalID: -3039810505014033827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_48
+      rect:
+        serializedVersion: 2
+        x: 2846
+        y: 1295
+        width: 19
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 145be4cf5ded73ab0800000000000000
+      internalID: -5028305448293452479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_49
+      rect:
+        serializedVersion: 2
+        x: 3259
+        y: 1308
+        width: 11
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e432d132ca11d80800000000000000
+      internalID: -8281648972944945573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_50
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 1317
+        width: 16
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aede15bea550e150800000000000000
+      internalID: 5899809720706719399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_51
+      rect:
+        serializedVersion: 2
+        x: 3772
+        y: 1328
+        width: 9
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4b3524c20851040800000000000000
+      internalID: 4617737920518010073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_52
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 1190
+        width: 37
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a964cbacd91014e0800000000000000
+      internalID: -2013080597869336151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_53
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 1136
+        width: 30
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19260003287e00470800000000000000
+      internalID: 8358935454736736913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_54
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 1291
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b128c8b39e773dd30800000000000000
+      internalID: 4455036300009701915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_55
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 1247
+        width: 10
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 780fb22b152280d80800000000000000
+      internalID: -8284333780271107961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_56
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 1182
+        width: 23
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e38e24194e3c140800000000000000
+      internalID: 4738882545467801150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_57
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 1269
+        width: 8
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c1d56c8b55f50f0800000000000000
+      internalID: -1126087129729000349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_58
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 1226
+        width: 27
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2e0a1fd85ff5340800000000000000
+      internalID: 4854868913321730761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_59
+      rect:
+        serializedVersion: 2
+        x: 2288
+        y: 1257
+        width: 15
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 812b72faae933f9f0800000000000000
+      internalID: -435941058801061352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_60
+      rect:
+        serializedVersion: 2
+        x: 2312
+        y: 1120
+        width: 40
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d2f323f79a0efe0800000000000000
+      internalID: -1161742340092645989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_61
+      rect:
+        serializedVersion: 2
+        x: 2388
+        y: 1196
+        width: 34
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53492510ba8d14bd0800000000000000
+      internalID: -2647596876943944651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_62
+      rect:
+        serializedVersion: 2
+        x: 2803
+        y: 1260
+        width: 14
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9fcbeb67d26f490800000000000000
+      internalID: -7712927323795949152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_63
+      rect:
+        serializedVersion: 2
+        x: 2908
+        y: 1228
+        width: 14
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c11a10a3a0118bb0800000000000000
+      internalID: -4935645421669576252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_64
+      rect:
+        serializedVersion: 2
+        x: 3316
+        y: 1293
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31aa72648c55d5590800000000000000
+      internalID: -7683891070565373421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_65
+      rect:
+        serializedVersion: 2
+        x: 3422
+        y: 1254
+        width: 10
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f5a42cd60aaf8e0800000000000000
+      internalID: -1658837119461073079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_66
+      rect:
+        serializedVersion: 2
+        x: 3828
+        y: 1298
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3585f24c7bd59fff0800000000000000
+      internalID: -1867280985139117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_67
+      rect:
+        serializedVersion: 2
+        x: 3930
+        y: 1219
+        width: 13
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fc8d93e9ed1d9b0800000000000000
+      internalID: -5057016135403647092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_68
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 1225
+        width: 33
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69588790c6ec115c0800000000000000
+      internalID: -4246386010222983786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_69
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 1120
+        width: 25
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fb7aa3bde719ec0800000000000000
+      internalID: -3561926350226342104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_70
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 1237
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798e3a7eb58e20150800000000000000
+      internalID: 5837483548451530903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_71
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 1263
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011cb1b6ae761f1c0800000000000000
+      internalID: -4471678698485202672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_72
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 1185
+        width: 26
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312ea9f3158a19f40800000000000000
+      internalID: 5733548867532284435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_73
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 1133
+        width: 23
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233185765668d8360800000000000000
+      internalID: 7173537551554712370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_74
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 1194
+        width: 10
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f0443a7dc1df0b0800000000000000
+      internalID: -5693362641443746038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_75
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 1235
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1acee5be5be567fb0800000000000000
+      internalID: -4650425429782500191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_76
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 1115
+        width: 13
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5591819faf8676740800000000000000
+      internalID: 5145196526424299861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_77
+      rect:
+        serializedVersion: 2
+        x: 2261
+        y: 1218
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 931ec837394fc4050800000000000000
+      internalID: 5786268535400227129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_78
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1116
+        width: 16
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40b376aa760166b0800000000000000
+      internalID: -5304951762217357234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_79
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 1190
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03688605fda04830800000000000000
+      internalID: 4053430932521640714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_80
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 1139
+        width: 12
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b5715da147b4a010800000000000000
+      internalID: 1199284893495948720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_81
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 1191
+        width: 8
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e9a443d9ae87a50800000000000000
+      internalID: 6519218421526863487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_82
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 1112
+        width: 11
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a09de122bb74f670800000000000000
+      internalID: 8571611995796508835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_83
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 1157
+        width: 10
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f41db7ef21361e2b0800000000000000
+      internalID: -5557051531968392881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_84
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 1172
+        width: 8
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79aee554218e06920800000000000000
+      internalID: 2981638118490172055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_85
+      rect:
+        serializedVersion: 2
+        x: 2362
+        y: 1182
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a892421da9c6a40800000000000000
+      internalID: 5362831479336962565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_86
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 1115
+        width: 14
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09fa3c7afe145a3a0800000000000000
+      internalID: -6654840376802431088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_87
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1139
+        width: 10
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce8f0a7818e47a90800000000000000
+      internalID: -7316968302745514297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_88
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 1156
+        width: 8
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1031341e62ffa7790800000000000000
+      internalID: -7531426884370623743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_89
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 1167
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abddd2230e6a433b0800000000000000
+      internalID: -5533614560286745158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_90
+      rect:
+        serializedVersion: 2
+        x: 2336
+        y: 1169
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce17aba89f5e1770800000000000000
+      internalID: 8583403049134268108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_91
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1109
+        width: 7
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75accb88ff5b8230800000000000000
+      internalID: 3642110244761150847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_92
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1110
+        width: 8
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65203b6cca8d9aa0800000000000000
+      internalID: -6152608905341950612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_93
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 817
+        width: 22
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842b6d24587f9bb80800000000000000
+      internalID: -8378393480022019512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_94
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 839
+        width: 89
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda5023b2e6fad600800000000000000
+      internalID: 493978562678774494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_95
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 934
+        width: 10
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10898e423c03c5310800000000000000
+      internalID: 1395043599273990145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_96
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 963
+        width: 9
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25771094d32fb58e0800000000000000
+      internalID: -1703501688997841070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_97
+      rect:
+        serializedVersion: 2
+        x: 2316
+        y: 973
+        width: 8
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0469fbebfde93c0800000000000000
+      internalID: -4350794179642244920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_98
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 924
+        width: 7
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9e0936864ef5700800000000000000
+      internalID: 531394418051180978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_99
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 930
+        width: 6
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 837882a1d75c7b1d0800000000000000
+      internalID: -3334979857944115400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_100
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 830
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c738dbd8dec2ec0800000000000000
+      internalID: -3590233609895445476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_101
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 839
+        width: 37
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376b3a86a8b549f80800000000000000
+      internalID: -8100749179713505677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_102
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 849
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf28ec8f4b7095f10800000000000000
+      internalID: 2258845161952805627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_103
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 776
+        width: 6
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403fe6dab6660fa10800000000000000
+      internalID: 1941164052053947140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Teleport_104
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 785
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0794ea4294f41a4a0800000000000000
+      internalID: -6583894004672345744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Yellow_Teleport_0: -8293062019812427066
+      Yellow_Teleport_1: 556319333614734964
+      Yellow_Teleport_10: -1278847074217764983
+      Yellow_Teleport_100: -3590233609895445476
+      Yellow_Teleport_101: -8100749179713505677
+      Yellow_Teleport_102: 2258845161952805627
+      Yellow_Teleport_103: 1941164052053947140
+      Yellow_Teleport_104: -6583894004672345744
+      Yellow_Teleport_11: 8730298110730911054
+      Yellow_Teleport_12: 8050363526630722998
+      Yellow_Teleport_13: 8039539791892706606
+      Yellow_Teleport_14: -8909292264158516464
+      Yellow_Teleport_15: 7695056665108632221
+      Yellow_Teleport_16: -2404005743487807178
+      Yellow_Teleport_17: -5317198231898686434
+      Yellow_Teleport_18: 2665110014481998147
+      Yellow_Teleport_19: 3138224741704908350
+      Yellow_Teleport_2: -8156475347142241709
+      Yellow_Teleport_20: 2543386088531946733
+      Yellow_Teleport_21: -3138686538695550591
+      Yellow_Teleport_22: 5557575697415866725
+      Yellow_Teleport_23: -3935172155634240597
+      Yellow_Teleport_24: -5130591746190661398
+      Yellow_Teleport_25: 2331216288616892349
+      Yellow_Teleport_26: -8877359019392782158
+      Yellow_Teleport_27: -486122174285412702
+      Yellow_Teleport_28: 8001519043580174949
+      Yellow_Teleport_29: -3930548188393538782
+      Yellow_Teleport_3: 4197435433971220439
+      Yellow_Teleport_30: 4733925058371292836
+      Yellow_Teleport_31: 3196673110343139881
+      Yellow_Teleport_32: 3517167809984093274
+      Yellow_Teleport_33: -6155422466538991550
+      Yellow_Teleport_34: -6931766090270688197
+      Yellow_Teleport_35: 1825219364550517727
+      Yellow_Teleport_36: 4753808474194169771
+      Yellow_Teleport_37: -2392466423802488631
+      Yellow_Teleport_38: -1003821009896172276
+      Yellow_Teleport_39: 1539296464225080163
+      Yellow_Teleport_4: -3072410353740126980
+      Yellow_Teleport_40: 113405494510950854
+      Yellow_Teleport_41: 3262446257720626369
+      Yellow_Teleport_42: -8428190823948360743
+      Yellow_Teleport_43: -2838811468253571228
+      Yellow_Teleport_44: -313410621292028581
+      Yellow_Teleport_45: -8945004329583302644
+      Yellow_Teleport_46: 430718994797915869
+      Yellow_Teleport_47: -3039810505014033827
+      Yellow_Teleport_48: -5028305448293452479
+      Yellow_Teleport_49: -8281648972944945573
+      Yellow_Teleport_5: 2549448576198053823
+      Yellow_Teleport_50: 5899809720706719399
+      Yellow_Teleport_51: 4617737920518010073
+      Yellow_Teleport_52: -2013080597869336151
+      Yellow_Teleport_53: 8358935454736736913
+      Yellow_Teleport_54: 4455036300009701915
+      Yellow_Teleport_55: -8284333780271107961
+      Yellow_Teleport_56: 4738882545467801150
+      Yellow_Teleport_57: -1126087129729000349
+      Yellow_Teleport_58: 4854868913321730761
+      Yellow_Teleport_59: -435941058801061352
+      Yellow_Teleport_6: 3287685239109840407
+      Yellow_Teleport_60: -1161742340092645989
+      Yellow_Teleport_61: -2647596876943944651
+      Yellow_Teleport_62: -7712927323795949152
+      Yellow_Teleport_63: -4935645421669576252
+      Yellow_Teleport_64: -7683891070565373421
+      Yellow_Teleport_65: -1658837119461073079
+      Yellow_Teleport_66: -1867280985139117
+      Yellow_Teleport_67: -5057016135403647092
+      Yellow_Teleport_68: -4246386010222983786
+      Yellow_Teleport_69: -3561926350226342104
+      Yellow_Teleport_7: 4710090953057662231
+      Yellow_Teleport_70: 5837483548451530903
+      Yellow_Teleport_71: -4471678698485202672
+      Yellow_Teleport_72: 5733548867532284435
+      Yellow_Teleport_73: 7173537551554712370
+      Yellow_Teleport_74: -5693362641443746038
+      Yellow_Teleport_75: -4650425429782500191
+      Yellow_Teleport_76: 5145196526424299861
+      Yellow_Teleport_77: 5786268535400227129
+      Yellow_Teleport_78: -5304951762217357234
+      Yellow_Teleport_79: 4053430932521640714
+      Yellow_Teleport_8: -138476285556071998
+      Yellow_Teleport_80: 1199284893495948720
+      Yellow_Teleport_81: 6519218421526863487
+      Yellow_Teleport_82: 8571611995796508835
+      Yellow_Teleport_83: -5557051531968392881
+      Yellow_Teleport_84: 2981638118490172055
+      Yellow_Teleport_85: 5362831479336962565
+      Yellow_Teleport_86: -6654840376802431088
+      Yellow_Teleport_87: -7316968302745514297
+      Yellow_Teleport_88: -7531426884370623743
+      Yellow_Teleport_89: -5533614560286745158
+      Yellow_Teleport_9: 5826030189108310248
+      Yellow_Teleport_90: 8583403049134268108
+      Yellow_Teleport_91: 3642110244761150847
+      Yellow_Teleport_92: -6152608905341950612
+      Yellow_Teleport_93: -8378393480022019512
+      Yellow_Teleport_94: 493978562678774494
+      Yellow_Teleport_95: 1395043599273990145
+      Yellow_Teleport_96: -1703501688997841070
+      Yellow_Teleport_97: -4350794179642244920
+      Yellow_Teleport_98: 531394418051180978
+      Yellow_Teleport_99: -3334979857944115400
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

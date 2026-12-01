@@ -1,0 +1,341 @@
+fileFormatVersion: 2
+guid: da302b8895899d64698c22c791d5a6fe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6393242749540039181
+    second: Boss_hammer_effect_0
+  - first:
+      213: -860125572988116367
+    second: Boss_hammer_effect_1
+  - first:
+      213: -1031620063036636341
+    second: Boss_hammer_effect_2
+  - first:
+      213: -6249650290085445325
+    second: Boss_hammer_effect_3
+  - first:
+      213: 7868097403923035217
+    second: Boss_hammer_effect_4
+  - first:
+      213: 2323003706024710259
+    second: Boss_hammer_effect_5
+  - first:
+      213: 8930004198731183129
+    second: Boss_hammer_effect_6
+  - first:
+      213: -457654912068890149
+    second: Boss_hammer_effect_7
+  - first:
+      213: 5277276492744786198
+    second: Boss_hammer_effect_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_hammer_effect_0
+      rect:
+        serializedVersion: 2
+        x: 2731
+        y: 5018
+        width: 469
+        height: 883
+      alignment: 9
+      pivot: {x: 0.48827294, y: 0.020385051}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0afc29686c59b850800000000000000
+      internalID: 6393242749540039181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_hammer_effect_1
+      rect:
+        serializedVersion: 2
+        x: 5405
+        y: 4982
+        width: 970
+        height: 651
+      alignment: 9
+      pivot: {x: 0.9896908, y: 0.0076804915}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17260d739583014f0800000000000000
+      internalID: -860125572988116367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_hammer_effect_2
+      rect:
+        serializedVersion: 2
+        x: 8472
+        y: 4189
+        width: 1647
+        height: 1747
+      alignment: 9
+      pivot: {x: 0.6284153, y: 0.13337149}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b430987b403fea1f0800000000000000
+      internalID: -1031620063036636341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_hammer_effect_3
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 2189
+        width: 1286
+        height: 1587
+      alignment: 9
+      pivot: {x: 0.8133748, y: 0.15122873}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3314a095c28c449a0800000000000000
+      internalID: -6249650290085445325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_hammer_effect_4
+      rect:
+        serializedVersion: 2
+        x: 4891
+        y: 2189
+        width: 1058
+        height: 1387
+      alignment: 9
+      pivot: {x: 0.9829868, y: 0.16798846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1547103e6e8113d60800000000000000
+      internalID: 7868097403923035217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_hammer_effect_5
+      rect:
+        serializedVersion: 2
+        x: 8519
+        y: 2193
+        width: 1010
+        height: 1125
+      alignment: 9
+      pivot: {x: 0.9811882, y: 0.20177779}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370d4851097fc3020800000000000000
+      internalID: 2323003706024710259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_hammer_effect_6
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 188
+        width: 963
+        height: 985
+      alignment: 9
+      pivot: {x: 0.9989616, y: 0.2426396}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9147e1c618fbdeb70800000000000000
+      internalID: 8930004198731183129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_hammer_effect_7
+      rect:
+        serializedVersion: 2
+        x: 5051
+        y: 268
+        width: 898
+        height: 486
+      alignment: 9
+      pivot: {x: 0.9888642, y: 0.31893003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611829b8207ac3940800000000000000
+      internalID: 5277276492744786198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a77cf12be9d861a448235b473031247a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_hammer_effect_0: 6393242749540039181
+      Boss_hammer_effect_1: -860125572988116367
+      Boss_hammer_effect_2: -1031620063036636341
+      Boss_hammer_effect_3: -6249650290085445325
+      Boss_hammer_effect_4: 7868097403923035217
+      Boss_hammer_effect_5: 2323003706024710259
+      Boss_hammer_effect_6: 8930004198731183129
+      Boss_hammer_effect_7: 5277276492744786198
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

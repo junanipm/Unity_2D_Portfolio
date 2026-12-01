@@ -1,0 +1,1482 @@
+fileFormatVersion: 2
+guid: 42d084d5b87f68947805f5d8f12fc50a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4103765888681661589
+    second: yellow boss Emission_0
+  - first:
+      213: -2819873691330157508
+    second: yellow boss Emission_1
+  - first:
+      213: -4142786562233169046
+    second: yellow boss Emission_2
+  - first:
+      213: 2437689737582502898
+    second: yellow boss Emission_3
+  - first:
+      213: 7325984620814580635
+    second: yellow boss Emission_4
+  - first:
+      213: 6650318025775838576
+    second: yellow boss Emission_5
+  - first:
+      213: -7182905312164426563
+    second: yellow boss Emission_6
+  - first:
+      213: 6894755539051623981
+    second: yellow boss Emission_7
+  - first:
+      213: 7300658281050125745
+    second: yellow boss Emission_8
+  - first:
+      213: -4786850982437116885
+    second: yellow boss Emission_9
+  - first:
+      213: 9115328969235146355
+    second: yellow boss Emission_10
+  - first:
+      213: -3033996713425762684
+    second: yellow boss Emission_11
+  - first:
+      213: -6151449654206057206
+    second: yellow boss Emission_12
+  - first:
+      213: -1775715063070949181
+    second: yellow boss Emission_13
+  - first:
+      213: 5859625588604938045
+    second: yellow boss Emission_14
+  - first:
+      213: -1366704804899754724
+    second: yellow boss Emission_15
+  - first:
+      213: 2171397877978701821
+    second: yellow boss Emission_16
+  - first:
+      213: 4208453706409432208
+    second: yellow boss Emission_17
+  - first:
+      213: 4241747000590803699
+    second: yellow boss Emission_18
+  - first:
+      213: 6741358786514946868
+    second: yellow boss Emission_19
+  - first:
+      213: -6071909704792142898
+    second: yellow boss Emission_20
+  - first:
+      213: 7947628929125290729
+    second: yellow boss Emission_21
+  - first:
+      213: 2277469885842529906
+    second: yellow boss Emission_22
+  - first:
+      213: -1971981515874438225
+    second: yellow boss Emission_23
+  - first:
+      213: -886428062050608508
+    second: yellow boss Emission_24
+  - first:
+      213: 8505454446885539510
+    second: yellow boss Emission_25
+  - first:
+      213: 7284184169506193451
+    second: yellow boss Emission_26
+  - first:
+      213: -1485141908526359179
+    second: yellow boss Emission_27
+  - first:
+      213: 6502892699965934398
+    second: yellow boss Emission_28
+  - first:
+      213: 8362042872305147987
+    second: yellow boss Emission_29
+  - first:
+      213: -5612318932985049612
+    second: yellow boss Emission_30
+  - first:
+      213: 5688099716292070398
+    second: yellow boss Emission_31
+  - first:
+      213: -7892343594870128731
+    second: yellow boss Emission_32
+  - first:
+      213: -8628616158484540350
+    second: yellow boss Emission_33
+  - first:
+      213: -1410350102886425718
+    second: yellow boss Emission_34
+  - first:
+      213: -4957297038573457699
+    second: yellow boss Emission_35
+  - first:
+      213: -3831487763878605876
+    second: yellow boss Emission_36
+  - first:
+      213: 1320588695952222763
+    second: yellow boss Emission_37
+  - first:
+      213: -656331657614297678
+    second: yellow boss Emission_38
+  - first:
+      213: -6967922695399444506
+    second: yellow boss Emission_39
+  - first:
+      213: -4440100308182085121
+    second: yellow boss Emission_40
+  - first:
+      213: -1203878242014368495
+    second: yellow boss Emission_41
+  - first:
+      213: 1754387474302753156
+    second: yellow boss Emission_42
+  - first:
+      213: 1943817496348642406
+    second: yellow boss Emission_43
+  - first:
+      213: 5077215166007374562
+    second: yellow boss Emission_44
+  - first:
+      213: 78761373480654915
+    second: yellow boss Emission_45
+  - first:
+      213: 5353283532403209201
+    second: yellow boss Emission_46
+  - first:
+      213: 977154211823633082
+    second: yellow boss Emission_47
+  - first:
+      213: -6677141089973211837
+    second: yellow boss Emission_48
+  - first:
+      213: -2108606901084569608
+    second: yellow boss Emission_49
+  - first:
+      213: -1511897911391242817
+    second: yellow boss Emission_50
+  - first:
+      213: -2128921773259160694
+    second: yellow boss Emission_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: yellow boss Emission_0
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 19743
+        width: 2102
+        height: 1928
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5945c34455183f830800000000000000
+      internalID: 4103765888681661589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_1
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 20698
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34ebcc61dbcdd8d0800000000000000
+      internalID: -2819873691330157508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_2
+      rect:
+        serializedVersion: 2
+        x: 2689
+        y: 19726
+        width: 2105
+        height: 1931
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b84d1329dd186c0800000000000000
+      internalID: -4142786562233169046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_3
+      rect:
+        serializedVersion: 2
+        x: 5239
+        y: 19716
+        width: 2110
+        height: 1930
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f36831a6e964d120800000000000000
+      internalID: 2437689737582502898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_4
+      rect:
+        serializedVersion: 2
+        x: 7643
+        y: 19726
+        width: 2105
+        height: 1931
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bb0a9a2302ba560800000000000000
+      internalID: 7325984620814580635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_5
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 17614
+        width: 2102
+        height: 1759
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 075feb1720daa4c50800000000000000
+      internalID: 6650318025775838576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_6
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 18569
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc4c2ddca1315c90800000000000000
+      internalID: -7182905312164426563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_7
+      rect:
+        serializedVersion: 2
+        x: 2667
+        y: 17597
+        width: 2105
+        height: 1762
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26345ef1a71faf50800000000000000
+      internalID: 6894755539051623981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_8
+      rect:
+        serializedVersion: 2
+        x: 5217
+        y: 17587
+        width: 2110
+        height: 1761
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5b18ca606215560800000000000000
+      internalID: 7300658281050125745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_9
+      rect:
+        serializedVersion: 2
+        x: 7621
+        y: 17597
+        width: 2105
+        height: 1762
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b242b1fa460b19db0800000000000000
+      internalID: -4786850982437116885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_10
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 15677
+        width: 2466
+        height: 1731
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376a6160767208e70800000000000000
+      internalID: 9115328969235146355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_11
+      rect:
+        serializedVersion: 2
+        x: 3105
+        y: 15580
+        width: 3012
+        height: 1731
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4860e8e501415e5d0800000000000000
+      internalID: -3033996713425762684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_12
+      rect:
+        serializedVersion: 2
+        x: 6287
+        y: 15666
+        width: 3262
+        height: 1539
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05395b9129a1aaa0800000000000000
+      internalID: -6151449654206057206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_13
+      rect:
+        serializedVersion: 2
+        x: 9585
+        y: 15609
+        width: 3349
+        height: 1516
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0885bee846b57e0800000000000000
+      internalID: -1775715063070949181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_14
+      rect:
+        serializedVersion: 2
+        x: 13006
+        y: 15611
+        width: 3347
+        height: 1512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37269d5d62915150800000000000000
+      internalID: 5859625588604938045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_15
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 14014
+        width: 3342
+        height: 1495
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d6127983d780de0800000000000000
+      internalID: -1366704804899754724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_16
+      rect:
+        serializedVersion: 2
+        x: 3633
+        y: 14011
+        width: 3347
+        height: 1511
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff15fe8dda522e10800000000000000
+      internalID: 2171397877978701821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_17
+      rect:
+        serializedVersion: 2
+        x: 7006
+        y: 13794
+        width: 3350
+        height: 1788
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094d530495e676a30800000000000000
+      internalID: 4208453706409432208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_18
+      rect:
+        serializedVersion: 2
+        x: 10407
+        y: 14011
+        width: 3347
+        height: 1514
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f22b4d5c66bdda30800000000000000
+      internalID: 4241747000590803699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_19
+      rect:
+        serializedVersion: 2
+        x: 13875
+        y: 14014
+        width: 3346
+        height: 1502
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b8ead591e1e8d50800000000000000
+      internalID: 6741358786514946868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_20
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 12134
+        width: 3347
+        height: 1514
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb0e993b4e3cbba0800000000000000
+      internalID: -6071909704792142898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_21
+      rect:
+        serializedVersion: 2
+        x: 3633
+        y: 12132
+        width: 3349
+        height: 1515
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e291271766ab4e60800000000000000
+      internalID: 7947628929125290729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_22
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 9665
+        width: 2103
+        height: 1760
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e1b4c6bc23b9f10800000000000000
+      internalID: 2277469885842529906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_23
+      rect:
+        serializedVersion: 2
+        x: 2385
+        y: 10620
+        width: 397
+        height: 489
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3faa2624d12a4e0800000000000000
+      internalID: -1971981515874438225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_24
+      rect:
+        serializedVersion: 2
+        x: 2850
+        y: 9650
+        width: 2181
+        height: 2049
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a1982cf56c2b3f0800000000000000
+      internalID: -886428062050608508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_25
+      rect:
+        serializedVersion: 2
+        x: 4636
+        y: 10607
+        width: 398
+        height: 489
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be01ef61c1790670800000000000000
+      internalID: 8505454446885539510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_26
+      rect:
+        serializedVersion: 2
+        x: 5093
+        y: 9631
+        width: 1975
+        height: 2394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20c0fda8ee961560800000000000000
+      internalID: 7284184169506193451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_27
+      rect:
+        serializedVersion: 2
+        x: 6674
+        y: 10586
+        width: 397
+        height: 489
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d9d358d47b36be0800000000000000
+      internalID: -1485141908526359179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_28
+      rect:
+        serializedVersion: 2
+        x: 7213
+        y: 9650
+        width: 2151
+        height: 2255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b43f1f47aee3a50800000000000000
+      internalID: 6502892699965934398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_29
+      rect:
+        serializedVersion: 2
+        x: 8970
+        y: 10605
+        width: 397
+        height: 489
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350e55830b1fb0470800000000000000
+      internalID: 8362042872305147987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_30
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 7349
+        width: 2545
+        height: 2158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd0a317aa90d12b0800000000000000
+      internalID: -5612318932985049612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_31
+      rect:
+        serializedVersion: 2
+        x: 2401
+        y: 8304
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbc69c1e8030fe40800000000000000
+      internalID: 5688099716292070398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_32
+      rect:
+        serializedVersion: 2
+        x: 3180
+        y: 7368
+        width: 2960
+        height: 1761
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5afbf6ed053c87290800000000000000
+      internalID: -7892343594870128731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_33
+      rect:
+        serializedVersion: 2
+        x: 5746
+        y: 8325
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244555af15ff04880800000000000000
+      internalID: -8628616158484540350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_34
+      rect:
+        serializedVersion: 2
+        x: 6365
+        y: 7368
+        width: 2865
+        height: 1761
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8bd484cd0e6d6ce0800000000000000
+      internalID: -1410350102886425718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_35
+      rect:
+        serializedVersion: 2
+        x: 8836
+        y: 8325
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddeabb9bb94243bb0800000000000000
+      internalID: -4957297038573457699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_36
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 5270
+        width: 2103
+        height: 1760
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb82c8cd22d3dac0800000000000000
+      internalID: -3831487763878605876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_37
+      rect:
+        serializedVersion: 2
+        x: 2951
+        y: 5253
+        width: 2105
+        height: 1763
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ae0a41c6ca35210800000000000000
+      internalID: 1320588695952222763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_38
+      rect:
+        serializedVersion: 2
+        x: 5349
+        y: 5243
+        width: 2110
+        height: 1762
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b57e05b5dd34e6f0800000000000000
+      internalID: -656331657614297678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_39
+      rect:
+        serializedVersion: 2
+        x: 7814
+        y: 5253
+        width: 2206
+        height: 1763
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef6556e937fc4f90800000000000000
+      internalID: -6967922695399444506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_40
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 3053
+        width: 2293
+        height: 1759
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff154bb5b489162c0800000000000000
+      internalID: -4440100308182085121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_41
+      rect:
+        serializedVersion: 2
+        x: 2917
+        y: 3036
+        width: 2292
+        height: 1762
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d69e70e17fa4fe0800000000000000
+      internalID: -1203878242014368495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_42
+      rect:
+        serializedVersion: 2
+        x: 5450
+        y: 3026
+        width: 2292
+        height: 1761
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489d53cdc16d85810800000000000000
+      internalID: 1754387474302753156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_43
+      rect:
+        serializedVersion: 2
+        x: 7893
+        y: 3036
+        width: 2292
+        height: 1762
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ccc02d6b3d9fa10800000000000000
+      internalID: 1943817496348642406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_44
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 586
+        width: 2103
+        height: 1759
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e278121b44e57640800000000000000
+      internalID: 5077215166007374562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_45
+      rect:
+        serializedVersion: 2
+        x: 2183
+        y: 1541
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34816584d01d71100800000000000000
+      internalID: 78761373480654915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_46
+      rect:
+        serializedVersion: 2
+        x: 2867
+        y: 586
+        width: 2180
+        height: 2046
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f377d2820faa4a40800000000000000
+      internalID: 5353283532403209201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_47
+      rect:
+        serializedVersion: 2
+        x: 4653
+        y: 1541
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab24686149c8f8d00800000000000000
+      internalID: 977154211823633082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_48
+      rect:
+        serializedVersion: 2
+        x: 5299
+        y: 586
+        width: 1975
+        height: 2328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d6bf04e870653a0800000000000000
+      internalID: -6677141089973211837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_49
+      rect:
+        serializedVersion: 2
+        x: 6880
+        y: 1541
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ffbae10239bcb2e0800000000000000
+      internalID: -2108606901084569608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_50
+      rect:
+        serializedVersion: 2
+        x: 7571
+        y: 586
+        width: 2174
+        height: 2046
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5bed62cd8a40be0800000000000000
+      internalID: -1511897911391242817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow boss Emission_51
+      rect:
+        serializedVersion: 2
+        x: 9351
+        y: 1541
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a830b4e3dec8472e0800000000000000
+      internalID: -2128921773259160694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      yellow boss Emission_0: 4103765888681661589
+      yellow boss Emission_1: -2819873691330157508
+      yellow boss Emission_10: 9115328969235146355
+      yellow boss Emission_11: -3033996713425762684
+      yellow boss Emission_12: -6151449654206057206
+      yellow boss Emission_13: -1775715063070949181
+      yellow boss Emission_14: 5859625588604938045
+      yellow boss Emission_15: -1366704804899754724
+      yellow boss Emission_16: 2171397877978701821
+      yellow boss Emission_17: 4208453706409432208
+      yellow boss Emission_18: 4241747000590803699
+      yellow boss Emission_19: 6741358786514946868
+      yellow boss Emission_2: -4142786562233169046
+      yellow boss Emission_20: -6071909704792142898
+      yellow boss Emission_21: 7947628929125290729
+      yellow boss Emission_22: 2277469885842529906
+      yellow boss Emission_23: -1971981515874438225
+      yellow boss Emission_24: -886428062050608508
+      yellow boss Emission_25: 8505454446885539510
+      yellow boss Emission_26: 7284184169506193451
+      yellow boss Emission_27: -1485141908526359179
+      yellow boss Emission_28: 6502892699965934398
+      yellow boss Emission_29: 8362042872305147987
+      yellow boss Emission_3: 2437689737582502898
+      yellow boss Emission_30: -5612318932985049612
+      yellow boss Emission_31: 5688099716292070398
+      yellow boss Emission_32: -7892343594870128731
+      yellow boss Emission_33: -8628616158484540350
+      yellow boss Emission_34: -1410350102886425718
+      yellow boss Emission_35: -4957297038573457699
+      yellow boss Emission_36: -3831487763878605876
+      yellow boss Emission_37: 1320588695952222763
+      yellow boss Emission_38: -656331657614297678
+      yellow boss Emission_39: -6967922695399444506
+      yellow boss Emission_4: 7325984620814580635
+      yellow boss Emission_40: -4440100308182085121
+      yellow boss Emission_41: -1203878242014368495
+      yellow boss Emission_42: 1754387474302753156
+      yellow boss Emission_43: 1943817496348642406
+      yellow boss Emission_44: 5077215166007374562
+      yellow boss Emission_45: 78761373480654915
+      yellow boss Emission_46: 5353283532403209201
+      yellow boss Emission_47: 977154211823633082
+      yellow boss Emission_48: -6677141089973211837
+      yellow boss Emission_49: -2108606901084569608
+      yellow boss Emission_5: 6650318025775838576
+      yellow boss Emission_50: -1511897911391242817
+      yellow boss Emission_51: -2128921773259160694
+      yellow boss Emission_6: -7182905312164426563
+      yellow boss Emission_7: 6894755539051623981
+      yellow boss Emission_8: 7300658281050125745
+      yellow boss Emission_9: -4786850982437116885
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: PurpleAnimator
+  m_Controller: {fileID: 9100000, guid: aa1b4f1a478e4974fa19ca53b7fa7a47, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: dc57dd9ace380f744a78ef274a0ab041, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 3f3dcaea66d1a0a4b90d0d1eac4e72d2, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 91ce765e0f36e814f8a34c6b38d7b8e0, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: bae60d2f858571c4b8d5672a9aa2ce20, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 3fcd4abe580044f4dadca988cdcda9fe, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: c65e027e011b32b49a9a048a19fdbc8d, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: dcbed9adb6d34d04abdb64068c9b91de, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: c3ce02df865723f4d955f22a390619e8, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: f9ae16d2140ff974da9658d4a5607262, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 1c20c71eab7e8624c9549d98b6557b23, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: a310a83a25269504386a1e54d244cc84, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 1f77debe0537e1f4aa2a8a047c01e569, type: 2}

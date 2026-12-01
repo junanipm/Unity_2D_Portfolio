@@ -1,0 +1,418 @@
+fileFormatVersion: 2
+guid: d4e91b7841ed0ee4dbeb1f6b5a6ed731
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7434487129886487290
+    second: Portal_BreakDown_0
+  - first:
+      213: 1463748546702749092
+    second: Portal_BreakDown_1
+  - first:
+      213: 5953648088388211379
+    second: Portal_BreakDown_2
+  - first:
+      213: 8602245230274046796
+    second: Portal_BreakDown_3
+  - first:
+      213: -7744075790314843347
+    second: Portal_BreakDown_4
+  - first:
+      213: -7348385248475332677
+    second: Portal_BreakDown_5
+  - first:
+      213: 3970629192335456870
+    second: Portal_BreakDown_6
+  - first:
+      213: 429585992530382708
+    second: Portal_BreakDown_7
+  - first:
+      213: 6871545589326704300
+    second: Portal_BreakDown_8
+  - first:
+      213: -4729459623526429999
+    second: Portal_BreakDown_9
+  - first:
+      213: -4674566000334992723
+    second: Portal_BreakDown_10
+  - first:
+      213: -3744095637308968097
+    second: Portal_BreakDown_11
+  - first:
+      213: 912782630353679567
+    second: Portal_BreakDown_12
+  - first:
+      213: 2303978486328202993
+    second: Portal_BreakDown_13
+  - first:
+      213: 3567362881320643863
+    second: Portal_BreakDown_14
+  - first:
+      213: 7294908034238747867
+    second: Portal_BreakDown_15
+  - first:
+      213: -1634557117336042316
+    second: Portal_BreakDown_16
+  - first:
+      213: 276037180381502465
+    second: Portal_BreakDown_17
+  - first:
+      213: 4924898573169367090
+    second: Portal_BreakDown_18
+  - first:
+      213: 1158137066040336674
+    second: Portal_BreakDown_19
+  - first:
+      213: -7773794607262948134
+    second: Portal_BreakDown_20
+  - first:
+      213: -4028122109225226099
+    second: Portal_BreakDown_21
+  - first:
+      213: -4412726458490753606
+    second: Portal_BreakDown_22
+  - first:
+      213: -5381201579208746577
+    second: Portal_BreakDown_23
+  - first:
+      213: 3400690673391210933
+    second: Portal_BreakDown_24
+  - first:
+      213: -2427190768196109430
+    second: Portal_BreakDown_25
+  - first:
+      213: 8435759041770189233
+    second: Portal_BreakDown_26
+  - first:
+      213: 2096053959864598668
+    second: Portal_BreakDown_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Portal_BreakDown_0
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 1169
+        width: 605
+        height: 941
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d07ef485563d890800000000000000
+      internalID: -7434487129886487290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_BreakDown_1
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 1169
+        width: 640
+        height: 941
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad26b64c87405410800000000000000
+      internalID: 1463748546702749092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_BreakDown_3
+      rect:
+        serializedVersion: 2
+        x: 2231
+        y: 1169
+        width: 733
+        height: 941
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b6845d570516770800000000000000
+      internalID: 8602245230274046796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_BreakDown_4
+      rect:
+        serializedVersion: 2
+        x: 3247
+        y: 1169
+        width: 928
+        height: 927
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23d49c3914878490800000000000000
+      internalID: -7744075790314843347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_BreakDown_16
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 206
+        width: 1074
+        height: 808
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4491846f2e059e0800000000000000
+      internalID: -1634557117336042316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_BreakDown_18
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 209
+        width: 1116
+        height: 605
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2389698b821c85440800000000000000
+      internalID: 4924898573169367090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_BreakDown_20
+      rect:
+        serializedVersion: 2
+        x: 2508
+        y: 211
+        width: 1127
+        height: 459
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4ae35fdfeed1490800000000000000
+      internalID: -7773794607262948134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_BreakDown_24
+      rect:
+        serializedVersion: 2
+        x: 3863
+        y: 206
+        width: 1119
+        height: 337
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b1977a562ea13f20800000000000000
+      internalID: 3400690673391210933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9098fe2a5ec5f804ebdac1b5a2a85d11
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Portal_BreakDown_0: -7434487129886487290
+      Portal_BreakDown_1: 1463748546702749092
+      Portal_BreakDown_10: -4674566000334992723
+      Portal_BreakDown_11: -3744095637308968097
+      Portal_BreakDown_12: 912782630353679567
+      Portal_BreakDown_13: 2303978486328202993
+      Portal_BreakDown_14: 3567362881320643863
+      Portal_BreakDown_15: 7294908034238747867
+      Portal_BreakDown_16: -1634557117336042316
+      Portal_BreakDown_17: 276037180381502465
+      Portal_BreakDown_18: 4924898573169367090
+      Portal_BreakDown_19: 1158137066040336674
+      Portal_BreakDown_2: 5953648088388211379
+      Portal_BreakDown_20: -7773794607262948134
+      Portal_BreakDown_21: -4028122109225226099
+      Portal_BreakDown_22: -4412726458490753606
+      Portal_BreakDown_23: -5381201579208746577
+      Portal_BreakDown_24: 3400690673391210933
+      Portal_BreakDown_25: -2427190768196109430
+      Portal_BreakDown_26: 8435759041770189233
+      Portal_BreakDown_27: 2096053959864598668
+      Portal_BreakDown_3: 8602245230274046796
+      Portal_BreakDown_4: -7744075790314843347
+      Portal_BreakDown_5: -7348385248475332677
+      Portal_BreakDown_6: 3970629192335456870
+      Portal_BreakDown_7: 429585992530382708
+      Portal_BreakDown_8: 6871545589326704300
+      Portal_BreakDown_9: -4729459623526429999
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

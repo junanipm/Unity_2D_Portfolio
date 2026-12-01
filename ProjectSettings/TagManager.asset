@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Ground
+  - Enemy
+  - Item
+  - Attack
+  - Portal
+  - Enemy_Patrol
+  - Arrow
+  - Trap
+  - EnemyAttack
+  - Boss
+  - Board
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Platform
+  - Player
+  - Enemy
+  - PlayerDamaged
+  - Attack
+  - EnemyDead
+  - EnemyZone
+  - Arrow
+  - Wall
+  - Board
+  - BoardEmpty
+  - EnemyAttack
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Background
+    uniqueID: 3334010593
+    locked: 0
+  - name: Wall
+    uniqueID: 1447737597
+    locked: 0
+  - name: Ground
+    uniqueID: 1890788037
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Effect
+    uniqueID: 2200534399
+    locked: 0
+  - name: Building
+    uniqueID: 1713062483
+    locked: 0
+  - name: UI
+    uniqueID: 838942031
+    locked: 0
+  m_RenderingLayers:
+  - Default

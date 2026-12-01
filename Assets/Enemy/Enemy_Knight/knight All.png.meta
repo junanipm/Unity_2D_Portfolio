@@ -1,0 +1,794 @@
+fileFormatVersion: 2
+guid: b59cf05d0fed2b045abef41ed84b7748
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2705812287151558500
+    second: knight All_0
+  - first:
+      213: -6132095830614341117
+    second: knight All_1
+  - first:
+      213: 7275789228840793666
+    second: knight All_2
+  - first:
+      213: -5728799425171623193
+    second: knight All_3
+  - first:
+      213: -7643839827661298938
+    second: knight All_4
+  - first:
+      213: -6305052761986997263
+    second: knight All_5
+  - first:
+      213: 722210147191723842
+    second: knight All_6
+  - first:
+      213: -4987202618052462467
+    second: knight All_7
+  - first:
+      213: -468274479121256262
+    second: knight All_8
+  - first:
+      213: -5560358347337440336
+    second: knight All_9
+  - first:
+      213: -5636870530538488849
+    second: knight All_10
+  - first:
+      213: 7848428819515339698
+    second: knight All_11
+  - first:
+      213: 8974788418530159306
+    second: knight All_12
+  - first:
+      213: 8594510870769330376
+    second: knight All_13
+  - first:
+      213: -4049087110989955580
+    second: knight All_14
+  - first:
+      213: 1294706522314018300
+    second: knight All_15
+  - first:
+      213: -995691346294407571
+    second: knight All_16
+  - first:
+      213: 633157913873905597
+    second: knight All_17
+  - first:
+      213: 1818243211653481502
+    second: knight All_18
+  - first:
+      213: 6505408772536044573
+    second: knight All_19
+  - first:
+      213: -2137188651599528154
+    second: knight All_20
+  - first:
+      213: -4734187409815500980
+    second: knight All_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 600
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: knight_Idle00
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 4532
+        width: 685
+        height: 1114
+      alignment: 9
+      pivot: {x: 0.44578257, y: 0.53061706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90b1739f06037ad0800000000000000
+      internalID: -2705812287151558500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Idle01
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 4532
+        width: 683
+        height: 1105
+      alignment: 9
+      pivot: {x: 0.43800437, y: 0.52924407}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a049fc45b66eaa0800000000000000
+      internalID: -6132095830614341117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Idle02
+      rect:
+        serializedVersion: 2
+        x: 1827
+        y: 4532
+        width: 682
+        height: 1095
+      alignment: 9
+      pivot: {x: 0.4428149, y: 0.5325641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2463bad31cbc8f460800000000000000
+      internalID: 7275789228840793666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Idle03
+      rect:
+        serializedVersion: 2
+        x: 2682
+        y: 4532
+        width: 685
+        height: 1105
+      alignment: 9
+      pivot: {x: 0.44957265, y: 0.5282357}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2fe2976473f70b0800000000000000
+      internalID: -5728799425171623193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Walk00
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 3277
+        width: 669
+        height: 1121
+      alignment: 9
+      pivot: {x: 0.3942196, y: 0.52209526}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603e340fc20abe590800000000000000
+      internalID: -7643839827661298938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Walk01
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 3269
+        width: 714
+        height: 1118
+      alignment: 9
+      pivot: {x: 0.48408762, y: 0.5203248}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f36ba72be3ff78a0800000000000000
+      internalID: -6305052761986997263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Walk02
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 3274
+        width: 751
+        height: 1120
+      alignment: 9
+      pivot: {x: 0.5208791, y: 0.5210002}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2479b8c6d4ec50a00800000000000000
+      internalID: 722210147191723842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Walk03
+      rect:
+        serializedVersion: 2
+        x: 2465
+        y: 3280
+        width: 776
+        height: 1120
+      alignment: 9
+      pivot: {x: 0.5517792, y: 0.5218752}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78b51864a5e9cab0800000000000000
+      internalID: -4987202618052462467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Walk04
+      rect:
+        serializedVersion: 2
+        x: 3292
+        y: 3277
+        width: 831
+        height: 1117
+      alignment: 9
+      pivot: {x: 0.5801936, y: 0.51842463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab0b89e97da5089f0800000000000000
+      internalID: -468274479121256262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Walk05
+      rect:
+        serializedVersion: 2
+        x: 4154
+        y: 3276
+        width: 824
+        height: 1112
+      alignment: 9
+      pivot: {x: 0.5346188, y: 0.5192395}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3e21b0b83a5d2b0800000000000000
+      internalID: -5560358347337440336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Walk06
+      rect:
+        serializedVersion: 2
+        x: 5030
+        y: 3279
+        width: 762
+        height: 1115
+      alignment: 9
+      pivot: {x: 0.535096, y: 0.5159898}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febb26e2e10d5c1b0800000000000000
+      internalID: -5636870530538488849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Walk07
+      rect:
+        serializedVersion: 2
+        x: 5837
+        y: 3279
+        width: 747
+        height: 1119
+      alignment: 9
+      pivot: {x: 0.5286406, y: 0.5223056}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b37628bd683bec60800000000000000
+      internalID: 7848428819515339698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Attack00
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 1612
+        width: 685
+        height: 1128
+      alignment: 9
+      pivot: {x: 0.43434092, y: 0.5236282}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acaa7c4248adc8c70800000000000000
+      internalID: 8974788418530159306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Attack01
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 1609
+        width: 889
+        height: 1221
+      alignment: 9
+      pivot: {x: 0.19269931, y: 0.49454278}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8607ee916d54770800000000000000
+      internalID: 8594510870769330376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Attack02
+      rect:
+        serializedVersion: 2
+        x: 2157
+        y: 1603
+        width: 889
+        height: 1221
+      alignment: 9
+      pivot: {x: 0.19581205, y: 0.4961279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40eb4dcb9b0cec7c0800000000000000
+      internalID: -4049087110989955580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Attack03
+      rect:
+        serializedVersion: 2
+        x: 3065
+        y: 1609
+        width: 889
+        height: 1221
+      alignment: 9
+      pivot: {x: 0.1995417, y: 0.49411938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd88eee8b8b7f110800000000000000
+      internalID: 1294706522314018300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Attack04
+      rect:
+        serializedVersion: 2
+        x: 4005
+        y: 1609
+        width: 889
+        height: 1221
+      alignment: 9
+      pivot: {x: 0.18984967, y: 0.49411938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ef036fef79e22f0800000000000000
+      internalID: -995691346294407571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Attack05
+      rect:
+        serializedVersion: 2
+        x: 4994
+        y: 1594
+        width: 1516
+        height: 1460
+      alignment: 9
+      pivot: {x: 0.52094936, y: 0.41001385}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db77e2f94cd69c800800000000000000
+      internalID: 633157913873905597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Attack06
+      rect:
+        serializedVersion: 2
+        x: 6744
+        y: 1594
+        width: 1248
+        height: 1307
+      alignment: 9
+      pivot: {x: 0.6077705, y: 0.46017104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e140fd94192bb3910800000000000000
+      internalID: 1818243211653481502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Attack07
+      rect:
+        serializedVersion: 2
+        x: 8120
+        y: 1594
+        width: 1248
+        height: 1104
+      alignment: 9
+      pivot: {x: 0.6022198, y: 0.5319755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c88bdbfcad74a50800000000000000
+      internalID: 6505408772536044573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Attack08
+      rect:
+        serializedVersion: 2
+        x: 9429
+        y: 1599
+        width: 1035
+        height: 1139
+      alignment: 9
+      pivot: {x: 0.69053537, y: 0.51629543}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ff963ae3e2752e0800000000000000
+      internalID: -2137188651599528154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Attack09
+      rect:
+        serializedVersion: 2
+        x: 10719
+        y: 1610
+        width: 685
+        height: 1128
+      alignment: 9
+      pivot: {x: 0.44096145, y: 0.5207566}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4702d132a9cc4eb0800000000000000
+      internalID: -4734187409815500980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Die00
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 191
+        width: 745
+        height: 1128
+      alignment: 9
+      pivot: {x: 0.4833401, y: 0.5109353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a49cc93db51443a4bb82e071aec1ac03
+      internalID: -1669874676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Die01
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 176
+        width: 741
+        height: 1128
+      alignment: 9
+      pivot: {x: 0.4833401, y: 0.5109353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63117ca189e16774087f89cc66dc0fb0
+      internalID: 1797204208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Die02
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 175
+        width: 728
+        height: 1128
+      alignment: 9
+      pivot: {x: 0.4833401, y: 0.5109353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d177ec8a3fb99d4c8defd2b08997061
+      internalID: -1792482637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_Die03
+      rect:
+        serializedVersion: 2
+        x: 2779
+        y: 124
+        width: 764
+        height: 1176
+      alignment: 9
+      pivot: {x: 0.45298344, y: 0.5020361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80a6e2cb7a955644b9192da819585e2f
+      internalID: 2018074921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ada173f911cff654b88fe8abef4812f3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      knight_Attack00: 8974788418530159306
+      knight_Attack01: 8594510870769330376
+      knight_Attack02: -4049087110989955580
+      knight_Attack03: 1294706522314018300
+      knight_Attack04: -995691346294407571
+      knight_Attack05: 633157913873905597
+      knight_Attack06: 1818243211653481502
+      knight_Attack07: 6505408772536044573
+      knight_Attack08: -2137188651599528154
+      knight_Attack09: -4734187409815500980
+      knight_Die00: -1669874676
+      knight_Die01: 1797204208
+      knight_Die02: -1792482637
+      knight_Die03: 2018074921
+      knight_Idle00: -2705812287151558500
+      knight_Idle01: -6132095830614341117
+      knight_Idle02: 7275789228840793666
+      knight_Idle03: -5728799425171623193
+      knight_Walk00: -7643839827661298938
+      knight_Walk01: -6305052761986997263
+      knight_Walk02: 722210147191723842
+      knight_Walk03: -4987202618052462467
+      knight_Walk04: -468274479121256262
+      knight_Walk05: -5560358347337440336
+      knight_Walk06: -5636870530538488849
+      knight_Walk07: 7848428819515339698
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

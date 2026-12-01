@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: d71df6b9ff1177c42bff9ffa8e52ae1c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1448920950096550371
+    second: TempleOS_007_0
+  - first:
+      213: -4123570501774008818
+    second: TempleOS_007_1
+  - first:
+      213: 5627949152514579085
+    second: TempleOS_007_2
+  - first:
+      213: 6462582503385287087
+    second: TempleOS_007_3
+  - first:
+      213: 4460052093546376526
+    second: TempleOS_007_4
+  - first:
+      213: 8911245327270716687
+    second: TempleOS_007_5
+  - first:
+      213: -5372180350873598813
+    second: TempleOS_007_6
+  - first:
+      213: -7212217519171343698
+    second: TempleOS_007_7
+  - first:
+      213: 7896158719699880092
+    second: TempleOS_007_8
+  - first:
+      213: -3503224068024494627
+    second: TempleOS_007_9
+  - first:
+      213: 9182003796357856024
+    second: TempleOS_007_10
+  - first:
+      213: 1219216866646167972
+    second: TempleOS_007_11
+  - first:
+      213: -5054804239862307174
+    second: TempleOS_007_12
+  - first:
+      213: -2367373772150374206
+    second: TempleOS_007_13
+  - first:
+      213: -5974197802304492679
+    second: TempleOS_007_14
+  - first:
+      213: 7651809405019704980
+    second: TempleOS_007_15
+  - first:
+      213: -387956067454567978
+    second: TempleOS_007_16
+  - first:
+      213: 4618553809932705499
+    second: TempleOS_007_17
+  - first:
+      213: -3827707126654516832
+    second: TempleOS_007_18
+  - first:
+      213: -6353552145150920709
+    second: TempleOS_007_19
+  - first:
+      213: 2164441313236873975
+    second: TempleOS_007_20
+  - first:
+      213: -8867364837208779358
+    second: TempleOS_007_21
+  - first:
+      213: -3376456811288101341
+    second: TempleOS_007_22
+  - first:
+      213: -8518299757685380678
+    second: TempleOS_007_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TempleOS_007_0
+      rect:
+        serializedVersion: 2
+        x: 2482
+        y: 1415
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16afd5921664ebe0800000000000000
+      internalID: -1448920950096550371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_1
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 1330
+        width: 60
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e1b7be97226c6c0800000000000000
+      internalID: -4123570501774008818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_2
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 1224
+        width: 61
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a9791afed7a1e40800000000000000
+      internalID: 5627949152514579085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_3
+      rect:
+        serializedVersion: 2
+        x: 2302
+        y: 979
+        width: 574
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa94fedeb84bfa950800000000000000
+      internalID: 6462582503385287087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_4
+      rect:
+        serializedVersion: 2
+        x: 2743
+        y: 1128
+        width: 167
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4da19bafb945ed30800000000000000
+      internalID: 4460052093546376526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_5
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 776
+        width: 827
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05a45e496a1bab70800000000000000
+      internalID: 8911245327270716687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_6
+      rect:
+        serializedVersion: 2
+        x: 2449
+        y: 923
+        width: 52
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a488d41f6e2275b0800000000000000
+      internalID: -5372180350873598813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 828
+        width: 23
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa61f6d06e09eb90800000000000000
+      internalID: -7212217519171343698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_8
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 836
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9880d9158ac49d60800000000000000
+      internalID: 7896158719699880092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_9
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 746
+        width: 133
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd51dc0654c026fc0800000000000000
+      internalID: -3503224068024494627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 651
+        width: 65
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81bb230fdc70d6f70800000000000000
+      internalID: 9182003796357856024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_11
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 676
+        width: 61
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a11c90d7478be010800000000000000
+      internalID: 1219216866646167972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_12
+      rect:
+        serializedVersion: 2
+        x: 3145
+        y: 692
+        width: 66
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a966ed9435ab9d9b0800000000000000
+      internalID: -5054804239862307174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_13
+      rect:
+        serializedVersion: 2
+        x: 3226
+        y: 708
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0866cd816652fd0800000000000000
+      internalID: -2367373772150374206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_14
+      rect:
+        serializedVersion: 2
+        x: 3497
+        y: 653
+        width: 83
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ba8bf50c2671da0800000000000000
+      internalID: -5974197802304492679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_15
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 617
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e4133ec10b03a60800000000000000
+      internalID: 7651809405019704980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_16
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 597
+        width: 60
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9b9ea1304bd9af0800000000000000
+      internalID: -387956067454567978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_17
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 0
+        width: 2000
+        height: 638
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bded0115836681040800000000000000
+      internalID: 4618553809932705499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_18
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 614
+        width: 161
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1c68bf5a041eac0800000000000000
+      internalID: -3827707126654516832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_19
+      rect:
+        serializedVersion: 2
+        x: 1759
+        y: 515
+        width: 244
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7bb5e8cf5a3d7a0800000000000000
+      internalID: -6353552145150920709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_20
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 380
+        width: 615
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2f9ac18e3a90e10800000000000000
+      internalID: 2164441313236873975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 119
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5916079aac0f480800000000000000
+      internalID: -8867364837208779358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_22
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 271
+        width: 53
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e79bb5b6a6421d0800000000000000
+      internalID: -3376456811288101341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleOS_007_23
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 228
+        width: 854
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab9edd4908be8c980800000000000000
+      internalID: -8518299757685380678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TempleOS_007_0: -1448920950096550371
+      TempleOS_007_1: -4123570501774008818
+      TempleOS_007_10: 9182003796357856024
+      TempleOS_007_11: 1219216866646167972
+      TempleOS_007_12: -5054804239862307174
+      TempleOS_007_13: -2367373772150374206
+      TempleOS_007_14: -5974197802304492679
+      TempleOS_007_15: 7651809405019704980
+      TempleOS_007_16: -387956067454567978
+      TempleOS_007_17: 4618553809932705499
+      TempleOS_007_18: -3827707126654516832
+      TempleOS_007_19: -6353552145150920709
+      TempleOS_007_2: 5627949152514579085
+      TempleOS_007_20: 2164441313236873975
+      TempleOS_007_21: -8867364837208779358
+      TempleOS_007_22: -3376456811288101341
+      TempleOS_007_23: -8518299757685380678
+      TempleOS_007_3: 6462582503385287087
+      TempleOS_007_4: 4460052093546376526
+      TempleOS_007_5: 8911245327270716687
+      TempleOS_007_6: -5372180350873598813
+      TempleOS_007_7: -7212217519171343698
+      TempleOS_007_8: 7896158719699880092
+      TempleOS_007_9: -3503224068024494627
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

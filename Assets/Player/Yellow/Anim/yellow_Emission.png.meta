@@ -1,0 +1,2730 @@
+fileFormatVersion: 2
+guid: c9c7a0f3a51c2304fb51f3b40cc02794
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9203852286956180794
+    second: yellow_Emission_0
+  - first:
+      213: 5454994203711880220
+    second: yellow_Emission_1
+  - first:
+      213: 367059460654672921
+    second: yellow_Emission_2
+  - first:
+      213: 8123781620800169990
+    second: yellow_Emission_3
+  - first:
+      213: -7323428161566588740
+    second: yellow_Emission_4
+  - first:
+      213: -951842486198179023
+    second: yellow_Emission_5
+  - first:
+      213: -715108341167208509
+    second: yellow_Emission_6
+  - first:
+      213: 4034846912964087673
+    second: yellow_Emission_7
+  - first:
+      213: 1478921346116254527
+    second: yellow_Emission_8
+  - first:
+      213: -4465991792996989867
+    second: yellow_Emission_9
+  - first:
+      213: -688288250358106423
+    second: yellow_Emission_10
+  - first:
+      213: 548541263434376803
+    second: yellow_Emission_11
+  - first:
+      213: 4594119301171408159
+    second: yellow_Emission_12
+  - first:
+      213: -4081197946489536577
+    second: yellow_Emission_13
+  - first:
+      213: -934755565589534774
+    second: yellow_Emission_14
+  - first:
+      213: 8361806421987222458
+    second: yellow_Emission_15
+  - first:
+      213: -7665801101127546037
+    second: yellow_Emission_16
+  - first:
+      213: 6290477631891314443
+    second: yellow_Emission_17
+  - first:
+      213: -3584188394223469275
+    second: yellow_Emission_18
+  - first:
+      213: 5185713323086308589
+    second: yellow_Emission_19
+  - first:
+      213: -5913279620419737710
+    second: yellow_Emission_20
+  - first:
+      213: 526080978105818610
+    second: yellow_Emission_21
+  - first:
+      213: -1389698931531866055
+    second: yellow_Emission_22
+  - first:
+      213: 7308274591303003383
+    second: yellow_Emission_23
+  - first:
+      213: -5585590161484193731
+    second: yellow_Emission_24
+  - first:
+      213: -6183747159929949112
+    second: yellow_Emission_25
+  - first:
+      213: 173394424992304040
+    second: yellow_Emission_26
+  - first:
+      213: -1590867869335996085
+    second: yellow_Emission_27
+  - first:
+      213: -4294094528961211005
+    second: yellow_Emission_28
+  - first:
+      213: -4044774749034257599
+    second: yellow_Emission_29
+  - first:
+      213: 165499737144095164
+    second: yellow_Emission_30
+  - first:
+      213: 4105958843987385557
+    second: yellow_Emission_31
+  - first:
+      213: 299654641792631323
+    second: yellow_Emission_32
+  - first:
+      213: 1119266243079269509
+    second: yellow_Emission_33
+  - first:
+      213: 7387183288682848328
+    second: yellow_Emission_34
+  - first:
+      213: 356679913537445911
+    second: yellow_Emission_35
+  - first:
+      213: 968299114493765572
+    second: yellow_Emission_36
+  - first:
+      213: -681524587511256106
+    second: yellow_Emission_37
+  - first:
+      213: -2837144428490600465
+    second: yellow_Emission_38
+  - first:
+      213: 5876620377651790750
+    second: yellow_Emission_39
+  - first:
+      213: 42636503584911652
+    second: yellow_Emission_40
+  - first:
+      213: 2698276256078894536
+    second: yellow_Emission_41
+  - first:
+      213: 8402501797598454807
+    second: yellow_Emission_42
+  - first:
+      213: 2961988594054192994
+    second: yellow_Emission_43
+  - first:
+      213: 6121130507377007193
+    second: yellow_Emission_44
+  - first:
+      213: -825745004014977797
+    second: yellow_Emission_45
+  - first:
+      213: 383748363083839109
+    second: yellow_Emission_46
+  - first:
+      213: -8236753433657380733
+    second: yellow_Emission_47
+  - first:
+      213: -4379904286583351017
+    second: yellow_Emission_48
+  - first:
+      213: -6333184467378748670
+    second: yellow_Emission_49
+  - first:
+      213: -8617761975367528020
+    second: yellow_Emission_50
+  - first:
+      213: -5648452283282720076
+    second: yellow_Emission_51
+  - first:
+      213: -2995804293330100763
+    second: yellow_Emission_52
+  - first:
+      213: 1286596691164865313
+    second: yellow_Emission_53
+  - first:
+      213: -1362002499244995363
+    second: yellow_Emission_54
+  - first:
+      213: 5790102138087636833
+    second: yellow_Emission_55
+  - first:
+      213: 3831618251227053519
+    second: yellow_Emission_56
+  - first:
+      213: -2022674300884582262
+    second: yellow_Emission_57
+  - first:
+      213: 1705690292663796618
+    second: yellow_Emission_58
+  - first:
+      213: 5859977060872269024
+    second: yellow_Emission_59
+  - first:
+      213: 3554436421835178532
+    second: yellow_Emission_60
+  - first:
+      213: -7329003390855856602
+    second: yellow_Emission_61
+  - first:
+      213: 8579730686953416078
+    second: yellow_Emission_62
+  - first:
+      213: 5505668699268915526
+    second: yellow_Emission_63
+  - first:
+      213: -7215253913568645678
+    second: yellow_Emission_64
+  - first:
+      213: 8022923884038612083
+    second: yellow_Emission_65
+  - first:
+      213: 1859804554831013323
+    second: yellow_Emission_66
+  - first:
+      213: -750856347916062508
+    second: yellow_Emission_67
+  - first:
+      213: 2103955520874908472
+    second: yellow_Emission_68
+  - first:
+      213: 9016203185614924915
+    second: yellow_Emission_69
+  - first:
+      213: -1775152778997622868
+    second: yellow_Emission_70
+  - first:
+      213: -8223854964705156924
+    second: yellow_Emission_71
+  - first:
+      213: 5096300551453695323
+    second: yellow_Emission_72
+  - first:
+      213: 1656425936265974515
+    second: yellow_Emission_73
+  - first:
+      213: -7602414876024225257
+    second: yellow_Emission_74
+  - first:
+      213: 6435139473752901230
+    second: yellow_Emission_75
+  - first:
+      213: 1012487599220015928
+    second: yellow_Emission_76
+  - first:
+      213: -5747894580778437378
+    second: yellow_Emission_77
+  - first:
+      213: -2868174623831225021
+    second: yellow_Emission_78
+  - first:
+      213: -1032050855974099443
+    second: yellow_Emission_79
+  - first:
+      213: 1219268898583811355
+    second: yellow_Emission_80
+  - first:
+      213: 958538422757933488
+    second: yellow_Emission_81
+  - first:
+      213: -1537597710700782115
+    second: yellow_Emission_82
+  - first:
+      213: -2588772619507753915
+    second: yellow_Emission_83
+  - first:
+      213: -8286746747786202984
+    second: yellow_Emission_84
+  - first:
+      213: 2505766181358209485
+    second: yellow_Emission_85
+  - first:
+      213: -7189932854892853277
+    second: yellow_Emission_86
+  - first:
+      213: -708659765765762505
+    second: yellow_Emission_87
+  - first:
+      213: 4264544316366579597
+    second: yellow_Emission_88
+  - first:
+      213: 1986806388216431682
+    second: yellow_Emission_89
+  - first:
+      213: 4971494440369922532
+    second: yellow_Emission_90
+  - first:
+      213: 435715512626127343
+    second: yellow_Emission_91
+  - first:
+      213: -2860878532976050579
+    second: yellow_Emission_92
+  - first:
+      213: -3661156429182932033
+    second: yellow_Emission_93
+  - first:
+      213: -2085343929600905162
+    second: yellow_Emission_94
+  - first:
+      213: 3167407396824066518
+    second: yellow_Emission_95
+  - first:
+      213: -8137258158294413938
+    second: yellow_Emission_96
+  - first:
+      213: 2723419954117647507
+    second: yellow_Emission_97
+  - first:
+      213: -8042691055915707321
+    second: yellow_Emission_98
+  - first:
+      213: -4202637005294054042
+    second: yellow_Emission_99
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: yellow_Emission_0
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 10813
+        width: 754
+        height: 1004
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca6fceeb19554080800000000000000
+      internalID: -9203852286956180794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_1
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 10839
+        width: 743
+        height: 939
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1cbf04935804bb40800000000000000
+      internalID: 5454994203711880220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_2
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 10851
+        width: 739
+        height: 944
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ca4cb72ae081500800000000000000
+      internalID: 367059460654672921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_3
+      rect:
+        serializedVersion: 2
+        x: 2466
+        y: 10808
+        width: 741
+        height: 1029
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60824aca7587db070800000000000000
+      internalID: 8123781620800169990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_4
+      rect:
+        serializedVersion: 2
+        x: 3242
+        y: 10794
+        width: 735
+        height: 952
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb04bb363e4fd5a90800000000000000
+      internalID: -7323428161566588740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_5
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 9653
+        width: 738
+        height: 979
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b68084d406ac2f0800000000000000
+      internalID: -951842486198179023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_6
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 9671
+        width: 728
+        height: 987
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c74fc4a0cc6316f0800000000000000
+      internalID: -715108341167208509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_7
+      rect:
+        serializedVersion: 2
+        x: 1668
+        y: 9697
+        width: 730
+        height: 961
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f4e4ac3e7aef730800000000000000
+      internalID: 4034846912964087673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_8
+      rect:
+        serializedVersion: 2
+        x: 2491
+        y: 9646
+        width: 745
+        height: 1006
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b700ee02f268410800000000000000
+      internalID: 1478921346116254527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_9
+      rect:
+        serializedVersion: 2
+        x: 3324
+        y: 9629
+        width: 722
+        height: 976
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554ca98402c9502c0800000000000000
+      internalID: -4465991792996989867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_10
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 8438
+        width: 749
+        height: 1012
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c67456ab75b276f0800000000000000
+      internalID: -688288250358106423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_11
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 8448
+        width: 756
+        height: 927
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36666af6f5fcc9700800000000000000
+      internalID: 548541263434376803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_12
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 8494
+        width: 753
+        height: 868
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d661ae92791cf30800000000000000
+      internalID: 4594119301171408159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_13
+      rect:
+        serializedVersion: 2
+        x: 2906
+        y: 8494
+        width: 762
+        height: 872
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfff6d371cac57c0800000000000000
+      internalID: -4081197946489536577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_14
+      rect:
+        serializedVersion: 2
+        x: 3924
+        y: 8448
+        width: 756
+        height: 927
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7673104c41703f0800000000000000
+      internalID: -934755565589534774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_15
+      rect:
+        serializedVersion: 2
+        x: 7161
+        y: 8331
+        width: 41
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3e02753aa1b0470800000000000000
+      internalID: 8361806421987222458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_16
+      rect:
+        serializedVersion: 2
+        x: 4143
+        y: 7685
+        width: 126
+        height: 504
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b8e70838a9d9590800000000000000
+      internalID: -7665801101127546037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_17
+      rect:
+        serializedVersion: 2
+        x: 4280
+        y: 8187
+        width: 44
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b071c6ce3144c4750800000000000000
+      internalID: 6290477631891314443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_18
+      rect:
+        serializedVersion: 2
+        x: 7036
+        y: 8148
+        width: 79
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d7b3235a7624ec0800000000000000
+      internalID: -3584188394223469275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_19
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 6855
+        width: 1780
+        height: 1265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4e191daca57f740800000000000000
+      internalID: 5185713323086308589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_20
+      rect:
+        serializedVersion: 2
+        x: 4313
+        y: 7989
+        width: 48
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 297235fd38fcfeda0800000000000000
+      internalID: -5913279620419737710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_21
+      rect:
+        serializedVersion: 2
+        x: 7021
+        y: 8030
+        width: 49
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd561fbcd30d4700800000000000000
+      internalID: 526080978105818610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_22
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 7112
+        width: 756
+        height: 884
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 930ad494f2cc6bce0800000000000000
+      internalID: -1389698931531866055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_23
+      rect:
+        serializedVersion: 2
+        x: 4327
+        y: 7593
+        width: 64
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fce0a715053c6560800000000000000
+      internalID: 7308274591303003383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_24
+      rect:
+        serializedVersion: 2
+        x: 6981
+        y: 7815
+        width: 43
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3061d3875ffb72b0800000000000000
+      internalID: -5585590161484193731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_25
+      rect:
+        serializedVersion: 2
+        x: 7225
+        y: 7819
+        width: 47
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8447b8f88baee2aa0800000000000000
+      internalID: -6183747159929949112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_26
+      rect:
+        serializedVersion: 2
+        x: 4072
+        y: 7604
+        width: 69
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab03b39f45086200800000000000000
+      internalID: 173394424992304040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_27
+      rect:
+        serializedVersion: 2
+        x: 4149
+        y: 7589
+        width: 41
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4935a30a1a1ce9e0800000000000000
+      internalID: -1590867869335996085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_28
+      rect:
+        serializedVersion: 2
+        x: 7231
+        y: 7628
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3859159e6cf4864c0800000000000000
+      internalID: -4294094528961211005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_29
+      rect:
+        serializedVersion: 2
+        x: 3536
+        y: 7348
+        width: 2283
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143e75fbbc21ed7c0800000000000000
+      internalID: -4044774749034257599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_30
+      rect:
+        serializedVersion: 2
+        x: 6428
+        y: 7482
+        width: 595
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb1f4e25229fb4200800000000000000
+      internalID: 165499737144095164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_31
+      rect:
+        serializedVersion: 2
+        x: 6449
+        y: 7340
+        width: 2554
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dcdd3670db4bf830800000000000000
+      internalID: 4105958843987385557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_32
+      rect:
+        serializedVersion: 2
+        x: 3211
+        y: 7426
+        width: 318
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12c85f1f46982400800000000000000
+      internalID: 299654641792631323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_33
+      rect:
+        serializedVersion: 2
+        x: 6094
+        y: 7426
+        width: 318
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c63dbc7be688f00800000000000000
+      internalID: 1119266243079269509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_34
+      rect:
+        serializedVersion: 2
+        x: 3337
+        y: 7405
+        width: 146
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 840a4a4ef0c848660800000000000000
+      internalID: 7387183288682848328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_35
+      rect:
+        serializedVersion: 2
+        x: 6220
+        y: 7405
+        width: 146
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710aae8dd7e23f400800000000000000
+      internalID: 356679913537445911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_36
+      rect:
+        serializedVersion: 2
+        x: 4112
+        y: 7273
+        width: 50
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7e9b31ae6107d00800000000000000
+      internalID: 968299114493765572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_37
+      rect:
+        serializedVersion: 2
+        x: 4294
+        y: 7284
+        width: 45
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db62bf9ffcba86f0800000000000000
+      internalID: -681524587511256106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_38
+      rect:
+        serializedVersion: 2
+        x: 6942
+        y: 7273
+        width: 44
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fefc6539c2070a8d0800000000000000
+      internalID: -2837144428490600465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_39
+      rect:
+        serializedVersion: 2
+        x: 6997
+        y: 7319
+        width: 48
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93c1c90913fd8150800000000000000
+      internalID: 5876620377651790750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_40
+      rect:
+        serializedVersion: 2
+        x: 7180
+        y: 7320
+        width: 46
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421b4a29ca9779000800000000000000
+      internalID: 42636503584911652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_41
+      rect:
+        serializedVersion: 2
+        x: 4132
+        y: 7180
+        width: 69
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5147575f3327520800000000000000
+      internalID: 2698276256078894536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_42
+      rect:
+        serializedVersion: 2
+        x: 7166
+        y: 7242
+        width: 46
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714ef66dddeab9470800000000000000
+      internalID: 8402501797598454807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_43
+      rect:
+        serializedVersion: 2
+        x: 4282
+        y: 7140
+        width: 51
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26fdb59dee81b1920800000000000000
+      internalID: 2961988594054192994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_44
+      rect:
+        serializedVersion: 2
+        x: 4344
+        y: 7151
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a530ce3cf92f450800000000000000
+      internalID: 6121130507377007193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_45
+      rect:
+        serializedVersion: 2
+        x: 4143
+        y: 6694
+        width: 164
+        height: 451
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc32a83b4d5a84f0800000000000000
+      internalID: -825745004014977797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_46
+      rect:
+        serializedVersion: 2
+        x: 7166
+        y: 7057
+        width: 46
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586ffb06a19535500800000000000000
+      internalID: 383748363083839109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_47
+      rect:
+        serializedVersion: 2
+        x: 7026
+        y: 6775
+        width: 87
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3807f5c646c21bd80800000000000000
+      internalID: -8236753433657380733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_48
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 5600
+        width: 28
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7191dffc1447733c0800000000000000
+      internalID: -4379904286583351017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_49
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 5679
+        width: 18
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2034ed418420c18a0800000000000000
+      internalID: -6333184467378748670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_50
+      rect:
+        serializedVersion: 2
+        x: 5542
+        y: 5054
+        width: 1462
+        height: 863
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1995b642f876880800000000000000
+      internalID: -8617761975367528020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_51
+      rect:
+        serializedVersion: 2
+        x: 7650
+        y: 5026
+        width: 756
+        height: 881
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba703c339aac91b0800000000000000
+      internalID: -5648452283282720076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_52
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 5640
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed187f1ed3cc66d0800000000000000
+      internalID: -2995804293330100763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_53
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 5256
+        width: 2422
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123231abfd8ead110800000000000000
+      internalID: 1286596691164865313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_54
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 5479
+        width: 57
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddcce4171f1391de0800000000000000
+      internalID: -1362002499244995363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_55
+      rect:
+        serializedVersion: 2
+        x: 3657
+        y: 5276
+        width: 1406
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f71f1a7339a5050800000000000000
+      internalID: 5790102138087636833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_56
+      rect:
+        serializedVersion: 2
+        x: 3143
+        y: 5405
+        width: 53
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcdba4baf74ac2530800000000000000
+      internalID: 3831618251227053519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_57
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 5333
+        width: 304
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a80867f90740ee3e0800000000000000
+      internalID: -2022674300884582262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_58
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 5314
+        width: 146
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83ce07b844dba710800000000000000
+      internalID: 1705690292663796618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_59
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 5162
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ecaa31e612d25150800000000000000
+      internalID: 5859977060872269024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_60
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 5176
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422423ce715e35130800000000000000
+      internalID: 3554436421835178532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_61
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 4832
+        width: 28
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e376a2f362a4a90800000000000000
+      internalID: -7329003390855856602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_62
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 3144
+        width: 1115
+        height: 1249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8560683a93511770800000000000000
+      internalID: 8579730686953416078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_63
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 3157
+        width: 1008
+        height: 1178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64129eef280186c40800000000000000
+      internalID: 5505668699268915526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_64
+      rect:
+        serializedVersion: 2
+        x: 2371
+        y: 3088
+        width: 1024
+        height: 1160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd6e7d2bc44edb90800000000000000
+      internalID: -7215253913568645678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_65
+      rect:
+        serializedVersion: 2
+        x: 3449
+        y: 3155
+        width: 912
+        height: 998
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3746e18e3c6275f60800000000000000
+      internalID: 8022923884038612083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_66
+      rect:
+        serializedVersion: 2
+        x: 4459
+        y: 2749
+        width: 1044
+        height: 1877
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc52b52936a5fc910800000000000000
+      internalID: 1859804554831013323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_67
+      rect:
+        serializedVersion: 2
+        x: 5566
+        y: 2758
+        width: 1034
+        height: 1878
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0bd19312c6495f0800000000000000
+      internalID: -750856347916062508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_68
+      rect:
+        serializedVersion: 2
+        x: 6742
+        y: 2752
+        width: 1034
+        height: 1877
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b88f42660c23d10800000000000000
+      internalID: 2103955520874908472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_69
+      rect:
+        serializedVersion: 2
+        x: 7892
+        y: 3095
+        width: 817
+        height: 1535
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ca255070dff1d70800000000000000
+      internalID: 9016203185614924915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_70
+      rect:
+        serializedVersion: 2
+        x: 8674
+        y: 3929
+        width: 42
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca79cc1e3f36d57e0800000000000000
+      internalID: -1775152778997622868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_71
+      rect:
+        serializedVersion: 2
+        x: 8715
+        y: 3636
+        width: 211
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0aa604b7ffedd80800000000000000
+      internalID: -8223854964705156924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_72
+      rect:
+        serializedVersion: 2
+        x: 8920
+        y: 3603
+        width: 6
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d5606a952b9b640800000000000000
+      internalID: 5096300551453695323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_73
+      rect:
+        serializedVersion: 2
+        x: 8580
+        y: 3058
+        width: 70
+        height: 515
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f290e7ec9eccf610800000000000000
+      internalID: 1656425936265974515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_74
+      rect:
+        serializedVersion: 2
+        x: 8908
+        y: 3428
+        width: 16
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7124e6713fbce7690800000000000000
+      internalID: -7602414876024225257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_75
+      rect:
+        serializedVersion: 2
+        x: 8675
+        y: 3181
+        width: 166
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66c22da1453e4950800000000000000
+      internalID: 6435139473752901230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_76
+      rect:
+        serializedVersion: 2
+        x: 8150
+        y: 3067
+        width: 7
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8334ffa6b141d0e00800000000000000
+      internalID: 1012487599220015928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_77
+      rect:
+        serializedVersion: 2
+        x: 8155
+        y: 3051
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4fe4a15506b30b0800000000000000
+      internalID: -5747894580778437378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_78
+      rect:
+        serializedVersion: 2
+        x: 8160
+        y: 3036
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d00c830623238d0800000000000000
+      internalID: -2868174623831225021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_79
+      rect:
+        serializedVersion: 2
+        x: 8164
+        y: 3012
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06a68be63b6da1f0800000000000000
+      internalID: -1032050855974099443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_80
+      rect:
+        serializedVersion: 2
+        x: 8170
+        y: 2895
+        width: 46
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1515c17a96bbe010800000000000000
+      internalID: 1219268898583811355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_81
+      rect:
+        serializedVersion: 2
+        x: 8213
+        y: 2883
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1cc00fd996d4d00800000000000000
+      internalID: 958538422757933488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_82
+      rect:
+        serializedVersion: 2
+        x: 8219
+        y: 2870
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dddd936570b59aae0800000000000000
+      internalID: -1537597710700782115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_83
+      rect:
+        serializedVersion: 2
+        x: 8227
+        y: 2852
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c9bf9b405d21cd0800000000000000
+      internalID: -2588772619507753915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_84
+      rect:
+        serializedVersion: 2
+        x: 8237
+        y: 2843
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890749aecbf8ffc80800000000000000
+      internalID: -8286746747786202984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_85
+      rect:
+        serializedVersion: 2
+        x: 8240
+        y: 2803
+        width: 33
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc90b0ad01546c220800000000000000
+      internalID: 2505766181358209485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_86
+      rect:
+        serializedVersion: 2
+        x: 8305
+        y: 2753
+        width: 189
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e78331992a383c90800000000000000
+      internalID: -7189932854892853277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_87
+      rect:
+        serializedVersion: 2
+        x: 8280
+        y: 2783
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7329bea92b55a26f0800000000000000
+      internalID: -708659765765762505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_88
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 1568
+        width: 751
+        height: 997
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87e0f11674be2b30800000000000000
+      internalID: 4264544316366579597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_89
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 1568
+        width: 751
+        height: 997
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2440e1f22ed829b10800000000000000
+      internalID: 1986806388216431682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_90
+      rect:
+        serializedVersion: 2
+        x: 1801
+        y: 1568
+        width: 751
+        height: 997
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e124197adb4ef440800000000000000
+      internalID: 4971494440369922532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_91
+      rect:
+        serializedVersion: 2
+        x: 2634
+        y: 1568
+        width: 751
+        height: 997
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1253143f8fb0600800000000000000
+      internalID: 435715512626127343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_92
+      rect:
+        serializedVersion: 2
+        x: 3491
+        y: 1565
+        width: 720
+        height: 1000
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6efb60c12e1c48d0800000000000000
+      internalID: -2860878532976050579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_93
+      rect:
+        serializedVersion: 2
+        x: 4303
+        y: 1522
+        width: 701
+        height: 977
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbbe96310a5f03dc0800000000000000
+      internalID: -3661156429182932033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_94
+      rect:
+        serializedVersion: 2
+        x: 5123
+        y: 1502
+        width: 705
+        height: 757
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630fe91aebe5f03e0800000000000000
+      internalID: -2085343929600905162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_95
+      rect:
+        serializedVersion: 2
+        x: 5938
+        y: 1463
+        width: 872
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9a4aaee34e4fb20800000000000000
+      internalID: 3167407396824066518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_96
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 277
+        width: 707
+        height: 970
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d463d61d6a21f80800000000000000
+      internalID: -8137258158294413938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_97
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 267
+        width: 715
+        height: 984
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c946bd4088bc520800000000000000
+      internalID: 2723419954117647507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_98
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 265
+        width: 758
+        height: 1007
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744deedb81f926090800000000000000
+      internalID: -8042691055915707321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow_Emission_99
+      rect:
+        serializedVersion: 2
+        x: 2969
+        y: 265
+        width: 758
+        height: 1007
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665598309eb3da5c0800000000000000
+      internalID: -4202637005294054042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      yellow_Emission_0: -9203852286956180794
+      yellow_Emission_1: 5454994203711880220
+      yellow_Emission_10: -688288250358106423
+      yellow_Emission_11: 548541263434376803
+      yellow_Emission_12: 4594119301171408159
+      yellow_Emission_13: -4081197946489536577
+      yellow_Emission_14: -934755565589534774
+      yellow_Emission_15: 8361806421987222458
+      yellow_Emission_16: -7665801101127546037
+      yellow_Emission_17: 6290477631891314443
+      yellow_Emission_18: -3584188394223469275
+      yellow_Emission_19: 5185713323086308589
+      yellow_Emission_2: 367059460654672921
+      yellow_Emission_20: -5913279620419737710
+      yellow_Emission_21: 526080978105818610
+      yellow_Emission_22: -1389698931531866055
+      yellow_Emission_23: 7308274591303003383
+      yellow_Emission_24: -5585590161484193731
+      yellow_Emission_25: -6183747159929949112
+      yellow_Emission_26: 173394424992304040
+      yellow_Emission_27: -1590867869335996085
+      yellow_Emission_28: -4294094528961211005
+      yellow_Emission_29: -4044774749034257599
+      yellow_Emission_3: 8123781620800169990
+      yellow_Emission_30: 165499737144095164
+      yellow_Emission_31: 4105958843987385557
+      yellow_Emission_32: 299654641792631323
+      yellow_Emission_33: 1119266243079269509
+      yellow_Emission_34: 7387183288682848328
+      yellow_Emission_35: 356679913537445911
+      yellow_Emission_36: 968299114493765572
+      yellow_Emission_37: -681524587511256106
+      yellow_Emission_38: -2837144428490600465
+      yellow_Emission_39: 5876620377651790750
+      yellow_Emission_4: -7323428161566588740
+      yellow_Emission_40: 42636503584911652
+      yellow_Emission_41: 2698276256078894536
+      yellow_Emission_42: 8402501797598454807
+      yellow_Emission_43: 2961988594054192994
+      yellow_Emission_44: 6121130507377007193
+      yellow_Emission_45: -825745004014977797
+      yellow_Emission_46: 383748363083839109
+      yellow_Emission_47: -8236753433657380733
+      yellow_Emission_48: -4379904286583351017
+      yellow_Emission_49: -6333184467378748670
+      yellow_Emission_5: -951842486198179023
+      yellow_Emission_50: -8617761975367528020
+      yellow_Emission_51: -5648452283282720076
+      yellow_Emission_52: -2995804293330100763
+      yellow_Emission_53: 1286596691164865313
+      yellow_Emission_54: -1362002499244995363
+      yellow_Emission_55: 5790102138087636833
+      yellow_Emission_56: 3831618251227053519
+      yellow_Emission_57: -2022674300884582262
+      yellow_Emission_58: 1705690292663796618
+      yellow_Emission_59: 5859977060872269024
+      yellow_Emission_6: -715108341167208509
+      yellow_Emission_60: 3554436421835178532
+      yellow_Emission_61: -7329003390855856602
+      yellow_Emission_62: 8579730686953416078
+      yellow_Emission_63: 5505668699268915526
+      yellow_Emission_64: -7215253913568645678
+      yellow_Emission_65: 8022923884038612083
+      yellow_Emission_66: 1859804554831013323
+      yellow_Emission_67: -750856347916062508
+      yellow_Emission_68: 2103955520874908472
+      yellow_Emission_69: 9016203185614924915
+      yellow_Emission_7: 4034846912964087673
+      yellow_Emission_70: -1775152778997622868
+      yellow_Emission_71: -8223854964705156924
+      yellow_Emission_72: 5096300551453695323
+      yellow_Emission_73: 1656425936265974515
+      yellow_Emission_74: -7602414876024225257
+      yellow_Emission_75: 6435139473752901230
+      yellow_Emission_76: 1012487599220015928
+      yellow_Emission_77: -5747894580778437378
+      yellow_Emission_78: -2868174623831225021
+      yellow_Emission_79: -1032050855974099443
+      yellow_Emission_8: 1478921346116254527
+      yellow_Emission_80: 1219268898583811355
+      yellow_Emission_81: 958538422757933488
+      yellow_Emission_82: -1537597710700782115
+      yellow_Emission_83: -2588772619507753915
+      yellow_Emission_84: -8286746747786202984
+      yellow_Emission_85: 2505766181358209485
+      yellow_Emission_86: -7189932854892853277
+      yellow_Emission_87: -708659765765762505
+      yellow_Emission_88: 4264544316366579597
+      yellow_Emission_89: 1986806388216431682
+      yellow_Emission_9: -4465991792996989867
+      yellow_Emission_90: 4971494440369922532
+      yellow_Emission_91: 435715512626127343
+      yellow_Emission_92: -2860878532976050579
+      yellow_Emission_93: -3661156429182932033
+      yellow_Emission_94: -2085343929600905162
+      yellow_Emission_95: 3167407396824066518
+      yellow_Emission_96: -8137258158294413938
+      yellow_Emission_97: 2723419954117647507
+      yellow_Emission_98: -8042691055915707321
+      yellow_Emission_99: -4202637005294054042
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

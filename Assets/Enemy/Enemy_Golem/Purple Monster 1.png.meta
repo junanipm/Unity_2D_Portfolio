@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: 53b49689fe9156f46ad66f7f5ec0925f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4740238361286017218
+    second: Purple Monster 1_0
+  - first:
+      213: -692687352052620760
+    second: Purple Monster 1_1
+  - first:
+      213: 1127808091429065592
+    second: Purple Monster 1_2
+  - first:
+      213: 5514288431579224247
+    second: Purple Monster 1_3
+  - first:
+      213: -874498149821062576
+    second: Purple Monster 1_4
+  - first:
+      213: 3445236979976962278
+    second: Purple Monster 1_5
+  - first:
+      213: -1314761400250577714
+    second: Purple Monster 1_6
+  - first:
+      213: -8231700295465159419
+    second: Purple Monster 1_7
+  - first:
+      213: 7961765652420871656
+    second: Purple Monster 1_8
+  - first:
+      213: 976189043963661164
+    second: Purple Monster 1_9
+  - first:
+      213: -7705179060814054753
+    second: Purple Monster 1_10
+  - first:
+      213: -6115813881418427503
+    second: Purple Monster 1_11
+  - first:
+      213: -4720470314047392044
+    second: Purple Monster 1_12
+  - first:
+      213: -561093109912791463
+    second: Purple Monster 1_13
+  - first:
+      213: -8140295652520127183
+    second: Purple Monster 1_14
+  - first:
+      213: 73542835795720679
+    second: Purple Monster 1_15
+  - first:
+      213: -152914233956002993
+    second: Purple Monster 1_16
+  - first:
+      213: 5673847182273909711
+    second: Purple Monster 1_17
+  - first:
+      213: 2406064675929649541
+    second: Purple Monster 1_18
+  - first:
+      213: 9178294161490628319
+    second: Purple Monster 1_19
+  - first:
+      213: -1996726394189700274
+    second: Purple Monster 1_20
+  - first:
+      213: -8922746810159448252
+    second: Purple Monster 1_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 400
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Golem_Idle00
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 2685
+        width: 1205
+        height: 953
+      alignment: 9
+      pivot: {x: 0.45476353, y: 0.50317794}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0022bbca5b8c140800000000000000
+      internalID: 4740238361286017218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Idle01
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 2685
+        width: 1204
+        height: 947
+      alignment: 9
+      pivot: {x: 0.454726, y: 0.4984011}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8226f78f5841366f0800000000000000
+      internalID: -692687352052620760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Idle02
+      rect:
+        serializedVersion: 2
+        x: 2634
+        y: 2685
+        width: 1204
+        height: 944
+      alignment: 9
+      pivot: {x: 0.45724112, y: 0.49518806}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 873d078db77c6af00800000000000000
+      internalID: 1127808091429065592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Idle03
+      rect:
+        serializedVersion: 2
+        x: 3900
+        y: 2685
+        width: 1204
+        height: 947
+      alignment: 9
+      pivot: {x: 0.45849892, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b85351dc10b68c40800000000000000
+      internalID: 5514288431579224247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Walk00
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1524
+        width: 1205
+        height: 984
+      alignment: 9
+      pivot: {x: 0.45220116, y: 0.5195115}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052ed27e0982dd3f0800000000000000
+      internalID: -874498149821062576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Walk01
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 1520
+        width: 1160
+        height: 982
+      alignment: 9
+      pivot: {x: 0.45696738, y: 0.51955116}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0019697c0ffcf20800000000000000
+      internalID: 3445236979976962278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Walk02
+      rect:
+        serializedVersion: 2
+        x: 2573
+        y: 1543
+        width: 1128
+        height: 965
+      alignment: 9
+      pivot: {x: 0.4557467, y: 0.51193744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc4bade87701cde0800000000000000
+      internalID: -1314761400250577714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Walk03
+      rect:
+        serializedVersion: 2
+        x: 3764
+        y: 1548
+        width: 1086
+        height: 966
+      alignment: 9
+      pivot: {x: 0.45933867, y: 0.5059626}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5053257d13023cd80800000000000000
+      internalID: -8231700295465159419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Walk04
+      rect:
+        serializedVersion: 2
+        x: 4922
+        y: 1551
+        width: 1033
+        height: 957
+      alignment: 9
+      pivot: {x: 0.46096966, y: 0.5080249}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e5c3797dafdd7e60800000000000000
+      internalID: 7961765652420871656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Walk05
+      rect:
+        serializedVersion: 2
+        x: 6012
+        y: 1547
+        width: 1086
+        height: 955
+      alignment: 9
+      pivot: {x: 0.45580336, y: 0.5060313}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b051f63ce1c8d00800000000000000
+      internalID: 976189043963661164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Walk06
+      rect:
+        serializedVersion: 2
+        x: 7132
+        y: 1551
+        width: 1133
+        height: 957
+      alignment: 9
+      pivot: {x: 0.45424724, y: 0.5040125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a766dc774b11590800000000000000
+      internalID: -7705179060814054753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Walk07
+      rect:
+        serializedVersion: 2
+        x: 8299
+        y: 1535
+        width: 1173
+        height: 979
+      alignment: 9
+      pivot: {x: 0.4476236, y: 0.51568896}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193d6a58da3402ba0800000000000000
+      internalID: -6115813881418427503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Attack00
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 469
+        width: 1174
+        height: 947
+      alignment: 9
+      pivot: {x: 0.503819, y: 0.4905313}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d6bd6e62458d7eb0800000000000000
+      internalID: -4720470314047392044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Attack01
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 469
+        width: 1109
+        height: 947
+      alignment: 9
+      pivot: {x: 0.4313835, y: 0.4891412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9569ab11ac89638f0800000000000000
+      internalID: -561093109912791463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Attack02
+      rect:
+        serializedVersion: 2
+        x: 2615
+        y: 469
+        width: 960
+        height: 947
+      alignment: 9
+      pivot: {x: 0.52, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13591e0bb3cd70f80800000000000000
+      internalID: -8140295652520127183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Attack03
+      rect:
+        serializedVersion: 2
+        x: 3756
+        y: 478
+        width: 994
+        height: 936
+      alignment: 9
+      pivot: {x: 0.66, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9f06bc1d6450100800000000000000
+      internalID: 73542835795720679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Attack04
+      rect:
+        serializedVersion: 2
+        x: 4881
+        y: 478
+        width: 1058
+        height: 938
+      alignment: 9
+      pivot: {x: 0.66, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4393fb705db0edf0800000000000000
+      internalID: -152914233956002993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Attack05
+      rect:
+        serializedVersion: 2
+        x: 6073
+        y: 469
+        width: 960
+        height: 947
+      alignment: 9
+      pivot: {x: 0.52, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3994173fd8dbe40800000000000000
+      internalID: 5673847182273909711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Attack09
+      rect:
+        serializedVersion: 2
+        x: 7197
+        y: 469
+        width: 1042
+        height: 947
+      alignment: 9
+      pivot: {x: 0.4990853, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581f66b231f046120800000000000000
+      internalID: 2406064675929649541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Attack08
+      rect:
+        serializedVersion: 2
+        x: 8344
+        y: 469
+        width: 1137
+        height: 947
+      alignment: 9
+      pivot: {x: 0.52357924, y: 0.48651928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdec0b349e9df5f70800000000000000
+      internalID: 9178294161490628319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Attack07
+      rect:
+        serializedVersion: 2
+        x: 9639
+        y: 469
+        width: 1098
+        height: 947
+      alignment: 9
+      pivot: {x: 0.541857, y: 0.48786736}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e432da07ce33a44e0800000000000000
+      internalID: -1996726394189700274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Attack06
+      rect:
+        serializedVersion: 2
+        x: 10863
+        y: 469
+        width: 1144
+        height: 947
+      alignment: 9
+      pivot: {x: 0.51339185, y: 0.4919116}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f32b70d090c2480800000000000000
+      internalID: -8922746810159448252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7798efd92d2626547a27880c6e3022aa
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Golem_Attack00: -4720470314047392044
+      Golem_Attack01: -561093109912791463
+      Golem_Attack02: -8140295652520127183
+      Golem_Attack03: 73542835795720679
+      Golem_Attack04: -152914233956002993
+      Golem_Attack05: 5673847182273909711
+      Golem_Attack06: -8922746810159448252
+      Golem_Attack07: -1996726394189700274
+      Golem_Attack08: 9178294161490628319
+      Golem_Attack09: 2406064675929649541
+      Golem_Idle00: 4740238361286017218
+      Golem_Idle01: -692687352052620760
+      Golem_Idle02: 1127808091429065592
+      Golem_Idle03: 5514288431579224247
+      Golem_Walk00: -874498149821062576
+      Golem_Walk01: 3445236979976962278
+      Golem_Walk02: -1314761400250577714
+      Golem_Walk03: -8231700295465159419
+      Golem_Walk04: 7961765652420871656
+      Golem_Walk05: 976189043963661164
+      Golem_Walk06: -7705179060814054753
+      Golem_Walk07: -6115813881418427503
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

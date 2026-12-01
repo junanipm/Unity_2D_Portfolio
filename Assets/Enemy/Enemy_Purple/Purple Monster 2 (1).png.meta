@@ -1,0 +1,780 @@
+fileFormatVersion: 2
+guid: 80c41797ebd45b74d9e35630fe06800b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4667291112279018383
+    second: Purple Monster 2 (1)_0
+  - first:
+      213: 5946581219525723728
+    second: Purple Monster 2 (1)_1
+  - first:
+      213: 2665607474089759600
+    second: Purple Monster 2 (1)_2
+  - first:
+      213: -6596808905540218470
+    second: Purple Monster 2 (1)_3
+  - first:
+      213: 5312104026025241607
+    second: Purple Monster 2 (1)_4
+  - first:
+      213: -1358090792085480494
+    second: Purple Monster 2 (1)_5
+  - first:
+      213: -1948613770209881052
+    second: Purple Monster 2 (1)_6
+  - first:
+      213: -4769366739032179569
+    second: Purple Monster 2 (1)_7
+  - first:
+      213: -7423825991095561226
+    second: Purple Monster 2 (1)_8
+  - first:
+      213: 4575121358265935749
+    second: Purple Monster 2 (1)_9
+  - first:
+      213: -41401117516307548
+    second: Purple Monster 2 (1)_10
+  - first:
+      213: 8223677061193259173
+    second: Purple Monster 2 (1)_11
+  - first:
+      213: -5823128752746457590
+    second: Purple Monster 2 (1)_12
+  - first:
+      213: -5087447964820868227
+    second: Purple Monster 2 (1)_13
+  - first:
+      213: 8482429008441557576
+    second: Purple Monster 2 (1)_14
+  - first:
+      213: 4889321338563782329
+    second: Purple Monster 2 (1)_15
+  - first:
+      213: 8322455028435058482
+    second: Purple Monster 2 (1)_16
+  - first:
+      213: -3098139072269635847
+    second: Purple Monster 2 (1)_17
+  - first:
+      213: -1377397385699079259
+    second: Purple Monster 2 (1)_18
+  - first:
+      213: -7680695329591970360
+    second: Purple Monster 2 (1)_19
+  - first:
+      213: -5841974563649362887
+    second: Purple Monster 2 (1)_20
+  - first:
+      213: -7590172987571416954
+    second: Purple Monster 2 (1)_21
+  - first:
+      213: 4231090531048928202
+    second: Purple Monster 2 (1)_22
+  - first:
+      213: 3744237771048146846
+    second: Purple Monster 2 (1)_23
+  - first:
+      213: -5390652701879207684
+    second: Purple Monster 2 (1)_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 600
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PurpleMosnter_Idle00
+      rect:
+        serializedVersion: 2
+        x: 8647
+        y: 3681
+        width: 693
+        height: 636
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b8abac98c85c040800000000000000
+      internalID: 4667291112279018383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Idle01
+      rect:
+        serializedVersion: 2
+        x: 7818
+        y: 3681
+        width: 692
+        height: 632
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05607d1ec10868250800000000000000
+      internalID: 5946581219525723728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Idle02
+      rect:
+        serializedVersion: 2
+        x: 6984
+        y: 3681
+        width: 692
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0731fbbefd32ef420800000000000000
+      internalID: 2665607474089759600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Idle03
+      rect:
+        serializedVersion: 2
+        x: 6149
+        y: 3681
+        width: 692
+        height: 632
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a915426704d6374a0800000000000000
+      internalID: -6596808905540218470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Walk00
+      rect:
+        serializedVersion: 2
+        x: 8650
+        y: 2479
+        width: 693
+        height: 636
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c2829877268b940800000000000000
+      internalID: 5312104026025241607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Walk01
+      rect:
+        serializedVersion: 2
+        x: 7826
+        y: 2472
+        width: 714
+        height: 637
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db140dbe97172de0800000000000000
+      internalID: -1358090792085480494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Walk02
+      rect:
+        serializedVersion: 2
+        x: 6983
+        y: 2475
+        width: 737
+        height: 640
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4249436a91225f4e0800000000000000
+      internalID: -1948613770209881052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Walk03
+      rect:
+        serializedVersion: 2
+        x: 6161
+        y: 2479
+        width: 758
+        height: 642
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c7c64583ecfcdb0800000000000000
+      internalID: -4769366739032179569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Walk04
+      rect:
+        serializedVersion: 2
+        x: 5336
+        y: 2474
+        width: 786
+        height: 641
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3df6e189549f890800000000000000
+      internalID: -7423825991095561226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Walk05
+      rect:
+        serializedVersion: 2
+        x: 4456
+        y: 2471
+        width: 766
+        height: 638
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5876eb3a2a81e7f30800000000000000
+      internalID: 4575121358265935749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Walk06
+      rect:
+        serializedVersion: 2
+        x: 3625
+        y: 2479
+        width: 743
+        height: 636
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3e22927e9ec6ff0800000000000000
+      internalID: -41401117516307548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Walk07
+      rect:
+        serializedVersion: 2
+        x: 2825
+        y: 2483
+        width: 720
+        height: 638
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8d3fb57be502270800000000000000
+      internalID: 8223677061193259173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Attack00
+      rect:
+        serializedVersion: 2
+        x: 8690
+        y: 1311
+        width: 709
+        height: 953
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a061f2b6047103fa0800000000000000
+      internalID: -5823128752746457590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Attack01
+      rect:
+        serializedVersion: 2
+        x: 7884
+        y: 1311
+        width: 709
+        height: 912
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73719bc701c569b0800000000000000
+      internalID: -5087447964820868227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Attack02
+      rect:
+        serializedVersion: 2
+        x: 7066
+        y: 1311
+        width: 709
+        height: 953
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842c0a8cd34a7b570800000000000000
+      internalID: 8482429008441557576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Attack03
+      rect:
+        serializedVersion: 2
+        x: 6255
+        y: 1311
+        width: 709
+        height: 912
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6e4d94adb5ad340800000000000000
+      internalID: 4889321338563782329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Attack04
+      rect:
+        serializedVersion: 2
+        x: 5472
+        y: 1311
+        width: 709
+        height: 953
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ff80d01cc4f7370800000000000000
+      internalID: 8322455028435058482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Attack05
+      rect:
+        serializedVersion: 2
+        x: 4694
+        y: 1311
+        width: 709
+        height: 912
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe2c9cade23105d0800000000000000
+      internalID: -3098139072269635847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Attack06
+      rect:
+        serializedVersion: 2
+        x: 3897
+        y: 1311
+        width: 709
+        height: 953
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5abcade106082ece0800000000000000
+      internalID: -1377397385699079259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Attack07
+      rect:
+        serializedVersion: 2
+        x: 3056
+        y: 1311
+        width: 709
+        height: 912
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c53ba3ba40b86590800000000000000
+      internalID: -7680695329591970360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Attack08
+      rect:
+        serializedVersion: 2
+        x: 2249
+        y: 1311
+        width: 709
+        height: 953
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934efc226132deea0800000000000000
+      internalID: -5841974563649362887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Die00
+      rect:
+        serializedVersion: 2
+        x: 8659
+        y: 296
+        width: 692
+        height: 635
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6805a0cd1e94aa690800000000000000
+      internalID: -7590172987571416954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Die01
+      rect:
+        serializedVersion: 2
+        x: 7838
+        y: 276
+        width: 692
+        height: 618
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3b0b3bb6ad7ba30800000000000000
+      internalID: 4231090531048928202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Die02
+      rect:
+        serializedVersion: 2
+        x: 7006
+        y: 281
+        width: 692
+        height: 618
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97dce93a6436f330800000000000000
+      internalID: 3744237771048146846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpleMosnter_Die03
+      rect:
+        serializedVersion: 2
+        x: 6175
+        y: 291
+        width: 692
+        height: 618
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf87df4bded8035b0800000000000000
+      internalID: -5390652701879207684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PurpleMosnter_Attack00: -5823128752746457590
+      PurpleMosnter_Attack01: -5087447964820868227
+      PurpleMosnter_Attack02: 8482429008441557576
+      PurpleMosnter_Attack03: 4889321338563782329
+      PurpleMosnter_Attack04: 8322455028435058482
+      PurpleMosnter_Attack05: -3098139072269635847
+      PurpleMosnter_Attack06: -1377397385699079259
+      PurpleMosnter_Attack07: -7680695329591970360
+      PurpleMosnter_Attack08: -5841974563649362887
+      PurpleMosnter_Die00: -7590172987571416954
+      PurpleMosnter_Die01: 4231090531048928202
+      PurpleMosnter_Die02: 3744237771048146846
+      PurpleMosnter_Die03: -5390652701879207684
+      PurpleMosnter_Idle00: 4667291112279018383
+      PurpleMosnter_Idle01: 5946581219525723728
+      PurpleMosnter_Idle02: 2665607474089759600
+      PurpleMosnter_Idle03: -6596808905540218470
+      PurpleMosnter_Walk00: 5312104026025241607
+      PurpleMosnter_Walk01: -1358090792085480494
+      PurpleMosnter_Walk02: -1948613770209881052
+      PurpleMosnter_Walk03: -4769366739032179569
+      PurpleMosnter_Walk04: -7423825991095561226
+      PurpleMosnter_Walk05: 4575121358265935749
+      PurpleMosnter_Walk06: -41401117516307548
+      PurpleMosnter_Walk07: 8223677061193259173
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

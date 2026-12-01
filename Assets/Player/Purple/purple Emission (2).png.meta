@@ -1,0 +1,3016 @@
+fileFormatVersion: 2
+guid: 98631f8d344dbb242a7282fe409df41a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5375645397518609617
+    second: purple Emission (2)_0
+  - first:
+      213: 1404742623565230992
+    second: purple Emission (2)_1
+  - first:
+      213: -2802083043784698150
+    second: purple Emission (2)_2
+  - first:
+      213: 1080901154770995587
+    second: purple Emission (2)_3
+  - first:
+      213: -6931137740996390115
+    second: purple Emission (2)_4
+  - first:
+      213: -5377609136725046423
+    second: purple Emission (2)_5
+  - first:
+      213: -9077254744680209731
+    second: purple Emission (2)_6
+  - first:
+      213: 5626554193823228418
+    second: purple Emission (2)_7
+  - first:
+      213: 5271314571482053515
+    second: purple Emission (2)_8
+  - first:
+      213: 1360034112120572910
+    second: purple Emission (2)_9
+  - first:
+      213: 1150842686561334491
+    second: purple Emission (2)_10
+  - first:
+      213: -7248835846393875519
+    second: purple Emission (2)_11
+  - first:
+      213: 6588845619007646175
+    second: purple Emission (2)_12
+  - first:
+      213: 5017820015826447953
+    second: purple Emission (2)_13
+  - first:
+      213: -3823145444926852476
+    second: purple Emission (2)_14
+  - first:
+      213: 4768190097513369371
+    second: purple Emission (2)_15
+  - first:
+      213: 736018204956406422
+    second: purple Emission (2)_16
+  - first:
+      213: 7035853180767385753
+    second: purple Emission (2)_17
+  - first:
+      213: 7289996337803919359
+    second: purple Emission (2)_18
+  - first:
+      213: -6543514762719993148
+    second: purple Emission (2)_19
+  - first:
+      213: -8899679934360751749
+    second: purple Emission (2)_20
+  - first:
+      213: 4476768039433620327
+    second: purple Emission (2)_21
+  - first:
+      213: -3291545241814679690
+    second: purple Emission (2)_22
+  - first:
+      213: -667756206806620531
+    second: purple Emission (2)_23
+  - first:
+      213: 4787045142803227478
+    second: purple Emission (2)_24
+  - first:
+      213: -2215900065310617105
+    second: purple Emission (2)_25
+  - first:
+      213: -5239145126221328518
+    second: purple Emission (2)_26
+  - first:
+      213: 6277336477842247341
+    second: purple Emission (2)_27
+  - first:
+      213: -5077518043842669942
+    second: purple Emission (2)_28
+  - first:
+      213: 8279082678666211662
+    second: purple Emission (2)_29
+  - first:
+      213: 5094723244489979075
+    second: purple Emission (2)_30
+  - first:
+      213: 1617351884547662546
+    second: purple Emission (2)_31
+  - first:
+      213: 2074955525556871877
+    second: purple Emission (2)_32
+  - first:
+      213: -2028058206835632866
+    second: purple Emission (2)_33
+  - first:
+      213: -3041166764750758684
+    second: purple Emission (2)_34
+  - first:
+      213: -1455017486072519955
+    second: purple Emission (2)_35
+  - first:
+      213: 704645545650924821
+    second: purple Emission (2)_36
+  - first:
+      213: 2340295345051258988
+    second: purple Emission (2)_37
+  - first:
+      213: 7816632299872791349
+    second: purple Emission (2)_38
+  - first:
+      213: -4920311521160435091
+    second: purple Emission (2)_39
+  - first:
+      213: -3264732335852156961
+    second: purple Emission (2)_40
+  - first:
+      213: 7481328842832789899
+    second: purple Emission (2)_41
+  - first:
+      213: 3378297178608287847
+    second: purple Emission (2)_42
+  - first:
+      213: 3497106155791487843
+    second: purple Emission (2)_43
+  - first:
+      213: -8682714402093449482
+    second: purple Emission (2)_44
+  - first:
+      213: 163292559317436398
+    second: purple Emission (2)_45
+  - first:
+      213: -6235195492353846069
+    second: purple Emission (2)_46
+  - first:
+      213: 1874262671347847277
+    second: purple Emission (2)_47
+  - first:
+      213: 3774230951663219997
+    second: purple Emission (2)_48
+  - first:
+      213: 2038078590813315873
+    second: purple Emission (2)_49
+  - first:
+      213: 9102978241102162761
+    second: purple Emission (2)_50
+  - first:
+      213: -814761623806727069
+    second: purple Emission (2)_51
+  - first:
+      213: 8886674901682373653
+    second: purple Emission (2)_52
+  - first:
+      213: -6588150035289174688
+    second: purple Emission (2)_53
+  - first:
+      213: 3712725982435588661
+    second: purple Emission (2)_54
+  - first:
+      213: 1548910415421861153
+    second: purple Emission (2)_55
+  - first:
+      213: -2170344452180246387
+    second: purple Emission (2)_56
+  - first:
+      213: -8738310946083042985
+    second: purple Emission (2)_57
+  - first:
+      213: 6114639560379746265
+    second: purple Emission (2)_58
+  - first:
+      213: -5969496668060726359
+    second: purple Emission (2)_59
+  - first:
+      213: -8969147988450819146
+    second: purple Emission (2)_60
+  - first:
+      213: -3426864805505761981
+    second: purple Emission (2)_61
+  - first:
+      213: -3191741485844444566
+    second: purple Emission (2)_62
+  - first:
+      213: -4592365529739067987
+    second: purple Emission (2)_63
+  - first:
+      213: 4951685782774896595
+    second: purple Emission (2)_64
+  - first:
+      213: 763073579199657945
+    second: purple Emission (2)_65
+  - first:
+      213: -6246460946603031692
+    second: purple Emission (2)_66
+  - first:
+      213: 3001394581958916173
+    second: purple Emission (2)_67
+  - first:
+      213: 3445242848984699367
+    second: purple Emission (2)_68
+  - first:
+      213: 2945461284080808811
+    second: purple Emission (2)_69
+  - first:
+      213: -8534105729495827522
+    second: purple Emission (2)_70
+  - first:
+      213: -1389745693903556541
+    second: purple Emission (2)_71
+  - first:
+      213: 6925775111014009332
+    second: purple Emission (2)_72
+  - first:
+      213: -3029453437215883993
+    second: purple Emission (2)_73
+  - first:
+      213: 4854126893279524918
+    second: purple Emission (2)_74
+  - first:
+      213: 8034012292100394994
+    second: purple Emission (2)_75
+  - first:
+      213: 4687900136237554677
+    second: purple Emission (2)_76
+  - first:
+      213: -8938763778566601530
+    second: purple Emission (2)_77
+  - first:
+      213: 7773891685449090906
+    second: purple Emission (2)_78
+  - first:
+      213: 3705395671620831412
+    second: purple Emission (2)_79
+  - first:
+      213: 6612866016651751743
+    second: purple Emission (2)_80
+  - first:
+      213: 6079356073997831800
+    second: purple Emission (2)_81
+  - first:
+      213: -5014127541159340674
+    second: purple Emission (2)_82
+  - first:
+      213: -306115524271416547
+    second: purple Emission (2)_83
+  - first:
+      213: 4093255025056712861
+    second: purple Emission (2)_84
+  - first:
+      213: 5709955400623219823
+    second: purple Emission (2)_85
+  - first:
+      213: 3689659087038930306
+    second: purple Emission (2)_86
+  - first:
+      213: 2476310678038149847
+    second: purple Emission (2)_87
+  - first:
+      213: 4164212502689187027
+    second: purple Emission (2)_88
+  - first:
+      213: -9015255039150824685
+    second: purple Emission (2)_89
+  - first:
+      213: 3660363596806599150
+    second: purple Emission (2)_90
+  - first:
+      213: 7124268685628882545
+    second: purple Emission (2)_91
+  - first:
+      213: 5169973722451938240
+    second: purple Emission (2)_92
+  - first:
+      213: 5103995795000399402
+    second: purple Emission (2)_93
+  - first:
+      213: 1163264620966940102
+    second: purple Emission (2)_94
+  - first:
+      213: 873713161360107362
+    second: purple Emission (2)_95
+  - first:
+      213: 1331082211702285270
+    second: purple Emission (2)_96
+  - first:
+      213: -4405644100044963795
+    second: purple Emission (2)_97
+  - first:
+      213: -2223255702090928706
+    second: purple Emission (2)_98
+  - first:
+      213: -8786594438875275982
+    second: purple Emission (2)_99
+  - first:
+      213: -865218938017314678
+    second: purple Emission (2)_100
+  - first:
+      213: -408016158071628612
+    second: purple Emission (2)_101
+  - first:
+      213: -5763225367512908454
+    second: purple Emission (2)_102
+  - first:
+      213: 9056032610440434067
+    second: purple Emission (2)_103
+  - first:
+      213: 5073285755259150516
+    second: purple Emission (2)_104
+  - first:
+      213: -8482227519655368003
+    second: purple Emission (2)_105
+  - first:
+      213: 6832375781755266774
+    second: purple Emission (2)_106
+  - first:
+      213: 62222296947519244
+    second: purple Emission (2)_107
+  - first:
+      213: 8078666808722452058
+    second: purple Emission (2)_108
+  - first:
+      213: 1528462304777191387
+    second: purple Emission (2)_109
+  - first:
+      213: 5162617836155458736
+    second: purple Emission (2)_110
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: purple Emission (2)_0
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 23086
+        width: 684
+        height: 985
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23907a0efed565b0800000000000000
+      internalID: -5375645397518609617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_1
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 23112
+        width: 680
+        height: 985
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093b47639f5ae7310800000000000000
+      internalID: 1404742623565230992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_2
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 23124
+        width: 684
+        height: 977
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6511851500d19d0800000000000000
+      internalID: -2802083043784698150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_3
+      rect:
+        serializedVersion: 2
+        x: 2503
+        y: 23082
+        width: 699
+        height: 1010
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3894f679fd1200f00800000000000000
+      internalID: 1080901154770995587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_4
+      rect:
+        serializedVersion: 2
+        x: 3298
+        y: 23068
+        width: 674
+        height: 985
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d135b9282f6afcf90800000000000000
+      internalID: -6931137740996390115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_5
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 21928
+        width: 727
+        height: 991
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96bcb906bf4ee55b0800000000000000
+      internalID: -5377609136725046423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_6
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 21946
+        width: 709
+        height: 991
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db26b9f27ec170280800000000000000
+      internalID: -9077254744680209731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_7
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 21971
+        width: 715
+        height: 987
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20261508a39851e40800000000000000
+      internalID: 5626554193823228418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_8
+      rect:
+        serializedVersion: 2
+        x: 2492
+        y: 21921
+        width: 730
+        height: 1016
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b37849ca8772940800000000000000
+      internalID: 5271314571482053515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_9
+      rect:
+        serializedVersion: 2
+        x: 3325
+        y: 21904
+        width: 710
+        height: 1007
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb4c57b1dfcfd210800000000000000
+      internalID: 1360034112120572910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_10
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 20700
+        width: 655
+        height: 1005
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd438d4735d98ff00800000000000000
+      internalID: 1150842686561334491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_11
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 20709
+        width: 688
+        height: 980
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c333942436f66b90800000000000000
+      internalID: -7248835846393875519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_12
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 20755
+        width: 685
+        height: 935
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9e6d86e28407b50800000000000000
+      internalID: 6588845619007646175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_13
+      rect:
+        serializedVersion: 2
+        x: 2968
+        y: 20755
+        width: 689
+        height: 937
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e2e2608b0e2a540800000000000000
+      internalID: 5017820015826447953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_14
+      rect:
+        serializedVersion: 2
+        x: 3984
+        y: 20709
+        width: 688
+        height: 980
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4827b76497571fac0800000000000000
+      internalID: -3823145444926852476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_15
+      rect:
+        serializedVersion: 2
+        x: 7210
+        y: 20689
+        width: 41
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fc1d771a30c2240800000000000000
+      internalID: 4768190097513369371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_16
+      rect:
+        serializedVersion: 2
+        x: 4174
+        y: 20042
+        width: 126
+        height: 504
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692b5a668acd63a00800000000000000
+      internalID: 736018204956406422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_17
+      rect:
+        serializedVersion: 2
+        x: 4311
+        y: 20544
+        width: 43
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998317bb03f54a160800000000000000
+      internalID: 7035853180767385753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_18
+      rect:
+        serializedVersion: 2
+        x: 7084
+        y: 20505
+        width: 80
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff73b09b054b2560800000000000000
+      internalID: 7289996337803919359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_19
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 19468
+        width: 783
+        height: 919
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c2ec890ef3c035a0800000000000000
+      internalID: -6543514762719993148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_20
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 19211
+        width: 1782
+        height: 1267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7171c1904cfd7480800000000000000
+      internalID: -8899679934360751749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_21
+      rect:
+        serializedVersion: 2
+        x: 4343
+        y: 20345
+        width: 49
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b434c10dca02e30800000000000000
+      internalID: 4476768039433620327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_22
+      rect:
+        serializedVersion: 2
+        x: 7069
+        y: 20387
+        width: 50
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f328bba051252d0800000000000000
+      internalID: -3291545241814679690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_23
+      rect:
+        serializedVersion: 2
+        x: 4357
+        y: 19950
+        width: 64
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86aab09447abb6f0800000000000000
+      internalID: -667756206806620531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_24
+      rect:
+        serializedVersion: 2
+        x: 7030
+        y: 20172
+        width: 42
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 653ab8cc1300f6240800000000000000
+      internalID: 4787045142803227478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_25
+      rect:
+        serializedVersion: 2
+        x: 7274
+        y: 20175
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1556581aa8f31e0800000000000000
+      internalID: -2215900065310617105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_26
+      rect:
+        serializedVersion: 2
+        x: 4102
+        y: 19961
+        width: 69
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7fcbd01441da47b0800000000000000
+      internalID: -5239145126221328518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_27
+      rect:
+        serializedVersion: 2
+        x: 4180
+        y: 19945
+        width: 41
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae836194449d1750800000000000000
+      internalID: 6277336477842247341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_28
+      rect:
+        serializedVersion: 2
+        x: 7280
+        y: 19984
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a821f10bd380989b0800000000000000
+      internalID: -5077518043842669942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_29
+      rect:
+        serializedVersion: 2
+        x: 3566
+        y: 19704
+        width: 2286
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e413dffe4d535e270800000000000000
+      internalID: 8279082678666211662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_30
+      rect:
+        serializedVersion: 2
+        x: 6476
+        y: 19838
+        width: 596
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c430c04cc714b640800000000000000
+      internalID: 5094723244489979075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_31
+      rect:
+        serializedVersion: 2
+        x: 6497
+        y: 19697
+        width: 2556
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2a54b48fcf17610800000000000000
+      internalID: 1617351884547662546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_32
+      rect:
+        serializedVersion: 2
+        x: 3241
+        y: 19782
+        width: 318
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c22d819e09bbcc10800000000000000
+      internalID: 2074955525556871877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_33
+      rect:
+        serializedVersion: 2
+        x: 6142
+        y: 19782
+        width: 318
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e151fb55ec3ead3e0800000000000000
+      internalID: -2028058206835632866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_34
+      rect:
+        serializedVersion: 2
+        x: 3367
+        y: 19762
+        width: 146
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec9e44b0fa9bc5d0800000000000000
+      internalID: -3041166764750758684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_35
+      rect:
+        serializedVersion: 2
+        x: 6268
+        y: 19762
+        width: 146
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de26aa03e4dbecbe0800000000000000
+      internalID: -1455017486072519955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_36
+      rect:
+        serializedVersion: 2
+        x: 4143
+        y: 19630
+        width: 50
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51da511f36767c900800000000000000
+      internalID: 704645545650924821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_37
+      rect:
+        serializedVersion: 2
+        x: 4325
+        y: 19640
+        width: 45
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60d74787366a7020800000000000000
+      internalID: 2340295345051258988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_38
+      rect:
+        serializedVersion: 2
+        x: 6991
+        y: 19630
+        width: 44
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b23c599a14a7c60800000000000000
+      internalID: 7816632299872791349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_39
+      rect:
+        serializedVersion: 2
+        x: 7045
+        y: 19675
+        width: 49
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a68fc8dba87bbb0800000000000000
+      internalID: -4920311521160435091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_40
+      rect:
+        serializedVersion: 2
+        x: 7229
+        y: 19676
+        width: 45
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd70dc2ec3751b2d0800000000000000
+      internalID: -3264732335852156961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_41
+      rect:
+        serializedVersion: 2
+        x: 4163
+        y: 19536
+        width: 69
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81ceecd1f403d760800000000000000
+      internalID: 7481328842832789899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_42
+      rect:
+        serializedVersion: 2
+        x: 7215
+        y: 19599
+        width: 45
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760c6ac826f12ee20800000000000000
+      internalID: 3378297178608287847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_43
+      rect:
+        serializedVersion: 2
+        x: 4312
+        y: 19496
+        width: 52
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36398cd2587388030800000000000000
+      internalID: 3497106155791487843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_44
+      rect:
+        serializedVersion: 2
+        x: 4375
+        y: 19507
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe3d09114dc08780800000000000000
+      internalID: -8682714402093449482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_45
+      rect:
+        serializedVersion: 2
+        x: 4174
+        y: 19050
+        width: 163
+        height: 451
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee78490b7b1244200800000000000000
+      internalID: 163292559317436398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_46
+      rect:
+        serializedVersion: 2
+        x: 7215
+        y: 19414
+        width: 45
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4d1253cb22879a0800000000000000
+      internalID: -6235195492353846069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_47
+      rect:
+        serializedVersion: 2
+        x: 7075
+        y: 19130
+        width: 87
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60967528f7b20a10800000000000000
+      internalID: 1874262671347847277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_48
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 17964
+        width: 28
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15bb26cd03c06430800000000000000
+      internalID: 3774230951663219997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_49
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 18043
+        width: 18
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123a1cd1ea5b84c10800000000000000
+      internalID: 2038078590813315873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_50
+      rect:
+        serializedVersion: 2
+        x: 5579
+        y: 17403
+        width: 1449
+        height: 899
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b210b0b76445e70800000000000000
+      internalID: 9102978241102162761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_51
+      rect:
+        serializedVersion: 2
+        x: 7681
+        y: 17382
+        width: 786
+        height: 921
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c2164be9261b4f0800000000000000
+      internalID: -814761623806727069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_52
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 18004
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514482d4dbfc35b70800000000000000
+      internalID: 8886674901682373653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_53
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 17621
+        width: 2424
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d8c9bc2703294a0800000000000000
+      internalID: -6588150035289174688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_54
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 17842
+        width: 57
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53abf633c90468330800000000000000
+      internalID: 3712725982435588661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_55
+      rect:
+        serializedVersion: 2
+        x: 3689
+        y: 17632
+        width: 1408
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d6f1cf0d5de7510800000000000000
+      internalID: 1548910415421861153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_56
+      rect:
+        serializedVersion: 2
+        x: 3174
+        y: 17760
+        width: 54
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d808e8f383361e1e0800000000000000
+      internalID: -2170344452180246387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_57
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 17696
+        width: 305
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75900d9fd784bb680800000000000000
+      internalID: -8738310946083042985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_58
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 17677
+        width: 147
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d74cfd88409bd450800000000000000
+      internalID: 6114639560379746265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_59
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 17525
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9abcc5c7866182da0800000000000000
+      internalID: -5969496668060726359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_60
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 17539
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3ca72dc6f278380800000000000000
+      internalID: -8969147988450819146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_61
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 17195
+        width: 28
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d7a8e9d945170d0800000000000000
+      internalID: -3426864805505761981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_62
+      rect:
+        serializedVersion: 2
+        x: 5790
+        y: 15315
+        width: 1478
+        height: 1933
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a4d597708a4b3d0800000000000000
+      internalID: -3191741485844444566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_63
+      rect:
+        serializedVersion: 2
+        x: 7519
+        y: 15339
+        width: 2402
+        height: 1914
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad7721d1e3a440c0800000000000000
+      internalID: -4592365529739067987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_64
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 15254
+        width: 1643
+        height: 1267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d756a9fbfbe7b440800000000000000
+      internalID: 4951685782774896595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_65
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 15276
+        width: 1662
+        height: 1166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d77ea9906bf69a00800000000000000
+      internalID: 763073579199657945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_66
+      rect:
+        serializedVersion: 2
+        x: 3882
+        y: 15279
+        width: 1661
+        height: 985
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473406e3ddc1059a0800000000000000
+      internalID: -6246460946603031692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_67
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 13599
+        width: 2355
+        height: 1217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d487170687817a920800000000000000
+      internalID: 3001394581958916173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_68
+      rect:
+        serializedVersion: 2
+        x: 2771
+        y: 13580
+        width: 2834
+        height: 1236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e110b21e16ffcf20800000000000000
+      internalID: 3445242848984699367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_69
+      rect:
+        serializedVersion: 2
+        x: 5905
+        y: 13580
+        width: 2833
+        height: 1236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b637d41ae6160e820800000000000000
+      internalID: 2945461284080808811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_70
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 12118
+        width: 3430
+        height: 1280
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb76cdfd04c09980800000000000000
+      internalID: -8534105729495827522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_71
+      rect:
+        serializedVersion: 2
+        x: 3750
+        y: 12212
+        width: 2491
+        height: 1114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340ffb297a1a6bce0800000000000000
+      internalID: -1389745693903556541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_72
+      rect:
+        serializedVersion: 2
+        x: 5982
+        y: 12528
+        width: 548
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f94b36e4cb4d1060800000000000000
+      internalID: 6925775111014009332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_73
+      rect:
+        serializedVersion: 2
+        x: 6623
+        y: 12299
+        width: 664
+        height: 615
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d392b462835f5d0800000000000000
+      internalID: -3029453437215883993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_74
+      rect:
+        serializedVersion: 2
+        x: 7523
+        y: 12212
+        width: 2141
+        height: 1045
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638b890f0b25d5340800000000000000
+      internalID: 4854126893279524918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_75
+      rect:
+        serializedVersion: 2
+        x: 4492
+        y: 12118
+        width: 1945
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff04c71d9b8e7f60800000000000000
+      internalID: 8034012292100394994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_76
+      rect:
+        serializedVersion: 2
+        x: 6300
+        y: 12189
+        width: 466
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fbd1fa1654ce0140800000000000000
+      internalID: 4687900136237554677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_77
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 10700
+        width: 1436
+        height: 998
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4c867f3b123f380800000000000000
+      internalID: -8938763778566601530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_78
+      rect:
+        serializedVersion: 2
+        x: 3135
+        y: 10619
+        width: 1138
+        height: 1217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a574e81dc4962eb60800000000000000
+      internalID: 7773891685449090906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_79
+      rect:
+        serializedVersion: 2
+        x: 4922
+        y: 10619
+        width: 1644
+        height: 1267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8ca373bb53c6330800000000000000
+      internalID: 3705395671620831412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_80
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 9372
+        width: 687
+        height: 987
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31b7cd0b9e95cb50800000000000000
+      internalID: 6612866016651751743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_81
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 9372
+        width: 687
+        height: 987
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e01c5b3263e5450800000000000000
+      internalID: 6079356073997831800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_82
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 9372
+        width: 687
+        height: 987
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e75d1ba319d3a6ab0800000000000000
+      internalID: -5014127541159340674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_83
+      rect:
+        serializedVersion: 2
+        x: 2736
+        y: 9372
+        width: 687
+        height: 987
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1bd1937d8570cbf0800000000000000
+      internalID: -306115524271416547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_84
+      rect:
+        serializedVersion: 2
+        x: 3534
+        y: 9370
+        width: 673
+        height: 960
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98869f12c92ec830800000000000000
+      internalID: 4093255025056712861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_85
+      rect:
+        serializedVersion: 2
+        x: 4357
+        y: 9327
+        width: 592
+        height: 883
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6468792f26dd3f40800000000000000
+      internalID: 5709955400623219823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_86
+      rect:
+        serializedVersion: 2
+        x: 5084
+        y: 9308
+        width: 622
+        height: 734
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d5f39146d443330800000000000000
+      internalID: 3689659087038930306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_87
+      rect:
+        serializedVersion: 2
+        x: 5866
+        y: 9269
+        width: 862
+        height: 426
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da78fd017f9d5220800000000000000
+      internalID: 2476310678038149847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_88
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 8199
+        width: 693
+        height: 978
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4870055314ac930800000000000000
+      internalID: 4164212502689187027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_89
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 8182
+        width: 693
+        height: 988
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3136dd78e4163e280800000000000000
+      internalID: -9015255039150824685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_90
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 8175
+        width: 685
+        height: 974
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1bd604c493cc230800000000000000
+      internalID: 3660363596806599150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_91
+      rect:
+        serializedVersion: 2
+        x: 2705
+        y: 8175
+        width: 684
+        height: 974
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e3953af9c7ed260800000000000000
+      internalID: 7124268685628882545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_92
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 6531
+        width: 1582
+        height: 1392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb0ad875bf6fb740800000000000000
+      internalID: 5169973722451938240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_93
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 6520
+        width: 1522
+        height: 1224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a261618222905d640800000000000000
+      internalID: 5103995795000399402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_94
+      rect:
+        serializedVersion: 2
+        x: 3698
+        y: 6514
+        width: 1613
+        height: 979
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd8380720fb42010800000000000000
+      internalID: 1163264620966940102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_95
+      rect:
+        serializedVersion: 2
+        x: 5627
+        y: 6531
+        width: 1360
+        height: 979
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267e37abd7d002c00800000000000000
+      internalID: 873713161360107362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_96
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 4351
+        width: 5513
+        height: 1818
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d32b5b1834f87210800000000000000
+      internalID: 1331082211702285270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_97
+      rect:
+        serializedVersion: 2
+        x: 5747
+        y: 4471
+        width: 5563
+        height: 1741
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20460a78020cd2c0800000000000000
+      internalID: -4405644100044963795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_98
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 2365
+        width: 5316
+        height: 1739
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd2200e7b86521e0800000000000000
+      internalID: -2223255702090928706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_99
+      rect:
+        serializedVersion: 2
+        x: 3445
+        y: 4073
+        width: 84
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d9a6549eebf0680800000000000000
+      internalID: -8786594438875275982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_100
+      rect:
+        serializedVersion: 2
+        x: 4524
+        y: 3901
+        width: 118
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a888982c5ff1ef3f0800000000000000
+      internalID: -865218938017314678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_101
+      rect:
+        serializedVersion: 2
+        x: 4771
+        y: 3964
+        width: 215
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc558b477f665af0800000000000000
+      internalID: -408016158071628612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_102
+      rect:
+        serializedVersion: 2
+        x: 5726
+        y: 2365
+        width: 5043
+        height: 1691
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d7fd82019e400b0800000000000000
+      internalID: -5763225367512908454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_103
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 302
+        width: 3964
+        height: 1685
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391d7a3adad7dad70800000000000000
+      internalID: 9056032610440434067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_104
+      rect:
+        serializedVersion: 2
+        x: 3917
+        y: 1294
+        width: 1060
+        height: 505
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b06546d38ee76640800000000000000
+      internalID: 5073285755259150516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_105
+      rect:
+        serializedVersion: 2
+        x: 4258
+        y: 1240
+        width: 316
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba26eaf203194a80800000000000000
+      internalID: -8482227519655368003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_106
+      rect:
+        serializedVersion: 2
+        x: 5232
+        y: 302
+        width: 2431
+        height: 1635
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d62183f29971de50800000000000000
+      internalID: 6832375781755266774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_107
+      rect:
+        serializedVersion: 2
+        x: 7876
+        y: 302
+        width: 1656
+        height: 1544
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f6aa279de0dd000800000000000000
+      internalID: 62222296947519244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_108
+      rect:
+        serializedVersion: 2
+        x: 10027
+        y: 302
+        width: 1656
+        height: 1406
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ee3a0f8a03d1070800000000000000
+      internalID: 8078666808722452058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_109
+      rect:
+        serializedVersion: 2
+        x: 4066
+        y: 801
+        width: 269
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdfb1d83e50363510800000000000000
+      internalID: 1528462304777191387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple Emission (2)_110
+      rect:
+        serializedVersion: 2
+        x: 4243
+        y: 768
+        width: 278
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b4542bb19d45a740800000000000000
+      internalID: 5162617836155458736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      purple Emission (2)_0: -5375645397518609617
+      purple Emission (2)_1: 1404742623565230992
+      purple Emission (2)_10: 1150842686561334491
+      purple Emission (2)_100: -865218938017314678
+      purple Emission (2)_101: -408016158071628612
+      purple Emission (2)_102: -5763225367512908454
+      purple Emission (2)_103: 9056032610440434067
+      purple Emission (2)_104: 5073285755259150516
+      purple Emission (2)_105: -8482227519655368003
+      purple Emission (2)_106: 6832375781755266774
+      purple Emission (2)_107: 62222296947519244
+      purple Emission (2)_108: 8078666808722452058
+      purple Emission (2)_109: 1528462304777191387
+      purple Emission (2)_11: -7248835846393875519
+      purple Emission (2)_110: 5162617836155458736
+      purple Emission (2)_12: 6588845619007646175
+      purple Emission (2)_13: 5017820015826447953
+      purple Emission (2)_14: -3823145444926852476
+      purple Emission (2)_15: 4768190097513369371
+      purple Emission (2)_16: 736018204956406422
+      purple Emission (2)_17: 7035853180767385753
+      purple Emission (2)_18: 7289996337803919359
+      purple Emission (2)_19: -6543514762719993148
+      purple Emission (2)_2: -2802083043784698150
+      purple Emission (2)_20: -8899679934360751749
+      purple Emission (2)_21: 4476768039433620327
+      purple Emission (2)_22: -3291545241814679690
+      purple Emission (2)_23: -667756206806620531
+      purple Emission (2)_24: 4787045142803227478
+      purple Emission (2)_25: -2215900065310617105
+      purple Emission (2)_26: -5239145126221328518
+      purple Emission (2)_27: 6277336477842247341
+      purple Emission (2)_28: -5077518043842669942
+      purple Emission (2)_29: 8279082678666211662
+      purple Emission (2)_3: 1080901154770995587
+      purple Emission (2)_30: 5094723244489979075
+      purple Emission (2)_31: 1617351884547662546
+      purple Emission (2)_32: 2074955525556871877
+      purple Emission (2)_33: -2028058206835632866
+      purple Emission (2)_34: -3041166764750758684
+      purple Emission (2)_35: -1455017486072519955
+      purple Emission (2)_36: 704645545650924821
+      purple Emission (2)_37: 2340295345051258988
+      purple Emission (2)_38: 7816632299872791349
+      purple Emission (2)_39: -4920311521160435091
+      purple Emission (2)_4: -6931137740996390115
+      purple Emission (2)_40: -3264732335852156961
+      purple Emission (2)_41: 7481328842832789899
+      purple Emission (2)_42: 3378297178608287847
+      purple Emission (2)_43: 3497106155791487843
+      purple Emission (2)_44: -8682714402093449482
+      purple Emission (2)_45: 163292559317436398
+      purple Emission (2)_46: -6235195492353846069
+      purple Emission (2)_47: 1874262671347847277
+      purple Emission (2)_48: 3774230951663219997
+      purple Emission (2)_49: 2038078590813315873
+      purple Emission (2)_5: -5377609136725046423
+      purple Emission (2)_50: 9102978241102162761
+      purple Emission (2)_51: -814761623806727069
+      purple Emission (2)_52: 8886674901682373653
+      purple Emission (2)_53: -6588150035289174688
+      purple Emission (2)_54: 3712725982435588661
+      purple Emission (2)_55: 1548910415421861153
+      purple Emission (2)_56: -2170344452180246387
+      purple Emission (2)_57: -8738310946083042985
+      purple Emission (2)_58: 6114639560379746265
+      purple Emission (2)_59: -5969496668060726359
+      purple Emission (2)_6: -9077254744680209731
+      purple Emission (2)_60: -8969147988450819146
+      purple Emission (2)_61: -3426864805505761981
+      purple Emission (2)_62: -3191741485844444566
+      purple Emission (2)_63: -4592365529739067987
+      purple Emission (2)_64: 4951685782774896595
+      purple Emission (2)_65: 763073579199657945
+      purple Emission (2)_66: -6246460946603031692
+      purple Emission (2)_67: 3001394581958916173
+      purple Emission (2)_68: 3445242848984699367
+      purple Emission (2)_69: 2945461284080808811
+      purple Emission (2)_7: 5626554193823228418
+      purple Emission (2)_70: -8534105729495827522
+      purple Emission (2)_71: -1389745693903556541
+      purple Emission (2)_72: 6925775111014009332
+      purple Emission (2)_73: -3029453437215883993
+      purple Emission (2)_74: 4854126893279524918
+      purple Emission (2)_75: 8034012292100394994
+      purple Emission (2)_76: 4687900136237554677
+      purple Emission (2)_77: -8938763778566601530
+      purple Emission (2)_78: 7773891685449090906
+      purple Emission (2)_79: 3705395671620831412
+      purple Emission (2)_8: 5271314571482053515
+      purple Emission (2)_80: 6612866016651751743
+      purple Emission (2)_81: 6079356073997831800
+      purple Emission (2)_82: -5014127541159340674
+      purple Emission (2)_83: -306115524271416547
+      purple Emission (2)_84: 4093255025056712861
+      purple Emission (2)_85: 5709955400623219823
+      purple Emission (2)_86: 3689659087038930306
+      purple Emission (2)_87: 2476310678038149847
+      purple Emission (2)_88: 4164212502689187027
+      purple Emission (2)_89: -9015255039150824685
+      purple Emission (2)_9: 1360034112120572910
+      purple Emission (2)_90: 3660363596806599150
+      purple Emission (2)_91: 7124268685628882545
+      purple Emission (2)_92: 5169973722451938240
+      purple Emission (2)_93: 5103995795000399402
+      purple Emission (2)_94: 1163264620966940102
+      purple Emission (2)_95: 873713161360107362
+      purple Emission (2)_96: 1331082211702285270
+      purple Emission (2)_97: -4405644100044963795
+      purple Emission (2)_98: -2223255702090928706
+      purple Emission (2)_99: -8786594438875275982
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

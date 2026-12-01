@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: 369b37299602d6542b941a3354849844
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8551307806628878355
+    second: Boss_YellowRR_003_0
+  - first:
+      213: -8006357869607116748
+    second: Boss_YellowRR_003_1
+  - first:
+      213: 685350014258872306
+    second: Boss_YellowRR_003_2
+  - first:
+      213: -8051524529803757488
+    second: Boss_YellowRR_003_3
+  - first:
+      213: -974615909923297462
+    second: Boss_YellowRR_003_4
+  - first:
+      213: 9208791600779379521
+    second: Boss_YellowRR_003_5
+  - first:
+      213: -9048496318481179613
+    second: Boss_YellowRR_003_6
+  - first:
+      213: 1333592780316982204
+    second: Boss_YellowRR_003_7
+  - first:
+      213: 6224452237845730550
+    second: Boss_YellowRR_003_8
+  - first:
+      213: -5030785846224886960
+    second: Boss_YellowRR_003_9
+  - first:
+      213: 1183102352767120327
+    second: Boss_YellowRR_003_10
+  - first:
+      213: 1629867852756999048
+    second: Boss_YellowRR_003_11
+  - first:
+      213: 5115871197586100278
+    second: Boss_YellowRR_003_12
+  - first:
+      213: -8752817260465680464
+    second: Boss_YellowRR_003_13
+  - first:
+      213: 6835017126830470107
+    second: Boss_YellowRR_003_14
+  - first:
+      213: 9070671591641445511
+    second: Boss_YellowRR_003_15
+  - first:
+      213: -4229812326115119931
+    second: Boss_YellowRR_003_16
+  - first:
+      213: 691107800765768711
+    second: Boss_YellowRR_003_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_YellowRR_003_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 278
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de76cdc4bd6a35980800000000000000
+      internalID: -8551307806628878355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_YellowRR_003_1
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 128
+        width: 483
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4302a65efe3b3e090800000000000000
+      internalID: -8006357869607116748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_YellowRR_003_2
+      rect:
+        serializedVersion: 2
+        x: 2771
+        y: 382
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff75b2f43ad28900800000000000000
+      internalID: 685350014258872306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_YellowRR_003_3
+      rect:
+        serializedVersion: 2
+        x: 3129
+        y: 136
+        width: 451
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058f3b4591d334090800000000000000
+      internalID: -8051524529803757488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_YellowRR_003_4
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 213
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47e3906ef77972f0800000000000000
+      internalID: -974615909923297462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_YellowRR_003_5
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 145
+        width: 243
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1434e0fab233ccf70800000000000000
+      internalID: 9208791600779379521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_YellowRR_003_6
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 135
+        width: 205
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32cdf711a884d6280800000000000000
+      internalID: -9048496318481179613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_YellowRR_003_7
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 133
+        width: 331
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbb1d9619fd18210800000000000000
+      internalID: 1333592780316982204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_YellowRR_003_8
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 125
+        width: 200
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f41e2ee452b16650800000000000000
+      internalID: 6224452237845730550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_YellowRR_003_9
+      rect:
+        serializedVersion: 2
+        x: 2439
+        y: 153
+        width: 149
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053e3b65dee0f2ab0800000000000000
+      internalID: -5030785846224886960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_YellowRR_003_10
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 200
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3fc9d42593b6010800000000000000
+      internalID: 1183102352767120327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_YellowRR_003_11
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 185
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88bd86a3d247e9610800000000000000
+      internalID: 1629867852756999048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_YellowRR_003_12
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 165
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63095c8cfb93ff640800000000000000
+      internalID: 5115871197586100278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_YellowRR_003_13
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 170
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf0906731fb78680800000000000000
+      internalID: -8752817260465680464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_YellowRR_003_14
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 166
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3f0760ddbdade50800000000000000
+      internalID: 6835017126830470107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_YellowRR_003_15
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 167
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784f30e01cf71ed70800000000000000
+      internalID: 9070671591641445511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_YellowRR_003_16
+      rect:
+        serializedVersion: 2
+        x: 2669
+        y: 127
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cce6539910bc45c0800000000000000
+      internalID: -4229812326115119931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_YellowRR_003_17
+      rect:
+        serializedVersion: 2
+        x: 2679
+        y: 125
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704252612ee479900800000000000000
+      internalID: 691107800765768711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_YellowRR_003_0: -8551307806628878355
+      Boss_YellowRR_003_1: -8006357869607116748
+      Boss_YellowRR_003_10: 1183102352767120327
+      Boss_YellowRR_003_11: 1629867852756999048
+      Boss_YellowRR_003_12: 5115871197586100278
+      Boss_YellowRR_003_13: -8752817260465680464
+      Boss_YellowRR_003_14: 6835017126830470107
+      Boss_YellowRR_003_15: 9070671591641445511
+      Boss_YellowRR_003_16: -4229812326115119931
+      Boss_YellowRR_003_17: 691107800765768711
+      Boss_YellowRR_003_2: 685350014258872306
+      Boss_YellowRR_003_3: -8051524529803757488
+      Boss_YellowRR_003_4: -974615909923297462
+      Boss_YellowRR_003_5: 9208791600779379521
+      Boss_YellowRR_003_6: -9048496318481179613
+      Boss_YellowRR_003_7: 1333592780316982204
+      Boss_YellowRR_003_8: 6224452237845730550
+      Boss_YellowRR_003_9: -5030785846224886960
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

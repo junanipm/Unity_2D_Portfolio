@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: 04090255472029c4ca50d2d4ec631ca7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4980462549795869012
+    second: VLG_Church_C_009_0
+  - first:
+      213: -117337476413465690
+    second: VLG_Church_C_009_1
+  - first:
+      213: -733273029317524152
+    second: VLG_Church_C_009_2
+  - first:
+      213: 9151225516766744664
+    second: VLG_Church_C_009_3
+  - first:
+      213: 3328125914293281756
+    second: VLG_Church_C_009_4
+  - first:
+      213: -4891734517519765034
+    second: VLG_Church_C_009_5
+  - first:
+      213: -5437909872745502482
+    second: VLG_Church_C_009_6
+  - first:
+      213: -6268736514922819618
+    second: VLG_Church_C_009_7
+  - first:
+      213: 364428727825342467
+    second: VLG_Church_C_009_8
+  - first:
+      213: -2127385837224493530
+    second: VLG_Church_C_009_9
+  - first:
+      213: -3959091281647845184
+    second: VLG_Church_C_009_10
+  - first:
+      213: 26187552942887239
+    second: VLG_Church_C_009_11
+  - first:
+      213: -6454910076846572943
+    second: VLG_Church_C_009_12
+  - first:
+      213: 1499842562326239026
+    second: VLG_Church_C_009_13
+  - first:
+      213: -2589773818130193158
+    second: VLG_Church_C_009_14
+  - first:
+      213: -6103775218354729398
+    second: VLG_Church_C_009_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VLG_Church_C_009_0
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 1001
+        width: 61
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caee746d2b7d1eab0800000000000000
+      internalID: -4980462549795869012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VLG_Church_C_009_1
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 983
+        width: 61
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6abd887df222f5ef0800000000000000
+      internalID: -117337476413465690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VLG_Church_C_009_2
+      rect:
+        serializedVersion: 2
+        x: 2088
+        y: 978
+        width: 62
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845872c9014e2d5f0800000000000000
+      internalID: -733273029317524152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VLG_Church_C_009_3
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 922
+        width: 60
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8505f5a4f1faffe70800000000000000
+      internalID: 9151225516766744664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VLG_Church_C_009_4
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 653
+        width: 615
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd32939c2e0ef2e20800000000000000
+      internalID: 3328125914293281756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VLG_Church_C_009_5
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 835
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1b7b3bf511d1cb0800000000000000
+      internalID: -4891734517519765034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VLG_Church_C_009_6
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 553
+        width: 808
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee82a6238c9a884b0800000000000000
+      internalID: -5437909872745502482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VLG_Church_C_009_7
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 852
+        width: 52
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf41855a59f009a0800000000000000
+      internalID: -6268736514922819618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VLG_Church_C_009_8
+      rect:
+        serializedVersion: 2
+        x: 2509
+        y: 828
+        width: 53
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3002af34ff5be0500800000000000000
+      internalID: 364428727825342467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VLG_Church_C_009_9
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 689
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e79083ad10a72e0800000000000000
+      internalID: -2127385837224493530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VLG_Church_C_009_10
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 467
+        width: 521
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0c80c947b7e09c0800000000000000
+      internalID: -3959091281647845184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VLG_Church_C_009_11
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 615
+        width: 59
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74192bec0790d5000800000000000000
+      internalID: 26187552942887239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VLG_Church_C_009_12
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 187
+        width: 574
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a78741c7d8b66a0800000000000000
+      internalID: -6454910076846572943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VLG_Church_C_009_13
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 336
+        width: 167
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 237977a2dd280d410800000000000000
+      internalID: 1499842562326239026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VLG_Church_C_009_14
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 0
+        width: 1012
+        height: 442
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af42eb10f664f0cd0800000000000000
+      internalID: -2589773818130193158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VLG_Church_C_009_15
+      rect:
+        serializedVersion: 2
+        x: 1938
+        y: 393
+        width: 120
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e422137c80b4ba0800000000000000
+      internalID: -6103775218354729398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VLG_Church_C_009_0: -4980462549795869012
+      VLG_Church_C_009_1: -117337476413465690
+      VLG_Church_C_009_10: -3959091281647845184
+      VLG_Church_C_009_11: 26187552942887239
+      VLG_Church_C_009_12: -6454910076846572943
+      VLG_Church_C_009_13: 1499842562326239026
+      VLG_Church_C_009_14: -2589773818130193158
+      VLG_Church_C_009_15: -6103775218354729398
+      VLG_Church_C_009_2: -733273029317524152
+      VLG_Church_C_009_3: 9151225516766744664
+      VLG_Church_C_009_4: 3328125914293281756
+      VLG_Church_C_009_5: -4891734517519765034
+      VLG_Church_C_009_6: -5437909872745502482
+      VLG_Church_C_009_7: -6268736514922819618
+      VLG_Church_C_009_8: 364428727825342467
+      VLG_Church_C_009_9: -2127385837224493530
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

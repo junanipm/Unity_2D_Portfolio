@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: 9eeba344cb5a7b74ba4584cd2d31047e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -511479840899467059
+    second: knight Emission_0
+  - first:
+      213: 443239868649934727
+    second: knight Emission_1
+  - first:
+      213: 6259771033717494454
+    second: knight Emission_2
+  - first:
+      213: 5103033825042007076
+    second: knight Emission_3
+  - first:
+      213: -8866146847510135426
+    second: knight Emission_4
+  - first:
+      213: -787843615268146311
+    second: knight Emission_5
+  - first:
+      213: 1865065572474411361
+    second: knight Emission_6
+  - first:
+      213: -7132039926532889676
+    second: knight Emission_7
+  - first:
+      213: 846614997222308973
+    second: knight Emission_8
+  - first:
+      213: -6890939046208931643
+    second: knight Emission_9
+  - first:
+      213: 6409496259868363752
+    second: knight Emission_10
+  - first:
+      213: 5797723759668653212
+    second: knight Emission_11
+  - first:
+      213: -8838042923322548849
+    second: knight Emission_12
+  - first:
+      213: 3342867915309000733
+    second: knight Emission_13
+  - first:
+      213: -4353284142706506664
+    second: knight Emission_14
+  - first:
+      213: 392020858159212506
+    second: knight Emission_15
+  - first:
+      213: 3456878957190648756
+    second: knight Emission_16
+  - first:
+      213: -8255325738027845617
+    second: knight Emission_17
+  - first:
+      213: 4285884728787581251
+    second: knight Emission_18
+  - first:
+      213: 1434611124975382752
+    second: knight Emission_19
+  - first:
+      213: 6379841137384066651
+    second: knight Emission_20
+  - first:
+      213: -2980194849996817737
+    second: knight Emission_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 600
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: knight Emission_0
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 3201
+        width: 685
+        height: 1114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8f96d6bcbd6e8f0800000000000000
+      internalID: -511479840899467059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_1
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 3201
+        width: 683
+        height: 1105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f8b29ef44b62600800000000000000
+      internalID: 443239868649934727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_2
+      rect:
+        serializedVersion: 2
+        x: 1827
+        y: 3201
+        width: 682
+        height: 1095
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2d208e69c2fd650800000000000000
+      internalID: 6259771033717494454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_3
+      rect:
+        serializedVersion: 2
+        x: 2682
+        y: 3201
+        width: 685
+        height: 1105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4248e621a3e91d640800000000000000
+      internalID: 5103033825042007076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_4
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1942
+        width: 669
+        height: 1121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d75b3ca6e15f480800000000000000
+      internalID: -8866146847510135426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_5
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1938
+        width: 714
+        height: 1118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973f165f7640115f0800000000000000
+      internalID: -787843615268146311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_6
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 1943
+        width: 751
+        height: 1120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169d522b14b02e910800000000000000
+      internalID: 1865065572474411361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_7
+      rect:
+        serializedVersion: 2
+        x: 2465
+        y: 1949
+        width: 776
+        height: 1120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3aa175977e50d90800000000000000
+      internalID: -7132039926532889676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_8
+      rect:
+        serializedVersion: 2
+        x: 3292
+        y: 1946
+        width: 831
+        height: 1117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c34fabad7cfbb00800000000000000
+      internalID: 846614997222308973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_9
+      rect:
+        serializedVersion: 2
+        x: 4154
+        y: 1945
+        width: 824
+        height: 1112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8f8dd72777e50a0800000000000000
+      internalID: -6890939046208931643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_10
+      rect:
+        serializedVersion: 2
+        x: 5030
+        y: 1948
+        width: 762
+        height: 1115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb06aea3ea13f850800000000000000
+      internalID: 6409496259868363752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_11
+      rect:
+        serializedVersion: 2
+        x: 5837
+        y: 1948
+        width: 747
+        height: 1119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c64e0ba07a57050800000000000000
+      internalID: 5797723759668653212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_12
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 281
+        width: 685
+        height: 1128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d54b589c6f85580800000000000000
+      internalID: -8838042923322548849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_13
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 278
+        width: 889
+        height: 1221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d182b0f58a0446e20800000000000000
+      internalID: 3342867915309000733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_14
+      rect:
+        serializedVersion: 2
+        x: 2157
+        y: 278
+        width: 889
+        height: 1221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85443ab03270693c0800000000000000
+      internalID: -4353284142706506664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_15
+      rect:
+        serializedVersion: 2
+        x: 3065
+        y: 278
+        width: 889
+        height: 1221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7af1bb4ecb07500800000000000000
+      internalID: 392020858159212506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_16
+      rect:
+        serializedVersion: 2
+        x: 4005
+        y: 278
+        width: 889
+        height: 1221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b31fd2a81d49ff20800000000000000
+      internalID: 3456878957190648756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_17
+      rect:
+        serializedVersion: 2
+        x: 4994
+        y: 263
+        width: 1516
+        height: 1460
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08f5b7daf03f6d80800000000000000
+      internalID: -8255325738027845617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_18
+      rect:
+        serializedVersion: 2
+        x: 6744
+        y: 263
+        width: 1248
+        height: 1307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349b7a704758a7b30800000000000000
+      internalID: 4285884728787581251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_19
+      rect:
+        serializedVersion: 2
+        x: 8120
+        y: 263
+        width: 1248
+        height: 1104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e03bfe9733c8e310800000000000000
+      internalID: 1434611124975382752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_20
+      rect:
+        serializedVersion: 2
+        x: 9429
+        y: 269
+        width: 1035
+        height: 1139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e833d66bfb98850800000000000000
+      internalID: 6379841137384066651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight Emission_21
+      rect:
+        serializedVersion: 2
+        x: 10719
+        y: 279
+        width: 685
+        height: 1128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7babd7cd29834a6d0800000000000000
+      internalID: -2980194849996817737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      knight Emission_0: -511479840899467059
+      knight Emission_1: 443239868649934727
+      knight Emission_10: 6409496259868363752
+      knight Emission_11: 5797723759668653212
+      knight Emission_12: -8838042923322548849
+      knight Emission_13: 3342867915309000733
+      knight Emission_14: -4353284142706506664
+      knight Emission_15: 392020858159212506
+      knight Emission_16: 3456878957190648756
+      knight Emission_17: -8255325738027845617
+      knight Emission_18: 4285884728787581251
+      knight Emission_19: 1434611124975382752
+      knight Emission_2: 6259771033717494454
+      knight Emission_20: 6379841137384066651
+      knight Emission_21: -2980194849996817737
+      knight Emission_3: 5103033825042007076
+      knight Emission_4: -8866146847510135426
+      knight Emission_5: -787843615268146311
+      knight Emission_6: 1865065572474411361
+      knight Emission_7: -7132039926532889676
+      knight Emission_8: 846614997222308973
+      knight Emission_9: -6890939046208931643
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

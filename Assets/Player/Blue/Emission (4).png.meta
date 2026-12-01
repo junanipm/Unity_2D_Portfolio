@@ -1,0 +1,2964 @@
+fileFormatVersion: 2
+guid: 832f617239371394e84eda3db62f95cc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -531463993108812430
+    second: Emission (4)_0
+  - first:
+      213: -1617185567790259872
+    second: Emission (4)_1
+  - first:
+      213: 5386687540038245507
+    second: Emission (4)_2
+  - first:
+      213: 220694219422737976
+    second: Emission (4)_3
+  - first:
+      213: -8199705731090930432
+    second: Emission (4)_4
+  - first:
+      213: 3843863414209303264
+    second: Emission (4)_5
+  - first:
+      213: 6954763300072223191
+    second: Emission (4)_6
+  - first:
+      213: 9151273187264865430
+    second: Emission (4)_7
+  - first:
+      213: 4009479803324420514
+    second: Emission (4)_8
+  - first:
+      213: 3231954162920760403
+    second: Emission (4)_9
+  - first:
+      213: 8454227255209505502
+    second: Emission (4)_10
+  - first:
+      213: -64791909324129535
+    second: Emission (4)_11
+  - first:
+      213: 5567180053280482891
+    second: Emission (4)_12
+  - first:
+      213: -5489543322731387352
+    second: Emission (4)_13
+  - first:
+      213: 4823936155887861037
+    second: Emission (4)_14
+  - first:
+      213: 6317665222543181098
+    second: Emission (4)_15
+  - first:
+      213: -4061859597775476657
+    second: Emission (4)_16
+  - first:
+      213: -3222228480837117799
+    second: Emission (4)_17
+  - first:
+      213: 1647600601473258817
+    second: Emission (4)_18
+  - first:
+      213: 119883327583930457
+    second: Emission (4)_19
+  - first:
+      213: 5071095143079609876
+    second: Emission (4)_20
+  - first:
+      213: -613526702309374536
+    second: Emission (4)_21
+  - first:
+      213: -2454479367514266493
+    second: Emission (4)_22
+  - first:
+      213: -4370813145811928609
+    second: Emission (4)_23
+  - first:
+      213: 3718942177453415971
+    second: Emission (4)_24
+  - first:
+      213: -2934398709890200279
+    second: Emission (4)_25
+  - first:
+      213: 8827062894181277737
+    second: Emission (4)_26
+  - first:
+      213: -4606893581125818286
+    second: Emission (4)_27
+  - first:
+      213: 6091762067214792989
+    second: Emission (4)_28
+  - first:
+      213: -2001384702577472601
+    second: Emission (4)_29
+  - first:
+      213: -3076989588970489115
+    second: Emission (4)_30
+  - first:
+      213: 5659852999855560007
+    second: Emission (4)_31
+  - first:
+      213: -5306221883900632225
+    second: Emission (4)_32
+  - first:
+      213: -1427386990619546216
+    second: Emission (4)_33
+  - first:
+      213: 2554776918739862504
+    second: Emission (4)_34
+  - first:
+      213: -8212571833029834630
+    second: Emission (4)_35
+  - first:
+      213: 4674852958489476687
+    second: Emission (4)_36
+  - first:
+      213: 1110946179295326859
+    second: Emission (4)_37
+  - first:
+      213: 8239980909115707493
+    second: Emission (4)_38
+  - first:
+      213: 8957792695891443861
+    second: Emission (4)_39
+  - first:
+      213: 2722966823371079552
+    second: Emission (4)_40
+  - first:
+      213: 7414994200210794395
+    second: Emission (4)_41
+  - first:
+      213: 1140092701646586705
+    second: Emission (4)_42
+  - first:
+      213: -3187512110759478684
+    second: Emission (4)_43
+  - first:
+      213: -49777463841513740
+    second: Emission (4)_44
+  - first:
+      213: 3629566493378174721
+    second: Emission (4)_45
+  - first:
+      213: -5110600613918529559
+    second: Emission (4)_46
+  - first:
+      213: -6488439563778744876
+    second: Emission (4)_47
+  - first:
+      213: 4090407241098592742
+    second: Emission (4)_48
+  - first:
+      213: -1119522166338216908
+    second: Emission (4)_49
+  - first:
+      213: 6728401094144098717
+    second: Emission (4)_50
+  - first:
+      213: 4666430149963404713
+    second: Emission (4)_51
+  - first:
+      213: -7793057914544346236
+    second: Emission (4)_52
+  - first:
+      213: -7787394253934853916
+    second: Emission (4)_53
+  - first:
+      213: 2785041690440070091
+    second: Emission (4)_54
+  - first:
+      213: -7291478035141697712
+    second: Emission (4)_55
+  - first:
+      213: -3041663994561588887
+    second: Emission (4)_56
+  - first:
+      213: -1029968031497673730
+    second: Emission (4)_57
+  - first:
+      213: 572133852139590088
+    second: Emission (4)_58
+  - first:
+      213: -5103473103307407200
+    second: Emission (4)_59
+  - first:
+      213: -6577859000673082855
+    second: Emission (4)_60
+  - first:
+      213: 3610997250460449647
+    second: Emission (4)_61
+  - first:
+      213: -6491731213649207431
+    second: Emission (4)_62
+  - first:
+      213: -2980745965721963321
+    second: Emission (4)_63
+  - first:
+      213: 7283771296993104351
+    second: Emission (4)_64
+  - first:
+      213: 1431305716492584667
+    second: Emission (4)_65
+  - first:
+      213: -8270593325397162243
+    second: Emission (4)_66
+  - first:
+      213: -7422721128248840097
+    second: Emission (4)_67
+  - first:
+      213: -3671614867692551233
+    second: Emission (4)_68
+  - first:
+      213: -3588910799785691504
+    second: Emission (4)_69
+  - first:
+      213: -5523647396108516584
+    second: Emission (4)_70
+  - first:
+      213: 1462163795360582422
+    second: Emission (4)_71
+  - first:
+      213: 8527271995048723174
+    second: Emission (4)_72
+  - first:
+      213: 299467846016949054
+    second: Emission (4)_73
+  - first:
+      213: -8826422786701712416
+    second: Emission (4)_74
+  - first:
+      213: -8996049101983456114
+    second: Emission (4)_75
+  - first:
+      213: 3222650963276314688
+    second: Emission (4)_76
+  - first:
+      213: 3295377995883917690
+    second: Emission (4)_77
+  - first:
+      213: 8598986659184543921
+    second: Emission (4)_78
+  - first:
+      213: -7410069743800072455
+    second: Emission (4)_79
+  - first:
+      213: -7374761845620056548
+    second: Emission (4)_80
+  - first:
+      213: -7813378368259154261
+    second: Emission (4)_81
+  - first:
+      213: -6601968042907910360
+    second: Emission (4)_82
+  - first:
+      213: 7139693248518534578
+    second: Emission (4)_83
+  - first:
+      213: -2535250852269356278
+    second: Emission (4)_84
+  - first:
+      213: -4457677495040751600
+    second: Emission (4)_85
+  - first:
+      213: 2334090228276947044
+    second: Emission (4)_86
+  - first:
+      213: 6058251918219833530
+    second: Emission (4)_87
+  - first:
+      213: 3813165867556795717
+    second: Emission (4)_88
+  - first:
+      213: -5922054509722613248
+    second: Emission (4)_89
+  - first:
+      213: -7384072304905079310
+    second: Emission (4)_90
+  - first:
+      213: 4305018919752547652
+    second: Emission (4)_91
+  - first:
+      213: -9188277510867737762
+    second: Emission (4)_92
+  - first:
+      213: -4750477346298218251
+    second: Emission (4)_93
+  - first:
+      213: 7324020663874019133
+    second: Emission (4)_94
+  - first:
+      213: 2874108231915183580
+    second: Emission (4)_95
+  - first:
+      213: 6261231510492449088
+    second: Emission (4)_96
+  - first:
+      213: 87796047013339357
+    second: Emission (4)_97
+  - first:
+      213: 5866132362260329539
+    second: Emission (4)_98
+  - first:
+      213: -4910000499310501855
+    second: Emission (4)_99
+  - first:
+      213: 2325723472241339651
+    second: Emission (4)_100
+  - first:
+      213: -2457396089338337288
+    second: Emission (4)_101
+  - first:
+      213: -5107575421945651294
+    second: Emission (4)_102
+  - first:
+      213: -3314270656375303198
+    second: Emission (4)_103
+  - first:
+      213: 6062460128882632952
+    second: Emission (4)_104
+  - first:
+      213: -5992412353847280891
+    second: Emission (4)_105
+  - first:
+      213: -4585987725530805140
+    second: Emission (4)_106
+  - first:
+      213: 8284081002686856964
+    second: Emission (4)_107
+  - first:
+      213: 1641149192706536849
+    second: Emission (4)_108
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 650
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Emission (4)_0
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 11080
+        width: 688
+        height: 990
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27da6d7605cdf98f0800000000000000
+      internalID: -531463993108812430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_1
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 11105
+        width: 683
+        height: 990
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06129f75b4a9e89e0800000000000000
+      internalID: -1617185567790259872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_2
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 11117
+        width: 686
+        height: 931
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c900c17cb51ca40800000000000000
+      internalID: 5386687540038245507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_3
+      rect:
+        serializedVersion: 2
+        x: 2509
+        y: 11075
+        width: 702
+        height: 1015
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836aca82930101300800000000000000
+      internalID: 220694219422737976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_4
+      rect:
+        serializedVersion: 2
+        x: 3301
+        y: 11061
+        width: 679
+        height: 939
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005279bd41bc43e80800000000000000
+      internalID: -8199705731090930432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_5
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 9913
+        width: 728
+        height: 900
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e2d019d865285530800000000000000
+      internalID: 3843863414209303264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_6
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 9931
+        width: 714
+        height: 972
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d17abd9f58448060800000000000000
+      internalID: 6954763300072223191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_7
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 9956
+        width: 719
+        height: 905
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694aa717a7adffe70800000000000000
+      internalID: 9151273187264865430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_8
+      rect:
+        serializedVersion: 2
+        x: 2495
+        y: 9907
+        width: 735
+        height: 991
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1514353a884a730800000000000000
+      internalID: 4009479803324420514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_9
+      rect:
+        serializedVersion: 2
+        x: 3323
+        y: 9889
+        width: 712
+        height: 921
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354ac3300353adc20800000000000000
+      internalID: 3231954162920760403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_10
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 8696
+        width: 654
+        height: 1004
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2303d65e2735570800000000000000
+      internalID: 8454227255209505502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_11
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 8706
+        width: 687
+        height: 920
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b7a6c0a10d91ff0800000000000000
+      internalID: -64791909324129535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_12
+      rect:
+        serializedVersion: 2
+        x: 1959
+        y: 8752
+        width: 684
+        height: 856
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b466c6423c8924d40800000000000000
+      internalID: 5567180053280482891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_13
+      rect:
+        serializedVersion: 2
+        x: 2966
+        y: 8752
+        width: 689
+        height: 865
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8266a7dce6931d3b0800000000000000
+      internalID: -5489543322731387352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_14
+      rect:
+        serializedVersion: 2
+        x: 3988
+        y: 8706
+        width: 687
+        height: 920
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2dfbde106012f240800000000000000
+      internalID: 4823936155887861037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_15
+      rect:
+        serializedVersion: 2
+        x: 7152
+        y: 8599
+        width: 42
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2586872c0bdca750800000000000000
+      internalID: 6317665222543181098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_16
+      rect:
+        serializedVersion: 2
+        x: 4148
+        y: 7946
+        width: 127
+        height: 509
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48e41b673061a7c0800000000000000
+      internalID: -4061859597775476657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_17
+      rect:
+        serializedVersion: 2
+        x: 4286
+        y: 8453
+        width: 44
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9989e8ec4485843d0800000000000000
+      internalID: -3222228480837117799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_18
+      rect:
+        serializedVersion: 2
+        x: 7025
+        y: 8414
+        width: 81
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 145988684047dd610800000000000000
+      internalID: 1647600601473258817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_19
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 7107
+        width: 1800
+        height: 1279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958c1235049e9a100800000000000000
+      internalID: 119883327583930457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_20
+      rect:
+        serializedVersion: 2
+        x: 4319
+        y: 8252
+        width: 49
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41608713a26206640800000000000000
+      internalID: 5071095143079609876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_21
+      rect:
+        serializedVersion: 2
+        x: 7010
+        y: 8294
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b502a007b05c77f0800000000000000
+      internalID: -613526702309374536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_22
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 7366
+        width: 764
+        height: 825
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38469c60500ffedd0800000000000000
+      internalID: -2454479367514266493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_23
+      rect:
+        serializedVersion: 2
+        x: 4333
+        y: 7853
+        width: 65
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9b548f990c753c0800000000000000
+      internalID: -4370813145811928609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_24
+      rect:
+        serializedVersion: 2
+        x: 6970
+        y: 8078
+        width: 43
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e1453e4365c9330800000000000000
+      internalID: 3718942177453415971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_25
+      rect:
+        serializedVersion: 2
+        x: 7217
+        y: 8081
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d41a3abebe647d0800000000000000
+      internalID: -2934398709890200279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_26
+      rect:
+        serializedVersion: 2
+        x: 4076
+        y: 7864
+        width: 69
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 920e4b93fe6008a70800000000000000
+      internalID: 8827062894181277737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_27
+      rect:
+        serializedVersion: 2
+        x: 4154
+        y: 7848
+        width: 41
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258e7f242b60110c0800000000000000
+      internalID: -4606893581125818286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_28
+      rect:
+        serializedVersion: 2
+        x: 7223
+        y: 7888
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19798813594a8450800000000000000
+      internalID: 6091762067214792989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_29
+      rect:
+        serializedVersion: 2
+        x: 3534
+        y: 7605
+        width: 2308
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab08ff7737a934e0800000000000000
+      internalID: -2001384702577472601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_30
+      rect:
+        serializedVersion: 2
+        x: 6411
+        y: 7740
+        width: 602
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eab6db75465c45d0800000000000000
+      internalID: -3076989588970489115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_31
+      rect:
+        serializedVersion: 2
+        x: 6432
+        y: 7597
+        width: 2581
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 745d151f056db8e40800000000000000
+      internalID: 5659852999855560007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_32
+      rect:
+        serializedVersion: 2
+        x: 3206
+        y: 7683
+        width: 321
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53e2b66f438c56b0800000000000000
+      internalID: -5306221883900632225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_33
+      rect:
+        serializedVersion: 2
+        x: 6074
+        y: 7683
+        width: 321
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89dab1b3817e03ce0800000000000000
+      internalID: -1427386990619546216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_34
+      rect:
+        serializedVersion: 2
+        x: 3333
+        y: 7663
+        width: 148
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e34bd16214647320800000000000000
+      internalID: 2554776918739862504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_35
+      rect:
+        serializedVersion: 2
+        x: 6201
+        y: 7663
+        width: 148
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a78c0ef0e65170e80800000000000000
+      internalID: -8212571833029834630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_36
+      rect:
+        serializedVersion: 2
+        x: 4116
+        y: 7530
+        width: 51
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ef2ff4ff960e040800000000000000
+      internalID: 4674852958489476687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_37
+      rect:
+        serializedVersion: 2
+        x: 4300
+        y: 7541
+        width: 46
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82b97df9afda6f00800000000000000
+      internalID: 1110946179295326859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_38
+      rect:
+        serializedVersion: 2
+        x: 6931
+        y: 7530
+        width: 44
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56097d3cafa4a5270800000000000000
+      internalID: 8239980909115707493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_39
+      rect:
+        serializedVersion: 2
+        x: 6986
+        y: 7576
+        width: 49
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590c23a1ff8705c70800000000000000
+      internalID: 8957792695891443861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_40
+      rect:
+        serializedVersion: 2
+        x: 7171
+        y: 7577
+        width: 46
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ff43226ebe9c520800000000000000
+      internalID: 2722966823371079552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_41
+      rect:
+        serializedVersion: 2
+        x: 4137
+        y: 7435
+        width: 69
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97652350f957e660800000000000000
+      internalID: 7414994200210794395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_42
+      rect:
+        serializedVersion: 2
+        x: 7157
+        y: 7498
+        width: 46
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15309ac854c62df00800000000000000
+      internalID: 1140092701646586705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_43
+      rect:
+        serializedVersion: 2
+        x: 4288
+        y: 7395
+        width: 52
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46afce89f9ea3c3d0800000000000000
+      internalID: -3187512110759478684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_44
+      rect:
+        serializedVersion: 2
+        x: 4351
+        y: 7406
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe18ed09a72f4ff0800000000000000
+      internalID: -49777463841513740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_45
+      rect:
+        serializedVersion: 2
+        x: 4148
+        y: 6944
+        width: 165
+        height: 456
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f5776de7fce5230800000000000000
+      internalID: 3629566493378174721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_46
+      rect:
+        serializedVersion: 2
+        x: 7157
+        y: 7311
+        width: 46
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e72e7a91df7319b0800000000000000
+      internalID: -5110600613918529559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_47
+      rect:
+        serializedVersion: 2
+        x: 7016
+        y: 7026
+        width: 88
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd906e089e64f5a0800000000000000
+      internalID: -6488439563778744876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_48
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 5867
+        width: 28
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e10e50c6bb04c830800000000000000
+      internalID: 4090407241098592742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_49
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 5947
+        width: 19
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c1c3d6588a670f0800000000000000
+      internalID: -1119522166338216908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_50
+      rect:
+        serializedVersion: 2
+        x: 5535
+        y: 5301
+        width: 1433
+        height: 803
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d910fc28525106d50800000000000000
+      internalID: 6728401094144098717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_51
+      rect:
+        serializedVersion: 2
+        x: 7648
+        y: 5279
+        width: 764
+        height: 824
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5ddb16f7d72c040800000000000000
+      internalID: 4666430149963404713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_52
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 5907
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ba989bd1f79d390800000000000000
+      internalID: -7793057914544346236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_53
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 5521
+        width: 2447
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e08b487f2e9de390800000000000000
+      internalID: -7787394253934853916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_54
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 5744
+        width: 57
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3755369a476a620800000000000000
+      internalID: 2785041690440070091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_55
+      rect:
+        serializedVersion: 2
+        x: 3644
+        y: 5529
+        width: 1421
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05fd0d3eb577fca90800000000000000
+      internalID: -7291478035141697712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_56
+      rect:
+        serializedVersion: 2
+        x: 3124
+        y: 5659
+        width: 54
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9619f0e56b6d9c5d0800000000000000
+      internalID: -3041663994561588887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_57
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 5596
+        width: 308
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3a2984881d4b1f0800000000000000
+      internalID: -1029968031497673730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_58
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 5578
+        width: 148
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c191cc05b0a0f700800000000000000
+      internalID: 572133852139590088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_59
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 5424
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a00a9c7042dc29b0800000000000000
+      internalID: -5103473103307407200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_60
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 5438
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91266420710c6b4a0800000000000000
+      internalID: -6577859000673082855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_61
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 5091
+        width: 28
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b7b9e0ed6dc1230800000000000000
+      internalID: 3610997250460449647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_62
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 3814
+        width: 2029
+        height: 924
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f9f191bdcb8e5a0800000000000000
+      internalID: -6491731213649207431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_63
+      rect:
+        serializedVersion: 2
+        x: 2198
+        y: 3814
+        width: 1937
+        height: 924
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4b67b365342a6d0800000000000000
+      internalID: -2980745965721963321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_64
+      rect:
+        serializedVersion: 2
+        x: 4366
+        y: 3814
+        width: 1675
+        height: 926
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1d57e4767251560800000000000000
+      internalID: 7283771296993104351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_65
+      rect:
+        serializedVersion: 2
+        x: 6102
+        y: 3814
+        width: 1051
+        height: 926
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6c68c37f40dd310800000000000000
+      internalID: 1431305716492584667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_66
+      rect:
+        serializedVersion: 2
+        x: 6902
+        y: 4291
+        width: 617
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df64cf5a033f83d80800000000000000
+      internalID: -8270593325397162243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_67
+      rect:
+        serializedVersion: 2
+        x: 7743
+        y: 3823
+        width: 1019
+        height: 912
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50f0fb06723df890800000000000000
+      internalID: -7422721128248840097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_68
+      rect:
+        serializedVersion: 2
+        x: 8869
+        y: 4331
+        width: 141
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3842b1bbdcb0dc0800000000000000
+      internalID: -3671614867692551233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_69
+      rect:
+        serializedVersion: 2
+        x: 7403
+        y: 4269
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096f53874a0a13ec0800000000000000
+      internalID: -3588910799785691504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_70
+      rect:
+        serializedVersion: 2
+        x: 2090
+        y: 4056
+        width: 61
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813c07275ff0853b0800000000000000
+      internalID: -5523647396108516584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_71
+      rect:
+        serializedVersion: 2
+        x: 4128
+        y: 4076
+        width: 153
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b87e99936aa4410800000000000000
+      internalID: 1462163795360582422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_72
+      rect:
+        serializedVersion: 2
+        x: 1819
+        y: 3962
+        width: 280
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2040833b4f65670800000000000000
+      internalID: 8527271995048723174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_73
+      rect:
+        serializedVersion: 2
+        x: 4107
+        y: 3987
+        width: 121
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3bdd775b6ce72400800000000000000
+      internalID: 299467846016949054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_74
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 2440
+        width: 923
+        height: 926
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e32b396d3f328580800000000000000
+      internalID: -8826422786701712416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_75
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 2458
+        width: 2216
+        height: 891
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84ed4e310d972380800000000000000
+      internalID: -8996049101983456114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_76
+      rect:
+        serializedVersion: 2
+        x: 3897
+        y: 2458
+        width: 2052
+        height: 891
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048b72d0af729bc20800000000000000
+      internalID: 3222650963276314688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_77
+      rect:
+        serializedVersion: 2
+        x: 6007
+        y: 2920
+        width: 75
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71bc4dd3d88bbd20800000000000000
+      internalID: 3295377995883917690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_78
+      rect:
+        serializedVersion: 2
+        x: 6167
+        y: 2436
+        width: 1674
+        height: 923
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b88401aeccb55770800000000000000
+      internalID: 8598986659184543921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_79
+      rect:
+        serializedVersion: 2
+        x: 8056
+        y: 2436
+        width: 1392
+        height: 923
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f64de704d42a2990800000000000000
+      internalID: -7410069743800072455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_80
+      rect:
+        serializedVersion: 2
+        x: 7938
+        y: 2808
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e56b0bc2597a990800000000000000
+      internalID: -7374761845620056548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_81
+      rect:
+        serializedVersion: 2
+        x: 7911
+        y: 2794
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae113865cd419390800000000000000
+      internalID: -7813378368259154261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_82
+      rect:
+        serializedVersion: 2
+        x: 9361
+        y: 2791
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f3eff2b091164a0800000000000000
+      internalID: -6601968042907910360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_83
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 2620
+        width: 169
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b5b33b8e29451360800000000000000
+      internalID: 7139693248518534578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_84
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1226
+        width: 1147
+        height: 915
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b8afd38caf0dcd0800000000000000
+      internalID: -2535250852269356278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_85
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 1225
+        width: 814
+        height: 916
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018c7d0afe52322c0800000000000000
+      internalID: -4457677495040751600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_86
+      rect:
+        serializedVersion: 2
+        x: 2543
+        y: 1284
+        width: 2244
+        height: 804
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468682232ba546020800000000000000
+      internalID: 2334090228276947044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_87
+      rect:
+        serializedVersion: 2
+        x: 4935
+        y: 1285
+        width: 1898
+        height: 803
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab07259850c331450800000000000000
+      internalID: 6058251918219833530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_88
+      rect:
+        serializedVersion: 2
+        x: 3086
+        y: 1206
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545fd5d47261be430800000000000000
+      internalID: 3813165867556795717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_89
+      rect:
+        serializedVersion: 2
+        x: 5266
+        y: 1206
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00acb7fbcc2a0dda0800000000000000
+      internalID: -5922054509722613248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_90
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 191
+        width: 718
+        height: 843
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f535567c51868990800000000000000
+      internalID: -7384072304905079310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_91
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 657
+        width: 99
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44dbf2706ef7ebb30800000000000000
+      internalID: 4305018919752547652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_92
+      rect:
+        serializedVersion: 2
+        x: 2216
+        y: 190
+        width: 718
+        height: 843
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53a403194eac7080800000000000000
+      internalID: -9188277510867737762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_93
+      rect:
+        serializedVersion: 2
+        x: 4414
+        y: 157
+        width: 732
+        height: 913
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8ba5cc50ae21eb0800000000000000
+      internalID: -4750477346298218251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_94
+      rect:
+        serializedVersion: 2
+        x: 5682
+        y: 155
+        width: 723
+        height: 915
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3fd4dd4df524a560800000000000000
+      internalID: 7324020663874019133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_95
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 617
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd94519532e2e720800000000000000
+      internalID: 2874108231915183580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_96
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 481
+        width: 712
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0498267a2ec54e650800000000000000
+      internalID: 6261231510492449088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_97
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 369
+        width: 507
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0e9e22a0ae73100800000000000000
+      internalID: 87796047013339357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_98
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 562
+        width: 141
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34433f9ad40b86150800000000000000
+      internalID: 5866132362260329539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_99
+      rect:
+        serializedVersion: 2
+        x: 2881
+        y: 481
+        width: 713
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1206b976f8c2cdbb0800000000000000
+      internalID: -4910000499310501855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_100
+      rect:
+        serializedVersion: 2
+        x: 3789
+        y: 580
+        width: 78
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30dabb00d21a64020800000000000000
+      internalID: 2325723472241339651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_101
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 456
+        width: 63
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7ed8ec64395edd0800000000000000
+      internalID: -2457396089338337288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_102
+      rect:
+        serializedVersion: 2
+        x: 2138
+        y: 456
+        width: 63
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2afd96ff63f3e19b0800000000000000
+      internalID: -5107575421945651294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_103
+      rect:
+        serializedVersion: 2
+        x: 3851
+        y: 435
+        width: 120
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3df35d5685102d0800000000000000
+      internalID: -3314270656375303198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_104
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 355
+        width: 477
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8a40fed5f222450800000000000000
+      internalID: 6062460128882632952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_105
+      rect:
+        serializedVersion: 2
+        x: 3337
+        y: 359
+        width: 139
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b354d96bca6dca0800000000000000
+      internalID: -5992412353847280891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_106
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 270
+        width: 207
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c4f63167c4b50c0800000000000000
+      internalID: -4585987725530805140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_107
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 135
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f36bfe7c7f6f270800000000000000
+      internalID: 8284081002686856964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emission (4)_108
+      rect:
+        serializedVersion: 2
+        x: 2469
+        y: 135
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19531bede7886c610800000000000000
+      internalID: 1641149192706536849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Emission (4)_0: -531463993108812430
+      Emission (4)_1: -1617185567790259872
+      Emission (4)_10: 8454227255209505502
+      Emission (4)_100: 2325723472241339651
+      Emission (4)_101: -2457396089338337288
+      Emission (4)_102: -5107575421945651294
+      Emission (4)_103: -3314270656375303198
+      Emission (4)_104: 6062460128882632952
+      Emission (4)_105: -5992412353847280891
+      Emission (4)_106: -4585987725530805140
+      Emission (4)_107: 8284081002686856964
+      Emission (4)_108: 1641149192706536849
+      Emission (4)_11: -64791909324129535
+      Emission (4)_12: 5567180053280482891
+      Emission (4)_13: -5489543322731387352
+      Emission (4)_14: 4823936155887861037
+      Emission (4)_15: 6317665222543181098
+      Emission (4)_16: -4061859597775476657
+      Emission (4)_17: -3222228480837117799
+      Emission (4)_18: 1647600601473258817
+      Emission (4)_19: 119883327583930457
+      Emission (4)_2: 5386687540038245507
+      Emission (4)_20: 5071095143079609876
+      Emission (4)_21: -613526702309374536
+      Emission (4)_22: -2454479367514266493
+      Emission (4)_23: -4370813145811928609
+      Emission (4)_24: 3718942177453415971
+      Emission (4)_25: -2934398709890200279
+      Emission (4)_26: 8827062894181277737
+      Emission (4)_27: -4606893581125818286
+      Emission (4)_28: 6091762067214792989
+      Emission (4)_29: -2001384702577472601
+      Emission (4)_3: 220694219422737976
+      Emission (4)_30: -3076989588970489115
+      Emission (4)_31: 5659852999855560007
+      Emission (4)_32: -5306221883900632225
+      Emission (4)_33: -1427386990619546216
+      Emission (4)_34: 2554776918739862504
+      Emission (4)_35: -8212571833029834630
+      Emission (4)_36: 4674852958489476687
+      Emission (4)_37: 1110946179295326859
+      Emission (4)_38: 8239980909115707493
+      Emission (4)_39: 8957792695891443861
+      Emission (4)_4: -8199705731090930432
+      Emission (4)_40: 2722966823371079552
+      Emission (4)_41: 7414994200210794395
+      Emission (4)_42: 1140092701646586705
+      Emission (4)_43: -3187512110759478684
+      Emission (4)_44: -49777463841513740
+      Emission (4)_45: 3629566493378174721
+      Emission (4)_46: -5110600613918529559
+      Emission (4)_47: -6488439563778744876
+      Emission (4)_48: 4090407241098592742
+      Emission (4)_49: -1119522166338216908
+      Emission (4)_5: 3843863414209303264
+      Emission (4)_50: 6728401094144098717
+      Emission (4)_51: 4666430149963404713
+      Emission (4)_52: -7793057914544346236
+      Emission (4)_53: -7787394253934853916
+      Emission (4)_54: 2785041690440070091
+      Emission (4)_55: -7291478035141697712
+      Emission (4)_56: -3041663994561588887
+      Emission (4)_57: -1029968031497673730
+      Emission (4)_58: 572133852139590088
+      Emission (4)_59: -5103473103307407200
+      Emission (4)_6: 6954763300072223191
+      Emission (4)_60: -6577859000673082855
+      Emission (4)_61: 3610997250460449647
+      Emission (4)_62: -6491731213649207431
+      Emission (4)_63: -2980745965721963321
+      Emission (4)_64: 7283771296993104351
+      Emission (4)_65: 1431305716492584667
+      Emission (4)_66: -8270593325397162243
+      Emission (4)_67: -7422721128248840097
+      Emission (4)_68: -3671614867692551233
+      Emission (4)_69: -3588910799785691504
+      Emission (4)_7: 9151273187264865430
+      Emission (4)_70: -5523647396108516584
+      Emission (4)_71: 1462163795360582422
+      Emission (4)_72: 8527271995048723174
+      Emission (4)_73: 299467846016949054
+      Emission (4)_74: -8826422786701712416
+      Emission (4)_75: -8996049101983456114
+      Emission (4)_76: 3222650963276314688
+      Emission (4)_77: 3295377995883917690
+      Emission (4)_78: 8598986659184543921
+      Emission (4)_79: -7410069743800072455
+      Emission (4)_8: 4009479803324420514
+      Emission (4)_80: -7374761845620056548
+      Emission (4)_81: -7813378368259154261
+      Emission (4)_82: -6601968042907910360
+      Emission (4)_83: 7139693248518534578
+      Emission (4)_84: -2535250852269356278
+      Emission (4)_85: -4457677495040751600
+      Emission (4)_86: 2334090228276947044
+      Emission (4)_87: 6058251918219833530
+      Emission (4)_88: 3813165867556795717
+      Emission (4)_89: -5922054509722613248
+      Emission (4)_9: 3231954162920760403
+      Emission (4)_90: -7384072304905079310
+      Emission (4)_91: 4305018919752547652
+      Emission (4)_92: -9188277510867737762
+      Emission (4)_93: -4750477346298218251
+      Emission (4)_94: 7324020663874019133
+      Emission (4)_95: 2874108231915183580
+      Emission (4)_96: 6261231510492449088
+      Emission (4)_97: 87796047013339357
+      Emission (4)_98: 5866132362260329539
+      Emission (4)_99: -4910000499310501855
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2600 @@
+fileFormatVersion: 2
+guid: 0d6a59cfb2bfa8841848097317c35592
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5731588058337463924
+    second: Health_Up_normal_SpriteSheet_0
+  - first:
+      213: -1846154997741912085
+    second: Health_Up_normal_SpriteSheet_1
+  - first:
+      213: -3155724952003458241
+    second: Health_Up_normal_SpriteSheet_2
+  - first:
+      213: -6089801867354578872
+    second: Health_Up_normal_SpriteSheet_3
+  - first:
+      213: 1215220085995694777
+    second: Health_Up_normal_SpriteSheet_4
+  - first:
+      213: -8750117867135831223
+    second: Health_Up_normal_SpriteSheet_5
+  - first:
+      213: 3071269505756987298
+    second: Health_Up_normal_SpriteSheet_6
+  - first:
+      213: -4339967867754072646
+    second: Health_Up_normal_SpriteSheet_7
+  - first:
+      213: -6055543944123615929
+    second: Health_Up_normal_SpriteSheet_8
+  - first:
+      213: 3852108674019918274
+    second: Health_Up_normal_SpriteSheet_9
+  - first:
+      213: 6906222457694646424
+    second: Health_Up_normal_SpriteSheet_10
+  - first:
+      213: 59221558685346325
+    second: Health_Up_normal_SpriteSheet_11
+  - first:
+      213: -2522661495024301231
+    second: Health_Up_normal_SpriteSheet_12
+  - first:
+      213: -2363147702833085991
+    second: Health_Up_normal_SpriteSheet_13
+  - first:
+      213: -1538385716289218979
+    second: Health_Up_normal_SpriteSheet_14
+  - first:
+      213: 9136583919635936900
+    second: Health_Up_normal_SpriteSheet_15
+  - first:
+      213: 1854581311686550345
+    second: Health_Up_normal_SpriteSheet_16
+  - first:
+      213: 8120612525035866441
+    second: Health_Up_normal_SpriteSheet_17
+  - first:
+      213: 5580869793231458106
+    second: Health_Up_normal_SpriteSheet_18
+  - first:
+      213: -7483444920584186706
+    second: Health_Up_normal_SpriteSheet_19
+  - first:
+      213: -4419296595493437785
+    second: Health_Up_normal_SpriteSheet_20
+  - first:
+      213: -7774490578165956556
+    second: Health_Up_normal_SpriteSheet_21
+  - first:
+      213: 7899505428547307738
+    second: Health_Up_normal_SpriteSheet_22
+  - first:
+      213: 4329818936858561433
+    second: Health_Up_normal_SpriteSheet_23
+  - first:
+      213: -5268744010778470333
+    second: Health_Up_normal_SpriteSheet_24
+  - first:
+      213: 213947198096662627
+    second: Health_Up_normal_SpriteSheet_25
+  - first:
+      213: 3468541082825839913
+    second: Health_Up_normal_SpriteSheet_26
+  - first:
+      213: -8561650584849278914
+    second: Health_Up_normal_SpriteSheet_27
+  - first:
+      213: -3772493360636239031
+    second: Health_Up_normal_SpriteSheet_28
+  - first:
+      213: -7412517545628964530
+    second: Health_Up_normal_SpriteSheet_29
+  - first:
+      213: 1595508243747433924
+    second: Health_Up_normal_SpriteSheet_30
+  - first:
+      213: 6554104248640746978
+    second: Health_Up_normal_SpriteSheet_31
+  - first:
+      213: 4122767508524920843
+    second: Health_Up_normal_SpriteSheet_32
+  - first:
+      213: -6197109075310636832
+    second: Health_Up_normal_SpriteSheet_33
+  - first:
+      213: 2574033479847317748
+    second: Health_Up_normal_SpriteSheet_34
+  - first:
+      213: -2147593575462280322
+    second: Health_Up_normal_SpriteSheet_35
+  - first:
+      213: 9148309938000396730
+    second: Health_Up_normal_SpriteSheet_36
+  - first:
+      213: -8324794623285492674
+    second: Health_Up_normal_SpriteSheet_37
+  - first:
+      213: 4763736135653849281
+    second: Health_Up_normal_SpriteSheet_38
+  - first:
+      213: -6819007588532438233
+    second: Health_Up_normal_SpriteSheet_39
+  - first:
+      213: 5400095149938847303
+    second: Health_Up_normal_SpriteSheet_40
+  - first:
+      213: -8773185534394444324
+    second: Health_Up_normal_SpriteSheet_41
+  - first:
+      213: 7345506648326278665
+    second: Health_Up_normal_SpriteSheet_42
+  - first:
+      213: 825261925105085415
+    second: Health_Up_normal_SpriteSheet_43
+  - first:
+      213: 8355462799648282035
+    second: Health_Up_normal_SpriteSheet_44
+  - first:
+      213: 8017571010693220517
+    second: Health_Up_normal_SpriteSheet_45
+  - first:
+      213: -5043191062749849076
+    second: Health_Up_normal_SpriteSheet_46
+  - first:
+      213: -6894683444332039874
+    second: Health_Up_normal_SpriteSheet_47
+  - first:
+      213: -2035224271608735362
+    second: Health_Up_normal_SpriteSheet_48
+  - first:
+      213: 7442214279340033642
+    second: Health_Up_normal_SpriteSheet_49
+  - first:
+      213: 7959431632987092084
+    second: Health_Up_normal_SpriteSheet_50
+  - first:
+      213: 8255088624176036710
+    second: Health_Up_normal_SpriteSheet_51
+  - first:
+      213: 87763554666488931
+    second: Health_Up_normal_SpriteSheet_52
+  - first:
+      213: -8160317335822867679
+    second: Health_Up_normal_SpriteSheet_53
+  - first:
+      213: -5238226501178891152
+    second: Health_Up_normal_SpriteSheet_54
+  - first:
+      213: 4874627253583416192
+    second: Health_Up_normal_SpriteSheet_55
+  - first:
+      213: -2957291137823287424
+    second: Health_Up_normal_SpriteSheet_56
+  - first:
+      213: -4252564859391239343
+    second: Health_Up_normal_SpriteSheet_57
+  - first:
+      213: 8030001784691543087
+    second: Health_Up_normal_SpriteSheet_58
+  - first:
+      213: -6807642715954213251
+    second: Health_Up_normal_SpriteSheet_59
+  - first:
+      213: 1706893547579562110
+    second: Health_Up_normal_SpriteSheet_60
+  - first:
+      213: -1087838277335628874
+    second: Health_Up_normal_SpriteSheet_61
+  - first:
+      213: -6309225385703534465
+    second: Health_Up_normal_SpriteSheet_62
+  - first:
+      213: -3655452226611441946
+    second: Health_Up_normal_SpriteSheet_63
+  - first:
+      213: -6943457841889092567
+    second: Health_Up_normal_SpriteSheet_64
+  - first:
+      213: 1206814662675721876
+    second: Health_Up_normal_SpriteSheet_65
+  - first:
+      213: 1364491207058730234
+    second: Health_Up_normal_SpriteSheet_66
+  - first:
+      213: 5124656545809135844
+    second: Health_Up_normal_SpriteSheet_67
+  - first:
+      213: 5440329392242963790
+    second: Health_Up_normal_SpriteSheet_68
+  - first:
+      213: -1196960309013449737
+    second: Health_Up_normal_SpriteSheet_69
+  - first:
+      213: -741387496201433184
+    second: Health_Up_normal_SpriteSheet_70
+  - first:
+      213: -324947880702310154
+    second: Health_Up_normal_SpriteSheet_71
+  - first:
+      213: 7993628569399989828
+    second: Health_Up_normal_SpriteSheet_72
+  - first:
+      213: 4277527482116458099
+    second: Health_Up_normal_SpriteSheet_73
+  - first:
+      213: -276082519597637234
+    second: Health_Up_normal_SpriteSheet_74
+  - first:
+      213: -3314000280929686597
+    second: Health_Up_normal_SpriteSheet_75
+  - first:
+      213: 6256199776773510046
+    second: Health_Up_normal_SpriteSheet_76
+  - first:
+      213: -7702210513430067127
+    second: Health_Up_normal_SpriteSheet_77
+  - first:
+      213: -2911176575793082159
+    second: Health_Up_normal_SpriteSheet_78
+  - first:
+      213: -8152362109014487623
+    second: Health_Up_normal_SpriteSheet_79
+  - first:
+      213: 3106536487136499704
+    second: Health_Up_normal_SpriteSheet_80
+  - first:
+      213: -981486019979142797
+    second: Health_Up_normal_SpriteSheet_81
+  - first:
+      213: 5912174616810127291
+    second: Health_Up_normal_SpriteSheet_82
+  - first:
+      213: -6181877591522228203
+    second: Health_Up_normal_SpriteSheet_83
+  - first:
+      213: -6140799926236152341
+    second: Health_Up_normal_SpriteSheet_84
+  - first:
+      213: -4923351555406544172
+    second: Health_Up_normal_SpriteSheet_85
+  - first:
+      213: -5489828747982133339
+    second: Health_Up_normal_SpriteSheet_86
+  - first:
+      213: -1669461888898814360
+    second: Health_Up_normal_SpriteSheet_87
+  - first:
+      213: 1193218148493843184
+    second: Health_Up_normal_SpriteSheet_88
+  - first:
+      213: -2111582991307698417
+    second: Health_Up_normal_SpriteSheet_89
+  - first:
+      213: 516928334460029694
+    second: Health_Up_normal_SpriteSheet_90
+  - first:
+      213: -1588169397478532151
+    second: Health_Up_normal_SpriteSheet_91
+  - first:
+      213: -8772562182666031447
+    second: Health_Up_normal_SpriteSheet_92
+  - first:
+      213: -330817898274896552
+    second: Health_Up_normal_SpriteSheet_93
+  - first:
+      213: -4774545065752468684
+    second: Health_Up_normal_SpriteSheet_94
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 1776
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81bce7370f4570b0800000000000000
+      internalID: -5731588058337463924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 2241
+        y: 1786
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beff7479fc32166e0800000000000000
+      internalID: -1846154997741912085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 2337
+        y: 1777
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b4ffa30ec9434d0800000000000000
+      internalID: -3155724952003458241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 2753
+        y: 1787
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 840e1df777dac7ba0800000000000000
+      internalID: -6089801867354578872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 2849
+        y: 1779
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba61bdca345dd010800000000000000
+      internalID: 1215220085995694777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 3265
+        y: 1789
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 943f192f826519680800000000000000
+      internalID: -8750117867135831223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 3361
+        y: 1783
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af722cd7575f9a20800000000000000
+      internalID: 3071269505756987298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 3777
+        y: 1791
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5b8e9e73655c3c0800000000000000
+      internalID: -4339967867754072646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 3873
+        y: 1788
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7457eb0ddd266fba0800000000000000
+      internalID: -6055543944123615929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1648
+        width: 63
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1882ffd60757530800000000000000
+      internalID: 3852108674019918274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 1682
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890f6ba0cb4d7df50800000000000000
+      internalID: 6906222457694646424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 1648
+        width: 64
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a2c70a1b562d000800000000000000
+      internalID: 59221558685346325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 1682
+        width: 51
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b45846cb4bdfcd0800000000000000
+      internalID: -2522661495024301231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 1650
+        width: 63
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d18adc4fa9643fd0800000000000000
+      internalID: -2363147702833085991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 1684
+        width: 51
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56db0d775e86aae0800000000000000
+      internalID: -1538385716289218979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 1654
+        width: 63
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486327ecaaaabce70800000000000000
+      internalID: 9136583919635936900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 2278
+        y: 1687
+        width: 51
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 943a72280ebccb910800000000000000
+      internalID: 1854581311686550345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 2348
+        y: 1658
+        width: 62
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949c951111632b070800000000000000
+      internalID: 8120612525035866441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 2790
+        y: 1691
+        width: 51
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3fc44b128b337d40800000000000000
+      internalID: 5580869793231458106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 2859
+        y: 1664
+        width: 63
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4d0646e76752890800000000000000
+      internalID: -7483444920584186706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 3303
+        y: 1697
+        width: 49
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae358c29218ba2c0800000000000000
+      internalID: -4419296595493437785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 3371
+        y: 1670
+        width: 63
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4300cca92067b1490800000000000000
+      internalID: -7774490578165956556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 3814
+        y: 1702
+        width: 51
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad805d9755ea0ad60800000000000000
+      internalID: 7899505428547307738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 3884
+        y: 1676
+        width: 62
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99bc639f16b961c30800000000000000
+      internalID: 4329818936858561433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 1596
+        width: 69
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3481519bc39a1e6b0800000000000000
+      internalID: -5268744010778470333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 1702
+        y: 1597
+        width: 67
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360ed37d7d718f200800000000000000
+      internalID: 213947198096662627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 2214
+        y: 1599
+        width: 68
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 925deaadcbbb22030800000000000000
+      internalID: 3468541082825839913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 2725
+        y: 1603
+        width: 69
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e381b079728ee2980800000000000000
+      internalID: -8561650584849278914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_28
+      rect:
+        serializedVersion: 2
+        x: 3238
+        y: 1607
+        width: 68
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 943e1c9a64965abc0800000000000000
+      internalID: -3772493360636239031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_29
+      rect:
+        serializedVersion: 2
+        x: 3750
+        y: 1612
+        width: 68
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e496f61c092712990800000000000000
+      internalID: -7412517545628964530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_30
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 1304
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cde5c85b42642610800000000000000
+      internalID: 1595508243747433924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_31
+      rect:
+        serializedVersion: 2
+        x: 2337
+        y: 1313
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e53c19c61bd4fa50800000000000000
+      internalID: 6554104248640746978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_32
+      rect:
+        serializedVersion: 2
+        x: 2753
+        y: 1306
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b007625a433073930800000000000000
+      internalID: 4122767508524920843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_33
+      rect:
+        serializedVersion: 2
+        x: 2849
+        y: 1322
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e092c331227ff9a0800000000000000
+      internalID: -6197109075310636832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_34
+      rect:
+        serializedVersion: 2
+        x: 3265
+        y: 1312
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f01346efcdc8b320800000000000000
+      internalID: 2574033479847317748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_35
+      rect:
+        serializedVersion: 2
+        x: 3361
+        y: 1331
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73e8a485073232e0800000000000000
+      internalID: -2147593575462280322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_36
+      rect:
+        serializedVersion: 2
+        x: 3777
+        y: 1318
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab180b53b6355fe70800000000000000
+      internalID: 9148309938000396730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_37
+      rect:
+        serializedVersion: 2
+        x: 3873
+        y: 1341
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e348cf29563687c80800000000000000
+      internalID: -8324794623285492674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_38
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1282
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8f659a6c03c1240800000000000000
+      internalID: 4763736135653849281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_39
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1282
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72bb4d41ab40e51a0800000000000000
+      internalID: -6819007588532438233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_40
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 1286
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e2a6d8dedf0fa40800000000000000
+      internalID: 5400095149938847303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_41
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1289
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5d2d12d326f3680800000000000000
+      internalID: -8773185534394444324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_42
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 1291
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e02c4e06b70f560800000000000000
+      internalID: 7345506648326278665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_43
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 1297
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb2b84395be37b00800000000000000
+      internalID: 825261925105085415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_44
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 1295
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5d60ba52194f370800000000000000
+      internalID: 8355462799648282035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_45
+      rect:
+        serializedVersion: 2
+        x: 2241
+        y: 1301
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8c6d5fa52244f60800000000000000
+      internalID: 8017571010693220517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_46
+      rect:
+        serializedVersion: 2
+        x: 3815
+        y: 1249
+        width: 50
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ade5ac27cf20ab0800000000000000
+      internalID: -5043191062749849076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_47
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 1196
+        width: 51
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3172dddfe92150a0800000000000000
+      internalID: -6894683444332039874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_48
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 1203
+        width: 51
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79128cde4e61c3e0800000000000000
+      internalID: -2035224271608735362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_49
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1179
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66076ed47e084760800000000000000
+      internalID: 7442214279340033642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_50
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 1210
+        width: 51
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474f33a36e4957e60800000000000000
+      internalID: 7959431632987092084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_51
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 1188
+        width: 62
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b7169cd57ff8270800000000000000
+      internalID: 8255088624176036710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_52
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 1217
+        width: 51
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3642f1cec7cc73100800000000000000
+      internalID: 87763554666488931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_53
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 1196
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123e0d74e9ab0ce80800000000000000
+      internalID: -8160317335822867679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_54
+      rect:
+        serializedVersion: 2
+        x: 2278
+        y: 1225
+        width: 51
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 074e13020c41e47b0800000000000000
+      internalID: -5238226501178891152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_55
+      rect:
+        serializedVersion: 2
+        x: 2348
+        y: 1204
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b074609a726a340800000000000000
+      internalID: 4874627253583416192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_56
+      rect:
+        serializedVersion: 2
+        x: 2790
+        y: 1233
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087d1a8e06795f6d0800000000000000
+      internalID: -2957291137823287424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_57
+      rect:
+        serializedVersion: 2
+        x: 2859
+        y: 1213
+        width: 63
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b1dab9acadbf4c0800000000000000
+      internalID: -4252564859391239343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_58
+      rect:
+        serializedVersion: 2
+        x: 3302
+        y: 1241
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2cca42141c407f60800000000000000
+      internalID: 8030001784691543087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_59
+      rect:
+        serializedVersion: 2
+        x: 3372
+        y: 1222
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e06cda4056681a0800000000000000
+      internalID: -6807642715954213251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_60
+      rect:
+        serializedVersion: 2
+        x: 3884
+        y: 1231
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78d2e453aa10b710800000000000000
+      internalID: 1706893547579562110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_61
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 1106
+        width: 67
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b34652b9d837e0f0800000000000000
+      internalID: -1087838277335628874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_62
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1172
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70934d70f02178a0800000000000000
+      internalID: -6309225385703534465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_63
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 1113
+        width: 68
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee0a6b3199354dc0800000000000000
+      internalID: -3655452226611441946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_64
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 1120
+        width: 68
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cdc4d71e1e3af90800000000000000
+      internalID: -6943457841889092567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_65
+      rect:
+        serializedVersion: 2
+        x: 1702
+        y: 1128
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ee48eaa877fb010800000000000000
+      internalID: 1206814662675721876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_66
+      rect:
+        serializedVersion: 2
+        x: 2214
+        y: 1135
+        width: 68
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc21eff585afe210800000000000000
+      internalID: 1364491207058730234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_67
+      rect:
+        serializedVersion: 2
+        x: 2726
+        y: 1144
+        width: 67
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e875d01aff6e1740800000000000000
+      internalID: 5124656545809135844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_68
+      rect:
+        serializedVersion: 2
+        x: 3237
+        y: 1152
+        width: 69
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4532c512ceef7b40800000000000000
+      internalID: 5440329392242963790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_69
+      rect:
+        serializedVersion: 2
+        x: 3750
+        y: 1162
+        width: 68
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3f203d0fa836fe0800000000000000
+      internalID: -1196960309013449737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_70
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 860
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af4fff000016b5f0800000000000000
+      internalID: -741387496201433184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_71
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 871
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f80938cf9d8d7bf0800000000000000
+      internalID: -324947880702310154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_72
+      rect:
+        serializedVersion: 2
+        x: 2338
+        y: 882
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4461081f4d21fee60800000000000000
+      internalID: 7993628569399989828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_73
+      rect:
+        serializedVersion: 2
+        x: 2850
+        y: 892
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376c588e494dc5b30800000000000000
+      internalID: 4277527482116458099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_74
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 839
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8120b249682b2cf0800000000000000
+      internalID: -276082519597637234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_75
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 819
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb24a58d4e4202d0800000000000000
+      internalID: -3314000280929686597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_76
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 850
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93967adc8c72d650800000000000000
+      internalID: 6256199776773510046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_77
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 825
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948c8b998504c1590800000000000000
+      internalID: -7702210513430067127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_78
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 832
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d05a61145c6997d0800000000000000
+      internalID: -2911176575793082159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_79
+      rect:
+        serializedVersion: 2
+        x: 2242
+        y: 840
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd46dbdaddfcde80800000000000000
+      internalID: -8152362109014487623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_80
+      rect:
+        serializedVersion: 2
+        x: 2754
+        y: 847
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f79f85d972ac1b20800000000000000
+      internalID: 3106536487136499704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_81
+      rect:
+        serializedVersion: 2
+        x: 3266
+        y: 853
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379912b3aaf0162f0800000000000000
+      internalID: -981486019979142797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_82
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 812
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf7c0d6d734c0250800000000000000
+      internalID: 5912174616810127291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_83
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 763
+        width: 51
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518ce50651f853aa0800000000000000
+      internalID: -6181877591522228203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_84
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 772
+        width: 49
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bedf2ff900f77caa0800000000000000
+      internalID: -6140799926236152341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_85
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 745
+        width: 51
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d240ab68ddbcabb0800000000000000
+      internalID: -4923351555406544172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_86
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 728
+        width: 63
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a72cce07d530d3b0800000000000000
+      internalID: -5489828747982133339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_87
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 755
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e222ad141e4d8e0800000000000000
+      internalID: -1669461888898814360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_88
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 738
+        width: 61
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa568885992f8010800000000000000
+      internalID: 1193218148493843184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_89
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 748
+        width: 59
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f0951057622b2e0800000000000000
+      internalID: -2111582991307698417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_90
+      rect:
+        serializedVersion: 2
+        x: 1702
+        y: 686
+        width: 68
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa03d5d49f7c2700800000000000000
+      internalID: 516928334460029694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_91
+      rect:
+        serializedVersion: 2
+        x: 2214
+        y: 695
+        width: 68
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb5524f850b5f9e0800000000000000
+      internalID: -1588169397478532151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_92
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 659
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae6a248c29914680800000000000000
+      internalID: -8772562182666031447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_93
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 668
+        width: 68
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855cbffcfd2b86bf0800000000000000
+      internalID: -330817898274896552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Health_Up_normal_SpriteSheet_94
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 677
+        width: 68
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433eabf2f886dbdb0800000000000000
+      internalID: -4774545065752468684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Health_Up_normal_SpriteSheet_0: -5731588058337463924
+      Health_Up_normal_SpriteSheet_1: -1846154997741912085
+      Health_Up_normal_SpriteSheet_10: 6906222457694646424
+      Health_Up_normal_SpriteSheet_11: 59221558685346325
+      Health_Up_normal_SpriteSheet_12: -2522661495024301231
+      Health_Up_normal_SpriteSheet_13: -2363147702833085991
+      Health_Up_normal_SpriteSheet_14: -1538385716289218979
+      Health_Up_normal_SpriteSheet_15: 9136583919635936900
+      Health_Up_normal_SpriteSheet_16: 1854581311686550345
+      Health_Up_normal_SpriteSheet_17: 8120612525035866441
+      Health_Up_normal_SpriteSheet_18: 5580869793231458106
+      Health_Up_normal_SpriteSheet_19: -7483444920584186706
+      Health_Up_normal_SpriteSheet_2: -3155724952003458241
+      Health_Up_normal_SpriteSheet_20: -4419296595493437785
+      Health_Up_normal_SpriteSheet_21: -7774490578165956556
+      Health_Up_normal_SpriteSheet_22: 7899505428547307738
+      Health_Up_normal_SpriteSheet_23: 4329818936858561433
+      Health_Up_normal_SpriteSheet_24: -5268744010778470333
+      Health_Up_normal_SpriteSheet_25: 213947198096662627
+      Health_Up_normal_SpriteSheet_26: 3468541082825839913
+      Health_Up_normal_SpriteSheet_27: -8561650584849278914
+      Health_Up_normal_SpriteSheet_28: -3772493360636239031
+      Health_Up_normal_SpriteSheet_29: -7412517545628964530
+      Health_Up_normal_SpriteSheet_3: -6089801867354578872
+      Health_Up_normal_SpriteSheet_30: 1595508243747433924
+      Health_Up_normal_SpriteSheet_31: 6554104248640746978
+      Health_Up_normal_SpriteSheet_32: 4122767508524920843
+      Health_Up_normal_SpriteSheet_33: -6197109075310636832
+      Health_Up_normal_SpriteSheet_34: 2574033479847317748
+      Health_Up_normal_SpriteSheet_35: -2147593575462280322
+      Health_Up_normal_SpriteSheet_36: 9148309938000396730
+      Health_Up_normal_SpriteSheet_37: -8324794623285492674
+      Health_Up_normal_SpriteSheet_38: 4763736135653849281
+      Health_Up_normal_SpriteSheet_39: -6819007588532438233
+      Health_Up_normal_SpriteSheet_4: 1215220085995694777
+      Health_Up_normal_SpriteSheet_40: 5400095149938847303
+      Health_Up_normal_SpriteSheet_41: -8773185534394444324
+      Health_Up_normal_SpriteSheet_42: 7345506648326278665
+      Health_Up_normal_SpriteSheet_43: 825261925105085415
+      Health_Up_normal_SpriteSheet_44: 8355462799648282035
+      Health_Up_normal_SpriteSheet_45: 8017571010693220517
+      Health_Up_normal_SpriteSheet_46: -5043191062749849076
+      Health_Up_normal_SpriteSheet_47: -6894683444332039874
+      Health_Up_normal_SpriteSheet_48: -2035224271608735362
+      Health_Up_normal_SpriteSheet_49: 7442214279340033642
+      Health_Up_normal_SpriteSheet_5: -8750117867135831223
+      Health_Up_normal_SpriteSheet_50: 7959431632987092084
+      Health_Up_normal_SpriteSheet_51: 8255088624176036710
+      Health_Up_normal_SpriteSheet_52: 87763554666488931
+      Health_Up_normal_SpriteSheet_53: -8160317335822867679
+      Health_Up_normal_SpriteSheet_54: -5238226501178891152
+      Health_Up_normal_SpriteSheet_55: 4874627253583416192
+      Health_Up_normal_SpriteSheet_56: -2957291137823287424
+      Health_Up_normal_SpriteSheet_57: -4252564859391239343
+      Health_Up_normal_SpriteSheet_58: 8030001784691543087
+      Health_Up_normal_SpriteSheet_59: -6807642715954213251
+      Health_Up_normal_SpriteSheet_6: 3071269505756987298
+      Health_Up_normal_SpriteSheet_60: 1706893547579562110
+      Health_Up_normal_SpriteSheet_61: -1087838277335628874
+      Health_Up_normal_SpriteSheet_62: -6309225385703534465
+      Health_Up_normal_SpriteSheet_63: -3655452226611441946
+      Health_Up_normal_SpriteSheet_64: -6943457841889092567
+      Health_Up_normal_SpriteSheet_65: 1206814662675721876
+      Health_Up_normal_SpriteSheet_66: 1364491207058730234
+      Health_Up_normal_SpriteSheet_67: 5124656545809135844
+      Health_Up_normal_SpriteSheet_68: 5440329392242963790
+      Health_Up_normal_SpriteSheet_69: -1196960309013449737
+      Health_Up_normal_SpriteSheet_7: -4339967867754072646
+      Health_Up_normal_SpriteSheet_70: -741387496201433184
+      Health_Up_normal_SpriteSheet_71: -324947880702310154
+      Health_Up_normal_SpriteSheet_72: 7993628569399989828
+      Health_Up_normal_SpriteSheet_73: 4277527482116458099
+      Health_Up_normal_SpriteSheet_74: -276082519597637234
+      Health_Up_normal_SpriteSheet_75: -3314000280929686597
+      Health_Up_normal_SpriteSheet_76: 6256199776773510046
+      Health_Up_normal_SpriteSheet_77: -7702210513430067127
+      Health_Up_normal_SpriteSheet_78: -2911176575793082159
+      Health_Up_normal_SpriteSheet_79: -8152362109014487623
+      Health_Up_normal_SpriteSheet_8: -6055543944123615929
+      Health_Up_normal_SpriteSheet_80: 3106536487136499704
+      Health_Up_normal_SpriteSheet_81: -981486019979142797
+      Health_Up_normal_SpriteSheet_82: 5912174616810127291
+      Health_Up_normal_SpriteSheet_83: -6181877591522228203
+      Health_Up_normal_SpriteSheet_84: -6140799926236152341
+      Health_Up_normal_SpriteSheet_85: -4923351555406544172
+      Health_Up_normal_SpriteSheet_86: -5489828747982133339
+      Health_Up_normal_SpriteSheet_87: -1669461888898814360
+      Health_Up_normal_SpriteSheet_88: 1193218148493843184
+      Health_Up_normal_SpriteSheet_89: -2111582991307698417
+      Health_Up_normal_SpriteSheet_9: 3852108674019918274
+      Health_Up_normal_SpriteSheet_90: 516928334460029694
+      Health_Up_normal_SpriteSheet_91: -1588169397478532151
+      Health_Up_normal_SpriteSheet_92: -8772562182666031447
+      Health_Up_normal_SpriteSheet_93: -330817898274896552
+      Health_Up_normal_SpriteSheet_94: -4774545065752468684
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

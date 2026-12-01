@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: 527e9a5167613fc458a297cde77d74eb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6234858925840172534
+    second: Purple Monster 1 Emission_0
+  - first:
+      213: 5817892972489830464
+    second: Purple Monster 1 Emission_1
+  - first:
+      213: -6425018122470374782
+    second: Purple Monster 1 Emission_2
+  - first:
+      213: -1144179677792179591
+    second: Purple Monster 1 Emission_3
+  - first:
+      213: -70940544441538745
+    second: Purple Monster 1 Emission_4
+  - first:
+      213: -117209516127605629
+    second: Purple Monster 1 Emission_5
+  - first:
+      213: 1345794478044065857
+    second: Purple Monster 1 Emission_6
+  - first:
+      213: 7244293946235168760
+    second: Purple Monster 1 Emission_7
+  - first:
+      213: -8203916583574674133
+    second: Purple Monster 1 Emission_8
+  - first:
+      213: -8424550340017670201
+    second: Purple Monster 1 Emission_9
+  - first:
+      213: 8019962623764220224
+    second: Purple Monster 1 Emission_10
+  - first:
+      213: -4897470516471192373
+    second: Purple Monster 1 Emission_11
+  - first:
+      213: 7091638935810634786
+    second: Purple Monster 1 Emission_12
+  - first:
+      213: 6568462616819200742
+    second: Purple Monster 1 Emission_13
+  - first:
+      213: -7308855976711756213
+    second: Purple Monster 1 Emission_14
+  - first:
+      213: 4083232395472705667
+    second: Purple Monster 1 Emission_15
+  - first:
+      213: 79724108859491749
+    second: Purple Monster 1 Emission_16
+  - first:
+      213: -7636706454475584809
+    second: Purple Monster 1 Emission_17
+  - first:
+      213: 7029749686609961450
+    second: Purple Monster 1 Emission_18
+  - first:
+      213: 5875401005475806893
+    second: Purple Monster 1 Emission_19
+  - first:
+      213: -4841708438553850459
+    second: Purple Monster 1 Emission_20
+  - first:
+      213: -2785909396646562586
+    second: Purple Monster 1 Emission_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_0
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 2685
+        width: 1205
+        height: 953
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5806bc82ba68650800000000000000
+      internalID: 6234858925840172534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_1
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 2685
+        width: 1204
+        height: 947
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0407f7e75de4db050800000000000000
+      internalID: 5817892972489830464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_2
+      rect:
+        serializedVersion: 2
+        x: 2634
+        y: 2685
+        width: 1204
+        height: 944
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282c4be0f00c5d6a0800000000000000
+      internalID: -6425018122470374782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_3
+      rect:
+        serializedVersion: 2
+        x: 3900
+        y: 2685
+        width: 1204
+        height: 947
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ae9f925ae0f10f0800000000000000
+      internalID: -1144179677792179591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_4
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1524
+        width: 1205
+        height: 984
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747a36063f7f30ff0800000000000000
+      internalID: -70940544441538745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_5
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 1520
+        width: 1160
+        height: 982
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c2beae0969f5ef0800000000000000
+      internalID: -117209516127605629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_6
+      rect:
+        serializedVersion: 2
+        x: 2573
+        y: 1543
+        width: 1128
+        height: 965
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 140bf7c82f83da210800000000000000
+      internalID: 1345794478044065857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_7
+      rect:
+        serializedVersion: 2
+        x: 3764
+        y: 1548
+        width: 1086
+        height: 966
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f72cd156f6e88460800000000000000
+      internalID: 7244293946235168760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_8
+      rect:
+        serializedVersion: 2
+        x: 4922
+        y: 1551
+        width: 1033
+        height: 957
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b25681d5555d52e80800000000000000
+      internalID: -8203916583574674133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_9
+      rect:
+        serializedVersion: 2
+        x: 6012
+        y: 1547
+        width: 1086
+        height: 955
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7b9d6d91cf51b80800000000000000
+      internalID: -8424550340017670201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_10
+      rect:
+        serializedVersion: 2
+        x: 7132
+        y: 1551
+        width: 1133
+        height: 957
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0494065c381ac4f60800000000000000
+      internalID: 8019962623764220224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_11
+      rect:
+        serializedVersion: 2
+        x: 8299
+        y: 1535
+        width: 1173
+        height: 979
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc429cf5380b80cb0800000000000000
+      internalID: -4897470516471192373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_12
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 469
+        width: 1174
+        height: 947
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224725cf9009a6260800000000000000
+      internalID: 7091638935810634786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_13
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 469
+        width: 1109
+        height: 947
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2f0f3e2fdd72b50800000000000000
+      internalID: 6568462616819200742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_14
+      rect:
+        serializedVersion: 2
+        x: 2615
+        y: 469
+        width: 960
+        height: 947
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46ea91963ab19a90800000000000000
+      internalID: -7308855976711756213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_15
+      rect:
+        serializedVersion: 2
+        x: 3756
+        y: 478
+        width: 994
+        height: 936
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3889483da3e8aa830800000000000000
+      internalID: 4083232395472705667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_16
+      rect:
+        serializedVersion: 2
+        x: 4881
+        y: 478
+        width: 1058
+        height: 938
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a5ca9497ac3b1100800000000000000
+      internalID: 79724108859491749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_17
+      rect:
+        serializedVersion: 2
+        x: 6073
+        y: 469
+        width: 960
+        height: 947
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dacc0fc0f7f40690800000000000000
+      internalID: -7636706454475584809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_18
+      rect:
+        serializedVersion: 2
+        x: 7197
+        y: 469
+        width: 1042
+        height: 947
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1ec424810be8160800000000000000
+      internalID: 7029749686609961450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_19
+      rect:
+        serializedVersion: 2
+        x: 8344
+        y: 469
+        width: 1137
+        height: 947
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daebb54d51e998150800000000000000
+      internalID: 5875401005475806893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_20
+      rect:
+        serializedVersion: 2
+        x: 9639
+        y: 469
+        width: 1098
+        height: 947
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad8cfdd3dbceccb0800000000000000
+      internalID: -4841708438553850459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster 1 Emission_21
+      rect:
+        serializedVersion: 2
+        x: 10863
+        y: 469
+        width: 1144
+        height: 947
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e475740a267659d0800000000000000
+      internalID: -2785909396646562586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Purple Monster 1 Emission_0: 6234858925840172534
+      Purple Monster 1 Emission_1: 5817892972489830464
+      Purple Monster 1 Emission_10: 8019962623764220224
+      Purple Monster 1 Emission_11: -4897470516471192373
+      Purple Monster 1 Emission_12: 7091638935810634786
+      Purple Monster 1 Emission_13: 6568462616819200742
+      Purple Monster 1 Emission_14: -7308855976711756213
+      Purple Monster 1 Emission_15: 4083232395472705667
+      Purple Monster 1 Emission_16: 79724108859491749
+      Purple Monster 1 Emission_17: -7636706454475584809
+      Purple Monster 1 Emission_18: 7029749686609961450
+      Purple Monster 1 Emission_19: 5875401005475806893
+      Purple Monster 1 Emission_2: -6425018122470374782
+      Purple Monster 1 Emission_20: -4841708438553850459
+      Purple Monster 1 Emission_21: -2785909396646562586
+      Purple Monster 1 Emission_3: -1144179677792179591
+      Purple Monster 1 Emission_4: -70940544441538745
+      Purple Monster 1 Emission_5: -117209516127605629
+      Purple Monster 1 Emission_6: 1345794478044065857
+      Purple Monster 1 Emission_7: 7244293946235168760
+      Purple Monster 1 Emission_8: -8203916583574674133
+      Purple Monster 1 Emission_9: -8424550340017670201
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

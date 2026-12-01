@@ -1,0 +1,1664 @@
+fileFormatVersion: 2
+guid: a7319970c01b4b84885bab547103e82b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6739412688037081116
+    second: Yellow_Thunder_0
+  - first:
+      213: 4975820008949052656
+    second: Yellow_Thunder_1
+  - first:
+      213: 1002771493901663823
+    second: Yellow_Thunder_2
+  - first:
+      213: 2533393695846374001
+    second: Yellow_Thunder_3
+  - first:
+      213: 8582798521223747152
+    second: Yellow_Thunder_4
+  - first:
+      213: 689652060581785818
+    second: Yellow_Thunder_5
+  - first:
+      213: 6357549621244080809
+    second: Yellow_Thunder_6
+  - first:
+      213: 8664536519785035474
+    second: Yellow_Thunder_7
+  - first:
+      213: -2507276847018013400
+    second: Yellow_Thunder_8
+  - first:
+      213: -8048587666453465173
+    second: Yellow_Thunder_9
+  - first:
+      213: -1672444867371454107
+    second: Yellow_Thunder_10
+  - first:
+      213: 2141366922619289809
+    second: Yellow_Thunder_11
+  - first:
+      213: -3577640516445910972
+    second: Yellow_Thunder_12
+  - first:
+      213: -2922317214390817435
+    second: Yellow_Thunder_13
+  - first:
+      213: -834279099658274182
+    second: Yellow_Thunder_14
+  - first:
+      213: -8992369601510143653
+    second: Yellow_Thunder_15
+  - first:
+      213: 3183920558154270674
+    second: Yellow_Thunder_16
+  - first:
+      213: -2770959274138952045
+    second: Yellow_Thunder_17
+  - first:
+      213: -6535847129584293553
+    second: Yellow_Thunder_18
+  - first:
+      213: -6564527812992766653
+    second: Yellow_Thunder_19
+  - first:
+      213: 2447038842751737995
+    second: Yellow_Thunder_20
+  - first:
+      213: -5087374345569001389
+    second: Yellow_Thunder_21
+  - first:
+      213: -6993040738276159687
+    second: Yellow_Thunder_22
+  - first:
+      213: -963498234930751953
+    second: Yellow_Thunder_23
+  - first:
+      213: 1470245316987589700
+    second: Yellow_Thunder_24
+  - first:
+      213: 6303629330270576784
+    second: Yellow_Thunder_25
+  - first:
+      213: -2753965473268951254
+    second: Yellow_Thunder_26
+  - first:
+      213: -2341613375627221553
+    second: Yellow_Thunder_27
+  - first:
+      213: -2380415382787380722
+    second: Yellow_Thunder_28
+  - first:
+      213: -2584503394894667322
+    second: Yellow_Thunder_29
+  - first:
+      213: -3574405220750678716
+    second: Yellow_Thunder_30
+  - first:
+      213: -5142242975960264404
+    second: Yellow_Thunder_31
+  - first:
+      213: 4010364125304501586
+    second: Yellow_Thunder_32
+  - first:
+      213: 5215752808025245548
+    second: Yellow_Thunder_33
+  - first:
+      213: -3593057560430361911
+    second: Yellow_Thunder_34
+  - first:
+      213: 4665911926926761071
+    second: Yellow_Thunder_35
+  - first:
+      213: -8573126150105429352
+    second: Yellow_Thunder_36
+  - first:
+      213: 5007680918136028379
+    second: Yellow_Thunder_37
+  - first:
+      213: 1186697486213864974
+    second: Yellow_Thunder_38
+  - first:
+      213: -23543116673754548
+    second: Yellow_Thunder_39
+  - first:
+      213: 1775501580810655902
+    second: Yellow_Thunder_40
+  - first:
+      213: -2106619250332678931
+    second: Yellow_Thunder_41
+  - first:
+      213: 7732723340692916029
+    second: Yellow_Thunder_42
+  - first:
+      213: -798355851506644172
+    second: Yellow_Thunder_43
+  - first:
+      213: -6340614812280562221
+    second: Yellow_Thunder_44
+  - first:
+      213: 2858525626263806741
+    second: Yellow_Thunder_45
+  - first:
+      213: 855158813404301201
+    second: Yellow_Thunder_46
+  - first:
+      213: 4965376611953140817
+    second: Yellow_Thunder_47
+  - first:
+      213: -5638519012557128910
+    second: Yellow_Thunder_48
+  - first:
+      213: -8117377371233032146
+    second: Yellow_Thunder_49
+  - first:
+      213: -7254705496395845902
+    second: Yellow_Thunder_50
+  - first:
+      213: -8835359080572782984
+    second: Yellow_Thunder_51
+  - first:
+      213: -5031552864732824931
+    second: Yellow_Thunder_52
+  - first:
+      213: -1727892423400054021
+    second: Yellow_Thunder_53
+  - first:
+      213: 3102607155707756159
+    second: Yellow_Thunder_54
+  - first:
+      213: 578500270727469755
+    second: Yellow_Thunder_55
+  - first:
+      213: -5848089152186481940
+    second: Yellow_Thunder_56
+  - first:
+      213: -8684885766712059366
+    second: Yellow_Thunder_57
+  - first:
+      213: 147866630610576692
+    second: Yellow_Thunder_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Yellow_Thunder_0
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 1867
+        width: 138
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef0acefddbc872a0800000000000000
+      internalID: -6739412688037081116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_1
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 1668
+        width: 115
+        height: 380
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f470b36fe9ad0540800000000000000
+      internalID: 4975820008949052656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_2
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1023
+        width: 160
+        height: 1025
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e75ec5c5f8aed00800000000000000
+      internalID: 1002771493901663823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_3
+      rect:
+        serializedVersion: 2
+        x: 1734
+        y: 1023
+        width: 120
+        height: 1025
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a1325d42c682320800000000000000
+      internalID: 2533393695846374001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_4
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 1023
+        width: 112
+        height: 514
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0561a4c08c93c1770800000000000000
+      internalID: 8582798521223747152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_5
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 1023
+        width: 147
+        height: 514
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0f79925e2229900800000000000000
+      internalID: 689652060581785818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_6
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 513
+        width: 124
+        height: 509
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a23c2062bd8a3850800000000000000
+      internalID: 6357549621244080809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_7
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 514
+        width: 130
+        height: 492
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6bf2dde0e9e3870800000000000000
+      internalID: 8664536519785035474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_8
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 898
+        width: 50
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d0ee3edfc543dd0800000000000000
+      internalID: -2507276847018013400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_9
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 897
+        width: 39
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7737d192cad4090800000000000000
+      internalID: -8048587666453465173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_10
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 878
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56136ed01484ac8e0800000000000000
+      internalID: -1672444867371454107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_11
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 871
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d08e74eed9a7bd10800000000000000
+      internalID: 2141366922619289809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_12
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 716
+        width: 106
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448423bc7eaa95ec0800000000000000
+      internalID: -3577640516445910972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_13
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 713
+        width: 95
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56de9330af7d177d0800000000000000
+      internalID: -2922317214390817435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_14
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 707
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7af55d349b0c64f0800000000000000
+      internalID: -834279099658274182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_15
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 693
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5987f4bd7fa43380800000000000000
+      internalID: -8992369601510143653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_16
+      rect:
+        serializedVersion: 2
+        x: 1789
+        y: 686
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d749d5e0ee8f2c20800000000000000
+      internalID: 3183920558154270674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_17
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 601
+        width: 99
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e9fd9a8339b89d0800000000000000
+      internalID: -2770959274138952045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_18
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 647
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f492fdef9a10c45a0800000000000000
+      internalID: -6535847129584293553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_19
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 653
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34de4640cbc16e4a0800000000000000
+      internalID: -6564527812992766653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_20
+      rect:
+        serializedVersion: 2
+        x: 1797
+        y: 626
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80eccdccd0a5f120800000000000000
+      internalID: 2447038842751737995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_21
+      rect:
+        serializedVersion: 2
+        x: 1751
+        y: 602
+        width: 39
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350acec9cf30669b0800000000000000
+      internalID: -5087374345569001389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_22
+      rect:
+        serializedVersion: 2
+        x: 1789
+        y: 592
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93fc63fcf7ab3fe90800000000000000
+      internalID: -6993040738276159687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_23
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 518
+        width: 91
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f269c3dc577f0a2f0800000000000000
+      internalID: -963498234930751953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_24
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 571
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4441abb735c576410800000000000000
+      internalID: 1470245316987589700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_25
+      rect:
+        serializedVersion: 2
+        x: 1783
+        y: 562
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 090e2825a7dfa7750800000000000000
+      internalID: 6303629330270576784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_26
+      rect:
+        serializedVersion: 2
+        x: 1815
+        y: 533
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a271d124ef2f7c9d0800000000000000
+      internalID: -2753965473268951254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_27
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 351
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc5af609a0be08fd0800000000000000
+      internalID: -2341613375627221553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_28
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 311
+        width: 60
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a251342d017fed0800000000000000
+      internalID: -2380415382787380722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_29
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 319
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1238a0bdff12cd0800000000000000
+      internalID: -2584503394894667322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_30
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 321
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445aad5c369256ec0800000000000000
+      internalID: -3574405220750678716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_31
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 234
+        width: 72
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c211425124513a8b0800000000000000
+      internalID: -5142242975960264404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_32
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 137
+        width: 75
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255beb49ceca7a730800000000000000
+      internalID: 4010364125304501586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_33
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 279
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67479e6b83126840800000000000000
+      internalID: 5215752808025245548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_34
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 288
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c244058f25e22ec0800000000000000
+      internalID: -3593057560430361911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_35
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 274
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c5abd2d26a0c040800000000000000
+      internalID: 4665911926926761071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_36
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 254
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a8a585033260980800000000000000
+      internalID: -8573126150105429352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_37
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 245
+        width: 49
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdcfff1634bde7540800000000000000
+      internalID: 5007680918136028379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_38
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 212
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e50a9831ff77010800000000000000
+      internalID: 1186697486213864974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_39
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 203
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a51cdf8ab5caff0800000000000000
+      internalID: -23543116673754548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_40
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 192
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e981d5ed749d3a810800000000000000
+      internalID: 1775501580810655902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_41
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 186
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4cbe204f8c3c2e0800000000000000
+      internalID: -2106619250332678931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_42
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 176
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d378f5c98e6205b60800000000000000
+      internalID: 7732723340692916029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_43
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 165
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b879a359babe4f0800000000000000
+      internalID: -798355851506644172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_44
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 156
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dddf681c6c9108a0800000000000000
+      internalID: -6340614812280562221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_45
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 146
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5132ec679e58ba720800000000000000
+      internalID: 2858525626263806741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_46
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 128
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1970283f8622edb00800000000000000
+      internalID: 855158813404301201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_47
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 133
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154ef7b88bf88e440800000000000000
+      internalID: 4965376611953140817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_48
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 119
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23bfe3d05d4ffb1b0800000000000000
+      internalID: -5638519012557128910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_49
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 106
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e286cdfd948495f80800000000000000
+      internalID: -8117377371233032146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_50
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 120
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe6041c9cb125b90800000000000000
+      internalID: -7254705496395845902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_51
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 110
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876ff6b5abf726580800000000000000
+      internalID: -8835359080572782984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_52
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 96
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a300de3555c2ab0800000000000000
+      internalID: -5031552864732824931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_53
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 18
+        width: 34
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf2a625eefa4508e0800000000000000
+      internalID: -1727892423400054021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_54
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 97
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ebb8115ccae0b20800000000000000
+      internalID: 3102607155707756159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_55
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 40
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba9d236eee370800800000000000000
+      internalID: 578500270727469755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_56
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 71
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce20c1d86e967dea0800000000000000
+      internalID: -5848089152186481940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_57
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 31
+        width: 17
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a1840e866197780800000000000000
+      internalID: -8684885766712059366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Thunder_58
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 5
+        width: 31
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4356da7cae35d0200800000000000000
+      internalID: 147866630610576692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Yellow_Thunder_0: -6739412688037081116
+      Yellow_Thunder_1: 4975820008949052656
+      Yellow_Thunder_10: -1672444867371454107
+      Yellow_Thunder_11: 2141366922619289809
+      Yellow_Thunder_12: -3577640516445910972
+      Yellow_Thunder_13: -2922317214390817435
+      Yellow_Thunder_14: -834279099658274182
+      Yellow_Thunder_15: -8992369601510143653
+      Yellow_Thunder_16: 3183920558154270674
+      Yellow_Thunder_17: -2770959274138952045
+      Yellow_Thunder_18: -6535847129584293553
+      Yellow_Thunder_19: -6564527812992766653
+      Yellow_Thunder_2: 1002771493901663823
+      Yellow_Thunder_20: 2447038842751737995
+      Yellow_Thunder_21: -5087374345569001389
+      Yellow_Thunder_22: -6993040738276159687
+      Yellow_Thunder_23: -963498234930751953
+      Yellow_Thunder_24: 1470245316987589700
+      Yellow_Thunder_25: 6303629330270576784
+      Yellow_Thunder_26: -2753965473268951254
+      Yellow_Thunder_27: -2341613375627221553
+      Yellow_Thunder_28: -2380415382787380722
+      Yellow_Thunder_29: -2584503394894667322
+      Yellow_Thunder_3: 2533393695846374001
+      Yellow_Thunder_30: -3574405220750678716
+      Yellow_Thunder_31: -5142242975960264404
+      Yellow_Thunder_32: 4010364125304501586
+      Yellow_Thunder_33: 5215752808025245548
+      Yellow_Thunder_34: -3593057560430361911
+      Yellow_Thunder_35: 4665911926926761071
+      Yellow_Thunder_36: -8573126150105429352
+      Yellow_Thunder_37: 5007680918136028379
+      Yellow_Thunder_38: 1186697486213864974
+      Yellow_Thunder_39: -23543116673754548
+      Yellow_Thunder_4: 8582798521223747152
+      Yellow_Thunder_40: 1775501580810655902
+      Yellow_Thunder_41: -2106619250332678931
+      Yellow_Thunder_42: 7732723340692916029
+      Yellow_Thunder_43: -798355851506644172
+      Yellow_Thunder_44: -6340614812280562221
+      Yellow_Thunder_45: 2858525626263806741
+      Yellow_Thunder_46: 855158813404301201
+      Yellow_Thunder_47: 4965376611953140817
+      Yellow_Thunder_48: -5638519012557128910
+      Yellow_Thunder_49: -8117377371233032146
+      Yellow_Thunder_5: 689652060581785818
+      Yellow_Thunder_50: -7254705496395845902
+      Yellow_Thunder_51: -8835359080572782984
+      Yellow_Thunder_52: -5031552864732824931
+      Yellow_Thunder_53: -1727892423400054021
+      Yellow_Thunder_54: 3102607155707756159
+      Yellow_Thunder_55: 578500270727469755
+      Yellow_Thunder_56: -5848089152186481940
+      Yellow_Thunder_57: -8684885766712059366
+      Yellow_Thunder_58: 147866630610576692
+      Yellow_Thunder_6: 6357549621244080809
+      Yellow_Thunder_7: 8664536519785035474
+      Yellow_Thunder_8: -2507276847018013400
+      Yellow_Thunder_9: -8048587666453465173
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

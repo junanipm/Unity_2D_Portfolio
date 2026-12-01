@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: 506b701d7d2a54643a9c6266264170b7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8650814051169371801
+    second: WorryAddiction_0
+  - first:
+      213: -8379474621268091432
+    second: WorryAddiction_1
+  - first:
+      213: -94571673347877028
+    second: WorryAddiction_2
+  - first:
+      213: 2826378552819772013
+    second: WorryAddiction_3
+  - first:
+      213: 6496599731010736334
+    second: WorryAddiction_4
+  - first:
+      213: 2927675566044615687
+    second: WorryAddiction_5
+  - first:
+      213: -4500164237704845744
+    second: WorryAddiction_6
+  - first:
+      213: 4047821035991202760
+    second: WorryAddiction_7
+  - first:
+      213: -5452139455009612564
+    second: WorryAddiction_8
+  - first:
+      213: 1218128025950255900
+    second: WorryAddiction_9
+  - first:
+      213: -3380775865763617805
+    second: WorryAddiction_10
+  - first:
+      213: -333169463952490996
+    second: WorryAddiction_11
+  - first:
+      213: 4074574494425952016
+    second: WorryAddiction_12
+  - first:
+      213: -2654029752374066503
+    second: WorryAddiction_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WorryAddiction_0
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 5595
+        width: 1114
+        height: 774
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99688e9ab8ddd0870800000000000000
+      internalID: 8650814051169371801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorryAddiction_1
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 5610
+        width: 750
+        height: 764
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd1ae27a3026bb80800000000000000
+      internalID: -8379474621268091432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorryAddiction_2
+      rect:
+        serializedVersion: 2
+        x: 2734
+        y: 5617
+        width: 685
+        height: 753
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57194c609300bef0800000000000000
+      internalID: -94571673347877028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorryAddiction_3
+      rect:
+        serializedVersion: 2
+        x: 3488
+        y: 5617
+        width: 685
+        height: 753
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6aea99a150593720800000000000000
+      internalID: 2826378552819772013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorryAddiction_4
+      rect:
+        serializedVersion: 2
+        x: 4220
+        y: 5617
+        width: 719
+        height: 752
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec01bcee80f882a50800000000000000
+      internalID: 6496599731010736334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorryAddiction_5
+      rect:
+        serializedVersion: 2
+        x: 4976
+        y: 5617
+        width: 824
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7041ea37a6131a820800000000000000
+      internalID: 2927675566044615687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorryAddiction_6
+      rect:
+        serializedVersion: 2
+        x: 5857
+        y: 5617
+        width: 722
+        height: 752
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056afacf7743c81c0800000000000000
+      internalID: -4500164237704845744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorryAddiction_7
+      rect:
+        serializedVersion: 2
+        x: 6683
+        y: 5617
+        width: 722
+        height: 752
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbfb9439cfbc2830800000000000000
+      internalID: 4047821035991202760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorryAddiction_8
+      rect:
+        serializedVersion: 2
+        x: 7510
+        y: 5617
+        width: 348
+        height: 752
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec92466d0c1654b0800000000000000
+      internalID: -5452139455009612564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorryAddiction_9
+      rect:
+        serializedVersion: 2
+        x: 7965
+        y: 5610
+        width: 678
+        height: 775
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b76b55cf8a7e010800000000000000
+      internalID: 1218128025950255900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorryAddiction_10
+      rect:
+        serializedVersion: 2
+        x: 8727
+        y: 5617
+        width: 688
+        height: 779
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f322ff13421511d0800000000000000
+      internalID: -3380775865763617805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorryAddiction_11
+      rect:
+        serializedVersion: 2
+        x: 9498
+        y: 5617
+        width: 348
+        height: 752
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0eba134328506bf0800000000000000
+      internalID: -333169463952490996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorryAddiction_12
+      rect:
+        serializedVersion: 2
+        x: 9953
+        y: 5610
+        width: 750
+        height: 764
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f20272aebcb8830800000000000000
+      internalID: 4074574494425952016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WorryAddiction_13
+      rect:
+        serializedVersion: 2
+        x: 10811
+        y: 5610
+        width: 820
+        height: 759
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b20d6a700efa2bd0800000000000000
+      internalID: -2654029752374066503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WorryAddiction_0: 8650814051169371801
+      WorryAddiction_1: -8379474621268091432
+      WorryAddiction_10: -3380775865763617805
+      WorryAddiction_11: -333169463952490996
+      WorryAddiction_12: 4074574494425952016
+      WorryAddiction_13: -2654029752374066503
+      WorryAddiction_2: -94571673347877028
+      WorryAddiction_3: 2826378552819772013
+      WorryAddiction_4: 6496599731010736334
+      WorryAddiction_5: 2927675566044615687
+      WorryAddiction_6: -4500164237704845744
+      WorryAddiction_7: 4047821035991202760
+      WorryAddiction_8: -5452139455009612564
+      WorryAddiction_9: 1218128025950255900
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

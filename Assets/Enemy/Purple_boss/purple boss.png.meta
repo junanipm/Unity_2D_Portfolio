@@ -1,0 +1,1168 @@
+fileFormatVersion: 2
+guid: 8214c5902c4b15d46a823ad4a0b1bfc2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6295576784390463409
+    second: purple boss_0
+  - first:
+      213: 8344740900694158847
+    second: purple boss_1
+  - first:
+      213: -2737615871308745012
+    second: purple boss_2
+  - first:
+      213: -3834888071516036729
+    second: purple boss_3
+  - first:
+      213: -2522350312028562216
+    second: purple boss_4
+  - first:
+      213: 5866101583001128747
+    second: purple boss_5
+  - first:
+      213: 6667234947182377930
+    second: purple boss_6
+  - first:
+      213: -3947137545749112484
+    second: purple boss_7
+  - first:
+      213: 6569041308550882262
+    second: purple boss_8
+  - first:
+      213: 1834204124766382364
+    second: purple boss_9
+  - first:
+      213: 8836960707546362147
+    second: purple boss_10
+  - first:
+      213: -6592449493009102045
+    second: purple boss_11
+  - first:
+      213: 2273196961249390542
+    second: purple boss_12
+  - first:
+      213: -8048985246106573334
+    second: purple boss_13
+  - first:
+      213: -27361875947601842
+    second: purple boss_14
+  - first:
+      213: 6451723114889712970
+    second: purple boss_15
+  - first:
+      213: 4746324440822951861
+    second: purple boss_16
+  - first:
+      213: 8421408000873419455
+    second: purple boss_17
+  - first:
+      213: 5702614926034991006
+    second: purple boss_18
+  - first:
+      213: -4825698578853642952
+    second: purple boss_19
+  - first:
+      213: 458089244231677832
+    second: purple boss_20
+  - first:
+      213: 3300204935231163359
+    second: purple boss_21
+  - first:
+      213: -378852309384694322
+    second: purple boss_22
+  - first:
+      213: -7133652114775367573
+    second: purple boss_23
+  - first:
+      213: 4066452342308443760
+    second: purple boss_24
+  - first:
+      213: 4905149798047477171
+    second: purple boss_25
+  - first:
+      213: -8562548387390834399
+    second: purple boss_26
+  - first:
+      213: -3469524927033499500
+    second: purple boss_27
+  - first:
+      213: 8903325890861522726
+    second: purple boss_28
+  - first:
+      213: 5699646027055015477
+    second: purple boss_29
+  - first:
+      213: 2529367565076969647
+    second: purple boss_30
+  - first:
+      213: -7193644074246637982
+    second: purple boss_31
+  - first:
+      213: -8998181913657453150
+    second: purple boss_32
+  - first:
+      213: 2194868231867296922
+    second: purple boss_33
+  - first:
+      213: 1810626799350587130
+    second: purple boss_34
+  - first:
+      213: -42975808794481029
+    second: purple boss_35
+  - first:
+      213: -5650133870278429494
+    second: purple boss_36
+  - first:
+      213: 5821107718172283958
+    second: purple boss_37
+  - first:
+      213: -3910239837837384685
+    second: purple boss_38
+  - first:
+      213: -4591128396193783479
+    second: purple boss_39
+  - first:
+      213: -3142131555280230377
+    second: purple boss_40
+  - first:
+      213: -4339632983593573318
+    second: purple boss_41
+  - first:
+      213: -8853005334300335624
+    second: purple boss_42
+  - first:
+      213: -3651000610483494066
+    second: purple boss_43
+  - first:
+      213: 4778986984481119383
+    second: purple boss_44
+  - first:
+      213: 5575723710844982492
+    second: purple boss_45
+  - first:
+      213: -5736160050942137527
+    second: purple boss_46
+  - first:
+      213: 608074494450458191
+    second: purple boss_47
+  - first:
+      213: 2748784424127764083
+    second: purple boss_48
+  - first:
+      213: 2250987508087171517
+    second: purple boss_49
+  - first:
+      213: -4542376253268777358
+    second: purple boss_50
+  - first:
+      213: -2688448661851468325
+    second: purple boss_51
+  - first:
+      213: -2716409242817064408
+    second: purple boss_52
+  - first:
+      213: -8097058523005008482
+    second: purple boss_53
+  - first:
+      213: -1050913293062048272
+    second: purple boss_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 400
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: purple boss_Idle00
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 21690
+        width: 2102
+        height: 1928
+      alignment: 9
+      pivot: {x: 0.48222128, y: 0.4768654}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf1ac1eab16e5750800000000000000
+      internalID: 6295576784390463409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Idle01
+      rect:
+        serializedVersion: 2
+        x: 3089
+        y: 21673
+        width: 2105
+        height: 1931
+      alignment: 9
+      pivot: {x: 0.4847385, y: 0.4772341}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6bb2b9ed8020ad0800000000000000
+      internalID: -2737615871308745012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Idle02
+      rect:
+        serializedVersion: 2
+        x: 5458
+        y: 21663
+        width: 2110
+        height: 1930
+      alignment: 9
+      pivot: {x: 0.48237073, y: 0.47809768}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78167e7fd9db7cac0800000000000000
+      internalID: -3834888071516036729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Idle03
+      rect:
+        serializedVersion: 2
+        x: 7843
+        y: 21673
+        width: 2105
+        height: 1931
+      alignment: 9
+      pivot: {x: 0.48398158, y: 0.47768724}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc117451cfcefcd0800000000000000
+      internalID: -2522350312028562216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Sphere00
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 12968
+        width: 2103
+        height: 1928
+      alignment: 9
+      pivot: {x: 0.48326364, y: 0.47768748}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97f72dbf02c32f40800000000000000
+      internalID: 5702614926034991006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Sphere01
+      rect:
+        serializedVersion: 2
+        x: 2932
+        y: 12953
+        width: 2180
+        height: 2048
+      alignment: 9
+      pivot: {x: 0.5034878, y: 0.44987774}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8873bd59db57b5600800000000000000
+      internalID: 458089244231677832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Sphere02
+      rect:
+        serializedVersion: 2
+        x: 5271
+        y: 12934
+        width: 1975
+        height: 2328
+      alignment: 9
+      pivot: {x: 0.4499503, y: 0.39466506}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec5f9c4f4db0ebaf0800000000000000
+      internalID: -378852309384694322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Sphere03
+      rect:
+        serializedVersion: 2
+        x: 7425
+        y: 12953
+        width: 2151
+        height: 2254
+      alignment: 9
+      pivot: {x: 0.49381375, y: 0.40723088}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 076995f3cd0fe6830800000000000000
+      internalID: 4066452342308443760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Sphere04
+      rect:
+        serializedVersion: 2
+        x: 9606
+        y: 12934
+        width: 2544
+        height: 2158
+      alignment: 9
+      pivot: {x: 0.57514274, y: 0.4264985}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129b975ab97bb2980800000000000000
+      internalID: -8562548387390834399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Sphere05
+      rect:
+        serializedVersion: 2
+        x: 12361
+        y: 12953
+        width: 2959
+        height: 1923
+      alignment: 9
+      pivot: {x: 0.63278806, y: 0.47942007}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62fd654d9b7fe8b70800000000000000
+      internalID: 8903325890861522726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Sphere06
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 10809
+        width: 2866
+        height: 1923
+      alignment: 9
+      pivot: {x: 0.624581, y: 0.47805706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8bec6366e1a1320800000000000000
+      internalID: 2529367565076969647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Spine00
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 8753
+        width: 2103
+        height: 1928
+      alignment: 9
+      pivot: {x: 0.48284602, y: 0.47727972}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a55a145939002380800000000000000
+      internalID: -8998181913657453150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Spine01
+      rect:
+        serializedVersion: 2
+        x: 2613
+        y: 8736
+        width: 2105
+        height: 1931
+      alignment: 9
+      pivot: {x: 0.48653468, y: 0.47864914}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c6d39270db57e10800000000000000
+      internalID: 2194868231867296922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Spine02
+      rect:
+        serializedVersion: 2
+        x: 4905
+        y: 8726
+        width: 2110
+        height: 1930
+      alignment: 9
+      pivot: {x: 0.48278797, y: 0.47742876}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe181c1b73a02910800000000000000
+      internalID: 1810626799350587130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Spine03
+      rect:
+        serializedVersion: 2
+        x: 7131
+        y: 8736
+        width: 2206
+        height: 1931
+      alignment: 9
+      pivot: {x: 0.4609238, y: 0.47894296}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7eaed6cab1576ff0800000000000000
+      internalID: -42975808794481029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Spine04
+      rect:
+        serializedVersion: 2
+        x: 9583
+        y: 8753
+        width: 2292
+        height: 1928
+      alignment: 9
+      pivot: {x: 0.44618937, y: 0.4766268}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4b6a04e21b691b0800000000000000
+      internalID: -5650133870278429494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Spine05
+      rect:
+        serializedVersion: 2
+        x: 12136
+        y: 8731
+        width: 2292
+        height: 1931
+      alignment: 9
+      pivot: {x: 0.4477403, y: 0.4813912}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63491fcc0aab8c050800000000000000
+      internalID: 5821107718172283958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Spine06
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 6554
+        width: 2293
+        height: 1930
+      alignment: 9
+      pivot: {x: 0.44296744, y: 0.47698754}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3142f17b5990cb9c0800000000000000
+      internalID: -3910239837837384685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Spine07
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 6564
+        width: 2292
+        height: 1931
+      alignment: 9
+      pivot: {x: 0.4440476, y: 0.47786197}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94129aa6c090940c0800000000000000
+      internalID: -4591128396193783479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Meteor00
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 4210
+        width: 2102
+        height: 1928
+      alignment: 9
+      pivot: {x: 0.48135385, y: 0.47590604}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718e9f98ff7e464d0800000000000000
+      internalID: -3142131555280230377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Meteor01
+      rect:
+        serializedVersion: 2
+        x: 2849
+        y: 4210
+        width: 2180
+        height: 2046
+      alignment: 9
+      pivot: {x: 0.50566405, y: 0.45020986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1e36ebd8ec32580800000000000000
+      internalID: -8853005334300335624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Meteor02
+      rect:
+        serializedVersion: 2
+        x: 5328
+        y: 4210
+        width: 1975
+        height: 2328
+      alignment: 9
+      pivot: {x: 0.4512453, y: 0.39659533}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c563c975f525240800000000000000
+      internalID: 4778986984481119383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Meteor03
+      rect:
+        serializedVersion: 2
+        x: 7441
+        y: 4210
+        width: 2174
+        height: 2046
+      alignment: 9
+      pivot: {x: 0.5021377, y: 0.44926745}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94baecc33d01560b0800000000000000
+      internalID: -5736160050942137527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Die00
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 2044
+        width: 2467
+        height: 1919
+      alignment: 9
+      pivot: {x: 0.5129931, y: 0.46380904}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376134cbed4a52620800000000000000
+      internalID: 2748784424127764083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Die01
+      rect:
+        serializedVersion: 2
+        x: 3607
+        y: 1976
+        width: 3012
+        height: 1888
+      alignment: 9
+      pivot: {x: 0.5301013, y: 0.45557985}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9a06d563d1d3f10800000000000000
+      internalID: 2250987508087171517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Die02
+      rect:
+        serializedVersion: 2
+        x: 6808
+        y: 2004
+        width: 3261
+        height: 1754
+      alignment: 9
+      pivot: {x: 0.5511199, y: 0.41597274}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276aebb3ddc36f0c0800000000000000
+      internalID: -4542376253268777358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Die03
+      rect:
+        serializedVersion: 2
+        x: 10128
+        y: 1949
+        width: 3349
+        height: 1674
+      alignment: 9
+      pivot: {x: 0.5477705, y: 0.41869503}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd0871af26b0bad0800000000000000
+      internalID: -2688448661851468325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Die04
+      rect:
+        serializedVersion: 2
+        x: 13738
+        y: 1964
+        width: 3349
+        height: 1677
+      alignment: 9
+      pivot: {x: 0.5477705, y: 0.41029745}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8221d419f206d4ad0800000000000000
+      internalID: -2716409242817064408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Die05
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 248
+        width: 3350
+        height: 1686
+      alignment: 9
+      pivot: {x: 0.54908216, y: 0.4085714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95ccb26c2871af80800000000000000
+      internalID: -8097058523005008482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Die06
+      rect:
+        serializedVersion: 2
+        x: 3739
+        y: 222
+        width: 3349
+        height: 1728
+      alignment: 9
+      pivot: {x: 0.54795116, y: 0.41316125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5fc4d8de76a61f0800000000000000
+      internalID: -1050913293062048272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Revival06
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 25553
+        width: 2477
+        height: 1730
+      alignment: 9
+      pivot: {x: 0.5104351, y: 0.51245147}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 028e23b445205c844a3eef1b7b508fbe
+      internalID: -660029833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Revival05
+      rect:
+        serializedVersion: 2
+        x: 3594
+        y: 25552
+        width: 3026
+        height: 1629
+      alignment: 9
+      pivot: {x: 0.5302139, y: 0.4856435}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 137849775e3106349bb8a65d67ba5594
+      internalID: -678581637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Revival04
+      rect:
+        serializedVersion: 2
+        x: 6744
+        y: 25522
+        width: 3293
+        height: 1559
+      alignment: 9
+      pivot: {x: 0.55099154, y: 0.45756996}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 303c630a75cfa5a44adfa9e132dfd6f1
+      internalID: 1984045735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Revival03
+      rect:
+        serializedVersion: 2
+        x: 10100
+        y: 25476
+        width: 3369
+        height: 1523
+      alignment: 9
+      pivot: {x: 0.5504363, y: 0.44644615}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70512207d8fbd9a439c488a36f58d6e1
+      internalID: -1481815265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Revival02
+      rect:
+        serializedVersion: 2
+        x: 13599
+        y: 25474
+        width: 3364
+        height: 1541
+      alignment: 9
+      pivot: {x: 0.5471438, y: 0.4441325}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ac1900a3f45db040beca14748789752
+      internalID: 939323871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Revival01
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 23768
+        width: 3386
+        height: 1547
+      alignment: 9
+      pivot: {x: 0.5465781, y: 0.44061464}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fe3aec800a7c9f478fa3fbaf8907798
+      internalID: -709471875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss_Revival00
+      rect:
+        serializedVersion: 2
+        x: 3710
+        y: 23766
+        width: 3417
+        height: 1550
+      alignment: 9
+      pivot: {x: 0.5413687, y: 0.44037047}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9ab3222003e8d742ab257b3ca6a2bf3
+      internalID: 596738500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c5957c2cdb744dc499358aec34e8e09c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      purple boss_10: 8836960707546362147
+      purple boss_11: -6592449493009102045
+      purple boss_12: 2273196961249390542
+      purple boss_13: -8048985246106573334
+      purple boss_14: -27361875947601842
+      purple boss_15: 6451723114889712970
+      purple boss_16: 4746324440822951861
+      purple boss_17: 8421408000873419455
+      purple boss_19: -4825698578853642952
+      purple boss_21: 3300204935231163359
+      purple boss_23: -7133652114775367573
+      purple boss_25: 4905149798047477171
+      purple boss_27: -3469524927033499500
+      purple boss_29: 5699646027055015477
+      purple boss_31: -7193644074246637982
+      purple boss_41: -4339632983593573318
+      purple boss_43: -3651000610483494066
+      purple boss_45: 5575723710844982492
+      purple boss_47: 608074494450458191
+      purple boss_7: -3947137545749112484
+      purple boss_8: 6569041308550882262
+      purple boss_9: 1834204124766382364
+      purple boss_Die00: 2748784424127764083
+      purple boss_Die01: 2250987508087171517
+      purple boss_Die02: -4542376253268777358
+      purple boss_Die03: -2688448661851468325
+      purple boss_Die04: -2716409242817064408
+      purple boss_Die05: -8097058523005008482
+      purple boss_Die06: -1050913293062048272
+      purple boss_Idle00: 6295576784390463409
+      purple boss_Idle01: -2737615871308745012
+      purple boss_Idle02: -3834888071516036729
+      purple boss_Idle03: -2522350312028562216
+      purple boss_Meteor00: -3142131555280230377
+      purple boss_Meteor01: -8853005334300335624
+      purple boss_Meteor02: 4778986984481119383
+      purple boss_Meteor03: -5736160050942137527
+      purple boss_Revival00: 6667234947182377930
+      purple boss_Revival01: 5866101583001128747
+      purple boss_Revival02: 939323871
+      purple boss_Revival03: -1481815265
+      purple boss_Revival04: 1984045735
+      purple boss_Revival05: 8344740900694158847
+      purple boss_Revival06: -660029833
+      purple boss_Sphere00: 5702614926034991006
+      purple boss_Sphere01: 458089244231677832
+      purple boss_Sphere02: -378852309384694322
+      purple boss_Sphere03: 4066452342308443760
+      purple boss_Sphere04: -8562548387390834399
+      purple boss_Sphere05: 8903325890861522726
+      purple boss_Sphere06: 2529367565076969647
+      purple boss_Spine00: -8998181913657453150
+      purple boss_Spine01: 2194868231867296922
+      purple boss_Spine02: 1810626799350587130
+      purple boss_Spine03: -42975808794481029
+      purple boss_Spine04: -5650133870278429494
+      purple boss_Spine05: 5821107718172283958
+      purple boss_Spine06: -3910239837837384685
+      purple boss_Spine07: -4591128396193783479
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: 8ea6302b774e7cf4b9ce4e9832310c55
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4597299813990562854
+    second: Boss_appearance_effect_0
+  - first:
+      213: 1687022136666567820
+    second: Boss_appearance_effect_1
+  - first:
+      213: -1779696404711397046
+    second: Boss_appearance_effect_2
+  - first:
+      213: 896875546073988411
+    second: Boss_appearance_effect_3
+  - first:
+      213: -8129371289307928559
+    second: Boss_appearance_effect_4
+  - first:
+      213: -4811725600125149939
+    second: Boss_appearance_effect_5
+  - first:
+      213: -3623630727365947256
+    second: Boss_appearance_effect_6
+  - first:
+      213: 2867230127244605218
+    second: Boss_appearance_effect_7
+  - first:
+      213: 8872659307514373487
+    second: Boss_appearance_effect_8
+  - first:
+      213: 2329966739057513524
+    second: Boss_appearance_effect_9
+  - first:
+      213: 2885681476585667952
+    second: Boss_appearance_effect_10
+  - first:
+      213: 3312184657266767320
+    second: Boss_appearance_effect_11
+  - first:
+      213: -7228892128282232907
+    second: Boss_appearance_effect_12
+  - first:
+      213: 6342310820888851514
+    second: Boss_appearance_effect_13
+  - first:
+      213: -1640128125072864854
+    second: Boss_appearance_effect_14
+  - first:
+      213: -3618333167715318127
+    second: Boss_appearance_effect_15
+  - first:
+      213: -5449153480886081695
+    second: Boss_appearance_effect_16
+  - first:
+      213: -9157848477082434696
+    second: Boss_appearance_effect_17
+  - first:
+      213: 2105775599264228660
+    second: Boss_appearance_effect_18
+  - first:
+      213: 5894301643907720398
+    second: Boss_appearance_effect_19
+  - first:
+      213: 4982586008671156760
+    second: Boss_appearance_effect_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_appearance_effect_0
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 5211
+        width: 207
+        height: 875
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c70e2c2d3eccf30800000000000000
+      internalID: 4597299813990562854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_1
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 5097
+        width: 14
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c843b30f1b1896710800000000000000
+      internalID: 1687022136666567820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_2
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 4837
+        width: 13
+        height: 519
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4923259c8f3d47e0800000000000000
+      internalID: -1779696404711397046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_3
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 4883
+        width: 34
+        height: 924
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d797bae87527c00800000000000000
+      internalID: 896875546073988411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_4
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 5227
+        width: 34
+        height: 751
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118aa8532ebae2f80800000000000000
+      internalID: -8129371289307928559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_5
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 4913
+        width: 168
+        height: 1170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d13ef6f01593db0800000000000000
+      internalID: -4811725600125149939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_6
+      rect:
+        serializedVersion: 2
+        x: 2783
+        y: 4701
+        width: 251
+        height: 1389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88099226d0746bdc0800000000000000
+      internalID: -3623630727365947256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_7
+      rect:
+        serializedVersion: 2
+        x: 3065
+        y: 4983
+        width: 37
+        height: 807
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22776b70c927ac720800000000000000
+      internalID: 2867230127244605218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_8
+      rect:
+        serializedVersion: 2
+        x: 3105
+        y: 4380
+        width: 199
+        height: 1706
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65257d71a4022b70800000000000000
+      internalID: 8872659307514373487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_9
+      rect:
+        serializedVersion: 2
+        x: 4586
+        y: 4251
+        width: 1087
+        height: 1846
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4349ffb8764b55020800000000000000
+      internalID: 2329966739057513524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_10
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 4819
+        width: 14
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d30d293000c0820800000000000000
+      internalID: 2885681476585667952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_11
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 4438
+        width: 14
+        height: 473
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d572e6a56e37fd20800000000000000
+      internalID: 3312184657266767320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_12
+      rect:
+        serializedVersion: 2
+        x: 2789
+        y: 4554
+        width: 20
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b7be1ed8e0ddab90800000000000000
+      internalID: -7228892128282232907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_13
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 126
+        width: 1171
+        height: 1870
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a34323ea61a640850800000000000000
+      internalID: 6342310820888851514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_14
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 2167
+        width: 1108
+        height: 1877
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa987e6f8281d39e0800000000000000
+      internalID: -1640128125072864854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_15
+      rect:
+        serializedVersion: 2
+        x: 2464
+        y: 1698
+        width: 1107
+        height: 2346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196805b972919cdc0800000000000000
+      internalID: -3618333167715318127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_16
+      rect:
+        serializedVersion: 2
+        x: 4568
+        y: 1347
+        width: 1080
+        height: 2697
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167a33da7c7b064b0800000000000000
+      internalID: -5449153480886081695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_17
+      rect:
+        serializedVersion: 2
+        x: 5166
+        y: 1850
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87346a89459c8e080800000000000000
+      internalID: -9157848477082434696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_18
+      rect:
+        serializedVersion: 2
+        x: 2569
+        y: 112
+        width: 914
+        height: 1509
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43564da20c7393d10800000000000000
+      internalID: 2105775599264228660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_19
+      rect:
+        serializedVersion: 2
+        x: 4560
+        y: 82
+        width: 977
+        height: 936
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4ee14ad14ccc150800000000000000
+      internalID: 5894301643907720398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_appearance_effect_20
+      rect:
+        serializedVersion: 2
+        x: 5544
+        y: 267
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81afca57393b52540800000000000000
+      internalID: 4982586008671156760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_appearance_effect_0: 4597299813990562854
+      Boss_appearance_effect_1: 1687022136666567820
+      Boss_appearance_effect_10: 2885681476585667952
+      Boss_appearance_effect_11: 3312184657266767320
+      Boss_appearance_effect_12: -7228892128282232907
+      Boss_appearance_effect_13: 6342310820888851514
+      Boss_appearance_effect_14: -1640128125072864854
+      Boss_appearance_effect_15: -3618333167715318127
+      Boss_appearance_effect_16: -5449153480886081695
+      Boss_appearance_effect_17: -9157848477082434696
+      Boss_appearance_effect_18: 2105775599264228660
+      Boss_appearance_effect_19: 5894301643907720398
+      Boss_appearance_effect_2: -1779696404711397046
+      Boss_appearance_effect_20: 4982586008671156760
+      Boss_appearance_effect_3: 896875546073988411
+      Boss_appearance_effect_4: -8129371289307928559
+      Boss_appearance_effect_5: -4811725600125149939
+      Boss_appearance_effect_6: -3623630727365947256
+      Boss_appearance_effect_7: 2867230127244605218
+      Boss_appearance_effect_8: 8872659307514373487
+      Boss_appearance_effect_9: 2329966739057513524
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

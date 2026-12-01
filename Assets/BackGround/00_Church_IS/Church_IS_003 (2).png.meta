@@ -1,0 +1,1534 @@
+fileFormatVersion: 2
+guid: 7e1da1479b3a4544daa264472b43e087
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7048009065459438318
+    second: Church_IS_003 (2)_0
+  - first:
+      213: 8386054147805091722
+    second: Church_IS_003 (2)_1
+  - first:
+      213: -3646310860423305195
+    second: Church_IS_003 (2)_2
+  - first:
+      213: -7094591710638660203
+    second: Church_IS_003 (2)_3
+  - first:
+      213: 7958968323034736461
+    second: Church_IS_003 (2)_4
+  - first:
+      213: -1360295030657869320
+    second: Church_IS_003 (2)_5
+  - first:
+      213: -3627549142801094723
+    second: Church_IS_003 (2)_6
+  - first:
+      213: 83175436480670818
+    second: Church_IS_003 (2)_7
+  - first:
+      213: -6668404549335600818
+    second: Church_IS_003 (2)_8
+  - first:
+      213: 5531538059844530977
+    second: Church_IS_003 (2)_9
+  - first:
+      213: -7110905240693169941
+    second: Church_IS_003 (2)_10
+  - first:
+      213: 6427066712258573930
+    second: Church_IS_003 (2)_11
+  - first:
+      213: 6456119807135227841
+    second: Church_IS_003 (2)_12
+  - first:
+      213: 5375428607451477916
+    second: Church_IS_003 (2)_13
+  - first:
+      213: -1527771198871105706
+    second: Church_IS_003 (2)_14
+  - first:
+      213: 6216197144161805933
+    second: Church_IS_003 (2)_15
+  - first:
+      213: 2271491583306054875
+    second: Church_IS_003 (2)_16
+  - first:
+      213: 404655131049626696
+    second: Church_IS_003 (2)_17
+  - first:
+      213: 3242797032426034045
+    second: Church_IS_003 (2)_18
+  - first:
+      213: -1522989535129852951
+    second: Church_IS_003 (2)_19
+  - first:
+      213: 1248409513863541085
+    second: Church_IS_003 (2)_20
+  - first:
+      213: -8936389482974058913
+    second: Church_IS_003 (2)_21
+  - first:
+      213: -2930108985514102091
+    second: Church_IS_003 (2)_22
+  - first:
+      213: -2898756348216312669
+    second: Church_IS_003 (2)_23
+  - first:
+      213: -7907739798697356235
+    second: Church_IS_003 (2)_24
+  - first:
+      213: -7747056244073422118
+    second: Church_IS_003 (2)_25
+  - first:
+      213: -3225360155624983613
+    second: Church_IS_003 (2)_26
+  - first:
+      213: -2371718999193932399
+    second: Church_IS_003 (2)_27
+  - first:
+      213: -6374461599322863471
+    second: Church_IS_003 (2)_28
+  - first:
+      213: 9155597744135419629
+    second: Church_IS_003 (2)_29
+  - first:
+      213: 5788017700045741734
+    second: Church_IS_003 (2)_30
+  - first:
+      213: -4921568183893755991
+    second: Church_IS_003 (2)_31
+  - first:
+      213: -5112477768179776255
+    second: Church_IS_003 (2)_32
+  - first:
+      213: -1822855513158379303
+    second: Church_IS_003 (2)_33
+  - first:
+      213: 4913896327366553562
+    second: Church_IS_003 (2)_34
+  - first:
+      213: -3851600571848770729
+    second: Church_IS_003 (2)_35
+  - first:
+      213: -5650572017464537861
+    second: Church_IS_003 (2)_36
+  - first:
+      213: 3818563823553857332
+    second: Church_IS_003 (2)_37
+  - first:
+      213: 6718774485142961513
+    second: Church_IS_003 (2)_38
+  - first:
+      213: -7109520220816036679
+    second: Church_IS_003 (2)_39
+  - first:
+      213: -4112427846069395089
+    second: Church_IS_003 (2)_40
+  - first:
+      213: 8778584214010225201
+    second: Church_IS_003 (2)_41
+  - first:
+      213: 5105764630512995114
+    second: Church_IS_003 (2)_42
+  - first:
+      213: -7163265239878478835
+    second: Church_IS_003 (2)_43
+  - first:
+      213: -1169307319276020874
+    second: Church_IS_003 (2)_44
+  - first:
+      213: -658249057268317065
+    second: Church_IS_003 (2)_45
+  - first:
+      213: -6429513705212765552
+    second: Church_IS_003 (2)_46
+  - first:
+      213: 5010976368441773445
+    second: Church_IS_003 (2)_47
+  - first:
+      213: 3454428350063924625
+    second: Church_IS_003 (2)_48
+  - first:
+      213: 5213962062887532086
+    second: Church_IS_003 (2)_49
+  - first:
+      213: -8083485413614814572
+    second: Church_IS_003 (2)_50
+  - first:
+      213: -431569217617031203
+    second: Church_IS_003 (2)_51
+  - first:
+      213: 7163848800168530420
+    second: Church_IS_003 (2)_52
+  - first:
+      213: 1914237593369452024
+    second: Church_IS_003 (2)_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_0
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1295
+        width: 61
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2517037ee8fc160800000000000000
+      internalID: 7048009065459438318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_1
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 1216
+        width: 60
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a871d13f0df316470800000000000000
+      internalID: 8386054147805091722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_2
+      rect:
+        serializedVersion: 2
+        x: 4792
+        y: 1183
+        width: 61
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518e1d76793b56dc0800000000000000
+      internalID: -3646310860423305195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_3
+      rect:
+        serializedVersion: 2
+        x: 4909
+        y: 1183
+        width: 61
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595a3fc8d62fa8d90800000000000000
+      internalID: -7094591710638660203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_4
+      rect:
+        serializedVersion: 2
+        x: 5704
+        y: 959
+        width: 574
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d476219758fe37e60800000000000000
+      internalID: 7958968323034736461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_5
+      rect:
+        serializedVersion: 2
+        x: 6145
+        y: 1108
+        width: 167
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f998e370e24f1de0800000000000000
+      internalID: -1360295030657869320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_6
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 1143
+        width: 6
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db76112364b58adc0800000000000000
+      internalID: -3627549142801094723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_7
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 847
+        width: 814
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ce7796e9f772100800000000000000
+      internalID: 83175436480670818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_8
+      rect:
+        serializedVersion: 2
+        x: 4378
+        y: 1104
+        width: 60
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41b042a4611573a0800000000000000
+      internalID: -6668404549335600818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_9
+      rect:
+        serializedVersion: 2
+        x: 4495
+        y: 1104
+        width: 60
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123369ede88f3cc40800000000000000
+      internalID: 5531538059844530977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_10
+      rect:
+        serializedVersion: 2
+        x: 3391
+        y: 1054
+        width: 62
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be02509db5df05d90800000000000000
+      internalID: -7110905240693169941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_11
+      rect:
+        serializedVersion: 2
+        x: 4334
+        y: 735
+        width: 931
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66f8eb6f17813950800000000000000
+      internalID: 6427066712258573930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_12
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 978
+        width: 62
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf98a332ceb89950800000000000000
+      internalID: 6456119807135227841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_13
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 854
+        width: 133
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c973e9696db599a40800000000000000
+      internalID: 5375428607451477916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_14
+      rect:
+        serializedVersion: 2
+        x: 2870
+        y: 983
+        width: 61
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f073960344ccae0800000000000000
+      internalID: -1527771198871105706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_15
+      rect:
+        serializedVersion: 2
+        x: 2938
+        y: 729
+        width: 615
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66ef872e5e544650800000000000000
+      internalID: 6216197144161805933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_16
+      rect:
+        serializedVersion: 2
+        x: 5313
+        y: 978
+        width: 62
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc3f356f85f58f10800000000000000
+      internalID: 2271491583306054875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_17
+      rect:
+        serializedVersion: 2
+        x: 6768
+        y: 983
+        width: 61
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c80ce92bf9d9500800000000000000
+      internalID: 404655131049626696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_18
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 909
+        width: 57
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73d17c48bab00d20800000000000000
+      internalID: 3242797032426034045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_19
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 817
+        width: 54
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3a2f146114ddae0800000000000000
+      internalID: -1522989535129852951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_20
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 799
+        width: 161
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51fd08a6dd335110800000000000000
+      internalID: 1248409513863541085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_21
+      rect:
+        serializedVersion: 2
+        x: 2545
+        y: 852
+        width: 52
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f566bccbc119bf380800000000000000
+      internalID: -8936389482974058913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_22
+      rect:
+        serializedVersion: 2
+        x: 3812
+        y: 828
+        width: 53
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2704de6692657d0800000000000000
+      internalID: -2930108985514102091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_23
+      rect:
+        serializedVersion: 2
+        x: 4106
+        y: 817
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac7826a57c85c7d0800000000000000
+      internalID: -2898756348216312669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_24
+      rect:
+        serializedVersion: 2
+        x: 4223
+        y: 817
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534dc62dc80124290800000000000000
+      internalID: -7907739798697356235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_25
+      rect:
+        serializedVersion: 2
+        x: 5260
+        y: 799
+        width: 161
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad22805446dec7490800000000000000
+      internalID: -7747056244073422118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_26
+      rect:
+        serializedVersion: 2
+        x: 6443
+        y: 852
+        width: 52
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c33643f6083d33d0800000000000000
+      internalID: -3225360155624983613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_27
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 671
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d200ad226f51fd0800000000000000
+      internalID: -2371718999193932399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_28
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 700
+        width: 244
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1980ef1e2fc5987a0800000000000000
+      internalID: -6374461599322863471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_29
+      rect:
+        serializedVersion: 2
+        x: 2586
+        y: 692
+        width: 66
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de63f8dc3a73f0f70800000000000000
+      internalID: 9155597744135419629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_30
+      rect:
+        serializedVersion: 2
+        x: 2667
+        y: 708
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae56e49e6b235050800000000000000
+      internalID: 5788017700045741734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_31
+      rect:
+        serializedVersion: 2
+        x: 3386
+        y: 467
+        width: 521
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7f525ffc313bbb0800000000000000
+      internalID: -4921568183893755991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_32
+      rect:
+        serializedVersion: 2
+        x: 4024
+        y: 671
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10500919e84dc09b0800000000000000
+      internalID: -5112477768179776255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_33
+      rect:
+        serializedVersion: 2
+        x: 4141
+        y: 671
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d81555919ae3b6e0800000000000000
+      internalID: -1822855513158379303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_34
+      rect:
+        serializedVersion: 2
+        x: 5369
+        y: 700
+        width: 244
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adfa7cfbcaaa13440800000000000000
+      internalID: 4913896327366553562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_35
+      rect:
+        serializedVersion: 2
+        x: 6484
+        y: 692
+        width: 66
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b3342cfad5c8ac0800000000000000
+      internalID: -3851600571848770729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_36
+      rect:
+        serializedVersion: 2
+        x: 6565
+        y: 708
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc834920b22591b0800000000000000
+      internalID: -5650572017464537861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_37
+      rect:
+        serializedVersion: 2
+        x: 6836
+        y: 653
+        width: 105
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437c51fd0934ef430800000000000000
+      internalID: 3818563823553857332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_38
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 576
+        width: 54
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d77e0fbc1ed3d50800000000000000
+      internalID: 6718774485142961513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_39
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 605
+        width: 11
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bcadcae609e55d90800000000000000
+      internalID: -7109520220816036679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_40
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 0
+        width: 3022
+        height: 638
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61eb9e99a8bde6c0800000000000000
+      internalID: -4112427846069395089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_41
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 380
+        width: 615
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1326eeae4dbc3d970800000000000000
+      internalID: 8778584214010225201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_42
+      rect:
+        serializedVersion: 2
+        x: 3941
+        y: 576
+        width: 54
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b0b7441e15bd640800000000000000
+      internalID: 5105764630512995114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_43
+      rect:
+        serializedVersion: 2
+        x: 4058
+        y: 576
+        width: 54
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04d3298738f69c90800000000000000
+      internalID: -7163265239878478835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_44
+      rect:
+        serializedVersion: 2
+        x: 4178
+        y: 597
+        width: 59
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67bd9493039c5cfe0800000000000000
+      internalID: -1169307319276020874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_45
+      rect:
+        serializedVersion: 2
+        x: 4295
+        y: 597
+        width: 59
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77449cf48fd6dd6f0800000000000000
+      internalID: -658249057268317065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_46
+      rect:
+        serializedVersion: 2
+        x: 4388
+        y: 620
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a9942a957c5c6a0800000000000000
+      internalID: -6429513705212765552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_47
+      rect:
+        serializedVersion: 2
+        x: 4890
+        y: 0
+        width: 2051
+        height: 638
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d49d235709a8540800000000000000
+      internalID: 5010976368441773445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_48
+      rect:
+        serializedVersion: 2
+        x: 5211
+        y: 380
+        width: 615
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1955993384890ff20800000000000000
+      internalID: 3454428350063924625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_49
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 169
+        width: 574
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63636c61fd6bb5840800000000000000
+      internalID: 5213962062887532086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_50
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 318
+        width: 167
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49aff6e28d0b1df80800000000000000
+      internalID: -8083485413614814572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_51
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 151
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf81f74512c20af0800000000000000
+      internalID: -431569217617031203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_52
+      rect:
+        serializedVersion: 2
+        x: 4740
+        y: 151
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f157ae278a1b6360800000000000000
+      internalID: 7163848800168530420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church_IS_003 (2)_53
+      rect:
+        serializedVersion: 2
+        x: 4857
+        y: 151
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd1c78f2fcb09a10800000000000000
+      internalID: 1914237593369452024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Church_IS_003 (2)_0: 7048009065459438318
+      Church_IS_003 (2)_1: 8386054147805091722
+      Church_IS_003 (2)_10: -7110905240693169941
+      Church_IS_003 (2)_11: 6427066712258573930
+      Church_IS_003 (2)_12: 6456119807135227841
+      Church_IS_003 (2)_13: 5375428607451477916
+      Church_IS_003 (2)_14: -1527771198871105706
+      Church_IS_003 (2)_15: 6216197144161805933
+      Church_IS_003 (2)_16: 2271491583306054875
+      Church_IS_003 (2)_17: 404655131049626696
+      Church_IS_003 (2)_18: 3242797032426034045
+      Church_IS_003 (2)_19: -1522989535129852951
+      Church_IS_003 (2)_2: -3646310860423305195
+      Church_IS_003 (2)_20: 1248409513863541085
+      Church_IS_003 (2)_21: -8936389482974058913
+      Church_IS_003 (2)_22: -2930108985514102091
+      Church_IS_003 (2)_23: -2898756348216312669
+      Church_IS_003 (2)_24: -7907739798697356235
+      Church_IS_003 (2)_25: -7747056244073422118
+      Church_IS_003 (2)_26: -3225360155624983613
+      Church_IS_003 (2)_27: -2371718999193932399
+      Church_IS_003 (2)_28: -6374461599322863471
+      Church_IS_003 (2)_29: 9155597744135419629
+      Church_IS_003 (2)_3: -7094591710638660203
+      Church_IS_003 (2)_30: 5788017700045741734
+      Church_IS_003 (2)_31: -4921568183893755991
+      Church_IS_003 (2)_32: -5112477768179776255
+      Church_IS_003 (2)_33: -1822855513158379303
+      Church_IS_003 (2)_34: 4913896327366553562
+      Church_IS_003 (2)_35: -3851600571848770729
+      Church_IS_003 (2)_36: -5650572017464537861
+      Church_IS_003 (2)_37: 3818563823553857332
+      Church_IS_003 (2)_38: 6718774485142961513
+      Church_IS_003 (2)_39: -7109520220816036679
+      Church_IS_003 (2)_4: 7958968323034736461
+      Church_IS_003 (2)_40: -4112427846069395089
+      Church_IS_003 (2)_41: 8778584214010225201
+      Church_IS_003 (2)_42: 5105764630512995114
+      Church_IS_003 (2)_43: -7163265239878478835
+      Church_IS_003 (2)_44: -1169307319276020874
+      Church_IS_003 (2)_45: -658249057268317065
+      Church_IS_003 (2)_46: -6429513705212765552
+      Church_IS_003 (2)_47: 5010976368441773445
+      Church_IS_003 (2)_48: 3454428350063924625
+      Church_IS_003 (2)_49: 5213962062887532086
+      Church_IS_003 (2)_5: -1360295030657869320
+      Church_IS_003 (2)_50: -8083485413614814572
+      Church_IS_003 (2)_51: -431569217617031203
+      Church_IS_003 (2)_52: 7163848800168530420
+      Church_IS_003 (2)_53: 1914237593369452024
+      Church_IS_003 (2)_6: -3627549142801094723
+      Church_IS_003 (2)_7: 83175436480670818
+      Church_IS_003 (2)_8: -6668404549335600818
+      Church_IS_003 (2)_9: 5531538059844530977
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

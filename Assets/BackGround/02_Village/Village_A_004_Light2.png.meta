@@ -1,0 +1,4966 @@
+fileFormatVersion: 2
+guid: 024d45f1e4ed7c742a53ec62c95e2d55
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2180969992268948684
+    second: Village_A_004_3_0
+  - first:
+      213: -3235936613908014929
+    second: Village_A_004_3_1
+  - first:
+      213: -1526461373033401027
+    second: Village_A_004_3_2
+  - first:
+      213: -3558964851047108810
+    second: Village_A_004_3_3
+  - first:
+      213: 4396716709372397265
+    second: Village_A_004_3_4
+  - first:
+      213: -326930580256474457
+    second: Village_A_004_3_5
+  - first:
+      213: -7906936581593418071
+    second: Village_A_004_3_6
+  - first:
+      213: -7065712471411673142
+    second: Village_A_004_3_7
+  - first:
+      213: -6619600163567685717
+    second: Village_A_004_3_8
+  - first:
+      213: 846392690959009363
+    second: Village_A_004_3_9
+  - first:
+      213: 5563987112189819245
+    second: Village_A_004_3_10
+  - first:
+      213: -7765730535067829079
+    second: Village_A_004_3_11
+  - first:
+      213: -8876507041923593868
+    second: Village_A_004_3_12
+  - first:
+      213: -5592371242108897760
+    second: Village_A_004_3_13
+  - first:
+      213: 8851129902534051022
+    second: Village_A_004_3_14
+  - first:
+      213: -657343493163663275
+    second: Village_A_004_3_15
+  - first:
+      213: -4277025976680542132
+    second: Village_A_004_3_16
+  - first:
+      213: 3188890535219752964
+    second: Village_A_004_3_17
+  - first:
+      213: 3699871791439670147
+    second: Village_A_004_3_18
+  - first:
+      213: 3916095604943424552
+    second: Village_A_004_3_19
+  - first:
+      213: 573734090237455182
+    second: Village_A_004_3_20
+  - first:
+      213: -9195981735781366842
+    second: Village_A_004_3_21
+  - first:
+      213: 1484257022366071246
+    second: Village_A_004_3_22
+  - first:
+      213: 4391439479389887125
+    second: Village_A_004_3_23
+  - first:
+      213: -4323009685895556921
+    second: Village_A_004_3_24
+  - first:
+      213: -4988217133555321546
+    second: Village_A_004_3_25
+  - first:
+      213: -6325289807576447011
+    second: Village_A_004_3_26
+  - first:
+      213: 2162008296677852598
+    second: Village_A_004_3_27
+  - first:
+      213: -1465759223905953025
+    second: Village_A_004_3_28
+  - first:
+      213: 1811775720735801747
+    second: Village_A_004_3_29
+  - first:
+      213: 572457555268818217
+    second: Village_A_004_3_30
+  - first:
+      213: 5504919644029869975
+    second: Village_A_004_3_31
+  - first:
+      213: -7944009767228996991
+    second: Village_A_004_3_32
+  - first:
+      213: 760863266199693062
+    second: Village_A_004_3_33
+  - first:
+      213: -7991942283791316340
+    second: Village_A_004_3_34
+  - first:
+      213: -331573452480167725
+    second: Village_A_004_3_35
+  - first:
+      213: -8520149662120982189
+    second: Village_A_004_3_36
+  - first:
+      213: -3475642212622849381
+    second: Village_A_004_3_37
+  - first:
+      213: 3166027866481448727
+    second: Village_A_004_3_38
+  - first:
+      213: 6679528956514680305
+    second: Village_A_004_3_39
+  - first:
+      213: -8510422464887144653
+    second: Village_A_004_3_40
+  - first:
+      213: 4665610527609171591
+    second: Village_A_004_3_41
+  - first:
+      213: 480897244033671365
+    second: Village_A_004_3_42
+  - first:
+      213: -1208655446653842970
+    second: Village_A_004_3_43
+  - first:
+      213: -7690506799399277523
+    second: Village_A_004_3_44
+  - first:
+      213: 6039683636360303480
+    second: Village_A_004_3_45
+  - first:
+      213: 6271475073664632196
+    second: Village_A_004_3_46
+  - first:
+      213: -2755965754093056805
+    second: Village_A_004_3_47
+  - first:
+      213: -9139571785700341469
+    second: Village_A_004_3_48
+  - first:
+      213: 5254983943952990573
+    second: Village_A_004_3_49
+  - first:
+      213: 1534691103571663679
+    second: Village_A_004_3_50
+  - first:
+      213: -2526031001750382265
+    second: Village_A_004_3_51
+  - first:
+      213: 219956639045108496
+    second: Village_A_004_3_52
+  - first:
+      213: 1323733472930291544
+    second: Village_A_004_3_53
+  - first:
+      213: 1266000651180541450
+    second: Village_A_004_3_54
+  - first:
+      213: 3021382321771024861
+    second: Village_A_004_3_55
+  - first:
+      213: 4498065372086037094
+    second: Village_A_004_3_56
+  - first:
+      213: -260912519985387961
+    second: Village_A_004_3_57
+  - first:
+      213: -1102026000979439902
+    second: Village_A_004_3_58
+  - first:
+      213: -4418922227279286335
+    second: Village_A_004_3_59
+  - first:
+      213: -2967815202044386026
+    second: Village_A_004_3_60
+  - first:
+      213: 897815270927369063
+    second: Village_A_004_3_61
+  - first:
+      213: -6851379818399780364
+    second: Village_A_004_3_62
+  - first:
+      213: -3584659591012741126
+    second: Village_A_004_3_63
+  - first:
+      213: 5402646789327176747
+    second: Village_A_004_3_64
+  - first:
+      213: -7443679882426718264
+    second: Village_A_004_3_65
+  - first:
+      213: 2921606574116976608
+    second: Village_A_004_3_66
+  - first:
+      213: 8264934627740753664
+    second: Village_A_004_3_67
+  - first:
+      213: 534113764586630637
+    second: Village_A_004_3_68
+  - first:
+      213: -8887488854853879545
+    second: Village_A_004_3_69
+  - first:
+      213: 2984868057659917150
+    second: Village_A_004_3_70
+  - first:
+      213: 3530282679193273316
+    second: Village_A_004_3_71
+  - first:
+      213: 6587799572473271227
+    second: Village_A_004_3_72
+  - first:
+      213: -298936996092512756
+    second: Village_A_004_3_73
+  - first:
+      213: 7346789097711669625
+    second: Village_A_004_3_74
+  - first:
+      213: -4073010279664582177
+    second: Village_A_004_3_75
+  - first:
+      213: -932314498364382352
+    second: Village_A_004_3_76
+  - first:
+      213: -9124373239164559701
+    second: Village_A_004_3_77
+  - first:
+      213: 3226883918510276474
+    second: Village_A_004_3_78
+  - first:
+      213: 9136960006462217614
+    second: Village_A_004_3_79
+  - first:
+      213: -1357446098391136251
+    second: Village_A_004_3_80
+  - first:
+      213: 4122447431692592085
+    second: Village_A_004_3_81
+  - first:
+      213: -6267976492425175194
+    second: Village_A_004_3_82
+  - first:
+      213: 7792685498142673850
+    second: Village_A_004_3_83
+  - first:
+      213: -9050667393222244514
+    second: Village_A_004_3_84
+  - first:
+      213: -3155291793299068905
+    second: Village_A_004_3_85
+  - first:
+      213: -8842324138940869731
+    second: Village_A_004_3_86
+  - first:
+      213: -175525407044633867
+    second: Village_A_004_3_87
+  - first:
+      213: 341670935616454226
+    second: Village_A_004_3_88
+  - first:
+      213: -7409362997268228468
+    second: Village_A_004_3_89
+  - first:
+      213: 1130432634847728152
+    second: Village_A_004_3_90
+  - first:
+      213: 1297747497157510618
+    second: Village_A_004_3_91
+  - first:
+      213: 4644927454613621608
+    second: Village_A_004_3_92
+  - first:
+      213: -7579125322203153178
+    second: Village_A_004_3_93
+  - first:
+      213: -5189578312814706969
+    second: Village_A_004_3_94
+  - first:
+      213: 7967511100878304969
+    second: Village_A_004_3_95
+  - first:
+      213: -7386168870472708342
+    second: Village_A_004_3_96
+  - first:
+      213: 8879302148601821405
+    second: Village_A_004_3_97
+  - first:
+      213: -6620632885298451146
+    second: Village_A_004_3_98
+  - first:
+      213: 118708235910683773
+    second: Village_A_004_3_99
+  - first:
+      213: -7868377544044996665
+    second: Village_A_004_3_100
+  - first:
+      213: 2265092009345434020
+    second: Village_A_004_3_101
+  - first:
+      213: -5040845041834473723
+    second: Village_A_004_3_102
+  - first:
+      213: -6375053434078017583
+    second: Village_A_004_3_103
+  - first:
+      213: 3624577772012590580
+    second: Village_A_004_3_104
+  - first:
+      213: -7534477303321950264
+    second: Village_A_004_3_105
+  - first:
+      213: 8084621313724918944
+    second: Village_A_004_3_106
+  - first:
+      213: 487977296211228297
+    second: Village_A_004_3_107
+  - first:
+      213: -5656937117062266099
+    second: Village_A_004_3_108
+  - first:
+      213: -8809086702078788761
+    second: Village_A_004_3_109
+  - first:
+      213: -1676827694074325008
+    second: Village_A_004_3_110
+  - first:
+      213: 2276537921364704407
+    second: Village_A_004_3_111
+  - first:
+      213: 7699829139966884147
+    second: Village_A_004_3_112
+  - first:
+      213: -5455668578425775332
+    second: Village_A_004_3_113
+  - first:
+      213: 862949053947072064
+    second: Village_A_004_3_114
+  - first:
+      213: -8201420901857775922
+    second: Village_A_004_3_115
+  - first:
+      213: 997216593580488395
+    second: Village_A_004_3_116
+  - first:
+      213: -462108797604080194
+    second: Village_A_004_3_117
+  - first:
+      213: 7962995563642560079
+    second: Village_A_004_3_118
+  - first:
+      213: 2986939960191112189
+    second: Village_A_004_3_119
+  - first:
+      213: 5210330139544484815
+    second: Village_A_004_3_120
+  - first:
+      213: -5704152420231681182
+    second: Village_A_004_3_121
+  - first:
+      213: -3398236604337276599
+    second: Village_A_004_3_122
+  - first:
+      213: 167957058121207041
+    second: Village_A_004_3_123
+  - first:
+      213: 8268467615024915868
+    second: Village_A_004_3_124
+  - first:
+      213: 8661056033852776568
+    second: Village_A_004_3_125
+  - first:
+      213: -2596413957216535685
+    second: Village_A_004_3_126
+  - first:
+      213: 5234677965443247348
+    second: Village_A_004_3_127
+  - first:
+      213: -9221144249439172972
+    second: Village_A_004_3_128
+  - first:
+      213: -4806478288708239864
+    second: Village_A_004_3_129
+  - first:
+      213: 5464481450292692275
+    second: Village_A_004_3_130
+  - first:
+      213: -2817121982748905483
+    second: Village_A_004_3_131
+  - first:
+      213: -3092764257462878557
+    second: Village_A_004_3_132
+  - first:
+      213: 3504554915380574222
+    second: Village_A_004_3_133
+  - first:
+      213: -3163583641090190047
+    second: Village_A_004_3_134
+  - first:
+      213: 5600186572991318983
+    second: Village_A_004_3_135
+  - first:
+      213: 8736386245459365562
+    second: Village_A_004_3_136
+  - first:
+      213: -1124243476584378193
+    second: Village_A_004_3_137
+  - first:
+      213: 914758347832598872
+    second: Village_A_004_3_138
+  - first:
+      213: 8854580693778411373
+    second: Village_A_004_3_139
+  - first:
+      213: 1075463719086100808
+    second: Village_A_004_3_140
+  - first:
+      213: -1551047542098961637
+    second: Village_A_004_3_141
+  - first:
+      213: -4618308330266646776
+    second: Village_A_004_3_142
+  - first:
+      213: 5996191280653973724
+    second: Village_A_004_3_143
+  - first:
+      213: 2880833733120453317
+    second: Village_A_004_3_144
+  - first:
+      213: 2898986454977484923
+    second: Village_A_004_3_145
+  - first:
+      213: -807632374796682444
+    second: Village_A_004_3_146
+  - first:
+      213: -8042699695306259216
+    second: Village_A_004_3_147
+  - first:
+      213: -6539055283351231970
+    second: Village_A_004_3_148
+  - first:
+      213: 2245546030366095824
+    second: Village_A_004_3_149
+  - first:
+      213: 7475910702782063268
+    second: Village_A_004_3_150
+  - first:
+      213: 7546117098330188771
+    second: Village_A_004_3_151
+  - first:
+      213: 8617288081684798814
+    second: Village_A_004_3_152
+  - first:
+      213: 7939909462680473235
+    second: Village_A_004_3_153
+  - first:
+      213: 5704133143959978178
+    second: Village_A_004_3_154
+  - first:
+      213: 6455745156451246350
+    second: Village_A_004_3_155
+  - first:
+      213: -6560917647512970909
+    second: Village_A_004_3_156
+  - first:
+      213: 6699921141228765308
+    second: Village_A_004_3_157
+  - first:
+      213: -6481026521913423968
+    second: Village_A_004_3_158
+  - first:
+      213: -8170246383671885979
+    second: Village_A_004_3_159
+  - first:
+      213: 9060444650111750866
+    second: Village_A_004_3_160
+  - first:
+      213: -8618641034947411351
+    second: Village_A_004_3_161
+  - first:
+      213: 3521973513871195984
+    second: Village_A_004_3_162
+  - first:
+      213: -4470466581120118936
+    second: Village_A_004_3_163
+  - first:
+      213: 1779567838617454147
+    second: Village_A_004_3_164
+  - first:
+      213: -3236416527998378124
+    second: Village_A_004_3_165
+  - first:
+      213: 4490382756904511889
+    second: Village_A_004_3_166
+  - first:
+      213: 4184311205661155791
+    second: Village_A_004_3_167
+  - first:
+      213: 5768906546960393985
+    second: Village_A_004_3_168
+  - first:
+      213: 4766176398171641611
+    second: Village_A_004_3_169
+  - first:
+      213: -1792336591152940378
+    second: Village_A_004_3_170
+  - first:
+      213: -808531771345427569
+    second: Village_A_004_3_171
+  - first:
+      213: -8841450203446980963
+    second: Village_A_004_3_172
+  - first:
+      213: -7186593418653407616
+    second: Village_A_004_3_173
+  - first:
+      213: 746683082469185730
+    second: Village_A_004_3_174
+  - first:
+      213: 1556958542720426273
+    second: Village_A_004_3_175
+  - first:
+      213: -3146361911421422959
+    second: Village_A_004_3_176
+  - first:
+      213: 4809319163215134228
+    second: Village_A_004_3_177
+  - first:
+      213: -6093138731218969041
+    second: Village_A_004_3_178
+  - first:
+      213: 7109415815687281473
+    second: Village_A_004_3_179
+  - first:
+      213: -7202739212596150997
+    second: Village_A_004_3_180
+  - first:
+      213: 1496408021849536516
+    second: Village_A_004_3_181
+  - first:
+      213: -4432699735800302824
+    second: Village_A_004_3_182
+  - first:
+      213: -5702046979057688227
+    second: Village_A_004_3_183
+  - first:
+      213: 3008378846488569100
+    second: Village_A_004_3_184
+  - first:
+      213: 6261252280187552580
+    second: Village_A_004_3_185
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Village_A_004_3_0
+      rect:
+        serializedVersion: 2
+        x: 3757
+        y: 1132
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc42af617ac544e10800000000000000
+      internalID: 2180969992268948684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_1
+      rect:
+        serializedVersion: 2
+        x: 3760
+        y: 1112
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8155c5bc4a713d0800000000000000
+      internalID: -3235936613908014929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_2
+      rect:
+        serializedVersion: 2
+        x: 3766
+        y: 1095
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d353df0087be0dae0800000000000000
+      internalID: -1526461373033401027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_3
+      rect:
+        serializedVersion: 2
+        x: 3771
+        y: 1078
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f6c3df2540c9ec0800000000000000
+      internalID: -3558964851047108810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_4
+      rect:
+        serializedVersion: 2
+        x: 3473
+        y: 1053
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d68a286d86440d30800000000000000
+      internalID: 4396716709372397265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_5
+      rect:
+        serializedVersion: 2
+        x: 3774
+        y: 1058
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aab9919e52867bf0800000000000000
+      internalID: -326930580256474457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_6
+      rect:
+        serializedVersion: 2
+        x: 3781
+        y: 1025
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a63590621be44290800000000000000
+      internalID: -7906936581593418071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_7
+      rect:
+        serializedVersion: 2
+        x: 3481
+        y: 978
+        width: 17
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7b57861fb81fd90800000000000000
+      internalID: -7065712471411673142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_8
+      rect:
+        serializedVersion: 2
+        x: 3789
+        y: 1012
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf2e6f29b47224a0800000000000000
+      internalID: -6619600163567685717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_9
+      rect:
+        serializedVersion: 2
+        x: 3830
+        y: 987
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35649150badfebb00800000000000000
+      internalID: 846392690959009363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_10
+      rect:
+        serializedVersion: 2
+        x: 5161
+        y: 905
+        width: 67
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69fcec9cc0473d40800000000000000
+      internalID: 5563987112189819245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_11
+      rect:
+        serializedVersion: 2
+        x: 3795
+        y: 1002
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9acb0e319359a3490800000000000000
+      internalID: -7765730535067829079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_12
+      rect:
+        serializedVersion: 2
+        x: 3796
+        y: 995
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47904e700ef40d480800000000000000
+      internalID: -8876507041923593868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_13
+      rect:
+        serializedVersion: 2
+        x: 3799
+        y: 989
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0263df52cf7e362b0800000000000000
+      internalID: -5592371242108897760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_14
+      rect:
+        serializedVersion: 2
+        x: 3481
+        y: 973
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4416540c785da70800000000000000
+      internalID: 8851129902534051022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_15
+      rect:
+        serializedVersion: 2
+        x: 3489
+        y: 962
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550c0926395a0e6f0800000000000000
+      internalID: -657343493163663275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_16
+      rect:
+        serializedVersion: 2
+        x: 3801
+        y: 970
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4096dce883f4a4c0800000000000000
+      internalID: -4277025976680542132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_17
+      rect:
+        serializedVersion: 2
+        x: 3491
+        y: 902
+        width: 29
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400f06bdb07314c20800000000000000
+      internalID: 3188890535219752964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_18
+      rect:
+        serializedVersion: 2
+        x: 3798
+        y: 939
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38bef33aac5985330800000000000000
+      internalID: 3699871791439670147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_19
+      rect:
+        serializedVersion: 2
+        x: 3507
+        y: 823
+        width: 39
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c0f1f4434c85630800000000000000
+      internalID: 3916095604943424552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_20
+      rect:
+        serializedVersion: 2
+        x: 3737
+        y: 861
+        width: 23
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ba2248d1056f700800000000000000
+      internalID: 573734090237455182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_21
+      rect:
+        serializedVersion: 2
+        x: 4959
+        y: 840
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c385cd655f416080800000000000000
+      internalID: -9195981735781366842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_22
+      rect:
+        serializedVersion: 2
+        x: 4990
+        y: 848
+        width: 29
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9328dd5e3299410800000000000000
+      internalID: 1484257022366071246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_23
+      rect:
+        serializedVersion: 2
+        x: 5013
+        y: 840
+        width: 35
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a19ad80f681fc30800000000000000
+      internalID: 4391439479389887125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_24
+      rect:
+        serializedVersion: 2
+        x: 5220
+        y: 878
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c05f9f48959104c0800000000000000
+      internalID: -4323009685895556921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_25
+      rect:
+        serializedVersion: 2
+        x: 5236
+        y: 861
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635faeb12fa46cab0800000000000000
+      internalID: -4988217133555321546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_26
+      rect:
+        serializedVersion: 2
+        x: 4923
+        y: 828
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7c10ece6e0838a0800000000000000
+      internalID: -6325289807576447011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_27
+      rect:
+        serializedVersion: 2
+        x: 4948
+        y: 825
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b54eec471ff00e10800000000000000
+      internalID: 2162008296677852598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_28
+      rect:
+        serializedVersion: 2
+        x: 4995
+        y: 809
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa55d470c398abe0800000000000000
+      internalID: -1465759223905953025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_29
+      rect:
+        serializedVersion: 2
+        x: 5033
+        y: 827
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39182273b68b42910800000000000000
+      internalID: 1811775720735801747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_30
+      rect:
+        serializedVersion: 2
+        x: 5070
+        y: 827
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92559ce0d17c1f700800000000000000
+      internalID: 572457555268818217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_31
+      rect:
+        serializedVersion: 2
+        x: 3550
+        y: 766
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f587bff37656c40800000000000000
+      internalID: 5504919644029869975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_32
+      rect:
+        serializedVersion: 2
+        x: 3658
+        y: 744
+        width: 30
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1820514b43531c190800000000000000
+      internalID: -7944009767228996991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_33
+      rect:
+        serializedVersion: 2
+        x: 4908
+        y: 790
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607e9700c112f8a00800000000000000
+      internalID: 760863266199693062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_34
+      rect:
+        serializedVersion: 2
+        x: 4945
+        y: 797
+        width: 42
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ac13506dae61190800000000000000
+      internalID: -7991942283791316340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_35
+      rect:
+        serializedVersion: 2
+        x: 5024
+        y: 797
+        width: 42
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d048f3a3b3066bf0800000000000000
+      internalID: -331573452480167725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_36
+      rect:
+        serializedVersion: 2
+        x: 5085
+        y: 784
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3594d14260952c980800000000000000
+      internalID: -8520149662120982189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_37
+      rect:
+        serializedVersion: 2
+        x: 4964
+        y: 771
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a234682d904cfc0800000000000000
+      internalID: -3475642212622849381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_38
+      rect:
+        serializedVersion: 2
+        x: 5027
+        y: 772
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7175d9af19dffeb20800000000000000
+      internalID: 3166027866481448727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_39
+      rect:
+        serializedVersion: 2
+        x: 3534
+        y: 673
+        width: 14
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd3eff323472bc50800000000000000
+      internalID: 6679528956514680305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_40
+      rect:
+        serializedVersion: 2
+        x: 3684
+        y: 723
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33fb5ebbbd7e4e980800000000000000
+      internalID: -8510422464887144653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_41
+      rect:
+        serializedVersion: 2
+        x: 3898
+        y: 728
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ea77e2e049fb040800000000000000
+      internalID: 4665610527609171591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_42
+      rect:
+        serializedVersion: 2
+        x: 3919
+        y: 731
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0671cde7d7ca600800000000000000
+      internalID: 480897244033671365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_43
+      rect:
+        serializedVersion: 2
+        x: 4104
+        y: 719
+        width: 27
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e94b56664ef93fe0800000000000000
+      internalID: -1208655446653842970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_44
+      rect:
+        serializedVersion: 2
+        x: 4132
+        y: 738
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c641fdfc4d54590800000000000000
+      internalID: -7690506799399277523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_45
+      rect:
+        serializedVersion: 2
+        x: 4154
+        y: 734
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 873def4844441d350800000000000000
+      internalID: 6039683636360303480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_46
+      rect:
+        serializedVersion: 2
+        x: 4321
+        y: 733
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4854f7f0a51c80750800000000000000
+      internalID: 6271475073664632196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_47
+      rect:
+        serializedVersion: 2
+        x: 4341
+        y: 732
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc44269fb7d0c9d0800000000000000
+      internalID: -2755965754093056805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_48
+      rect:
+        serializedVersion: 2
+        x: 4366
+        y: 733
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329062a62e7b92180800000000000000
+      internalID: -9139571785700341469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_49
+      rect:
+        serializedVersion: 2
+        x: 4532
+        y: 733
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6103bf0e047de840800000000000000
+      internalID: 5254983943952990573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_50
+      rect:
+        serializedVersion: 2
+        x: 4553
+        y: 732
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b57547d615c4510800000000000000
+      internalID: 1534691103571663679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_51
+      rect:
+        serializedVersion: 2
+        x: 4575
+        y: 732
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7495b09ff2cb1fcd0800000000000000
+      internalID: -2526031001750382265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_52
+      rect:
+        serializedVersion: 2
+        x: 4743
+        y: 733
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013c548d5617d0300800000000000000
+      internalID: 219956639045108496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_53
+      rect:
+        serializedVersion: 2
+        x: 4765
+        y: 732
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85fdd478498de5210800000000000000
+      internalID: 1323733472930291544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_54
+      rect:
+        serializedVersion: 2
+        x: 4787
+        y: 732
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06870b72ecb19110800000000000000
+      internalID: 1266000651180541450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_55
+      rect:
+        serializedVersion: 2
+        x: 4925
+        y: 741
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd19ec3b63b1ee920800000000000000
+      internalID: 3021382321771024861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_56
+      rect:
+        serializedVersion: 2
+        x: 4994
+        y: 741
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a6ca7cf965c6e30800000000000000
+      internalID: 4498065372086037094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_57
+      rect:
+        serializedVersion: 2
+        x: 5063
+        y: 741
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746a1d8027d016cf0800000000000000
+      internalID: -260912519985387961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_58
+      rect:
+        serializedVersion: 2
+        x: 3694
+        y: 703
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee406ed031d4b0f0800000000000000
+      internalID: -1102026000979439902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_59
+      rect:
+        serializedVersion: 2
+        x: 3896
+        y: 716
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cfa0f095a5dca2c0800000000000000
+      internalID: -4418922227279286335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_60
+      rect:
+        serializedVersion: 2
+        x: 3951
+        y: 720
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615e3234cc330d6d0800000000000000
+      internalID: -2967815202044386026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_61
+      rect:
+        serializedVersion: 2
+        x: 4107
+        y: 717
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7630c896b3ea57c00800000000000000
+      internalID: 897815270927369063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_62
+      rect:
+        serializedVersion: 2
+        x: 4147
+        y: 713
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f13007fa520be0a0800000000000000
+      internalID: -6851379818399780364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_63
+      rect:
+        serializedVersion: 2
+        x: 4266
+        y: 672
+        width: 29
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff0df4281bb04ec0800000000000000
+      internalID: -3584659591012741126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_64
+      rect:
+        serializedVersion: 2
+        x: 4317
+        y: 719
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2440c461ae0afa40800000000000000
+      internalID: 5402646789327176747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_65
+      rect:
+        serializedVersion: 2
+        x: 4344
+        y: 705
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7eb32d59cb2b890800000000000000
+      internalID: -7443679882426718264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_66
+      rect:
+        serializedVersion: 2
+        x: 4360
+        y: 713
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e730b723b1ab8820800000000000000
+      internalID: 2921606574116976608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_67
+      rect:
+        serializedVersion: 2
+        x: 4406
+        y: 674
+        width: 28
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f10522142f2b270800000000000000
+      internalID: 8264934627740753664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_68
+      rect:
+        serializedVersion: 2
+        x: 4530
+        y: 720
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded25d793ad896700800000000000000
+      internalID: 534113764586630637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_69
+      rect:
+        serializedVersion: 2
+        x: 4585
+        y: 720
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709f03579fb49a480800000000000000
+      internalID: -8887488854853879545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_70
+      rect:
+        serializedVersion: 2
+        x: 4741
+        y: 720
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53ca361fa16c6920800000000000000
+      internalID: 2984868057659917150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_71
+      rect:
+        serializedVersion: 2
+        x: 4794
+        y: 719
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3870a74651ef030800000000000000
+      internalID: 3530282679193273316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_72
+      rect:
+        serializedVersion: 2
+        x: 4898
+        y: 701
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb35db8bec09c6b50800000000000000
+      internalID: 6587799572473271227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_73
+      rect:
+        serializedVersion: 2
+        x: 3848
+        y: 681
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06fea9c266f9dbf0800000000000000
+      internalID: -298936996092512756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_74
+      rect:
+        serializedVersion: 2
+        x: 3922
+        y: 706
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97111d862c905f560800000000000000
+      internalID: 7346789097711669625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_75
+      rect:
+        serializedVersion: 2
+        x: 3937
+        y: 697
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1041afab2c977c0800000000000000
+      internalID: -4073010279664582177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_76
+      rect:
+        serializedVersion: 2
+        x: 3986
+        y: 677
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0736b0247e0cf03f0800000000000000
+      internalID: -932314498364382352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_77
+      rect:
+        serializedVersion: 2
+        x: 4059
+        y: 681
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae1489c1e6bf5180800000000000000
+      internalID: -9124373239164559701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_78
+      rect:
+        serializedVersion: 2
+        x: 4111
+        y: 697
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7fb93eb3d138cc20800000000000000
+      internalID: 3226883918510276474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_79
+      rect:
+        serializedVersion: 2
+        x: 4133
+        y: 706
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d912857b00dce70800000000000000
+      internalID: 9136960006462217614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_80
+      rect:
+        serializedVersion: 2
+        x: 4149
+        y: 697
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50808af27f1692de0800000000000000
+      internalID: -1357446098391136251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_81
+      rect:
+        serializedVersion: 2
+        x: 4198
+        y: 677
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d32243f810e53930800000000000000
+      internalID: 4122447431692592085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_82
+      rect:
+        serializedVersion: 2
+        x: 4315
+        y: 694
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f9f7cd69ca309a0800000000000000
+      internalID: -6267976492425175194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_83
+      rect:
+        serializedVersion: 2
+        x: 4357
+        y: 696
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abbc1235c2e252c60800000000000000
+      internalID: 7792685498142673850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_84
+      rect:
+        serializedVersion: 2
+        x: 4482
+        y: 681
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5707c655f1956280800000000000000
+      internalID: -9050667393222244514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_85
+      rect:
+        serializedVersion: 2
+        x: 4534
+        y: 697
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71824b9d4d62634d0800000000000000
+      internalID: -3155291793299068905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_86
+      rect:
+        serializedVersion: 2
+        x: 4556
+        y: 706
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9351955b01c94580800000000000000
+      internalID: -8842324138940869731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_87
+      rect:
+        serializedVersion: 2
+        x: 4572
+        y: 697
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa7c008298609df0800000000000000
+      internalID: -175525407044633867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_88
+      rect:
+        serializedVersion: 2
+        x: 4620
+        y: 677
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e7e7bd7ebddb400800000000000000
+      internalID: 341670935616454226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_89
+      rect:
+        serializedVersion: 2
+        x: 4693
+        y: 681
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8657e74c97ac2990800000000000000
+      internalID: -7409362997268228468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_90
+      rect:
+        serializedVersion: 2
+        x: 4745
+        y: 697
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8129b9afd7a10bf00800000000000000
+      internalID: 1130432634847728152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_91
+      rect:
+        serializedVersion: 2
+        x: 4767
+        y: 706
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5c9301976820210800000000000000
+      internalID: 1297747497157510618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_92
+      rect:
+        serializedVersion: 2
+        x: 4783
+        y: 697
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b44bbf8e8167040800000000000000
+      internalID: 4644927454613621608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_93
+      rect:
+        serializedVersion: 2
+        x: 4932
+        y: 687
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ecb9e5eca981d690800000000000000
+      internalID: -7579125322203153178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_94
+      rect:
+        serializedVersion: 2
+        x: 3858
+        y: 641
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eebb92250aeaf7b0800000000000000
+      internalID: -5189578312814706969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_95
+      rect:
+        serializedVersion: 2
+        x: 3914
+        y: 648
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c635dfe129429e60800000000000000
+      internalID: 7967511100878304969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_96
+      rect:
+        serializedVersion: 2
+        x: 3966
+        y: 641
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f0d60cb8e0f7990800000000000000
+      internalID: -7386168870472708342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_97
+      rect:
+        serializedVersion: 2
+        x: 4069
+        y: 641
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd836c4724e993b70800000000000000
+      internalID: 8879302148601821405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_98
+      rect:
+        serializedVersion: 2
+        x: 4125
+        y: 649
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d248be779ce14a0800000000000000
+      internalID: -6620632885298451146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_99
+      rect:
+        serializedVersion: 2
+        x: 4177
+        y: 641
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c9e59f28cb5a100800000000000000
+      internalID: 118708235910683773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_100
+      rect:
+        serializedVersion: 2
+        x: 4280
+        y: 640
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c79988ef48edc290800000000000000
+      internalID: -7868377544044996665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_101
+      rect:
+        serializedVersion: 2
+        x: 4331
+        y: 646
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a14c987e293f6f10800000000000000
+      internalID: 2265092009345434020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_102
+      rect:
+        serializedVersion: 2
+        x: 4387
+        y: 640
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507caa954225b0ab0800000000000000
+      internalID: -5040845041834473723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_103
+      rect:
+        serializedVersion: 2
+        x: 4492
+        y: 641
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d745ad9da24787a0800000000000000
+      internalID: -6375053434078017583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_104
+      rect:
+        serializedVersion: 2
+        x: 4548
+        y: 649
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f55691a7461d4230800000000000000
+      internalID: 3624577772012590580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_105
+      rect:
+        serializedVersion: 2
+        x: 4600
+        y: 641
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7804fdfc8207790800000000000000
+      internalID: -7534477303321950264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_106
+      rect:
+        serializedVersion: 2
+        x: 4703
+        y: 641
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac202c2048523070800000000000000
+      internalID: 8084621313724918944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_107
+      rect:
+        serializedVersion: 2
+        x: 4759
+        y: 649
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9863027f3c4a5c600800000000000000
+      internalID: 487977296211228297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_108
+      rect:
+        serializedVersion: 2
+        x: 4901
+        y: 669
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0308cce9a58e71b0800000000000000
+      internalID: -5656937117062266099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_109
+      rect:
+        serializedVersion: 2
+        x: 4932
+        y: 633
+        width: 30
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76bf9f62156dfb580800000000000000
+      internalID: -8809086702078788761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_110
+      rect:
+        serializedVersion: 2
+        x: 4972
+        y: 669
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f79921b816bab8e0800000000000000
+      internalID: -1676827694074325008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_111
+      rect:
+        serializedVersion: 2
+        x: 5002
+        y: 633
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c36a88d23e79f10800000000000000
+      internalID: 2276537921364704407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_112
+      rect:
+        serializedVersion: 2
+        x: 5044
+        y: 669
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3397deeaec94bda60800000000000000
+      internalID: 7699829139966884147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_113
+      rect:
+        serializedVersion: 2
+        x: 5072
+        y: 633
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1bdba255529944b0800000000000000
+      internalID: -5455668578425775332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_114
+      rect:
+        serializedVersion: 2
+        x: 4525
+        y: 645
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e46cba79fc9fb00800000000000000
+      internalID: 862949053947072064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_115
+      rect:
+        serializedVersion: 2
+        x: 4800
+        y: 645
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecead4b8423be2e80800000000000000
+      internalID: -8201420901857775922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_116
+      rect:
+        serializedVersion: 2
+        x: 4811
+        y: 644
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc67d785533d6dd00800000000000000
+      internalID: 997216593580488395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_117
+      rect:
+        serializedVersion: 2
+        x: 3526
+        y: 551
+        width: 14
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5d9373f724699f0800000000000000
+      internalID: -462108797604080194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_118
+      rect:
+        serializedVersion: 2
+        x: 3880
+        y: 605
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e1dee764e328e60800000000000000
+      internalID: 7962995563642560079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_119
+      rect:
+        serializedVersion: 2
+        x: 3942
+        y: 506
+        width: 35
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df35c9c711eb37920800000000000000
+      internalID: 2986939960191112189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_120
+      rect:
+        serializedVersion: 2
+        x: 4062
+        y: 598
+        width: 20
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb7f0a08afce4840800000000000000
+      internalID: 5210330139544484815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_121
+      rect:
+        serializedVersion: 2
+        x: 4088
+        y: 506
+        width: 35
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26be76f7897c6d0b0800000000000000
+      internalID: -5704152420231681182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_122
+      rect:
+        serializedVersion: 2
+        x: 4154
+        y: 504
+        width: 37
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9493fbf10d907d0d0800000000000000
+      internalID: -3398236604337276599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_123
+      rect:
+        serializedVersion: 2
+        x: 4196
+        y: 600
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d85d2fd04b45200800000000000000
+      internalID: 167957058121207041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_124
+      rect:
+        serializedVersion: 2
+        x: 4256
+        y: 537
+        width: 40
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95a166dc7f7fb270800000000000000
+      internalID: 8268467615024915868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_125
+      rect:
+        serializedVersion: 2
+        x: 4300
+        y: 590
+        width: 36
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8706c851390423870800000000000000
+      internalID: 8661056033852776568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_126
+      rect:
+        serializedVersion: 2
+        x: 4364
+        y: 507
+        width: 40
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7bfd36234fa7fbd0800000000000000
+      internalID: -2596413957216535685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_127
+      rect:
+        serializedVersion: 2
+        x: 4403
+        y: 505
+        width: 39
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc2fc300ef45a840800000000000000
+      internalID: 5234677965443247348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_128
+      rect:
+        serializedVersion: 2
+        x: 4575
+        y: 506
+        width: 37
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 496ca8d292ae70080800000000000000
+      internalID: -9221144249439172972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_129
+      rect:
+        serializedVersion: 2
+        x: 4616
+        y: 506
+        width: 36
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80efae45675fb4db0800000000000000
+      internalID: -4806478288708239864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_130
+      rect:
+        serializedVersion: 2
+        x: 4726
+        y: 612
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335486e4decb5db40800000000000000
+      internalID: 5464481450292692275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_131
+      rect:
+        serializedVersion: 2
+        x: 4905
+        y: 579
+        width: 57
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ffae418b7297e8d0800000000000000
+      internalID: -2817121982748905483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_132
+      rect:
+        serializedVersion: 2
+        x: 5006
+        y: 602
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae76e34b4b4415d0800000000000000
+      internalID: -3092764257462878557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_133
+      rect:
+        serializedVersion: 2
+        x: 5076
+        y: 605
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e08bb1ba02ea2a030800000000000000
+      internalID: 3504554915380574222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_134
+      rect:
+        serializedVersion: 2
+        x: 3300
+        y: 459
+        width: 66
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12515979071b814d0800000000000000
+      internalID: -3163583641090190047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_135
+      rect:
+        serializedVersion: 2
+        x: 3838
+        y: 507
+        width: 34
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb4f0f540cd7bd40800000000000000
+      internalID: 5600186572991318983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_136
+      rect:
+        serializedVersion: 2
+        x: 4050
+        y: 506
+        width: 32
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abec63db001ed3970800000000000000
+      internalID: 8736386245459365562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_137
+      rect:
+        serializedVersion: 2
+        x: 4300
+        y: 506
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa05329b382e560f0800000000000000
+      internalID: -1124243476584378193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_138
+      rect:
+        serializedVersion: 2
+        x: 4470
+        y: 506
+        width: 35
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851a2e9eedfd1bc00800000000000000
+      internalID: 914758347832598872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_139
+      rect:
+        serializedVersion: 2
+        x: 4682
+        y: 506
+        width: 36
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fa1b73a3ac1ea70800000000000000
+      internalID: 8854580693778411373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_140
+      rect:
+        serializedVersion: 2
+        x: 4786
+        y: 506
+        width: 43
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84192f0fd80dcee00800000000000000
+      internalID: 1075463719086100808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_141
+      rect:
+        serializedVersion: 2
+        x: 5167
+        y: 338
+        width: 21
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1bd27f6a72997ae0800000000000000
+      internalID: -1551047542098961637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_142
+      rect:
+        serializedVersion: 2
+        x: 4958
+        y: 425
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807aa3fda0978efb0800000000000000
+      internalID: -4618308330266646776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_143
+      rect:
+        serializedVersion: 2
+        x: 4990
+        y: 430
+        width: 29
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8bca85330c63350800000000000000
+      internalID: 5996191280653973724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_144
+      rect:
+        serializedVersion: 2
+        x: 5015
+        y: 424
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca6b975407caf720800000000000000
+      internalID: 2880833733120453317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_145
+      rect:
+        serializedVersion: 2
+        x: 5033
+        y: 409
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b781a9142d44b3820800000000000000
+      internalID: 2898986454977484923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_146
+      rect:
+        serializedVersion: 2
+        x: 4923
+        y: 410
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b732752a6bac4f0800000000000000
+      internalID: -807632374796682444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_147
+      rect:
+        serializedVersion: 2
+        x: 4945
+        y: 338
+        width: 69
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4c02a3d37926090800000000000000
+      internalID: -8042699695306259216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_148
+      rect:
+        serializedVersion: 2
+        x: 4948
+        y: 407
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12653d7ddb9045a0800000000000000
+      internalID: -6539055283351231970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_149
+      rect:
+        serializedVersion: 2
+        x: 5070
+        y: 410
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d972ca9738c92f10800000000000000
+      internalID: 2245546030366095824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_150
+      rect:
+        serializedVersion: 2
+        x: 3592
+        y: 364
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2add3dc25cfb760800000000000000
+      internalID: 7475910702782063268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_151
+      rect:
+        serializedVersion: 2
+        x: 3613
+        y: 366
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebe877158139b860800000000000000
+      internalID: 7546117098330188771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_152
+      rect:
+        serializedVersion: 2
+        x: 3633
+        y: 366
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d970c9ad1c69770800000000000000
+      internalID: 8617288081684798814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_153
+      rect:
+        serializedVersion: 2
+        x: 4908
+        y: 372
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e05dfb699303e60800000000000000
+      internalID: 7939909462680473235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_154
+      rect:
+        serializedVersion: 2
+        x: 5024
+        y: 379
+        width: 41
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c044456fd6292f40800000000000000
+      internalID: 5704133143959978178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_155
+      rect:
+        serializedVersion: 2
+        x: 5085
+        y: 366
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01a9ba040a679950800000000000000
+      internalID: 6455745156451246350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_156
+      rect:
+        serializedVersion: 2
+        x: 3586
+        y: 354
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369d56b2920f2f4a0800000000000000
+      internalID: -6560917647512970909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_157
+      rect:
+        serializedVersion: 2
+        x: 3645
+        y: 356
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70021eb7c6eafc50800000000000000
+      internalID: 6699921141228765308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_158
+      rect:
+        serializedVersion: 2
+        x: 5027
+        y: 354
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7077d57b4ce06a0800000000000000
+      internalID: -6481026521913423968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_159
+      rect:
+        serializedVersion: 2
+        x: 3542
+        y: 318
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f31dda3347d9e80800000000000000
+      internalID: -8170246383671885979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_160
+      rect:
+        serializedVersion: 2
+        x: 3591
+        y: 334
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2dffca76a2dbd70800000000000000
+      internalID: 9060444650111750866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_161
+      rect:
+        serializedVersion: 2
+        x: 3616
+        y: 343
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962ca5964af646880800000000000000
+      internalID: -8618641034947411351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_162
+      rect:
+        serializedVersion: 2
+        x: 3632
+        y: 334
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f70aa204090e030800000000000000
+      internalID: 3521973513871195984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_163
+      rect:
+        serializedVersion: 2
+        x: 3680
+        y: 313
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f841c7456b5f1c0800000000000000
+      internalID: -4470466581120118936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_164
+      rect:
+        serializedVersion: 2
+        x: 4925
+        y: 323
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346c08a458b42b810800000000000000
+      internalID: 1779567838617454147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_165
+      rect:
+        serializedVersion: 2
+        x: 4994
+        y: 278
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f1477a050f513d0800000000000000
+      internalID: -3236416527998378124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_166
+      rect:
+        serializedVersion: 2
+        x: 5063
+        y: 323
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19925da835b015e30800000000000000
+      internalID: 4490382756904511889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_167
+      rect:
+        serializedVersion: 2
+        x: 3378
+        y: 236
+        width: 14
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc1ae134fd8a11a30800000000000000
+      internalID: 4184311205661155791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_168
+      rect:
+        serializedVersion: 2
+        x: 3399
+        y: 236
+        width: 17
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107eff180f54f0050800000000000000
+      internalID: 5768906546960393985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_169
+      rect:
+        serializedVersion: 2
+        x: 3552
+        y: 277
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b071fdd8e2cd42240800000000000000
+      internalID: 4766176398171641611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_170
+      rect:
+        serializedVersion: 2
+        x: 3608
+        y: 286
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aaf466dd575027e0800000000000000
+      internalID: -1792336591152940378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_171
+      rect:
+        serializedVersion: 2
+        x: 3660
+        y: 277
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83a65343a487c4f0800000000000000
+      internalID: -808531771345427569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_172
+      rect:
+        serializedVersion: 2
+        x: 4932
+        y: 270
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ecc3c42ebdc4580800000000000000
+      internalID: -8841450203446980963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_173
+      rect:
+        serializedVersion: 2
+        x: 3534
+        y: 165
+        width: 31
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086e008ac57144c90800000000000000
+      internalID: -7186593418653407616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_174
+      rect:
+        serializedVersion: 2
+        x: 3573
+        y: 165
+        width: 33
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c89e52be40cc5a00800000000000000
+      internalID: 746683082469185730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_175
+      rect:
+        serializedVersion: 2
+        x: 3637
+        y: 165
+        width: 37
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1216cd4ab8d6b9510800000000000000
+      internalID: 1556958542720426273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_176
+      rect:
+        serializedVersion: 2
+        x: 3679
+        y: 166
+        width: 34
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19238eef280e554d0800000000000000
+      internalID: -3146361911421422959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_177
+      rect:
+        serializedVersion: 2
+        x: 4901
+        y: 251
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ebaee4c422eb240800000000000000
+      internalID: 4809319163215134228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_178
+      rect:
+        serializedVersion: 2
+        x: 4932
+        y: 208
+        width: 30
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ed4865b92d07ba0800000000000000
+      internalID: -6093138731218969041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_179
+      rect:
+        serializedVersion: 2
+        x: 4972
+        y: 251
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b959e5408b9a260800000000000000
+      internalID: 7109415815687281473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_180
+      rect:
+        serializedVersion: 2
+        x: 5002
+        y: 215
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2dfd6f09daba0c90800000000000000
+      internalID: -7202739212596150997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_181
+      rect:
+        serializedVersion: 2
+        x: 5042
+        y: 237
+        width: 30
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408f265ea2f44c410800000000000000
+      internalID: 1496408021849536516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_182
+      rect:
+        serializedVersion: 2
+        x: 5072
+        y: 208
+        width: 31
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813b7a36313eb72c0800000000000000
+      internalID: -4432699735800302824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_183
+      rect:
+        serializedVersion: 2
+        x: 4932
+        y: 167
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d516da8bb724ed0b0800000000000000
+      internalID: -5702046979057688227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_184
+      rect:
+        serializedVersion: 2
+        x: 5002
+        y: 164
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0520ce2f98efb920800000000000000
+      internalID: 3008378846488569100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village_A_004_3_185
+      rect:
+        serializedVersion: 2
+        x: 5076
+        y: 187
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4430fa976cf64e650800000000000000
+      internalID: 6261252280187552580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Village_A_004_3_0: 2180969992268948684
+      Village_A_004_3_1: -3235936613908014929
+      Village_A_004_3_10: 5563987112189819245
+      Village_A_004_3_100: -7868377544044996665
+      Village_A_004_3_101: 2265092009345434020
+      Village_A_004_3_102: -5040845041834473723
+      Village_A_004_3_103: -6375053434078017583
+      Village_A_004_3_104: 3624577772012590580
+      Village_A_004_3_105: -7534477303321950264
+      Village_A_004_3_106: 8084621313724918944
+      Village_A_004_3_107: 487977296211228297
+      Village_A_004_3_108: -5656937117062266099
+      Village_A_004_3_109: -8809086702078788761
+      Village_A_004_3_11: -7765730535067829079
+      Village_A_004_3_110: -1676827694074325008
+      Village_A_004_3_111: 2276537921364704407
+      Village_A_004_3_112: 7699829139966884147
+      Village_A_004_3_113: -5455668578425775332
+      Village_A_004_3_114: 862949053947072064
+      Village_A_004_3_115: -8201420901857775922
+      Village_A_004_3_116: 997216593580488395
+      Village_A_004_3_117: -462108797604080194
+      Village_A_004_3_118: 7962995563642560079
+      Village_A_004_3_119: 2986939960191112189
+      Village_A_004_3_12: -8876507041923593868
+      Village_A_004_3_120: 5210330139544484815
+      Village_A_004_3_121: -5704152420231681182
+      Village_A_004_3_122: -3398236604337276599
+      Village_A_004_3_123: 167957058121207041
+      Village_A_004_3_124: 8268467615024915868
+      Village_A_004_3_125: 8661056033852776568
+      Village_A_004_3_126: -2596413957216535685
+      Village_A_004_3_127: 5234677965443247348
+      Village_A_004_3_128: -9221144249439172972
+      Village_A_004_3_129: -4806478288708239864
+      Village_A_004_3_13: -5592371242108897760
+      Village_A_004_3_130: 5464481450292692275
+      Village_A_004_3_131: -2817121982748905483
+      Village_A_004_3_132: -3092764257462878557
+      Village_A_004_3_133: 3504554915380574222
+      Village_A_004_3_134: -3163583641090190047
+      Village_A_004_3_135: 5600186572991318983
+      Village_A_004_3_136: 8736386245459365562
+      Village_A_004_3_137: -1124243476584378193
+      Village_A_004_3_138: 914758347832598872
+      Village_A_004_3_139: 8854580693778411373
+      Village_A_004_3_14: 8851129902534051022
+      Village_A_004_3_140: 1075463719086100808
+      Village_A_004_3_141: -1551047542098961637
+      Village_A_004_3_142: -4618308330266646776
+      Village_A_004_3_143: 5996191280653973724
+      Village_A_004_3_144: 2880833733120453317
+      Village_A_004_3_145: 2898986454977484923
+      Village_A_004_3_146: -807632374796682444
+      Village_A_004_3_147: -8042699695306259216
+      Village_A_004_3_148: -6539055283351231970
+      Village_A_004_3_149: 2245546030366095824
+      Village_A_004_3_15: -657343493163663275
+      Village_A_004_3_150: 7475910702782063268
+      Village_A_004_3_151: 7546117098330188771
+      Village_A_004_3_152: 8617288081684798814
+      Village_A_004_3_153: 7939909462680473235
+      Village_A_004_3_154: 5704133143959978178
+      Village_A_004_3_155: 6455745156451246350
+      Village_A_004_3_156: -6560917647512970909
+      Village_A_004_3_157: 6699921141228765308
+      Village_A_004_3_158: -6481026521913423968
+      Village_A_004_3_159: -8170246383671885979
+      Village_A_004_3_16: -4277025976680542132
+      Village_A_004_3_160: 9060444650111750866
+      Village_A_004_3_161: -8618641034947411351
+      Village_A_004_3_162: 3521973513871195984
+      Village_A_004_3_163: -4470466581120118936
+      Village_A_004_3_164: 1779567838617454147
+      Village_A_004_3_165: -3236416527998378124
+      Village_A_004_3_166: 4490382756904511889
+      Village_A_004_3_167: 4184311205661155791
+      Village_A_004_3_168: 5768906546960393985
+      Village_A_004_3_169: 4766176398171641611
+      Village_A_004_3_17: 3188890535219752964
+      Village_A_004_3_170: -1792336591152940378
+      Village_A_004_3_171: -808531771345427569
+      Village_A_004_3_172: -8841450203446980963
+      Village_A_004_3_173: -7186593418653407616
+      Village_A_004_3_174: 746683082469185730
+      Village_A_004_3_175: 1556958542720426273
+      Village_A_004_3_176: -3146361911421422959
+      Village_A_004_3_177: 4809319163215134228
+      Village_A_004_3_178: -6093138731218969041
+      Village_A_004_3_179: 7109415815687281473
+      Village_A_004_3_18: 3699871791439670147
+      Village_A_004_3_180: -7202739212596150997
+      Village_A_004_3_181: 1496408021849536516
+      Village_A_004_3_182: -4432699735800302824
+      Village_A_004_3_183: -5702046979057688227
+      Village_A_004_3_184: 3008378846488569100
+      Village_A_004_3_185: 6261252280187552580
+      Village_A_004_3_19: 3916095604943424552
+      Village_A_004_3_2: -1526461373033401027
+      Village_A_004_3_20: 573734090237455182
+      Village_A_004_3_21: -9195981735781366842
+      Village_A_004_3_22: 1484257022366071246
+      Village_A_004_3_23: 4391439479389887125
+      Village_A_004_3_24: -4323009685895556921
+      Village_A_004_3_25: -4988217133555321546
+      Village_A_004_3_26: -6325289807576447011
+      Village_A_004_3_27: 2162008296677852598
+      Village_A_004_3_28: -1465759223905953025
+      Village_A_004_3_29: 1811775720735801747
+      Village_A_004_3_3: -3558964851047108810
+      Village_A_004_3_30: 572457555268818217
+      Village_A_004_3_31: 5504919644029869975
+      Village_A_004_3_32: -7944009767228996991
+      Village_A_004_3_33: 760863266199693062
+      Village_A_004_3_34: -7991942283791316340
+      Village_A_004_3_35: -331573452480167725
+      Village_A_004_3_36: -8520149662120982189
+      Village_A_004_3_37: -3475642212622849381
+      Village_A_004_3_38: 3166027866481448727
+      Village_A_004_3_39: 6679528956514680305
+      Village_A_004_3_4: 4396716709372397265
+      Village_A_004_3_40: -8510422464887144653
+      Village_A_004_3_41: 4665610527609171591
+      Village_A_004_3_42: 480897244033671365
+      Village_A_004_3_43: -1208655446653842970
+      Village_A_004_3_44: -7690506799399277523
+      Village_A_004_3_45: 6039683636360303480
+      Village_A_004_3_46: 6271475073664632196
+      Village_A_004_3_47: -2755965754093056805
+      Village_A_004_3_48: -9139571785700341469
+      Village_A_004_3_49: 5254983943952990573
+      Village_A_004_3_5: -326930580256474457
+      Village_A_004_3_50: 1534691103571663679
+      Village_A_004_3_51: -2526031001750382265
+      Village_A_004_3_52: 219956639045108496
+      Village_A_004_3_53: 1323733472930291544
+      Village_A_004_3_54: 1266000651180541450
+      Village_A_004_3_55: 3021382321771024861
+      Village_A_004_3_56: 4498065372086037094
+      Village_A_004_3_57: -260912519985387961
+      Village_A_004_3_58: -1102026000979439902
+      Village_A_004_3_59: -4418922227279286335
+      Village_A_004_3_6: -7906936581593418071
+      Village_A_004_3_60: -2967815202044386026
+      Village_A_004_3_61: 897815270927369063
+      Village_A_004_3_62: -6851379818399780364
+      Village_A_004_3_63: -3584659591012741126
+      Village_A_004_3_64: 5402646789327176747
+      Village_A_004_3_65: -7443679882426718264
+      Village_A_004_3_66: 2921606574116976608
+      Village_A_004_3_67: 8264934627740753664
+      Village_A_004_3_68: 534113764586630637
+      Village_A_004_3_69: -8887488854853879545
+      Village_A_004_3_7: -7065712471411673142
+      Village_A_004_3_70: 2984868057659917150
+      Village_A_004_3_71: 3530282679193273316
+      Village_A_004_3_72: 6587799572473271227
+      Village_A_004_3_73: -298936996092512756
+      Village_A_004_3_74: 7346789097711669625
+      Village_A_004_3_75: -4073010279664582177
+      Village_A_004_3_76: -932314498364382352
+      Village_A_004_3_77: -9124373239164559701
+      Village_A_004_3_78: 3226883918510276474
+      Village_A_004_3_79: 9136960006462217614
+      Village_A_004_3_8: -6619600163567685717
+      Village_A_004_3_80: -1357446098391136251
+      Village_A_004_3_81: 4122447431692592085
+      Village_A_004_3_82: -6267976492425175194
+      Village_A_004_3_83: 7792685498142673850
+      Village_A_004_3_84: -9050667393222244514
+      Village_A_004_3_85: -3155291793299068905
+      Village_A_004_3_86: -8842324138940869731
+      Village_A_004_3_87: -175525407044633867
+      Village_A_004_3_88: 341670935616454226
+      Village_A_004_3_89: -7409362997268228468
+      Village_A_004_3_9: 846392690959009363
+      Village_A_004_3_90: 1130432634847728152
+      Village_A_004_3_91: 1297747497157510618
+      Village_A_004_3_92: 4644927454613621608
+      Village_A_004_3_93: -7579125322203153178
+      Village_A_004_3_94: -5189578312814706969
+      Village_A_004_3_95: 7967511100878304969
+      Village_A_004_3_96: -7386168870472708342
+      Village_A_004_3_97: 8879302148601821405
+      Village_A_004_3_98: -6620632885298451146
+      Village_A_004_3_99: 118708235910683773
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

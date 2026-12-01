@@ -1,0 +1,4160 @@
+fileFormatVersion: 2
+guid: 5fe57a8a12a292140aed66fc456bdafc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -115588041788584088
+    second: red boss Emission_0
+  - first:
+      213: 2221881057990942356
+    second: red boss Emission_1
+  - first:
+      213: -3005787435578217709
+    second: red boss Emission_2
+  - first:
+      213: 3821008504165968740
+    second: red boss Emission_3
+  - first:
+      213: -4750684461097240183
+    second: red boss Emission_4
+  - first:
+      213: 8334553059129141632
+    second: red boss Emission_5
+  - first:
+      213: -8978155531023035030
+    second: red boss Emission_6
+  - first:
+      213: 5202890000549808842
+    second: red boss Emission_7
+  - first:
+      213: 4668840232370412035
+    second: red boss Emission_8
+  - first:
+      213: 4799207900517368593
+    second: red boss Emission_9
+  - first:
+      213: -7487841591076160432
+    second: red boss Emission_10
+  - first:
+      213: -3650996416417593704
+    second: red boss Emission_11
+  - first:
+      213: 4172261736124650897
+    second: red boss Emission_12
+  - first:
+      213: 120486354088742200
+    second: red boss Emission_13
+  - first:
+      213: -6854561918148922176
+    second: red boss Emission_14
+  - first:
+      213: 4997726794708009810
+    second: red boss Emission_15
+  - first:
+      213: 2616737126657898136
+    second: red boss Emission_16
+  - first:
+      213: 6413976229581457472
+    second: red boss Emission_17
+  - first:
+      213: -5025717998579022046
+    second: red boss Emission_18
+  - first:
+      213: 979160535062455978
+    second: red boss Emission_19
+  - first:
+      213: -3338990312495265498
+    second: red boss Emission_20
+  - first:
+      213: 1788739920587878402
+    second: red boss Emission_21
+  - first:
+      213: 4928372250116551900
+    second: red boss Emission_22
+  - first:
+      213: 8637086947351069481
+    second: red boss Emission_23
+  - first:
+      213: 9051335455251630601
+    second: red boss Emission_24
+  - first:
+      213: 7704690348467620867
+    second: red boss Emission_25
+  - first:
+      213: -2414612150986411538
+    second: red boss Emission_26
+  - first:
+      213: 859826168598554712
+    second: red boss Emission_27
+  - first:
+      213: -4137122655597564864
+    second: red boss Emission_28
+  - first:
+      213: 4455538532575522987
+    second: red boss Emission_29
+  - first:
+      213: 2428991975431042029
+    second: red boss Emission_30
+  - first:
+      213: 6889894959009221285
+    second: red boss Emission_31
+  - first:
+      213: -6585923920319739528
+    second: red boss Emission_32
+  - first:
+      213: 6508670109312783098
+    second: red boss Emission_33
+  - first:
+      213: -8078185154897128963
+    second: red boss Emission_34
+  - first:
+      213: 4142697841262028355
+    second: red boss Emission_35
+  - first:
+      213: -2233607988092438636
+    second: red boss Emission_36
+  - first:
+      213: -8293433671833302429
+    second: red boss Emission_37
+  - first:
+      213: 955723230332697299
+    second: red boss Emission_38
+  - first:
+      213: 5350168494628637371
+    second: red boss Emission_39
+  - first:
+      213: -9216734771651152023
+    second: red boss Emission_40
+  - first:
+      213: -6191781235738547252
+    second: red boss Emission_41
+  - first:
+      213: 9113538243726747629
+    second: red boss Emission_42
+  - first:
+      213: -2057567616269426505
+    second: red boss Emission_43
+  - first:
+      213: -7362770757550600558
+    second: red boss Emission_44
+  - first:
+      213: 4924306380202657787
+    second: red boss Emission_45
+  - first:
+      213: 702825176806559245
+    second: red boss Emission_46
+  - first:
+      213: 186378290095793446
+    second: red boss Emission_47
+  - first:
+      213: 6548564069528560582
+    second: red boss Emission_48
+  - first:
+      213: 5942370305988152627
+    second: red boss Emission_49
+  - first:
+      213: 8880707710628539255
+    second: red boss Emission_50
+  - first:
+      213: -5554232820891352809
+    second: red boss Emission_51
+  - first:
+      213: 1546656013266495287
+    second: red boss Emission_52
+  - first:
+      213: 6301060422919935092
+    second: red boss Emission_53
+  - first:
+      213: 1251955180491589648
+    second: red boss Emission_54
+  - first:
+      213: 8904476899642569704
+    second: red boss Emission_55
+  - first:
+      213: -8033777446980259253
+    second: red boss Emission_56
+  - first:
+      213: -480290071008071897
+    second: red boss Emission_57
+  - first:
+      213: -6600837963519288736
+    second: red boss Emission_58
+  - first:
+      213: 7936310301726065373
+    second: red boss Emission_59
+  - first:
+      213: 2057666401546007322
+    second: red boss Emission_60
+  - first:
+      213: -2721382193394938803
+    second: red boss Emission_61
+  - first:
+      213: 2753932297423144987
+    second: red boss Emission_62
+  - first:
+      213: 5980954205305043370
+    second: red boss Emission_63
+  - first:
+      213: 8198888039483076088
+    second: red boss Emission_64
+  - first:
+      213: 4990079481081496244
+    second: red boss Emission_65
+  - first:
+      213: 9143514663582764191
+    second: red boss Emission_66
+  - first:
+      213: 985043190231002715
+    second: red boss Emission_67
+  - first:
+      213: -7175885464133904257
+    second: red boss Emission_68
+  - first:
+      213: 5232722993371369114
+    second: red boss Emission_69
+  - first:
+      213: 702822295550476083
+    second: red boss Emission_70
+  - first:
+      213: -3422224542171458089
+    second: red boss Emission_71
+  - first:
+      213: 3027220567212086113
+    second: red boss Emission_72
+  - first:
+      213: 3109635559112245352
+    second: red boss Emission_73
+  - first:
+      213: -7878635470533490516
+    second: red boss Emission_74
+  - first:
+      213: -182798874990011219
+    second: red boss Emission_75
+  - first:
+      213: 2452611395135895905
+    second: red boss Emission_76
+  - first:
+      213: -5397441522697322363
+    second: red boss Emission_77
+  - first:
+      213: -3337618432169415987
+    second: red boss Emission_78
+  - first:
+      213: -9066894459926127889
+    second: red boss Emission_79
+  - first:
+      213: -7232410618364265324
+    second: red boss Emission_80
+  - first:
+      213: -4754057501226314045
+    second: red boss Emission_81
+  - first:
+      213: 6628739431268192665
+    second: red boss Emission_82
+  - first:
+      213: 1330078299032708906
+    second: red boss Emission_83
+  - first:
+      213: 3475136167366142006
+    second: red boss Emission_84
+  - first:
+      213: -2709295723815392896
+    second: red boss Emission_85
+  - first:
+      213: 1961987809877205504
+    second: red boss Emission_86
+  - first:
+      213: 2488788266165256887
+    second: red boss Emission_87
+  - first:
+      213: -8732357966132318022
+    second: red boss Emission_88
+  - first:
+      213: 506856001946354448
+    second: red boss Emission_89
+  - first:
+      213: -1231429790230084303
+    second: red boss Emission_90
+  - first:
+      213: -6246731388619665489
+    second: red boss Emission_91
+  - first:
+      213: -7146974865847709094
+    second: red boss Emission_92
+  - first:
+      213: 8586050446546473570
+    second: red boss Emission_93
+  - first:
+      213: -1407687132115548984
+    second: red boss Emission_94
+  - first:
+      213: -5578893208914953570
+    second: red boss Emission_95
+  - first:
+      213: 4116032376556133476
+    second: red boss Emission_96
+  - first:
+      213: -4266654565986778783
+    second: red boss Emission_97
+  - first:
+      213: 1191331354086707425
+    second: red boss Emission_98
+  - first:
+      213: 8268842261064689461
+    second: red boss Emission_99
+  - first:
+      213: -5912845382674206112
+    second: red boss Emission_100
+  - first:
+      213: -4615071723647827317
+    second: red boss Emission_101
+  - first:
+      213: -4989924725287963173
+    second: red boss Emission_102
+  - first:
+      213: 6052113341434947451
+    second: red boss Emission_103
+  - first:
+      213: 5840892393448519462
+    second: red boss Emission_104
+  - first:
+      213: -7806779004674811338
+    second: red boss Emission_105
+  - first:
+      213: -1384809130926121678
+    second: red boss Emission_106
+  - first:
+      213: 6603881169184181236
+    second: red boss Emission_107
+  - first:
+      213: 7011605673237393462
+    second: red boss Emission_108
+  - first:
+      213: -5938295402548613686
+    second: red boss Emission_109
+  - first:
+      213: -5061075828302164565
+    second: red boss Emission_110
+  - first:
+      213: 8501413836010172774
+    second: red boss Emission_111
+  - first:
+      213: 8897059880239180313
+    second: red boss Emission_112
+  - first:
+      213: -3720539491494470329
+    second: red boss Emission_113
+  - first:
+      213: -5082853254349603080
+    second: red boss Emission_114
+  - first:
+      213: -3377961001238060462
+    second: red boss Emission_115
+  - first:
+      213: 3641494169709395537
+    second: red boss Emission_116
+  - first:
+      213: 5692585478737832878
+    second: red boss Emission_117
+  - first:
+      213: 2874379212214371207
+    second: red boss Emission_118
+  - first:
+      213: 3899295225933921587
+    second: red boss Emission_119
+  - first:
+      213: -5813388478727517270
+    second: red boss Emission_120
+  - first:
+      213: -521792932255651915
+    second: red boss Emission_121
+  - first:
+      213: -966604946287739559
+    second: red boss Emission_122
+  - first:
+      213: 1877057657529024403
+    second: red boss Emission_123
+  - first:
+      213: 1279268004551372673
+    second: red boss Emission_124
+  - first:
+      213: 8611065968815562302
+    second: red boss Emission_125
+  - first:
+      213: 2109084013312460388
+    second: red boss Emission_126
+  - first:
+      213: 999296102741961744
+    second: red boss Emission_127
+  - first:
+      213: 8263524124750416109
+    second: red boss Emission_128
+  - first:
+      213: 1752101394930530711
+    second: red boss Emission_129
+  - first:
+      213: 4520589328748994672
+    second: red boss Emission_130
+  - first:
+      213: -8547911396619141490
+    second: red boss Emission_131
+  - first:
+      213: 6615982313155670580
+    second: red boss Emission_132
+  - first:
+      213: 3000033585226018605
+    second: red boss Emission_133
+  - first:
+      213: -1197025181515836360
+    second: red boss Emission_134
+  - first:
+      213: 3466477250156811095
+    second: red boss Emission_135
+  - first:
+      213: -829593243119829870
+    second: red boss Emission_136
+  - first:
+      213: -2391086377871520485
+    second: red boss Emission_137
+  - first:
+      213: 7904668687970682850
+    second: red boss Emission_138
+  - first:
+      213: 688183378787428440
+    second: red boss Emission_139
+  - first:
+      213: 1653401946747394268
+    second: red boss Emission_140
+  - first:
+      213: 7818222136566919914
+    second: red boss Emission_141
+  - first:
+      213: -2395345185486880002
+    second: red boss Emission_142
+  - first:
+      213: -5282050219673056687
+    second: red boss Emission_143
+  - first:
+      213: 7325908235516280350
+    second: red boss Emission_144
+  - first:
+      213: -7388430651818497475
+    second: red boss Emission_145
+  - first:
+      213: -204787554226928084
+    second: red boss Emission_146
+  - first:
+      213: 136282641800879861
+    second: red boss Emission_147
+  - first:
+      213: 6769688309574330813
+    second: red boss Emission_148
+  - first:
+      213: -183747636855100102
+    second: red boss Emission_149
+  - first:
+      213: 1368749060066795814
+    second: red boss Emission_150
+  - first:
+      213: -3119315157853435128
+    second: red boss Emission_151
+  - first:
+      213: -2260316687848763444
+    second: red boss Emission_152
+  - first:
+      213: 6967732807731582170
+    second: red boss Emission_153
+  - first:
+      213: 8100872022843774260
+    second: red boss Emission_154
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: red boss Emission_0
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 27829
+        width: 1194
+        height: 1555
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f88e4d949556ef0800000000000000
+      internalID: -115588041788584088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_1
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 27829
+        width: 1205
+        height: 1551
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e18badc05b5de10800000000000000
+      internalID: 2221881057990942356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_2
+      rect:
+        serializedVersion: 2
+        x: 2637
+        y: 27829
+        width: 1221
+        height: 1544
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b2700b04c4946d0800000000000000
+      internalID: -3005787435578217709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_3
+      rect:
+        serializedVersion: 2
+        x: 3948
+        y: 27829
+        width: 1205
+        height: 1551
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b2f8e6df2f60530800000000000000
+      internalID: 3821008504165968740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_4
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 26143
+        width: 1158
+        height: 1555
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989b45027ad221eb0800000000000000
+      internalID: -4750684461097240183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_5
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 26132
+        width: 1179
+        height: 1559
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089a90359d74aa370800000000000000
+      internalID: 8334553059129141632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_6
+      rect:
+        serializedVersion: 2
+        x: 2727
+        y: 26139
+        width: 1222
+        height: 1559
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65d923ec1f276380800000000000000
+      internalID: -8978155531023035030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_7
+      rect:
+        serializedVersion: 2
+        x: 4029
+        y: 26146
+        width: 1277
+        height: 1559
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca0430b3e0643840800000000000000
+      internalID: 5202890000549808842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_8
+      rect:
+        serializedVersion: 2
+        x: 5338
+        y: 26140
+        width: 1321
+        height: 1558
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a9d7b647d0bc040800000000000000
+      internalID: 4668840232370412035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_9
+      rect:
+        serializedVersion: 2
+        x: 6743
+        y: 26133
+        width: 1283
+        height: 1558
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 113069188263a9240800000000000000
+      internalID: 4799207900517368593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_10
+      rect:
+        serializedVersion: 2
+        x: 8098
+        y: 26139
+        width: 1242
+        height: 1559
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c7285ceb7d51890800000000000000
+      internalID: -7487841591076160432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_11
+      rect:
+        serializedVersion: 2
+        x: 9457
+        y: 26146
+        width: 1219
+        height: 1559
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89684336a1e055dc0800000000000000
+      internalID: -3650996416417593704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_12
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 24534
+        width: 1158
+        height: 1559
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1951aa381f9d6e930800000000000000
+      internalID: 4172261736124650897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_13
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 24530
+        width: 1157
+        height: 1455
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83dcdbf53bd0ca100800000000000000
+      internalID: 120486354088742200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_14
+      rect:
+        serializedVersion: 2
+        x: 2611
+        y: 24528
+        width: 1190
+        height: 1367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c430d1a044bfd0a0800000000000000
+      internalID: -6854561918148922176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_15
+      rect:
+        serializedVersion: 2
+        x: 3875
+        y: 24516
+        width: 1254
+        height: 1243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253c50b6a0e7b5540800000000000000
+      internalID: 4997726794708009810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_16
+      rect:
+        serializedVersion: 2
+        x: 5207
+        y: 24507
+        width: 1177
+        height: 1145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89635097d84805420800000000000000
+      internalID: 2616737126657898136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_17
+      rect:
+        serializedVersion: 2
+        x: 6457
+        y: 24507
+        width: 1176
+        height: 1145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048800ae565030950800000000000000
+      internalID: 6413976229581457472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_18
+      rect:
+        serializedVersion: 2
+        x: 7728
+        y: 24507
+        width: 1176
+        height: 1145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22709619b10114ab0800000000000000
+      internalID: -5025717998579022046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_19
+      rect:
+        serializedVersion: 2
+        x: 8981
+        y: 24507
+        width: 1177
+        height: 1145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6aa7e915da69d00800000000000000
+      internalID: 979160535062455978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_20
+      rect:
+        serializedVersion: 2
+        x: 10224
+        y: 24507
+        width: 1176
+        height: 1145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629cf33600689a1d0800000000000000
+      internalID: -3338990312495265498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_21
+      rect:
+        serializedVersion: 2
+        x: 11465
+        y: 24507
+        width: 1176
+        height: 1145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200733a0b71e2d810800000000000000
+      internalID: 1788739920587878402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_22
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 23297
+        width: 1177
+        height: 1145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4f6192378156440800000000000000
+      internalID: 4928372250116551900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_23
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 23297
+        width: 1177
+        height: 1145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923060f31d81dd770800000000000000
+      internalID: 8637086947351069481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_24
+      rect:
+        serializedVersion: 2
+        x: 2874
+        y: 23297
+        width: 1177
+        height: 1145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a0c29f3adcc9d70800000000000000
+      internalID: 9051335455251630601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_25
+      rect:
+        serializedVersion: 2
+        x: 4193
+        y: 23297
+        width: 1177
+        height: 1145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c0bccfc0f8cea60800000000000000
+      internalID: 7704690348467620867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_26
+      rect:
+        serializedVersion: 2
+        x: 5517
+        y: 23297
+        width: 1176
+        height: 1145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1fc16ba039d7ed0800000000000000
+      internalID: -2414612150986411538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_27
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 21641
+        width: 919
+        height: 1556
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858e6e34857beeb00800000000000000
+      internalID: 859826168598554712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_28
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 21647
+        width: 1185
+        height: 1430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ce2e83ddcf596c0800000000000000
+      internalID: -4137122655597564864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_29
+      rect:
+        serializedVersion: 2
+        x: 2685
+        y: 21659
+        width: 1600
+        height: 1295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba0ba3d50b045dd30800000000000000
+      internalID: 4455538532575522987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_30
+      rect:
+        serializedVersion: 2
+        x: 4321
+        y: 21657
+        width: 1682
+        height: 1095
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de377d1155385b120800000000000000
+      internalID: 2428991975431042029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_31
+      rect:
+        serializedVersion: 2
+        x: 6089
+        y: 21656
+        width: 1709
+        height: 1096
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aacf7306f2dd9f50800000000000000
+      internalID: 6889894959009221285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_32
+      rect:
+        serializedVersion: 2
+        x: 7930
+        y: 21647
+        width: 1709
+        height: 1095
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879089396191a94a0800000000000000
+      internalID: -6585923920319739528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_33
+      rect:
+        serializedVersion: 2
+        x: 9865
+        y: 21647
+        width: 1761
+        height: 1095
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af29ac1eaf0735a50800000000000000
+      internalID: 6508670109312783098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_34
+      rect:
+        serializedVersion: 2
+        x: 11716
+        y: 21647
+        width: 1732
+        height: 1095
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df1d584d66584ef80800000000000000
+      internalID: -8078185154897128963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_35
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 20025
+        width: 1762
+        height: 1095
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3466338dcb1dd7930800000000000000
+      internalID: 4142697841262028355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_36
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 20025
+        width: 1709
+        height: 1095
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49776467e51a001e0800000000000000
+      internalID: -2233607988092438636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_37
+      rect:
+        serializedVersion: 2
+        x: 3981
+        y: 20025
+        width: 1755
+        height: 1095
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36acc16140ec7ec80800000000000000
+      internalID: -8293433671833302429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_38
+      rect:
+        serializedVersion: 2
+        x: 5883
+        y: 20007
+        width: 1713
+        height: 1113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dab19fd639634d00800000000000000
+      internalID: 955723230332697299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_39
+      rect:
+        serializedVersion: 2
+        x: 7767
+        y: 20027
+        width: 1600
+        height: 1295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba83d246ed9f3a40800000000000000
+      internalID: 5350168494628637371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_40
+      rect:
+        serializedVersion: 2
+        x: 9667
+        y: 20020
+        width: 1185
+        height: 1430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967fdbabe84971080800000000000000
+      internalID: -9216734771651152023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_41
+      rect:
+        serializedVersion: 2
+        x: 11119
+        y: 20002
+        width: 1194
+        height: 1557
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbefd485cf521aa0800000000000000
+      internalID: -6191781235738547252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_42
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 18258
+        width: 1544
+        height: 1559
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de725404fbac97e70800000000000000
+      internalID: 9113538243726747629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_43
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 18263
+        width: 942
+        height: 1646
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b0e9ea872d0273e0800000000000000
+      internalID: -2057567616269426505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_44
+      rect:
+        serializedVersion: 2
+        x: 2803
+        y: 18263
+        width: 1251
+        height: 1552
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e0091710f22d990800000000000000
+      internalID: -7362770757550600558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_45
+      rect:
+        serializedVersion: 2
+        x: 4160
+        y: 18263
+        width: 1253
+        height: 1552
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf74b2d0096a65440800000000000000
+      internalID: 4924306380202657787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_46
+      rect:
+        serializedVersion: 2
+        x: 5542
+        y: 18266
+        width: 1854
+        height: 1561
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e81ca46cfe0c900800000000000000
+      internalID: 702825176806559245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_47
+      rect:
+        serializedVersion: 2
+        x: 7484
+        y: 18266
+        width: 1669
+        height: 1561
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625210f3116269200800000000000000
+      internalID: 186378290095793446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_48
+      rect:
+        serializedVersion: 2
+        x: 9273
+        y: 18266
+        width: 1558
+        height: 1561
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3e221535c21ea50800000000000000
+      internalID: 6548564069528560582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_49
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 16650
+        width: 1024
+        height: 1388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33dc04c2f4a877250800000000000000
+      internalID: 5942370305988152627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_50
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 16590
+        width: 2318
+        height: 1460
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b261e5c9c9e3b70800000000000000
+      internalID: 8880707710628539255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_51
+      rect:
+        serializedVersion: 2
+        x: 3877
+        y: 16590
+        width: 2738
+        height: 1452
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71184fe4da66be2b0800000000000000
+      internalID: -5554232820891352809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_52
+      rect:
+        serializedVersion: 2
+        x: 6336
+        y: 16631
+        width: 577
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737a8741373d67510800000000000000
+      internalID: 1546656013266495287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_53
+      rect:
+        serializedVersion: 2
+        x: 7021
+        y: 16723
+        width: 415
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4745a68f11dd17750800000000000000
+      internalID: 6301060422919935092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_54
+      rect:
+        serializedVersion: 2
+        x: 7319
+        y: 16575
+        width: 2821
+        height: 1277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01849ef7a96df5110800000000000000
+      internalID: 1251955180491589648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_55
+      rect:
+        serializedVersion: 2
+        x: 10024
+        y: 16718
+        width: 414
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3fdd1ff8e039b70800000000000000
+      internalID: 8904476899642569704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_56
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 15068
+        width: 952
+        height: 646
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42723c0af9428090800000000000000
+      internalID: -8033777446980259253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_57
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 15599
+        width: 204
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72faa60a9baa559f0800000000000000
+      internalID: -480290071008071897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_58
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 15034
+        width: 1954
+        height: 1190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a158c48dc1564a0800000000000000
+      internalID: -6600837963519288736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_59
+      rect:
+        serializedVersion: 2
+        x: 2904
+        y: 15098
+        width: 879
+        height: 673
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2c7a9cb20732e60800000000000000
+      internalID: 7936310301726065373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_60
+      rect:
+        serializedVersion: 2
+        x: 3954
+        y: 15035
+        width: 2005
+        height: 1172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13f762b0bc4e8c10800000000000000
+      internalID: 2057666401546007322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_61
+      rect:
+        serializedVersion: 2
+        x: 6189
+        y: 15111
+        width: 1295
+        height: 1096
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c0f984055bb3ad0800000000000000
+      internalID: -2721382193394938803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_62
+      rect:
+        serializedVersion: 2
+        x: 7628
+        y: 15111
+        width: 1239
+        height: 1266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18c16365dee73620800000000000000
+      internalID: 2753932297423144987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_63
+      rect:
+        serializedVersion: 2
+        x: 9048
+        y: 15111
+        width: 1264
+        height: 1415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9f519492e900350800000000000000
+      internalID: 5980954205305043370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_64
+      rect:
+        serializedVersion: 2
+        x: 10521
+        y: 15111
+        width: 993
+        height: 1500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd669a7b3d48c170800000000000000
+      internalID: 8198888039483076088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_65
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 13373
+        width: 950
+        height: 1231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b204d679d2504540800000000000000
+      internalID: 4990079481081496244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_66
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 13373
+        width: 981
+        height: 1244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c0d61642a44ee70800000000000000
+      internalID: 9143514663582764191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_67
+      rect:
+        serializedVersion: 2
+        x: 2338
+        y: 13373
+        width: 1117
+        height: 1236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ee22200939bad00800000000000000
+      internalID: 985043190231002715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_68
+      rect:
+        serializedVersion: 2
+        x: 3514
+        y: 13373
+        width: 1168
+        height: 1045
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78d86990322a6c90800000000000000
+      internalID: -7175885464133904257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_69
+      rect:
+        serializedVersion: 2
+        x: 4761
+        y: 13373
+        width: 1113
+        height: 959
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e4beb96dd5e9840800000000000000
+      internalID: 5232722993371369114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_70
+      rect:
+        serializedVersion: 2
+        x: 6023
+        y: 13373
+        width: 1221
+        height: 942
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33fb282772de0c900800000000000000
+      internalID: 702822295550476083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_71
+      rect:
+        serializedVersion: 2
+        x: 7448
+        y: 13389
+        width: 1170
+        height: 1095
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d51f3e19e0d180d0800000000000000
+      internalID: -3422224542171458089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_72
+      rect:
+        serializedVersion: 2
+        x: 8808
+        y: 13391
+        width: 1180
+        height: 1295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163de652119d20a20800000000000000
+      internalID: 3027220567212086113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_73
+      rect:
+        serializedVersion: 2
+        x: 10165
+        y: 13380
+        width: 909
+        height: 1430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8600fc1c015a72b20800000000000000
+      internalID: 3109635559112245352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_74
+      rect:
+        serializedVersion: 2
+        x: 11205
+        y: 13384
+        width: 918
+        height: 1556
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca80f0848c679a290800000000000000
+      internalID: -7878635470533490516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_75
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 11675
+        width: 1195
+        height: 1555
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac11e64461967df0800000000000000
+      internalID: -182798874990011219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_76
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 11675
+        width: 1205
+        height: 1550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1697623c11d690220800000000000000
+      internalID: 2452611395135895905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_77
+      rect:
+        serializedVersion: 2
+        x: 2757
+        y: 11675
+        width: 1221
+        height: 1544
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580ceaf288f6815b0800000000000000
+      internalID: -5397441522697322363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_78
+      rect:
+        serializedVersion: 2
+        x: 4096
+        y: 11675
+        width: 1205
+        height: 1550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcaeeba28b56ea1d0800000000000000
+      internalID: -3337618432169415987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_79
+      rect:
+        serializedVersion: 2
+        x: 5440
+        y: 11675
+        width: 1193
+        height: 1555
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea5524f68beb2280800000000000000
+      internalID: -9066894459926127889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_80
+      rect:
+        serializedVersion: 2
+        x: 6755
+        y: 11675
+        width: 1205
+        height: 1550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c72ae8cd051ab90800000000000000
+      internalID: -7232410618364265324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_81
+      rect:
+        serializedVersion: 2
+        x: 8050
+        y: 11675
+        width: 1205
+        height: 1550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6df9504e1360eb0800000000000000
+      internalID: -4754057501226314045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_82
+      rect:
+        serializedVersion: 2
+        x: 9392
+        y: 11675
+        width: 1220
+        height: 1544
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9919d5564630efb50800000000000000
+      internalID: 6628739431268192665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_83
+      rect:
+        serializedVersion: 2
+        x: 10778
+        y: 11675
+        width: 1204
+        height: 1555
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27ec497a23657210800000000000000
+      internalID: 1330078299032708906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_84
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 9917
+        width: 1194
+        height: 1557
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638a8f1aee92a3030800000000000000
+      internalID: 3475136167366142006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_85
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 9914
+        width: 943
+        height: 1654
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089af76c4e5a66ad0800000000000000
+      internalID: -2709295723815392896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_86
+      rect:
+        serializedVersion: 2
+        x: 2474
+        y: 9914
+        width: 1250
+        height: 1562
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002a06d94816a3b10800000000000000
+      internalID: 1961987809877205504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_87
+      rect:
+        serializedVersion: 2
+        x: 3796
+        y: 9914
+        width: 1253
+        height: 1561
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b2c0fdedb3f98220800000000000000
+      internalID: 2488788266165256887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_88
+      rect:
+        serializedVersion: 2
+        x: 5187
+        y: 9914
+        width: 1095
+        height: 1561
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab0712122be60d680800000000000000
+      internalID: -8732357966132318022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_89
+      rect:
+        serializedVersion: 2
+        x: 6456
+        y: 9917
+        width: 1542
+        height: 1559
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013894c29d6b80700800000000000000
+      internalID: 506856001946354448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_90
+      rect:
+        serializedVersion: 2
+        x: 8109
+        y: 9917
+        width: 1545
+        height: 1559
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1358083512519eee0800000000000000
+      internalID: -1231429790230084303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_91
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 8206
+        width: 1286
+        height: 1556
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fafca0e06e62f49a0800000000000000
+      internalID: -6246731388619665489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_92
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 8550
+        width: 446
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52908ec938d0dc90800000000000000
+      internalID: -7146974865847709094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_93
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 8207
+        width: 3488
+        height: 1556
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2629cf9e367c72770800000000000000
+      internalID: 8586050446546473570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_94
+      rect:
+        serializedVersion: 2
+        x: 3264
+        y: 6164
+        width: 2938
+        height: 1694
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c44d57f204e67ce0800000000000000
+      internalID: -1407687132115548984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_95
+      rect:
+        serializedVersion: 2
+        x: 6230
+        y: 6144
+        width: 2578
+        height: 1936
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9af8ca4f2ac392b0800000000000000
+      internalID: -5578893208914953570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_96
+      rect:
+        serializedVersion: 2
+        x: 10332
+        y: 6203
+        width: 2857
+        height: 1893
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c92a883a51f1930800000000000000
+      internalID: 4116032376556133476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_97
+      rect:
+        serializedVersion: 2
+        x: 10504
+        y: 7834
+        width: 245
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1614f07274cc9c4c0800000000000000
+      internalID: -4266654565986778783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_98
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 6206
+        width: 1193
+        height: 1557
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e09f1afd85788010800000000000000
+      internalID: 1191331354086707425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_99
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 6189
+        width: 1940
+        height: 1577
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537af7ae934d0c270800000000000000
+      internalID: 8268842261064689461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_100
+      rect:
+        serializedVersion: 2
+        x: 8351
+        y: 6199
+        width: 1538
+        height: 1566
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06235e9b37a51fda0800000000000000
+      internalID: -5912845382674206112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_101
+      rect:
+        serializedVersion: 2
+        x: 9922
+        y: 6556
+        width: 1266
+        height: 1133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82850318b8f3ffb0800000000000000
+      internalID: -4615071723647827317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_102
+      rect:
+        serializedVersion: 2
+        x: 12977
+        y: 6764
+        width: 326
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5b54d66e930cab0800000000000000
+      internalID: -4989924725287963173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_103
+      rect:
+        serializedVersion: 2
+        x: 13388
+        y: 6706
+        width: 71
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77e1a0c40d6df350800000000000000
+      internalID: 6052113341434947451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_104
+      rect:
+        serializedVersion: 2
+        x: 13396
+        y: 6724
+        width: 145
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627b7ca7fa40f0150800000000000000
+      internalID: 5840892393448519462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_105
+      rect:
+        serializedVersion: 2
+        x: 13032
+        y: 6372
+        width: 386
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a516a7bdfb8a390800000000000000
+      internalID: -7806779004674811338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_106
+      rect:
+        serializedVersion: 2
+        x: 13386
+        y: 6650
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d5e65be6b28cce0800000000000000
+      internalID: -1384809130926121678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_107
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 5238
+        width: 1444
+        height: 524
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb4d1c3fe2b5ab50800000000000000
+      internalID: 6603881169184181236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_108
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 5759
+        width: 139
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630bd62f53a3e4160800000000000000
+      internalID: 7011605673237393462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_109
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 5562
+        width: 247
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd21c73bcfe69da0800000000000000
+      internalID: -5938295402548613686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_110
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 5567
+        width: 138
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: badcbb0595273c9b0800000000000000
+      internalID: -5061075828302164565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_111
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 4021
+        width: 1429
+        height: 1561
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6613af767d61bf570800000000000000
+      internalID: 8501413836010172774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_112
+      rect:
+        serializedVersion: 2
+        x: 3495
+        y: 4021
+        width: 1095
+        height: 1561
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a290b82d4b87b70800000000000000
+      internalID: 8897059880239180313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_113
+      rect:
+        serializedVersion: 2
+        x: 4547
+        y: 4784
+        width: 197
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74dd8a47b0dfd5cc0800000000000000
+      internalID: -3720539491494470329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_114
+      rect:
+        serializedVersion: 2
+        x: 4746
+        y: 4873
+        width: 109
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8febd0135e31679b0800000000000000
+      internalID: -5082853254349603080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_115
+      rect:
+        serializedVersion: 2
+        x: 5198
+        y: 4008
+        width: 2942
+        height: 1574
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2522518dd521f11d0800000000000000
+      internalID: -3377961001238060462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_116
+      rect:
+        serializedVersion: 2
+        x: 8354
+        y: 4010
+        width: 3193
+        height: 1653
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e3f2567af298230800000000000000
+      internalID: 3641494169709395537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_117
+      rect:
+        serializedVersion: 2
+        x: 2832
+        y: 4650
+        width: 197
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab27b11550200f40800000000000000
+      internalID: 5692585478737832878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_118
+      rect:
+        serializedVersion: 2
+        x: 3031
+        y: 4739
+        width: 108
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7830ec51aa8d3e720800000000000000
+      internalID: 2874379212214371207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_119
+      rect:
+        serializedVersion: 2
+        x: 4952
+        y: 4781
+        width: 77
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33dfa2049541d1630800000000000000
+      internalID: 3899295225933921587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_120
+      rect:
+        serializedVersion: 2
+        x: 8221
+        y: 4689
+        width: 576
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab0910baf1b25fa0800000000000000
+      internalID: -5813388478727517270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_121
+      rect:
+        serializedVersion: 2
+        x: 3237
+        y: 4646
+        width: 78
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b7a79ab71832c8f0800000000000000
+      internalID: -521792932255651915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_122
+      rect:
+        serializedVersion: 2
+        x: 4722
+        y: 4572
+        width: 87
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d32623cede592f0800000000000000
+      internalID: -966604946287739559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_123
+      rect:
+        serializedVersion: 2
+        x: 3007
+        y: 4438
+        width: 87
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39fb1f39ef5ac0a10800000000000000
+      internalID: 1877057657529024403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_124
+      rect:
+        serializedVersion: 2
+        x: 4830
+        y: 4370
+        width: 124
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18faec7e87fd0c110800000000000000
+      internalID: 1279268004551372673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_125
+      rect:
+        serializedVersion: 2
+        x: 8526
+        y: 3831
+        width: 281
+        height: 619
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ed4b010e6a08770800000000000000
+      internalID: 8611065968815562302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_126
+      rect:
+        serializedVersion: 2
+        x: 3115
+        y: 4235
+        width: 124
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466c1f65cb8f44d10800000000000000
+      internalID: 2109084013312460388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_127
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 3600
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ced5dc2863edd00800000000000000
+      internalID: 999296102741961744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_128
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 3324
+        width: 51
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de88e90d86feda270800000000000000
+      internalID: 8263524124750416109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_129
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 3354
+        width: 124
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799fc478fe6b05810800000000000000
+      internalID: 1752101394930530711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_130
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 3339
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070618b1b0c5cbe30800000000000000
+      internalID: 4520589328748994672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_131
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 1869
+        width: 2083
+        height: 1566
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8eb001afd7bf5980800000000000000
+      internalID: -8547911396619141490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_132
+      rect:
+        serializedVersion: 2
+        x: 2059
+        y: 3207
+        width: 1128
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43239ef5cd0b0db50800000000000000
+      internalID: 6615982313155670580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_133
+      rect:
+        serializedVersion: 2
+        x: 4313
+        y: 1874
+        width: 1784
+        height: 1561
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f63a1a6a242a920800000000000000
+      internalID: 3000033585226018605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_134
+      rect:
+        serializedVersion: 2
+        x: 6348
+        y: 1874
+        width: 1669
+        height: 1561
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8341d8480ff436fe0800000000000000
+      internalID: -1197025181515836360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_135
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 3245
+        width: 80
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753d19d51b66b1030800000000000000
+      internalID: 3466477250156811095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_136
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 3193
+        width: 39
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c37cb3751bc74f0800000000000000
+      internalID: -829593243119829870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_137
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 2534
+        width: 266
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d41bb9b9721ded0800000000000000
+      internalID: -2391086377871520485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_138
+      rect:
+        serializedVersion: 2
+        x: 7926
+        y: 2590
+        width: 108
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e745ad7a4603bd60800000000000000
+      internalID: 7904668687970682850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_139
+      rect:
+        serializedVersion: 2
+        x: 6076
+        y: 2394
+        width: 144
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858e3f8032bec8900800000000000000
+      internalID: 688183378787428440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_140
+      rect:
+        serializedVersion: 2
+        x: 8132
+        y: 2498
+        width: 77
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd851da7f4012f610800000000000000
+      internalID: 1653401946747394268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_141
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 2451
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2ba294c97ef7c60800000000000000
+      internalID: 7818222136566919914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_142
+      rect:
+        serializedVersion: 2
+        x: 6068
+        y: 2376
+        width: 71
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2cc90be3602ced0800000000000000
+      internalID: -2395345185486880002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_143
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 1683
+        width: 224
+        height: 472
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a0d9a8f4362b6b0800000000000000
+      internalID: -5282050219673056687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_144
+      rect:
+        serializedVersion: 2
+        x: 8009
+        y: 2087
+        width: 125
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e7e03d9badaa560800000000000000
+      internalID: 7325908235516280350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_145
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 1883
+        width: 101
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a20ceb775077990800000000000000
+      internalID: -7388430651818497475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_146
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 1816
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2602efedc2782df0800000000000000
+      internalID: -204787554226928084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_147
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 94
+        width: 1194
+        height: 1555
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fed795375c24e100800000000000000
+      internalID: 136282641800879861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_148
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 94
+        width: 1205
+        height: 1550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9ea4476a3c2fd50800000000000000
+      internalID: 6769688309574330813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_149
+      rect:
+        serializedVersion: 2
+        x: 2638
+        y: 94
+        width: 1221
+        height: 1544
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d2fe07f72337df0800000000000000
+      internalID: -183747636855100102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_150
+      rect:
+        serializedVersion: 2
+        x: 3989
+        y: 94
+        width: 1205
+        height: 1550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6216ee7a406cef210800000000000000
+      internalID: 1368749060066795814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_151
+      rect:
+        serializedVersion: 2
+        x: 5348
+        y: 94
+        width: 1194
+        height: 1555
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b87a90467f5b4d0800000000000000
+      internalID: -3119315157853435128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_152
+      rect:
+        serializedVersion: 2
+        x: 6691
+        y: 94
+        width: 1206
+        height: 1550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf03e4b2fdb1a0e0800000000000000
+      internalID: -2260316687848763444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_153
+      rect:
+        serializedVersion: 2
+        x: 8007
+        y: 94
+        width: 1221
+        height: 1544
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad41dae621c52b060800000000000000
+      internalID: 6967732807731582170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red boss Emission_154
+      rect:
+        serializedVersion: 2
+        x: 9391
+        y: 94
+        width: 1194
+        height: 1555
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435d08c3f241c6070800000000000000
+      internalID: 8100872022843774260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      red boss Emission_0: -115588041788584088
+      red boss Emission_1: 2221881057990942356
+      red boss Emission_10: -7487841591076160432
+      red boss Emission_100: -5912845382674206112
+      red boss Emission_101: -4615071723647827317
+      red boss Emission_102: -4989924725287963173
+      red boss Emission_103: 6052113341434947451
+      red boss Emission_104: 5840892393448519462
+      red boss Emission_105: -7806779004674811338
+      red boss Emission_106: -1384809130926121678
+      red boss Emission_107: 6603881169184181236
+      red boss Emission_108: 7011605673237393462
+      red boss Emission_109: -5938295402548613686
+      red boss Emission_11: -3650996416417593704
+      red boss Emission_110: -5061075828302164565
+      red boss Emission_111: 8501413836010172774
+      red boss Emission_112: 8897059880239180313
+      red boss Emission_113: -3720539491494470329
+      red boss Emission_114: -5082853254349603080
+      red boss Emission_115: -3377961001238060462
+      red boss Emission_116: 3641494169709395537
+      red boss Emission_117: 5692585478737832878
+      red boss Emission_118: 2874379212214371207
+      red boss Emission_119: 3899295225933921587
+      red boss Emission_12: 4172261736124650897
+      red boss Emission_120: -5813388478727517270
+      red boss Emission_121: -521792932255651915
+      red boss Emission_122: -966604946287739559
+      red boss Emission_123: 1877057657529024403
+      red boss Emission_124: 1279268004551372673
+      red boss Emission_125: 8611065968815562302
+      red boss Emission_126: 2109084013312460388
+      red boss Emission_127: 999296102741961744
+      red boss Emission_128: 8263524124750416109
+      red boss Emission_129: 1752101394930530711
+      red boss Emission_13: 120486354088742200
+      red boss Emission_130: 4520589328748994672
+      red boss Emission_131: -8547911396619141490
+      red boss Emission_132: 6615982313155670580
+      red boss Emission_133: 3000033585226018605
+      red boss Emission_134: -1197025181515836360
+      red boss Emission_135: 3466477250156811095
+      red boss Emission_136: -829593243119829870
+      red boss Emission_137: -2391086377871520485
+      red boss Emission_138: 7904668687970682850
+      red boss Emission_139: 688183378787428440
+      red boss Emission_14: -6854561918148922176
+      red boss Emission_140: 1653401946747394268
+      red boss Emission_141: 7818222136566919914
+      red boss Emission_142: -2395345185486880002
+      red boss Emission_143: -5282050219673056687
+      red boss Emission_144: 7325908235516280350
+      red boss Emission_145: -7388430651818497475
+      red boss Emission_146: -204787554226928084
+      red boss Emission_147: 136282641800879861
+      red boss Emission_148: 6769688309574330813
+      red boss Emission_149: -183747636855100102
+      red boss Emission_15: 4997726794708009810
+      red boss Emission_150: 1368749060066795814
+      red boss Emission_151: -3119315157853435128
+      red boss Emission_152: -2260316687848763444
+      red boss Emission_153: 6967732807731582170
+      red boss Emission_154: 8100872022843774260
+      red boss Emission_16: 2616737126657898136
+      red boss Emission_17: 6413976229581457472
+      red boss Emission_18: -5025717998579022046
+      red boss Emission_19: 979160535062455978
+      red boss Emission_2: -3005787435578217709
+      red boss Emission_20: -3338990312495265498
+      red boss Emission_21: 1788739920587878402
+      red boss Emission_22: 4928372250116551900
+      red boss Emission_23: 8637086947351069481
+      red boss Emission_24: 9051335455251630601
+      red boss Emission_25: 7704690348467620867
+      red boss Emission_26: -2414612150986411538
+      red boss Emission_27: 859826168598554712
+      red boss Emission_28: -4137122655597564864
+      red boss Emission_29: 4455538532575522987
+      red boss Emission_3: 3821008504165968740
+      red boss Emission_30: 2428991975431042029
+      red boss Emission_31: 6889894959009221285
+      red boss Emission_32: -6585923920319739528
+      red boss Emission_33: 6508670109312783098
+      red boss Emission_34: -8078185154897128963
+      red boss Emission_35: 4142697841262028355
+      red boss Emission_36: -2233607988092438636
+      red boss Emission_37: -8293433671833302429
+      red boss Emission_38: 955723230332697299
+      red boss Emission_39: 5350168494628637371
+      red boss Emission_4: -4750684461097240183
+      red boss Emission_40: -9216734771651152023
+      red boss Emission_41: -6191781235738547252
+      red boss Emission_42: 9113538243726747629
+      red boss Emission_43: -2057567616269426505
+      red boss Emission_44: -7362770757550600558
+      red boss Emission_45: 4924306380202657787
+      red boss Emission_46: 702825176806559245
+      red boss Emission_47: 186378290095793446
+      red boss Emission_48: 6548564069528560582
+      red boss Emission_49: 5942370305988152627
+      red boss Emission_5: 8334553059129141632
+      red boss Emission_50: 8880707710628539255
+      red boss Emission_51: -5554232820891352809
+      red boss Emission_52: 1546656013266495287
+      red boss Emission_53: 6301060422919935092
+      red boss Emission_54: 1251955180491589648
+      red boss Emission_55: 8904476899642569704
+      red boss Emission_56: -8033777446980259253
+      red boss Emission_57: -480290071008071897
+      red boss Emission_58: -6600837963519288736
+      red boss Emission_59: 7936310301726065373
+      red boss Emission_6: -8978155531023035030
+      red boss Emission_60: 2057666401546007322
+      red boss Emission_61: -2721382193394938803
+      red boss Emission_62: 2753932297423144987
+      red boss Emission_63: 5980954205305043370
+      red boss Emission_64: 8198888039483076088
+      red boss Emission_65: 4990079481081496244
+      red boss Emission_66: 9143514663582764191
+      red boss Emission_67: 985043190231002715
+      red boss Emission_68: -7175885464133904257
+      red boss Emission_69: 5232722993371369114
+      red boss Emission_7: 5202890000549808842
+      red boss Emission_70: 702822295550476083
+      red boss Emission_71: -3422224542171458089
+      red boss Emission_72: 3027220567212086113
+      red boss Emission_73: 3109635559112245352
+      red boss Emission_74: -7878635470533490516
+      red boss Emission_75: -182798874990011219
+      red boss Emission_76: 2452611395135895905
+      red boss Emission_77: -5397441522697322363
+      red boss Emission_78: -3337618432169415987
+      red boss Emission_79: -9066894459926127889
+      red boss Emission_8: 4668840232370412035
+      red boss Emission_80: -7232410618364265324
+      red boss Emission_81: -4754057501226314045
+      red boss Emission_82: 6628739431268192665
+      red boss Emission_83: 1330078299032708906
+      red boss Emission_84: 3475136167366142006
+      red boss Emission_85: -2709295723815392896
+      red boss Emission_86: 1961987809877205504
+      red boss Emission_87: 2488788266165256887
+      red boss Emission_88: -8732357966132318022
+      red boss Emission_89: 506856001946354448
+      red boss Emission_9: 4799207900517368593
+      red boss Emission_90: -1231429790230084303
+      red boss Emission_91: -6246731388619665489
+      red boss Emission_92: -7146974865847709094
+      red boss Emission_93: 8586050446546473570
+      red boss Emission_94: -1407687132115548984
+      red boss Emission_95: -5578893208914953570
+      red boss Emission_96: 4116032376556133476
+      red boss Emission_97: -4266654565986778783
+      red boss Emission_98: 1191331354086707425
+      red boss Emission_99: 8268842261064689461
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

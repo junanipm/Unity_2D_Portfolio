@@ -1,0 +1,320 @@
+fileFormatVersion: 2
+guid: 280557380f0dcb34d91cfb56cdf47a81
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1300090484163367945
+    second: KakaoTalk_20250418_200815875_0
+  - first:
+      213: -2404247036937078926
+    second: KakaoTalk_20250418_200815875_1
+  - first:
+      213: 589834401204694622
+    second: KakaoTalk_20250418_200815875_2
+  - first:
+      213: 2263712037113632478
+    second: KakaoTalk_20250418_200815875_3
+  - first:
+      213: 8056618901056230041
+    second: KakaoTalk_20250418_200815875_4
+  - first:
+      213: -7736809060782994848
+    second: KakaoTalk_20250418_200815875_5
+  - first:
+      213: 5041809811370934353
+    second: KakaoTalk_20250418_200815875_6
+  - first:
+      213: -8636331680961544712
+    second: KakaoTalk_20250418_200815875_7
+  - first:
+      213: -1877837502678494006
+    second: KakaoTalk_20250418_200815875_8
+  - first:
+      213: 7147169764457224500
+    second: KakaoTalk_20250418_200815875_9
+  - first:
+      213: 6261981778681723886
+    second: KakaoTalk_20250418_200815875_10
+  - first:
+      213: -3091241248543548125
+    second: KakaoTalk_20250418_200815875_11
+  - first:
+      213: -4237260049103309461
+    second: KakaoTalk_20250418_200815875_12
+  - first:
+      213: -4316196375687864144
+    second: KakaoTalk_20250418_200815875_13
+  - first:
+      213: 41929532740931338
+    second: KakaoTalk_20250418_200815875_14
+  - first:
+      213: -6794582485123077158
+    second: KakaoTalk_20250418_200815875_15
+  - first:
+      213: 1865522426657194665
+    second: KakaoTalk_20250418_200815875_16
+  - first:
+      213: 6927656151172174629
+    second: KakaoTalk_20250418_200815875_17
+  - first:
+      213: 5079458460826070755
+    second: KakaoTalk_20250418_200815875_18
+  - first:
+      213: -6184204205383339655
+    second: KakaoTalk_20250418_200815875_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 550
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: G1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 180
+        width: 1737
+        height: 810
+      alignment: 9
+      pivot: {x: 0.2765624, y: 0.49659228}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fba393c79625fde0800000000000000
+      internalID: -1300090484163367945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: G2
+      rect:
+        serializedVersion: 2
+        x: 2391
+        y: 180
+        width: 1735
+        height: 810
+      alignment: 9
+      pivot: {x: 0.2725095, y: 0.50340736}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2777413ee0662aed0800000000000000
+      internalID: -2404247036937078926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: G3
+      rect:
+        serializedVersion: 2
+        x: 4681
+        y: 179
+        width: 1312
+        height: 813
+      alignment: 9
+      pivot: {x: 0.359049, y: 0.49999985}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e6c1843438f2800800000000000000
+      internalID: 589834401204694622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: G4
+      rect:
+        serializedVersion: 2
+        x: 6966
+        y: 179
+        width: 1182
+        height: 813
+      alignment: 9
+      pivot: {x: 0.41827074, y: 0.5033948}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed61fe5aa125a6f10800000000000000
+      internalID: 2263712037113632478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: G5
+      rect:
+        serializedVersion: 2
+        x: 9271
+        y: 186
+        width: 1556
+        height: 801
+      alignment: 9
+      pivot: {x: 0.2991953, y: 0.49493432}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9929728643cdecf60800000000000000
+      internalID: 8056618901056230041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fcbb263ef56e6c942a166f2faa938c88
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      G1: -1300090484163367945
+      G2: -2404247036937078926
+      G3: 589834401204694622
+      G4: 2263712037113632478
+      G5: 8056618901056230041
+      KakaoTalk_20250418_200815875_10: 6261981778681723886
+      KakaoTalk_20250418_200815875_11: -3091241248543548125
+      KakaoTalk_20250418_200815875_12: -4237260049103309461
+      KakaoTalk_20250418_200815875_13: -4316196375687864144
+      KakaoTalk_20250418_200815875_14: 41929532740931338
+      KakaoTalk_20250418_200815875_15: -6794582485123077158
+      KakaoTalk_20250418_200815875_16: 1865522426657194665
+      KakaoTalk_20250418_200815875_17: 6927656151172174629
+      KakaoTalk_20250418_200815875_18: 5079458460826070755
+      KakaoTalk_20250418_200815875_19: -6184204205383339655
+      KakaoTalk_20250418_200815875_5: -7736809060782994848
+      KakaoTalk_20250418_200815875_6: 5041809811370934353
+      KakaoTalk_20250418_200815875_7: -8636331680961544712
+      KakaoTalk_20250418_200815875_8: -1877837502678494006
+      KakaoTalk_20250418_200815875_9: 7147169764457224500
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

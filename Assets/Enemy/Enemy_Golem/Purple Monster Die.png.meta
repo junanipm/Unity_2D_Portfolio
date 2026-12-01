@@ -1,0 +1,282 @@
+fileFormatVersion: 2
+guid: 3998fd526646dab4d88913fb48942283
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8566768503837982060
+    second: Purple Monster Die_0
+  - first:
+      213: -6230085920429977661
+    second: Purple Monster Die_1
+  - first:
+      213: -6476239659357983466
+    second: Purple Monster Die_2
+  - first:
+      213: -2696140502950369741
+    second: Purple Monster Die_3
+  - first:
+      213: -533165837565101433
+    second: Purple Monster Die_4
+  - first:
+      213: -1058723435001149747
+    second: Purple Monster Die_5
+  - first:
+      213: 1104296634357462731
+    second: Purple Monster Die_6
+  - first:
+      213: 8686270629044261232
+    second: Purple Monster Die_7
+  - first:
+      213: -6200067492026617026
+    second: Purple Monster Die_8
+  - first:
+      213: -6158490644848625878
+    second: Purple Monster Die_9
+  - first:
+      213: 6834158277642570491
+    second: Purple Monster Die_10
+  - first:
+      213: -1838932872797299680
+    second: Purple Monster Die_11
+  - first:
+      213: 3981397508523194490
+    second: Purple Monster Die_12
+  - first:
+      213: -2860866082306569533
+    second: Purple Monster Die_13
+  - first:
+      213: -964004705465786262
+    second: Purple Monster Die_14
+  - first:
+      213: -3849430938307609235
+    second: Purple Monster Die_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 400
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Purple Monster Die_12
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 293
+        width: 1205
+        height: 954
+      alignment: 9
+      pivot: {x: 0.45145786, y: 0.6182481}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a78762d80f3c04730800000000000000
+      internalID: 3981397508523194490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster Die_13
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 293
+        width: 1197
+        height: 909
+      alignment: 9
+      pivot: {x: 0.43358397, y: 0.64885455}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca4726a4792c48d0800000000000000
+      internalID: -2860866082306569533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster Die_14
+      rect:
+        serializedVersion: 2
+        x: 2775
+        y: 292
+        width: 1246
+        height: 696
+      alignment: 9
+      pivot: {x: 0.49678972, y: 0.8474264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6028e0f3da2f92f0800000000000000
+      internalID: -964004705465786262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Monster Die_15
+      rect:
+        serializedVersion: 2
+        x: 4276
+        y: 293
+        width: 1423
+        height: 591
+      alignment: 9
+      pivot: {x: 0.49121574, y: 0.9979844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6db6cee4f2149ac0800000000000000
+      internalID: -3849430938307609235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9e0818a5b13bde148a20c9847dbd9622
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Purple Monster Die_0: -8566768503837982060
+      Purple Monster Die_1: -6230085920429977661
+      Purple Monster Die_10: 6834158277642570491
+      Purple Monster Die_11: -1838932872797299680
+      Purple Monster Die_12: 3981397508523194490
+      Purple Monster Die_13: -2860866082306569533
+      Purple Monster Die_14: -964004705465786262
+      Purple Monster Die_15: -3849430938307609235
+      Purple Monster Die_2: -6476239659357983466
+      Purple Monster Die_3: -2696140502950369741
+      Purple Monster Die_4: -533165837565101433
+      Purple Monster Die_5: -1058723435001149747
+      Purple Monster Die_6: 1104296634357462731
+      Purple Monster Die_7: 8686270629044261232
+      Purple Monster Die_8: -6200067492026617026
+      Purple Monster Die_9: -6158490644848625878
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

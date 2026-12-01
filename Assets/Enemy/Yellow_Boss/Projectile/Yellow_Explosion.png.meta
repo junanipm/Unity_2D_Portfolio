@@ -1,0 +1,2418 @@
+fileFormatVersion: 2
+guid: 954a56e7403eb0f4eaf489104c8fe282
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2485569565885521039
+    second: Yellow_Explosion_0
+  - first:
+      213: 687581640318243446
+    second: Yellow_Explosion_1
+  - first:
+      213: -8191396779512113064
+    second: Yellow_Explosion_2
+  - first:
+      213: -5620567757986735380
+    second: Yellow_Explosion_3
+  - first:
+      213: -1130976849831690758
+    second: Yellow_Explosion_4
+  - first:
+      213: -2333414690349487345
+    second: Yellow_Explosion_5
+  - first:
+      213: -7211925208168406615
+    second: Yellow_Explosion_6
+  - first:
+      213: -7431296579110560274
+    second: Yellow_Explosion_7
+  - first:
+      213: 8322670998142795531
+    second: Yellow_Explosion_8
+  - first:
+      213: -4752886876050876108
+    second: Yellow_Explosion_9
+  - first:
+      213: 2148579111439804307
+    second: Yellow_Explosion_10
+  - first:
+      213: 1320699444633230362
+    second: Yellow_Explosion_11
+  - first:
+      213: -999327410500178285
+    second: Yellow_Explosion_12
+  - first:
+      213: 2332063195564431944
+    second: Yellow_Explosion_13
+  - first:
+      213: -5410483611603423163
+    second: Yellow_Explosion_14
+  - first:
+      213: 7446006323225628759
+    second: Yellow_Explosion_15
+  - first:
+      213: 5553244063629373019
+    second: Yellow_Explosion_16
+  - first:
+      213: -7502186647767673246
+    second: Yellow_Explosion_17
+  - first:
+      213: 8731454544085684074
+    second: Yellow_Explosion_18
+  - first:
+      213: 5841333284297157161
+    second: Yellow_Explosion_19
+  - first:
+      213: 3032797757970380140
+    second: Yellow_Explosion_20
+  - first:
+      213: -8216490515392465178
+    second: Yellow_Explosion_21
+  - first:
+      213: -6137764159087985809
+    second: Yellow_Explosion_22
+  - first:
+      213: 718537000596609293
+    second: Yellow_Explosion_23
+  - first:
+      213: -1013371903392501503
+    second: Yellow_Explosion_24
+  - first:
+      213: 4248835057453282318
+    second: Yellow_Explosion_25
+  - first:
+      213: -3705736570415217002
+    second: Yellow_Explosion_26
+  - first:
+      213: 8414628861884332854
+    second: Yellow_Explosion_27
+  - first:
+      213: 124063246090445549
+    second: Yellow_Explosion_28
+  - first:
+      213: -4762397158985245814
+    second: Yellow_Explosion_29
+  - first:
+      213: -1776250066680972610
+    second: Yellow_Explosion_30
+  - first:
+      213: 91498176326523673
+    second: Yellow_Explosion_31
+  - first:
+      213: -8728325153752252048
+    second: Yellow_Explosion_32
+  - first:
+      213: 8502147078409498603
+    second: Yellow_Explosion_33
+  - first:
+      213: 2324009057799526384
+    second: Yellow_Explosion_34
+  - first:
+      213: -4618909008259873055
+    second: Yellow_Explosion_35
+  - first:
+      213: 4274928188987597075
+    second: Yellow_Explosion_36
+  - first:
+      213: 4018715994494724588
+    second: Yellow_Explosion_37
+  - first:
+      213: 7420836328712947651
+    second: Yellow_Explosion_38
+  - first:
+      213: -3222986474356534359
+    second: Yellow_Explosion_39
+  - first:
+      213: -1560824498586557476
+    second: Yellow_Explosion_40
+  - first:
+      213: 6633534851512447671
+    second: Yellow_Explosion_41
+  - first:
+      213: -3394292306016132498
+    second: Yellow_Explosion_42
+  - first:
+      213: -583042964374595675
+    second: Yellow_Explosion_43
+  - first:
+      213: -8136369728749703193
+    second: Yellow_Explosion_44
+  - first:
+      213: 7166518352780560362
+    second: Yellow_Explosion_45
+  - first:
+      213: 8753905080019101195
+    second: Yellow_Explosion_46
+  - first:
+      213: -7003049642345969893
+    second: Yellow_Explosion_47
+  - first:
+      213: -7092637603663944251
+    second: Yellow_Explosion_48
+  - first:
+      213: 3207569625261900368
+    second: Yellow_Explosion_49
+  - first:
+      213: -4414881731997153555
+    second: Yellow_Explosion_50
+  - first:
+      213: -5844011120558895207
+    second: Yellow_Explosion_51
+  - first:
+      213: 3092372998208455717
+    second: Yellow_Explosion_52
+  - first:
+      213: 4453903946259496404
+    second: Yellow_Explosion_53
+  - first:
+      213: -8670118083467510061
+    second: Yellow_Explosion_54
+  - first:
+      213: -7298324788169095727
+    second: Yellow_Explosion_55
+  - first:
+      213: -7146692266982123134
+    second: Yellow_Explosion_56
+  - first:
+      213: 4296257717549304376
+    second: Yellow_Explosion_57
+  - first:
+      213: -2069370222886579749
+    second: Yellow_Explosion_58
+  - first:
+      213: 3217110748650877468
+    second: Yellow_Explosion_59
+  - first:
+      213: 1851356650708965306
+    second: Yellow_Explosion_60
+  - first:
+      213: 8024470699589980727
+    second: Yellow_Explosion_61
+  - first:
+      213: 2753492531613817323
+    second: Yellow_Explosion_62
+  - first:
+      213: -7948406650234620067
+    second: Yellow_Explosion_63
+  - first:
+      213: -6188863825115263146
+    second: Yellow_Explosion_64
+  - first:
+      213: 97881702500391303
+    second: Yellow_Explosion_65
+  - first:
+      213: 3791169135847218645
+    second: Yellow_Explosion_66
+  - first:
+      213: -8212999050263946171
+    second: Yellow_Explosion_67
+  - first:
+      213: 3882810142701874747
+    second: Yellow_Explosion_68
+  - first:
+      213: -4452323176026563967
+    second: Yellow_Explosion_69
+  - first:
+      213: 7547983828747781245
+    second: Yellow_Explosion_70
+  - first:
+      213: 2544720017805480013
+    second: Yellow_Explosion_71
+  - first:
+      213: 2685434827755986280
+    second: Yellow_Explosion_72
+  - first:
+      213: 3931384433599655651
+    second: Yellow_Explosion_73
+  - first:
+      213: -8043373813252274969
+    second: Yellow_Explosion_74
+  - first:
+      213: 5089264509849318011
+    second: Yellow_Explosion_75
+  - first:
+      213: -7636762729807977841
+    second: Yellow_Explosion_76
+  - first:
+      213: 2999568463587017579
+    second: Yellow_Explosion_77
+  - first:
+      213: 1663395148984509160
+    second: Yellow_Explosion_78
+  - first:
+      213: 1677809083674045269
+    second: Yellow_Explosion_79
+  - first:
+      213: 207994117249941081
+    second: Yellow_Explosion_80
+  - first:
+      213: 8063454988352785047
+    second: Yellow_Explosion_81
+  - first:
+      213: 2229019737432373049
+    second: Yellow_Explosion_82
+  - first:
+      213: 8998799809624112791
+    second: Yellow_Explosion_83
+  - first:
+      213: -4972905871350829435
+    second: Yellow_Explosion_84
+  - first:
+      213: 3375207690332700877
+    second: Yellow_Explosion_85
+  - first:
+      213: 169464251391999337
+    second: Yellow_Explosion_86
+  - first:
+      213: 9121901477217824661
+    second: Yellow_Explosion_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Yellow_Explosion_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1540
+        width: 492
+        height: 489
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1732fd026ab718dd0800000000000000
+      internalID: -2485569565885521039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_1
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 1543
+        width: 488
+        height: 491
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672df31ebd7ca8900800000000000000
+      internalID: 687581640318243446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_2
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 1535
+        width: 496
+        height: 492
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858d6e66700525e80800000000000000
+      internalID: -8191396779512113064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_3
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 1531
+        width: 497
+        height: 493
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceadf25376bbff1b0800000000000000
+      internalID: -5620567757986735380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_4
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1095
+        width: 399
+        height: 370
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd77981c86fd40f0800000000000000
+      internalID: -1130976849831690758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_5
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 1150
+        width: 326
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b6a0cb3bb0e9fd0800000000000000
+      internalID: -2333414690349487345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_6
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 1145
+        width: 333
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1ef6ccb381aeb90800000000000000
+      internalID: -7211925208168406615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_7
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 1141
+        width: 344
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed1a8d422bbed890800000000000000
+      internalID: -7431296579110560274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_8
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 623
+        width: 354
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f3fba6d21108370800000000000000
+      internalID: 8322670998142795531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_9
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 619
+        width: 309
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4391f5f619a5a0eb0800000000000000
+      internalID: -4752886876050876108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_10
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 839
+        width: 134
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 397a135715941dd10800000000000000
+      internalID: 2148579111439804307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_11
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 612
+        width: 313
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c5b64c521145210800000000000000
+      internalID: 1320699444633230362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_12
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 836
+        width: 148
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e63dac30da122f0800000000000000
+      internalID: -999327410500178285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_13
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 851
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a516dde172d5020800000000000000
+      internalID: 2332063195564431944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_14
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 856
+        width: 119
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5403e4b32d91ae4b0800000000000000
+      internalID: -5410483611603423163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_15
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 700
+        width: 323
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7501d23ec47855760800000000000000
+      internalID: 7446006323225628759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_16
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 851
+        width: 147
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5eeca3bd06111d40800000000000000
+      internalID: 5553244063629373019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_17
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 860
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266112dfdf0e2e790800000000000000
+      internalID: -7502186647767673246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_18
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 867
+        width: 101
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f82b885ab5c2970800000000000000
+      internalID: 8731454544085684074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_19
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 620
+        width: 106
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92aa2316ca5901150800000000000000
+      internalID: 5841333284297157161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_20
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 617
+        width: 98
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65fc6f0e79a61a20800000000000000
+      internalID: 3032797757970380140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_21
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 614
+        width: 88
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e67aa9b86929fd80800000000000000
+      internalID: -8216490515392465178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_22
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 661
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6bbf6e340842daa0800000000000000
+      internalID: -6137764159087985809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_23
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 640
+        width: 118
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0919865891c8f900800000000000000
+      internalID: 718537000596609293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_24
+      rect:
+        serializedVersion: 2
+        x: 1756
+        y: 609
+        width: 77
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101bde87f97cfe1f0800000000000000
+      internalID: -1013371903392501503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_25
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 359
+        width: 143
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04bab439f4e6fa30800000000000000
+      internalID: 4248835057453282318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_26
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 369
+        width: 88
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6960a391934929cc0800000000000000
+      internalID: -3705736570415217002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_27
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 372
+        width: 122
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b7d550e54c6c470800000000000000
+      internalID: 8414628861884332854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_28
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 379
+        width: 72
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de227e07dd2c8b100800000000000000
+      internalID: 124063246090445549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_29
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 377
+        width: 108
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8bda53240198edb0800000000000000
+      internalID: -4762397158985245814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_30
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 400
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba773fa9fd7957e0800000000000000
+      internalID: -1776250066680972610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_31
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 401
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91bd9894b11154100800000000000000
+      internalID: 91498176326523673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_32
+      rect:
+        serializedVersion: 2
+        x: 1731
+        y: 380
+        width: 53
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0718d7e6482ced680800000000000000
+      internalID: -8728325153752252048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_33
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 333
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef29b4b8b1bdf570800000000000000
+      internalID: 8502147078409498603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_34
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 328
+        width: 57
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f75ee8cce9804020800000000000000
+      internalID: 2324009057799526384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_35
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 327
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e681d0aab656efb0800000000000000
+      internalID: -4618909008259873055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_36
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 339
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 311e8e0d988935b30800000000000000
+      internalID: 4274928188987597075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_37
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 339
+        width: 44
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9e909a7e855c730800000000000000
+      internalID: 4018715994494724588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_38
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 346
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7cf3dd25b1cf660800000000000000
+      internalID: 7420836328712947651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_39
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 348
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a31710b0e6a543d0800000000000000
+      internalID: -3222986474356534359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_40
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 352
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3650d5366d65ae0800000000000000
+      internalID: -1560824498586557476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_41
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 227
+        width: 108
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b2b29d2dcc0f0c50800000000000000
+      internalID: 6633534851512447671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_42
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 329
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e622114a12d05e0d0800000000000000
+      internalID: -3394292306016132498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_43
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 261
+        width: 122
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a759a3538d98e7f0800000000000000
+      internalID: -583042964374595675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_44
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 193
+        width: 34
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7efe1ac07dec51f80800000000000000
+      internalID: -8136369728749703193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_45
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 238
+        width: 33
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae78dc5d876947360800000000000000
+      internalID: 7166518352780560362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_46
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 229
+        width: 62
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06a6044a4e1c7970800000000000000
+      internalID: 8753905080019101195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_47
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 291
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17ca8b347b20de90800000000000000
+      internalID: -7003049642345969893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_48
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 301
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c568098da3e19d90800000000000000
+      internalID: -7092637603663944251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_49
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 271
+        width: 57
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052811a6493938c20800000000000000
+      internalID: 3207569625261900368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_50
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 250
+        width: 33
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6c2fea4703bb2c0800000000000000
+      internalID: -4414881731997153555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_51
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 259
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f87a749d6e5eea0800000000000000
+      internalID: -5844011120558895207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_52
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 295
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52489379bd05aea20800000000000000
+      internalID: 3092372998208455717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_53
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 292
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddf1849a027fcd30800000000000000
+      internalID: 4453903946259496404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_54
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 262
+        width: 28
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de7a321a8d8da780800000000000000
+      internalID: -8670118083467510061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_55
+      rect:
+        serializedVersion: 2
+        x: 1877
+        y: 281
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5c0c9f54427ba90800000000000000
+      internalID: -7298324788169095727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_56
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 204
+        width: 27
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289df7b7f39d1dc90800000000000000
+      internalID: -7146692266982123134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_57
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 277
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a8e0ea1af5f9b30800000000000000
+      internalID: 4296257717549304376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_58
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 219
+        width: 25
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1131c0fbe1843e0800000000000000
+      internalID: -2069370222886579749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_59
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 267
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c123d605e2975ac20800000000000000
+      internalID: 3217110748650877468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_60
+      rect:
+        serializedVersion: 2
+        x: 1911
+        y: 245
+        width: 22
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab7901e901751b910800000000000000
+      internalID: 1851356650708965306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_61
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 195
+        width: 54
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7325797f595ac5f60800000000000000
+      internalID: 8024470699589980727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_62
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 224
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9588e6ede563620800000000000000
+      internalID: 2753492531613817323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_63
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 187
+        width: 81
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d57b96a934691b190800000000000000
+      internalID: -7948406650234620067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_64
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 206
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f4dbc142dbc1aa0800000000000000
+      internalID: -6188863825115263146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_65
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 196
+        width: 27
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789db8bc3eebb5100800000000000000
+      internalID: 97881702500391303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_66
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 196
+        width: 49
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd19991e30fc9430800000000000000
+      internalID: 3791169135847218645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_67
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 182
+        width: 68
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c956cc0e0950e80800000000000000
+      internalID: -8212999050263946171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_68
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 210
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e6706b04382e530800000000000000
+      internalID: 3882810142701874747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_69
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 201
+        width: 21
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a92bb29ab2632c0800000000000000
+      internalID: -4452323176026563967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_70
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 201
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7487e22d43dfb860800000000000000
+      internalID: 7547983828747781245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_71
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 233
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d401f1aaf59a05320800000000000000
+      internalID: 2544720017805480013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_72
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 206
+        width: 20
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d9bdf6fb4944520800000000000000
+      internalID: 2685434827755986280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_73
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 182
+        width: 55
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee253020551f8630800000000000000
+      internalID: 3931384433599655651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_74
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 215
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e44b69e122306090800000000000000
+      internalID: -8043373813252274969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_75
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 203
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72329d8b13b0a640800000000000000
+      internalID: 5089264509849318011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_76
+      rect:
+        serializedVersion: 2
+        x: 1814
+        y: 182
+        width: 45
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f826adf22c4c40690800000000000000
+      internalID: -7636762729807977841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_77
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 207
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63819f00ab90a920800000000000000
+      internalID: 2999568463587017579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_78
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 104
+        width: 82
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e264503311951710800000000000000
+      internalID: 1663395148984509160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_79
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 128
+        width: 110
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ba051e876c84710800000000000000
+      internalID: 1677809083674045269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_80
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 109
+        width: 74
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ebd023c81f2e200800000000000000
+      internalID: 207994117249941081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_81
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 129
+        width: 95
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a8e13079527ef60800000000000000
+      internalID: 8063454988352785047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_82
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 112
+        width: 53
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937bdfe24a11fee10800000000000000
+      internalID: 2229019737432373049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_83
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 134
+        width: 73
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e7f79cfb822ec70800000000000000
+      internalID: 8998799809624112791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_84
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 114
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58eeda42570bcfab0800000000000000
+      internalID: -4972905871350829435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_85
+      rect:
+        serializedVersion: 2
+        x: 1725
+        y: 141
+        width: 63
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc08271038527de20800000000000000
+      internalID: 3375207690332700877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_86
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 96
+        width: 61
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96df85ab6de0a5200800000000000000
+      internalID: 169464251391999337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Explosion_87
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 97
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59feda94011879e70800000000000000
+      internalID: 9121901477217824661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Yellow_Explosion_0: -2485569565885521039
+      Yellow_Explosion_1: 687581640318243446
+      Yellow_Explosion_10: 2148579111439804307
+      Yellow_Explosion_11: 1320699444633230362
+      Yellow_Explosion_12: -999327410500178285
+      Yellow_Explosion_13: 2332063195564431944
+      Yellow_Explosion_14: -5410483611603423163
+      Yellow_Explosion_15: 7446006323225628759
+      Yellow_Explosion_16: 5553244063629373019
+      Yellow_Explosion_17: -7502186647767673246
+      Yellow_Explosion_18: 8731454544085684074
+      Yellow_Explosion_19: 5841333284297157161
+      Yellow_Explosion_2: -8191396779512113064
+      Yellow_Explosion_20: 3032797757970380140
+      Yellow_Explosion_21: -8216490515392465178
+      Yellow_Explosion_22: -6137764159087985809
+      Yellow_Explosion_23: 718537000596609293
+      Yellow_Explosion_24: -1013371903392501503
+      Yellow_Explosion_25: 4248835057453282318
+      Yellow_Explosion_26: -3705736570415217002
+      Yellow_Explosion_27: 8414628861884332854
+      Yellow_Explosion_28: 124063246090445549
+      Yellow_Explosion_29: -4762397158985245814
+      Yellow_Explosion_3: -5620567757986735380
+      Yellow_Explosion_30: -1776250066680972610
+      Yellow_Explosion_31: 91498176326523673
+      Yellow_Explosion_32: -8728325153752252048
+      Yellow_Explosion_33: 8502147078409498603
+      Yellow_Explosion_34: 2324009057799526384
+      Yellow_Explosion_35: -4618909008259873055
+      Yellow_Explosion_36: 4274928188987597075
+      Yellow_Explosion_37: 4018715994494724588
+      Yellow_Explosion_38: 7420836328712947651
+      Yellow_Explosion_39: -3222986474356534359
+      Yellow_Explosion_4: -1130976849831690758
+      Yellow_Explosion_40: -1560824498586557476
+      Yellow_Explosion_41: 6633534851512447671
+      Yellow_Explosion_42: -3394292306016132498
+      Yellow_Explosion_43: -583042964374595675
+      Yellow_Explosion_44: -8136369728749703193
+      Yellow_Explosion_45: 7166518352780560362
+      Yellow_Explosion_46: 8753905080019101195
+      Yellow_Explosion_47: -7003049642345969893
+      Yellow_Explosion_48: -7092637603663944251
+      Yellow_Explosion_49: 3207569625261900368
+      Yellow_Explosion_5: -2333414690349487345
+      Yellow_Explosion_50: -4414881731997153555
+      Yellow_Explosion_51: -5844011120558895207
+      Yellow_Explosion_52: 3092372998208455717
+      Yellow_Explosion_53: 4453903946259496404
+      Yellow_Explosion_54: -8670118083467510061
+      Yellow_Explosion_55: -7298324788169095727
+      Yellow_Explosion_56: -7146692266982123134
+      Yellow_Explosion_57: 4296257717549304376
+      Yellow_Explosion_58: -2069370222886579749
+      Yellow_Explosion_59: 3217110748650877468
+      Yellow_Explosion_6: -7211925208168406615
+      Yellow_Explosion_60: 1851356650708965306
+      Yellow_Explosion_61: 8024470699589980727
+      Yellow_Explosion_62: 2753492531613817323
+      Yellow_Explosion_63: -7948406650234620067
+      Yellow_Explosion_64: -6188863825115263146
+      Yellow_Explosion_65: 97881702500391303
+      Yellow_Explosion_66: 3791169135847218645
+      Yellow_Explosion_67: -8212999050263946171
+      Yellow_Explosion_68: 3882810142701874747
+      Yellow_Explosion_69: -4452323176026563967
+      Yellow_Explosion_7: -7431296579110560274
+      Yellow_Explosion_70: 7547983828747781245
+      Yellow_Explosion_71: 2544720017805480013
+      Yellow_Explosion_72: 2685434827755986280
+      Yellow_Explosion_73: 3931384433599655651
+      Yellow_Explosion_74: -8043373813252274969
+      Yellow_Explosion_75: 5089264509849318011
+      Yellow_Explosion_76: -7636762729807977841
+      Yellow_Explosion_77: 2999568463587017579
+      Yellow_Explosion_78: 1663395148984509160
+      Yellow_Explosion_79: 1677809083674045269
+      Yellow_Explosion_8: 8322670998142795531
+      Yellow_Explosion_80: 207994117249941081
+      Yellow_Explosion_81: 8063454988352785047
+      Yellow_Explosion_82: 2229019737432373049
+      Yellow_Explosion_83: 8998799809624112791
+      Yellow_Explosion_84: -4972905871350829435
+      Yellow_Explosion_85: 3375207690332700877
+      Yellow_Explosion_86: 169464251391999337
+      Yellow_Explosion_87: 9121901477217824661
+      Yellow_Explosion_9: -4752886876050876108
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

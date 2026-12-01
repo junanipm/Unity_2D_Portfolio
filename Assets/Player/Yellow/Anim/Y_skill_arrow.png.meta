@@ -1,0 +1,417 @@
+fileFormatVersion: 2
+guid: 0e677b71d88d6e74fae97496529239a4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4206986592593727899
+    second: Y_skill_arrow_0
+  - first:
+      213: 7855628701053982346
+    second: Y_skill_arrow_1
+  - first:
+      213: 2609045005748057096
+    second: Y_skill_arrow_2
+  - first:
+      213: 1773668222802185585
+    second: Y_skill_arrow_3
+  - first:
+      213: -8122643839379443644
+    second: Y_skill_arrow_4
+  - first:
+      213: 102127372999117368
+    second: Y_skill_arrow_5
+  - first:
+      213: 7616378626019979700
+    second: Y_skill_arrow_6
+  - first:
+      213: 2772140578056958876
+    second: Y_skill_arrow_7
+  - first:
+      213: -5624757939432239718
+    second: Y_skill_arrow_8
+  - first:
+      213: 268443867557073338
+    second: Y_skill_arrow_9
+  - first:
+      213: -2745921882292762526
+    second: Y_skill_arrow_10
+  - first:
+      213: -2024288681299975738
+    second: Y_skill_arrow_11
+  - first:
+      213: -8073268806751237088
+    second: Y_skill_arrow_12
+  - first:
+      213: 3226781910499060284
+    second: Y_skill_arrow_13
+  - first:
+      213: 1690828029208972592
+    second: Y_skill_arrow_14
+  - first:
+      213: -7987598623348570730
+    second: Y_skill_arrow_15
+  - first:
+      213: -5506847142425210474
+    second: Y_skill_arrow_16
+  - first:
+      213: -2747024791758805451
+    second: Y_skill_arrow_17
+  - first:
+      213: -283490666814530507
+    second: Y_skill_arrow_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Y_skill_arrow_0
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1287
+        width: 396
+        height: 413
+      alignment: 9
+      pivot: {x: 0.8018504, y: 0.56358564}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56eae9dcbf7cd95c0800000000000000
+      internalID: -4206986592593727899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Y_skill_arrow_1
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 1170
+        width: 229
+        height: 705
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a869fa5ceacc40d60800000000000000
+      internalID: 7855628701053982346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Y_skill_arrow_2
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1148
+        width: 335
+        height: 746
+      alignment: 9
+      pivot: {x: 0.34054264, y: 0.4989233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804be920c90353420800000000000000
+      internalID: 2609045005748057096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Y_skill_arrow_3
+      rect:
+        serializedVersion: 2
+        x: 3098
+        y: 1148
+        width: 563
+        height: 746
+      alignment: 9
+      pivot: {x: 0.5705896, y: 0.50253683}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17dc581f9d55d9810800000000000000
+      internalID: 1773668222802185585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Y_skill_arrow_5
+      rect:
+        serializedVersion: 2
+        x: 4102
+        y: 1148
+        width: 612
+        height: 746
+      alignment: 9
+      pivot: {x: 0.600499, y: 0.50253683}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ac47dfd44da6100800000000000000
+      internalID: 102127372999117368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Y_skill_arrow_9
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 124
+        width: 850
+        height: 746
+      alignment: 9
+      pivot: {x: 0.40827623, y: 0.50146174}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab11fd77644b9b300800000000000000
+      internalID: 268443867557073338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Y_skill_arrow_10
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 124
+        width: 620
+        height: 746
+      alignment: 9
+      pivot: {x: 0.18917374, y: 0.5032494}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 268c7f8b89684e9d0800000000000000
+      internalID: -2745921882292762526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Y_skill_arrow_11
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 124
+        width: 769
+        height: 746
+      alignment: 9
+      pivot: {x: 0.15160656, y: 0.4941367}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c165446b2848e3e0800000000000000
+      internalID: -2024288681299975738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Y_skill_arrow_12
+      rect:
+        serializedVersion: 2
+        x: 3327
+        y: 124
+        width: 334
+        height: 746
+      alignment: 9
+      pivot: {x: 0.34955528, y: 0.49839628}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02cc9555bccf5ff80800000000000000
+      internalID: -8073268806751237088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Y_skill_arrow_13
+      rect:
+        serializedVersion: 2
+        x: 4352
+        y: 124
+        width: 333
+        height: 744
+      alignment: 9
+      pivot: {x: 0.34857416, y: 0.49652418}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ae3f62d05d7cc20800000000000000
+      internalID: 3226781910499060284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7909e41b2d0427444bbd77940b532b38
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Y_skill_arrow_0: -4206986592593727899
+      Y_skill_arrow_1: 7855628701053982346
+      Y_skill_arrow_10: -2745921882292762526
+      Y_skill_arrow_11: -2024288681299975738
+      Y_skill_arrow_12: -8073268806751237088
+      Y_skill_arrow_13: 3226781910499060284
+      Y_skill_arrow_2: 2609045005748057096
+      Y_skill_arrow_3: 1773668222802185585
+      Y_skill_arrow_5: 102127372999117368
+      Y_skill_arrow_9: 268443867557073338
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,309 @@
+fileFormatVersion: 2
+guid: ad9c91e6684d66d41853771ea15666b2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1703177627692270629
+    second: Boss_arrow_stuck_0
+  - first:
+      213: -7986860068279348911
+    second: Boss_arrow_stuck_1
+  - first:
+      213: -1756618038285268962
+    second: Boss_arrow_stuck_2
+  - first:
+      213: 5258052390760785310
+    second: Boss_arrow_stuck_3
+  - first:
+      213: 761265589938869709
+    second: Boss_arrow_stuck_4
+  - first:
+      213: -8046025757871945819
+    second: Boss_arrow_stuck_5
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_arrow_stuck_0
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 1192
+        width: 230
+        height: 720
+      alignment: 9
+      pivot: {x: 0.63181895, y: 0.4960795}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5248dff4707e2a710800000000000000
+      internalID: 1703177627692270629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_arrow_stuck_1
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 1145
+        width: 238
+        height: 767
+      alignment: 9
+      pivot: {x: 0.61581033, y: 0.52575666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15115778519f82190800000000000000
+      internalID: -7986860068279348911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_arrow_stuck_2
+      rect:
+        serializedVersion: 2
+        x: 2397
+        y: 1145
+        width: 238
+        height: 767
+      alignment: 9
+      pivot: {x: 0.61418706, y: 0.5245301}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1886fd733d3f97e0800000000000000
+      internalID: -1756618038285268962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_arrow_stuck_3
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 168
+        width: 233
+        height: 549
+      alignment: 9
+      pivot: {x: 0.63209015, y: 0.25846764}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95a0b18aca58f840800000000000000
+      internalID: 5258052390760785310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_arrow_stuck_4
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 121
+        width: 238
+        height: 596
+      alignment: 9
+      pivot: {x: 0.6252575, y: 0.318982}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc5d80c450f809a00800000000000000
+      internalID: 761265589938869709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_arrow_stuck_5
+      rect:
+        serializedVersion: 2
+        x: 2397
+        y: 121
+        width: 238
+        height: 596
+      alignment: 9
+      pivot: {x: 0.6241404, y: 0.31942847}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a74660f336c65090800000000000000
+      internalID: -8046025757871945819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: basic_arrow
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 2163
+        width: 159
+        height: 759
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeb058e85e8d7ec419b80319e32c4b33
+      internalID: 2039278000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d5475a20fbf593345ab88deabce7b7ba
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_arrow_stuck_0: 1703177627692270629
+      Boss_arrow_stuck_1: -7986860068279348911
+      Boss_arrow_stuck_2: -1756618038285268962
+      Boss_arrow_stuck_3: 5258052390760785310
+      Boss_arrow_stuck_4: 761265589938869709
+      Boss_arrow_stuck_5: -8046025757871945819
+      basic_arrow: 2039278000
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

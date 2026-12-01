@@ -1,0 +1,338 @@
+fileFormatVersion: 2
+guid: bbbf2d7381fc71945867a531d9253dc8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9101839864167159408
+    second: knight walking_0
+  - first:
+      213: 3709097078699326083
+    second: knight walking_1
+  - first:
+      213: -2482062042229355131
+    second: knight walking_2
+  - first:
+      213: -4597781090196319466
+    second: knight walking_3
+  - first:
+      213: 5130049807733304732
+    second: knight walking_4
+  - first:
+      213: -3381043008403282422
+    second: knight walking_5
+  - first:
+      213: 3259833668713500448
+    second: knight walking_6
+  - first:
+      213: -2327382305428027555
+    second: knight walking_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 600
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: knight walking_0
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 85
+        width: 669
+        height: 1121
+      alignment: 9
+      pivot: {x: 0.3605417, y: 0.5231795}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0765c22022b305e70800000000000000
+      internalID: 9101839864167159408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight walking_1
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 81
+        width: 714
+        height: 1118
+      alignment: 9
+      pivot: {x: 0.45208228, y: 0.5228437}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38aff45342c597330800000000000000
+      internalID: 3709097078699326083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight walking_2
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 86
+        width: 751
+        height: 1120
+      alignment: 9
+      pivot: {x: 0.49262312, y: 0.52338463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d407e19b1fd8dd0800000000000000
+      internalID: -2482062042229355131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight walking_3
+      rect:
+        serializedVersion: 2
+        x: 2445
+        y: 92
+        width: 776
+        height: 1120
+      alignment: 9
+      pivot: {x: 0.52327013, y: 0.52367383}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61317d365766130c0800000000000000
+      internalID: -4597781090196319466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight walking_4
+      rect:
+        serializedVersion: 2
+        x: 3272
+        y: 89
+        width: 831
+        height: 1117
+      alignment: 9
+      pivot: {x: 0.55420184, y: 0.52086514}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d2106be19913740800000000000000
+      internalID: 5130049807733304732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight walking_5
+      rect:
+        serializedVersion: 2
+        x: 4134
+        y: 88
+        width: 824
+        height: 1112
+      alignment: 9
+      pivot: {x: 0.50572133, y: 0.5192975}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06edc12c4f1411d0800000000000000
+      internalID: -3381043008403282422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight walking_6
+      rect:
+        serializedVersion: 2
+        x: 5013
+        y: 94
+        width: 762
+        height: 1115
+      alignment: 9
+      pivot: {x: 0.5039998, y: 0.5177602}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02fc68a43714d3d20800000000000000
+      internalID: 3259833668713500448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight walking_7
+      rect:
+        serializedVersion: 2
+        x: 5817
+        y: 91
+        width: 747
+        height: 1119
+      alignment: 9
+      pivot: {x: 0.4904442, y: 0.5227151}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d57ce6ccf1a73bfd0800000000000000
+      internalID: -2327382305428027555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7451d2123844317469acaec86ef3f001
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      knight walking_0: 9101839864167159408
+      knight walking_1: 3709097078699326083
+      knight walking_2: -2482062042229355131
+      knight walking_3: -4597781090196319466
+      knight walking_4: 5130049807733304732
+      knight walking_5: -3381043008403282422
+      knight walking_6: 3259833668713500448
+      knight walking_7: -2327382305428027555
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

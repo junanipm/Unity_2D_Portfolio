@@ -1,0 +1,792 @@
+fileFormatVersion: 2
+guid: 3c0ad2fd9a778644c9f043344d9f55fc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -353496342206044082
+    second: Yellow_At_Effect_0
+  - first:
+      213: -5436476899891479048
+    second: Yellow_At_Effect_1
+  - first:
+      213: -4569748108696652737
+    second: Yellow_At_Effect_2
+  - first:
+      213: -8096245292068876233
+    second: Yellow_At_Effect_3
+  - first:
+      213: -3380265941376934592
+    second: Yellow_At_Effect_4
+  - first:
+      213: 3562675739163997322
+    second: Yellow_At_Effect_5
+  - first:
+      213: 6931595499988496234
+    second: Yellow_At_Effect_6
+  - first:
+      213: -3573314764704601120
+    second: Yellow_At_Effect_7
+  - first:
+      213: 2534982270913468779
+    second: Yellow_At_Effect_8
+  - first:
+      213: 2679272484136748452
+    second: Yellow_At_Effect_9
+  - first:
+      213: 8781097523234838081
+    second: Yellow_At_Effect_10
+  - first:
+      213: -4936358993835695757
+    second: Yellow_At_Effect_11
+  - first:
+      213: 8399196239803683241
+    second: Yellow_At_Effect_12
+  - first:
+      213: 7542073962329396281
+    second: Yellow_At_Effect_13
+  - first:
+      213: 8625125774434717773
+    second: Yellow_At_Effect_14
+  - first:
+      213: 8839914498552804713
+    second: Yellow_At_Effect_15
+  - first:
+      213: 1161836678013425616
+    second: Yellow_At_Effect_16
+  - first:
+      213: 6355373246198612130
+    second: Yellow_At_Effect_17
+  - first:
+      213: 929247792338202381
+    second: Yellow_At_Effect_18
+  - first:
+      213: 5063346134164500325
+    second: Yellow_At_Effect_19
+  - first:
+      213: -321566816250073202
+    second: Yellow_At_Effect_20
+  - first:
+      213: 1300703413982770194
+    second: Yellow_At_Effect_21
+  - first:
+      213: 3938287588792157926
+    second: Yellow_At_Effect_22
+  - first:
+      213: -2568504547141751289
+    second: Yellow_At_Effect_23
+  - first:
+      213: -1158959177895778728
+    second: Yellow_At_Effect_24
+  - first:
+      213: -5932577447496137866
+    second: Yellow_At_Effect_25
+  - first:
+      213: 750703972402241120
+    second: Yellow_At_Effect_26
+  - first:
+      213: -5378531327762353426
+    second: Yellow_At_Effect_27
+  - first:
+      213: 8534450741914648479
+    second: Yellow_At_Effect_28
+  - first:
+      213: 919128050212608268
+    second: Yellow_At_Effect_29
+  - first:
+      213: 8678615865545712794
+    second: Yellow_At_Effect_30
+  - first:
+      213: 7540996178499583929
+    second: Yellow_At_Effect_31
+  - first:
+      213: 3675356480653434771
+    second: Yellow_At_Effect_32
+  - first:
+      213: 3609780771838564639
+    second: Yellow_At_Effect_33
+  - first:
+      213: 1156166509183936787
+    second: Yellow_At_Effect_34
+  - first:
+      213: 2448999685211030678
+    second: Yellow_At_Effect_35
+  - first:
+      213: -2663083877576021637
+    second: Yellow_At_Effect_36
+  - first:
+      213: 6259002116900668180
+    second: Yellow_At_Effect_37
+  - first:
+      213: 3858166497039851959
+    second: Yellow_At_Effect_38
+  - first:
+      213: 3184297551330542986
+    second: Yellow_At_Effect_39
+  - first:
+      213: 234639330296603028
+    second: Yellow_At_Effect_40
+  - first:
+      213: 4936518125066493338
+    second: Yellow_At_Effect_41
+  - first:
+      213: 2553291615637493219
+    second: Yellow_At_Effect_42
+  - first:
+      213: -7709268648081313763
+    second: Yellow_At_Effect_43
+  - first:
+      213: 5153927702430534957
+    second: Yellow_At_Effect_44
+  - first:
+      213: 7256203365130349401
+    second: Yellow_At_Effect_45
+  - first:
+      213: -2358033583994015379
+    second: Yellow_At_Effect_46
+  - first:
+      213: -5799667102061702836
+    second: Yellow_At_Effect_47
+  - first:
+      213: -1766908294549263040
+    second: Yellow_At_Effect_48
+  - first:
+      213: 6725826167877374300
+    second: Yellow_At_Effect_49
+  - first:
+      213: -4772685521607416808
+    second: Yellow_At_Effect_50
+  - first:
+      213: -8168422130787696151
+    second: Yellow_At_Effect_51
+  - first:
+      213: -8816176877609235686
+    second: Yellow_At_Effect_52
+  - first:
+      213: 490060408215124275
+    second: Yellow_At_Effect_53
+  - first:
+      213: 2024895977506489087
+    second: Yellow_At_Effect_54
+  - first:
+      213: -4373278804220895529
+    second: Yellow_At_Effect_55
+  - first:
+      213: 5872343481620042490
+    second: Yellow_At_Effect_56
+  - first:
+      213: 5246992100971765417
+    second: Yellow_At_Effect_57
+  - first:
+      213: -570255148146671942
+    second: Yellow_At_Effect_58
+  - first:
+      213: 3483218843964797410
+    second: Yellow_At_Effect_59
+  - first:
+      213: -4031281142590738535
+    second: Yellow_At_Effect_60
+  - first:
+      213: -3391780856573552775
+    second: Yellow_At_Effect_61
+  - first:
+      213: 8445206609605544186
+    second: Yellow_At_Effect_62
+  - first:
+      213: 2891153853560686763
+    second: Yellow_At_Effect_63
+  - first:
+      213: -593617537607335742
+    second: Yellow_At_Effect_64
+  - first:
+      213: -1186230725202733084
+    second: Yellow_At_Effect_65
+  - first:
+      213: -4993521047077411469
+    second: Yellow_At_Effect_66
+  - first:
+      213: 6532368221295841383
+    second: Yellow_At_Effect_67
+  - first:
+      213: -3529130583829695846
+    second: Yellow_At_Effect_68
+  - first:
+      213: 3863552412126350583
+    second: Yellow_At_Effect_69
+  - first:
+      213: -960584037159400061
+    second: Yellow_At_Effect_70
+  - first:
+      213: -5023910178259640245
+    second: Yellow_At_Effect_71
+  - first:
+      213: -1355616743383943412
+    second: Yellow_At_Effect_72
+  - first:
+      213: -7895464994136594088
+    second: Yellow_At_Effect_73
+  - first:
+      213: -8939079780014940228
+    second: Yellow_At_Effect_74
+  - first:
+      213: 2050186566182457998
+    second: Yellow_At_Effect_75
+  - first:
+      213: 8444619704620716403
+    second: Yellow_At_Effect_76
+  - first:
+      213: 9198954900576228518
+    second: Yellow_At_Effect_77
+  - first:
+      213: -2643157804987805915
+    second: Yellow_At_Effect_78
+  - first:
+      213: 2256030338093457112
+    second: Yellow_At_Effect_79
+  - first:
+      213: -7416102088584296608
+    second: Yellow_At_Effect_80
+  - first:
+      213: 189813613629101544
+    second: Yellow_At_Effect_81
+  - first:
+      213: -271466528312171712
+    second: Yellow_At_Effect_82
+  - first:
+      213: 7869956604801550282
+    second: Yellow_At_Effect_83
+  - first:
+      213: -3244210765814690842
+    second: Yellow_At_Effect_84
+  - first:
+      213: -520928314841362952
+    second: Yellow_At_Effect_85
+  - first:
+      213: 8289444896221953607
+    second: Yellow_At_Effect_86
+  - first:
+      213: -263595526082206179
+    second: Yellow_At_Effect_87
+  - first:
+      213: 940070036105865375
+    second: Yellow_At_Effect_88
+  - first:
+      213: 106213807901643642
+    second: Yellow_At_Effect_89
+  - first:
+      213: 7471058745073610208
+    second: Yellow_At_Effect_90
+  - first:
+      213: 4184888513948419418
+    second: Yellow_At_Effect_91
+  - first:
+      213: 5372631587792874139
+    second: Yellow_At_Effect_92
+  - first:
+      213: -589018948461145381
+    second: Yellow_At_Effect_93
+  - first:
+      213: -6121883724630523276
+    second: Yellow_At_Effect_94
+  - first:
+      213: -12151761886231845
+    second: Yellow_At_Effect_95
+  - first:
+      213: -5307786107479792189
+    second: Yellow_At_Effect_96
+  - first:
+      213: 1043953222307423949
+    second: Yellow_At_Effect_97
+  - first:
+      213: -5517221720982818541
+    second: Yellow_At_Effect_98
+  - first:
+      213: 2780794426853022102
+    second: Yellow_At_Effect_99
+  - first:
+      213: 6902859979539255796
+    second: Yellow_At_Effect_100
+  - first:
+      213: -870658579390595349
+    second: Yellow_At_Effect_101
+  - first:
+      213: -6640165640094787339
+    second: Yellow_At_Effect_102
+  - first:
+      213: -8611122574577578044
+    second: Yellow_At_Effect_103
+  - first:
+      213: 6811829869070671773
+    second: Yellow_At_Effect_104
+  - first:
+      213: 4533322223438666861
+    second: Yellow_At_Effect_105
+  - first:
+      213: 2415984869954551673
+    second: Yellow_At_Effect_106
+  - first:
+      213: 2636856039383332751
+    second: Yellow_At_Effect_107
+  - first:
+      213: 653774802851408863
+    second: Yellow_At_Effect_108
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Yellow_At_Effect_0
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1255
+        width: 300
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e48a86d13f0281bf0800000000000000
+      internalID: -353496342206044082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_At_Effect_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1252
+        width: 300
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f347f148e4ef490c0800000000000000
+      internalID: -4569748108696652737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_At_Effect_2
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1246
+        width: 300
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7305ec77dcb54af80800000000000000
+      internalID: -8096245292068876233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_At_Effect_A5
+      rect:
+        serializedVersion: 2
+        x: 2093
+        y: 1169
+        width: 435
+        height: 465
+      alignment: 9
+      pivot: {x: 0.5156205, y: 0.48538673}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ebaf1b5729096ec0800000000000000
+      internalID: -3573314764704601120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_At_Effect_A6
+      rect:
+        serializedVersion: 2
+        x: 2679
+        y: 1157
+        width: 433
+        height: 503
+      alignment: 9
+      pivot: {x: 0.46022707, y: 0.46718857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a503710120be2520800000000000000
+      internalID: 2679272484136748452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_At_Effect_A7
+      rect:
+        serializedVersion: 2
+        x: 3339
+        y: 1142
+        width: 466
+        height: 518
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3716e9826a78e7bb0800000000000000
+      internalID: -4936358993835695757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_At_Effect_A8
+      rect:
+        serializedVersion: 2
+        x: 4127
+        y: 1140
+        width: 466
+        height: 518
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934dd522f44daa860800000000000000
+      internalID: 7542073962329396281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_At_Effect_3
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 1204
+        width: 337
+        height: 394
+      alignment: 9
+      pivot: {x: 0.5590882, y: 0.5000003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fe8b57b7e944640800000000000000
+      internalID: 5063346134164500325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_At_Effect_4
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 1192
+        width: 372
+        height: 403
+      alignment: 9
+      pivot: {x: 0.50000036, y: 0.5182045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214b4941dd60d0210800000000000000
+      internalID: 1300703413982770194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_At_Effect_B5
+      rect:
+        serializedVersion: 2
+        x: 2071
+        y: 468
+        width: 435
+        height: 465
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f34e87bb5707670800000000000000
+      internalID: 8534450741914648479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_At_Effect_B6
+      rect:
+        serializedVersion: 2
+        x: 2660
+        y: 471
+        width: 435
+        height: 492
+      alignment: 9
+      pivot: {x: 0.4701531, y: 0.45201978}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94ebeff523a07870800000000000000
+      internalID: 8678615865545712794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_At_Effect_B7
+      rect:
+        serializedVersion: 2
+        x: 3262
+        y: 452
+        width: 494
+        height: 511
+      alignment: 9
+      pivot: {x: 0.46177125, y: 0.45842335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f174c0f3d710330800000000000000
+      internalID: 3675356480653434771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_At_Effect_B8
+      rect:
+        serializedVersion: 2
+        x: 4038
+        y: 451
+        width: 500
+        height: 510
+      alignment: 9
+      pivot: {x: 0.48330176, y: 0.46562332}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6940c040d389cf120800000000000000
+      internalID: 2448999685211030678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8d35a9eabeb9f9849b663c3e7b81425d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Yellow_At_Effect_0: -353496342206044082
+      Yellow_At_Effect_1: -4569748108696652737
+      Yellow_At_Effect_10: 8781097523234838081
+      Yellow_At_Effect_12: 8399196239803683241
+      Yellow_At_Effect_14: 8625125774434717773
+      Yellow_At_Effect_15: 8839914498552804713
+      Yellow_At_Effect_16: 1161836678013425616
+      Yellow_At_Effect_17: 6355373246198612130
+      Yellow_At_Effect_18: 929247792338202381
+      Yellow_At_Effect_2: -8096245292068876233
+      Yellow_At_Effect_20: -321566816250073202
+      Yellow_At_Effect_22: 3938287588792157926
+      Yellow_At_Effect_23: -2568504547141751289
+      Yellow_At_Effect_24: -1158959177895778728
+      Yellow_At_Effect_25: -5932577447496137866
+      Yellow_At_Effect_26: 750703972402241120
+      Yellow_At_Effect_27: -5378531327762353426
+      Yellow_At_Effect_29: 919128050212608268
+      Yellow_At_Effect_3: 5063346134164500325
+      Yellow_At_Effect_31: 7540996178499583929
+      Yellow_At_Effect_33: 3609780771838564639
+      Yellow_At_Effect_34: 1156166509183936787
+      Yellow_At_Effect_36: -2663083877576021637
+      Yellow_At_Effect_37: 6259002116900668180
+      Yellow_At_Effect_38: 3858166497039851959
+      Yellow_At_Effect_39: 3184297551330542986
+      Yellow_At_Effect_4: 1300703413982770194
+      Yellow_At_Effect_40: 234639330296603028
+      Yellow_At_Effect_41: 4936518125066493338
+      Yellow_At_Effect_42: 2553291615637493219
+      Yellow_At_Effect_43: -7709268648081313763
+      Yellow_At_Effect_44: 5153927702430534957
+      Yellow_At_Effect_45: 7256203365130349401
+      Yellow_At_Effect_46: -2358033583994015379
+      Yellow_At_Effect_47: -5799667102061702836
+      Yellow_At_Effect_48: -1766908294549263040
+      Yellow_At_Effect_49: 6725826167877374300
+      Yellow_At_Effect_50: -4772685521607416808
+      Yellow_At_Effect_51: -8168422130787696151
+      Yellow_At_Effect_6: 6931595499988496234
+      Yellow_At_Effect_8: 2534982270913468779
+      Yellow_At_Effect_A5: -3573314764704601120
+      Yellow_At_Effect_A6: 2679272484136748452
+      Yellow_At_Effect_A7: -4936358993835695757
+      Yellow_At_Effect_A8: 7542073962329396281
+      Yellow_At_Effect_B5: 8534450741914648479
+      Yellow_At_Effect_B6: 8678615865545712794
+      Yellow_At_Effect_B7: 3675356480653434771
+      Yellow_At_Effect_B8: 2448999685211030678
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1560 @@
+fileFormatVersion: 2
+guid: 6c0fb69ccd100394eadb0370234c0476
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7064362948560966181
+    second: purple boss Emission_0
+  - first:
+      213: -7220451076552792946
+    second: purple boss Emission_1
+  - first:
+      213: 3030897241050770433
+    second: purple boss Emission_2
+  - first:
+      213: -1489506835435359722
+    second: purple boss Emission_3
+  - first:
+      213: -3575322047810061114
+    second: purple boss Emission_4
+  - first:
+      213: 3003600066697968188
+    second: purple boss Emission_5
+  - first:
+      213: 951113965726049934
+    second: purple boss Emission_6
+  - first:
+      213: 4027399995324558606
+    second: purple boss Emission_7
+  - first:
+      213: 5332016405158583380
+    second: purple boss Emission_8
+  - first:
+      213: -4738636012597031951
+    second: purple boss Emission_9
+  - first:
+      213: 4887817901300915277
+    second: purple boss Emission_10
+  - first:
+      213: 488754803786849889
+    second: purple boss Emission_11
+  - first:
+      213: -7906297634242889715
+    second: purple boss Emission_12
+  - first:
+      213: -1441036234609641385
+    second: purple boss Emission_13
+  - first:
+      213: 2130066106504040348
+    second: purple boss Emission_14
+  - first:
+      213: -6156125001048684624
+    second: purple boss Emission_15
+  - first:
+      213: 8509440406825730011
+    second: purple boss Emission_16
+  - first:
+      213: -1768670521864368872
+    second: purple boss Emission_17
+  - first:
+      213: -3007970741213750766
+    second: purple boss Emission_18
+  - first:
+      213: 3023829961184740713
+    second: purple boss Emission_19
+  - first:
+      213: -5960151925284711481
+    second: purple boss Emission_20
+  - first:
+      213: -6399397140011899288
+    second: purple boss Emission_21
+  - first:
+      213: -9074645743361909964
+    second: purple boss Emission_22
+  - first:
+      213: -2920422004103836276
+    second: purple boss Emission_23
+  - first:
+      213: 8112272265950157223
+    second: purple boss Emission_24
+  - first:
+      213: -3961867662843846236
+    second: purple boss Emission_25
+  - first:
+      213: 4990739872488524964
+    second: purple boss Emission_26
+  - first:
+      213: -5159941257597251078
+    second: purple boss Emission_27
+  - first:
+      213: 4761615013323338713
+    second: purple boss Emission_28
+  - first:
+      213: 4123033686017963699
+    second: purple boss Emission_29
+  - first:
+      213: -8213754685608463978
+    second: purple boss Emission_30
+  - first:
+      213: 1304912054379888949
+    second: purple boss Emission_31
+  - first:
+      213: -4589582713381466443
+    second: purple boss Emission_32
+  - first:
+      213: 4300372978085253996
+    second: purple boss Emission_33
+  - first:
+      213: 6763983119285968548
+    second: purple boss Emission_34
+  - first:
+      213: 4003733024943052065
+    second: purple boss Emission_35
+  - first:
+      213: 1530853875226031968
+    second: purple boss Emission_36
+  - first:
+      213: 3456821004143503224
+    second: purple boss Emission_37
+  - first:
+      213: -627235059724510564
+    second: purple boss Emission_38
+  - first:
+      213: -2068761456555159029
+    second: purple boss Emission_39
+  - first:
+      213: -4110714168098289470
+    second: purple boss Emission_40
+  - first:
+      213: 7281061259738460203
+    second: purple boss Emission_41
+  - first:
+      213: -1091583685984728098
+    second: purple boss Emission_42
+  - first:
+      213: -258644265976956110
+    second: purple boss Emission_43
+  - first:
+      213: -8845371965941355520
+    second: purple boss Emission_44
+  - first:
+      213: -1556877128877889004
+    second: purple boss Emission_45
+  - first:
+      213: -5915384714224380421
+    second: purple boss Emission_46
+  - first:
+      213: 3980960249138332265
+    second: purple boss Emission_47
+  - first:
+      213: 384672355927056897
+    second: purple boss Emission_48
+  - first:
+      213: 428039053763304573
+    second: purple boss Emission_49
+  - first:
+      213: -4899260914338845852
+    second: purple boss Emission_50
+  - first:
+      213: -7941586823749238567
+    second: purple boss Emission_51
+  - first:
+      213: 9089123079257115925
+    second: purple boss Emission_52
+  - first:
+      213: -42862593867031722
+    second: purple boss Emission_53
+  - first:
+      213: 189926679383964400
+    second: purple boss Emission_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: purple boss Emission_0
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 21690
+        width: 2102
+        height: 1928
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdda79ea35756fd90800000000000000
+      internalID: -7064362948560966181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_1
+      rect:
+        serializedVersion: 2
+        x: 2459
+        y: 22645
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84ebff500ecbcb90800000000000000
+      internalID: -7220451076552792946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_2
+      rect:
+        serializedVersion: 2
+        x: 3089
+        y: 21673
+        width: 2105
+        height: 1931
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cea8b7bf8ef0a20800000000000000
+      internalID: 3030897241050770433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_3
+      rect:
+        serializedVersion: 2
+        x: 5458
+        y: 21663
+        width: 2110
+        height: 1930
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612fb57cc65345be0800000000000000
+      internalID: -1489506835435359722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_4
+      rect:
+        serializedVersion: 2
+        x: 7843
+        y: 21673
+        width: 2105
+        height: 1931
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ccb8a65a87e16ec0800000000000000
+      internalID: -3575322047810061114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_5
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 19327
+        width: 2467
+        height: 1918
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a3fdec85eeea920800000000000000
+      internalID: 3003600066697968188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_6
+      rect:
+        serializedVersion: 2
+        x: 3131
+        y: 19230
+        width: 3012
+        height: 1917
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86a304dc19033d00800000000000000
+      internalID: 951113965726049934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_7
+      rect:
+        serializedVersion: 2
+        x: 6306
+        y: 19316
+        width: 3261
+        height: 1725
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0deab925f234e730800000000000000
+      internalID: 4027399995324558606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_8
+      rect:
+        serializedVersion: 2
+        x: 9677
+        y: 19259
+        width: 3349
+        height: 1704
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c58069ba02ff940800000000000000
+      internalID: 5332016405158583380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_9
+      rect:
+        serializedVersion: 2
+        x: 13124
+        y: 19261
+        width: 3347
+        height: 1696
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fbc74527abfc3eb0800000000000000
+      internalID: -4738636012597031951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_10
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 17493
+        width: 3343
+        height: 1665
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c16d50c7405d340800000000000000
+      internalID: 4887817901300915277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_11
+      rect:
+        serializedVersion: 2
+        x: 3629
+        y: 17490
+        width: 3347
+        height: 1696
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e1bfd87e768c600800000000000000
+      internalID: 488754803786849889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_12
+      rect:
+        serializedVersion: 2
+        x: 7060
+        y: 17273
+        width: 3349
+        height: 1959
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d08f076e030374290800000000000000
+      internalID: -7906297634242889715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_13
+      rect:
+        serializedVersion: 2
+        x: 10487
+        y: 17490
+        width: 3347
+        height: 1719
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75830a7fd29600ce0800000000000000
+      internalID: -1441036234609641385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_14
+      rect:
+        serializedVersion: 2
+        x: 13862
+        y: 17493
+        width: 3346
+        height: 1720
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9fc54a96d38f8d10800000000000000
+      internalID: 2130066106504040348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_15
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 15714
+        width: 3348
+        height: 1719
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b787979dec019aa0800000000000000
+      internalID: -6156125001048684624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_16
+      rect:
+        serializedVersion: 2
+        x: 3667
+        y: 15497
+        width: 3349
+        height: 1919
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdff33e07fa971670800000000000000
+      internalID: 8509440406825730011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_17
+      rect:
+        serializedVersion: 2
+        x: 8036
+        y: 15323
+        width: 34
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81dc19bf78b6477e0800000000000000
+      internalID: -1768670521864368872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_18
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 12968
+        width: 2103
+        height: 1928
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a9f2b3c8a8146d0800000000000000
+      internalID: -3007970741213750766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_19
+      rect:
+        serializedVersion: 2
+        x: 2227
+        y: 13923
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9658999245dc6f920800000000000000
+      internalID: 3023829961184740713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_20
+      rect:
+        serializedVersion: 2
+        x: 2932
+        y: 12953
+        width: 2180
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c35b06f669494da0800000000000000
+      internalID: -5960151925284711481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_21
+      rect:
+        serializedVersion: 2
+        x: 4718
+        y: 13910
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866a0f4e436c037a0800000000000000
+      internalID: -6399397140011899288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_22
+      rect:
+        serializedVersion: 2
+        x: 5271
+        y: 12934
+        width: 1975
+        height: 2328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b1764a6c1601280800000000000000
+      internalID: -9074645743361909964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_23
+      rect:
+        serializedVersion: 2
+        x: 6852
+        y: 13889
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d082b09a39877d0800000000000000
+      internalID: -2920422004103836276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_24
+      rect:
+        serializedVersion: 2
+        x: 7425
+        y: 12953
+        width: 2151
+        height: 2254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a9563d25a4949070800000000000000
+      internalID: 8112272265950157223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_25
+      rect:
+        serializedVersion: 2
+        x: 9182
+        y: 13908
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1e51df95e9409c0800000000000000
+      internalID: -3961867662843846236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_26
+      rect:
+        serializedVersion: 2
+        x: 9606
+        y: 12934
+        width: 2544
+        height: 2158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac8e02d87ba24540800000000000000
+      internalID: 4990739872488524964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_27
+      rect:
+        serializedVersion: 2
+        x: 11756
+        y: 13889
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af19807c3c43468b0800000000000000
+      internalID: -5159941257597251078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_28
+      rect:
+        serializedVersion: 2
+        x: 12361
+        y: 12953
+        width: 2959
+        height: 1923
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3fd4260a7a41240800000000000000
+      internalID: 4761615013323338713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_29
+      rect:
+        serializedVersion: 2
+        x: 14926
+        y: 13910
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b6f11cea45f73930800000000000000
+      internalID: 4123033686017963699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_30
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 10809
+        width: 2866
+        height: 1923
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6917b1cb1a1e20e80800000000000000
+      internalID: -8213754685608463978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_31
+      rect:
+        serializedVersion: 2
+        x: 2624
+        y: 11766
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5314078899afb1210800000000000000
+      internalID: 1304912054379888949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_32
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 8753
+        width: 2103
+        height: 1928
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5becf9db6d68e40c0800000000000000
+      internalID: -4589582713381466443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_33
+      rect:
+        serializedVersion: 2
+        x: 2613
+        y: 8736
+        width: 2105
+        height: 1931
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63d570707efdab30800000000000000
+      internalID: 4300372978085253996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_34
+      rect:
+        serializedVersion: 2
+        x: 4905
+        y: 8726
+        width: 2110
+        height: 1930
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae57c35fce7edd50800000000000000
+      internalID: 6763983119285968548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_35
+      rect:
+        serializedVersion: 2
+        x: 7131
+        y: 8736
+        width: 2206
+        height: 1931
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1251b3739fd109730800000000000000
+      internalID: 4003733024943052065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_36
+      rect:
+        serializedVersion: 2
+        x: 9583
+        y: 8753
+        width: 2292
+        height: 1928
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067b0eb1d7fae3510800000000000000
+      internalID: 1530853875226031968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_37
+      rect:
+        serializedVersion: 2
+        x: 12136
+        y: 8736
+        width: 2292
+        height: 1931
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8772514636819ff20800000000000000
+      internalID: 3456821004143503224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_38
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 6554
+        width: 2293
+        height: 1930
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a1372590d9b47f0800000000000000
+      internalID: -627235059724510564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_39
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 6564
+        width: 2292
+        height: 1931
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0292018a684a43e0800000000000000
+      internalID: -2068761456555159029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_40
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 4210
+        width: 2102
+        height: 1928
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8065d5e3fc3f6c0800000000000000
+      internalID: -4110714168098289470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_41
+      rect:
+        serializedVersion: 2
+        x: 2206
+        y: 5165
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20b19693a68b0560800000000000000
+      internalID: 7281061259738460203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_42
+      rect:
+        serializedVersion: 2
+        x: 2849
+        y: 4210
+        width: 2180
+        height: 2046
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edbc44acb6ae9d0f0800000000000000
+      internalID: -1091583685984728098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_43
+      rect:
+        serializedVersion: 2
+        x: 4635
+        y: 5165
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b7043196c196cf0800000000000000
+      internalID: -258644265976956110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_44
+      rect:
+        serializedVersion: 2
+        x: 5328
+        y: 4210
+        width: 1975
+        height: 2328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ceddfcf0dee3580800000000000000
+      internalID: -8845371965941355520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_45
+      rect:
+        serializedVersion: 2
+        x: 6909
+        y: 5165
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41aad4eff7cd46ae0800000000000000
+      internalID: -1556877128877889004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_46
+      rect:
+        serializedVersion: 2
+        x: 7441
+        y: 4210
+        width: 2174
+        height: 2046
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf551e681f458eda0800000000000000
+      internalID: -5915384714224380421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_47
+      rect:
+        serializedVersion: 2
+        x: 9221
+        y: 5165
+        width: 397
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96247da21463f3730800000000000000
+      internalID: 3980960249138332265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_48
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 2044
+        width: 2467
+        height: 1919
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102e1f93871a65500800000000000000
+      internalID: 384672355927056897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_49
+      rect:
+        serializedVersion: 2
+        x: 3607
+        y: 1976
+        width: 3012
+        height: 1888
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c5e856043b0f500800000000000000
+      internalID: 428039053763304573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_50
+      rect:
+        serializedVersion: 2
+        x: 6808
+        y: 1841
+        width: 3261
+        height: 1917
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ba0e2e724520cb0800000000000000
+      internalID: -4899260914338845852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_51
+      rect:
+        serializedVersion: 2
+        x: 10128
+        y: 1761
+        width: 3349
+        height: 1862
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d001813cd0d9c190800000000000000
+      internalID: -7941586823749238567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_52
+      rect:
+        serializedVersion: 2
+        x: 13738
+        y: 1761
+        width: 3349
+        height: 1880
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51dcceac84d032e70800000000000000
+      internalID: 9089123079257115925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_53
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 46
+        width: 3350
+        height: 1888
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b576ea2b8b76ff0800000000000000
+      internalID: -42862593867031722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple boss Emission_54
+      rect:
+        serializedVersion: 2
+        x: 3739
+        y: 46
+        width: 3349
+        height: 1904
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fafc020f41c2a200800000000000000
+      internalID: 189926679383964400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      purple boss Emission_0: -7064362948560966181
+      purple boss Emission_1: -7220451076552792946
+      purple boss Emission_10: 4887817901300915277
+      purple boss Emission_11: 488754803786849889
+      purple boss Emission_12: -7906297634242889715
+      purple boss Emission_13: -1441036234609641385
+      purple boss Emission_14: 2130066106504040348
+      purple boss Emission_15: -6156125001048684624
+      purple boss Emission_16: 8509440406825730011
+      purple boss Emission_17: -1768670521864368872
+      purple boss Emission_18: -3007970741213750766
+      purple boss Emission_19: 3023829961184740713
+      purple boss Emission_2: 3030897241050770433
+      purple boss Emission_20: -5960151925284711481
+      purple boss Emission_21: -6399397140011899288
+      purple boss Emission_22: -9074645743361909964
+      purple boss Emission_23: -2920422004103836276
+      purple boss Emission_24: 8112272265950157223
+      purple boss Emission_25: -3961867662843846236
+      purple boss Emission_26: 4990739872488524964
+      purple boss Emission_27: -5159941257597251078
+      purple boss Emission_28: 4761615013323338713
+      purple boss Emission_29: 4123033686017963699
+      purple boss Emission_3: -1489506835435359722
+      purple boss Emission_30: -8213754685608463978
+      purple boss Emission_31: 1304912054379888949
+      purple boss Emission_32: -4589582713381466443
+      purple boss Emission_33: 4300372978085253996
+      purple boss Emission_34: 6763983119285968548
+      purple boss Emission_35: 4003733024943052065
+      purple boss Emission_36: 1530853875226031968
+      purple boss Emission_37: 3456821004143503224
+      purple boss Emission_38: -627235059724510564
+      purple boss Emission_39: -2068761456555159029
+      purple boss Emission_4: -3575322047810061114
+      purple boss Emission_40: -4110714168098289470
+      purple boss Emission_41: 7281061259738460203
+      purple boss Emission_42: -1091583685984728098
+      purple boss Emission_43: -258644265976956110
+      purple boss Emission_44: -8845371965941355520
+      purple boss Emission_45: -1556877128877889004
+      purple boss Emission_46: -5915384714224380421
+      purple boss Emission_47: 3980960249138332265
+      purple boss Emission_48: 384672355927056897
+      purple boss Emission_49: 428039053763304573
+      purple boss Emission_5: 3003600066697968188
+      purple boss Emission_50: -4899260914338845852
+      purple boss Emission_51: -7941586823749238567
+      purple boss Emission_52: 9089123079257115925
+      purple boss Emission_53: -42862593867031722
+      purple boss Emission_54: 189926679383964400
+      purple boss Emission_6: 951113965726049934
+      purple boss Emission_7: 4027399995324558606
+      purple boss Emission_8: 5332016405158583380
+      purple boss Emission_9: -4738636012597031951
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

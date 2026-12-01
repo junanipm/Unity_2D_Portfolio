@@ -1,0 +1,312 @@
+fileFormatVersion: 2
+guid: 6deba54ef3214d044bfa3fdc39f8c80e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8114832712030388874
+    second: Yellow_meteor_0
+  - first:
+      213: -341450659615929889
+    second: Yellow_meteor_1
+  - first:
+      213: -6338525620211105646
+    second: Yellow_meteor_2
+  - first:
+      213: -4904780782505122027
+    second: Yellow_meteor_3
+  - first:
+      213: 8659521866526750959
+    second: Yellow_meteor_4
+  - first:
+      213: -4036046548478606692
+    second: Yellow_meteor_5
+  - first:
+      213: 4397409924597198623
+    second: Yellow_meteor_6
+  - first:
+      213: 5265308561041058689
+    second: Yellow_meteor_7
+  - first:
+      213: -4853834975495851570
+    second: Yellow_meteor_8
+  - first:
+      213: -7348883810838182283
+    second: Yellow_meteor_9
+  - first:
+      213: -6364298830016465036
+    second: Yellow_meteor_10
+  - first:
+      213: 4359346512555044741
+    second: Yellow_meteor_11
+  - first:
+      213: 7998721524214115891
+    second: Yellow_meteor_12
+  - first:
+      213: 9023508985004438566
+    second: Yellow_meteor_13
+  - first:
+      213: -7420841718496443908
+    second: Yellow_meteor_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Yellow_meteor_00
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1425
+        width: 515
+        height: 214
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a828a4c7b5dad9070800000000000000
+      internalID: 8114832712030388874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_meteor_1
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 1426
+        width: 568
+        height: 222
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd905452f6ce24bf0800000000000000
+      internalID: -341450659615929889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_meteor_2
+      rect:
+        serializedVersion: 2
+        x: 2254
+        y: 1425
+        width: 634
+        height: 209
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c92cdfc4c051df7c0800000000000000
+      internalID: -4036046548478606692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_meteor_3
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 403
+        width: 670
+        height: 209
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4773f600fe77da7a0800000000000000
+      internalID: -6364298830016465036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_meteor_4
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 407
+        width: 520
+        height: 205
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f6ead6e828f7c30800000000000000
+      internalID: 4359346512555044741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_meteor_5
+      rect:
+        serializedVersion: 2
+        x: 2312
+        y: 407
+        width: 573
+        height: 206
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1ce9a36cfd30990800000000000000
+      internalID: -7420841718496443908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5a9b70c3a5a611f468f33132ced26b16
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Yellow_meteor_00: 8114832712030388874
+      Yellow_meteor_2: -4036046548478606692
+      Yellow_meteor_3: -6364298830016465036
+      Yellow_meteor_4: 4359346512555044741
+      Yellow_meteor_5: -7420841718496443908
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

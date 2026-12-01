@@ -1,0 +1,532 @@
+fileFormatVersion: 2
+guid: 3294ba8e48f0e764483f70a3953ed289
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6576206504194883709
+    second: Yellow_P_0
+  - first:
+      213: 8719179513591517708
+    second: Yellow_P_1
+  - first:
+      213: 1633145073603495079
+    second: Yellow_P_2
+  - first:
+      213: 7520621435908984310
+    second: Yellow_P_3
+  - first:
+      213: -7511372758304265152
+    second: Yellow_P_4
+  - first:
+      213: 1152554538586528065
+    second: Yellow_P_5
+  - first:
+      213: -3951461648554458421
+    second: Yellow_P_6
+  - first:
+      213: 4422953820648722967
+    second: Yellow_P_7
+  - first:
+      213: -6839600058792222801
+    second: Yellow_P_8
+  - first:
+      213: -5177787237116359897
+    second: Yellow_P_9
+  - first:
+      213: 6226931596392952935
+    second: Yellow_P_10
+  - first:
+      213: -117823823773672378
+    second: Yellow_P_11
+  - first:
+      213: 4200957227245363595
+    second: Yellow_P_12
+  - first:
+      213: 8961851045804726434
+    second: Yellow_P_13
+  - first:
+      213: 776525677287389134
+    second: Yellow_P_14
+  - first:
+      213: -1207890516943660610
+    second: Yellow_P_15
+  - first:
+      213: -3047587725692242244
+    second: Yellow_P_16
+  - first:
+      213: -3140546117637785284
+    second: Yellow_P_17
+  - first:
+      213: -7445454194020862789
+    second: Yellow_P_18
+  - first:
+      213: -7983668148849463252
+    second: Yellow_P_19
+  - first:
+      213: 722288225855093982
+    second: Yellow_P_20
+  - first:
+      213: -6101475802994323294
+    second: Yellow_P_21
+  - first:
+      213: 1022198838624052312
+    second: Yellow_P_22
+  - first:
+      213: 7506050683560434362
+    second: Yellow_P_23
+  - first:
+      213: -6268201650937837895
+    second: Yellow_P_24
+  - first:
+      213: -4619334690308300520
+    second: Yellow_P_25
+  - first:
+      213: 6334998644636602563
+    second: Yellow_P_26
+  - first:
+      213: 4417763817364369506
+    second: Yellow_P_27
+  - first:
+      213: -3638119462595385790
+    second: Yellow_P_28
+  - first:
+      213: 6874233244358384839
+    second: Yellow_P_29
+  - first:
+      213: 6210501696097236481
+    second: Yellow_P_30
+  - first:
+      213: 1469341977956396854
+    second: Yellow_P_31
+  - first:
+      213: -2068917000856498700
+    second: Yellow_P_32
+  - first:
+      213: -6526386169614238760
+    second: Yellow_P_33
+  - first:
+      213: -6596931072901085660
+    second: Yellow_P_34
+  - first:
+      213: -5607020843346677092
+    second: Yellow_P_35
+  - first:
+      213: 3778478701802794554
+    second: Yellow_P_36
+  - first:
+      213: -2319153341467701429
+    second: Yellow_P_37
+  - first:
+      213: -676576469150205618
+    second: Yellow_P_38
+  - first:
+      213: -522823965129924235
+    second: Yellow_P_39
+  - first:
+      213: 8242490586843452392
+    second: Yellow_P_40
+  - first:
+      213: 1280257975339896552
+    second: Yellow_P_41
+  - first:
+      213: -5247413171490961493
+    second: Yellow_P_42
+  - first:
+      213: 7745130244677604536
+    second: Yellow_P_43
+  - first:
+      213: 7634815047433126521
+    second: Yellow_P_44
+  - first:
+      213: -1180889435479669262
+    second: Yellow_P_45
+  - first:
+      213: 7483681552567261508
+    second: Yellow_P_46
+  - first:
+      213: 3576404235619152093
+    second: Yellow_P_47
+  - first:
+      213: -1851898622063177612
+    second: Yellow_P_48
+  - first:
+      213: -7183927347248046176
+    second: Yellow_P_49
+  - first:
+      213: 8979213401596224042
+    second: Yellow_P_50
+  - first:
+      213: -1375654726676067515
+    second: Yellow_P_51
+  - first:
+      213: -5419312868871996288
+    second: Yellow_P_52
+  - first:
+      213: 8270696211940859338
+    second: Yellow_P_53
+  - first:
+      213: -3509432600438727056
+    second: Yellow_P_54
+  - first:
+      213: 6472894081313905899
+    second: Yellow_P_55
+  - first:
+      213: -3609699555272667853
+    second: Yellow_P_56
+  - first:
+      213: 1535047188101079631
+    second: Yellow_P_57
+  - first:
+      213: 8518437386973877791
+    second: Yellow_P_58
+  - first:
+      213: -8132994475648033119
+    second: Yellow_P_59
+  - first:
+      213: -2717479611767851108
+    second: Yellow_P_60
+  - first:
+      213: -3885248749877548303
+    second: Yellow_P_61
+  - first:
+      213: -4607144745502857903
+    second: Yellow_P_62
+  - first:
+      213: 1253567812016014995
+    second: Yellow_P_63
+  - first:
+      213: -5279830945518259170
+    second: Yellow_P_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Yellow_P_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 691
+        width: 332
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38fb9d3d60f9cb4a0800000000000000
+      internalID: -6576206504194883709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_P_1
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 689
+        width: 332
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c025c78429fb00970800000000000000
+      internalID: 8719179513591517708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_P_2
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 689
+        width: 332
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4c0daaac81aa610800000000000000
+      internalID: 1633145073603495079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_P_3
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 351
+        width: 332
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd0b89995d9e5860800000000000000
+      internalID: 7520621435908984310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_P_4
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 352
+        width: 332
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c6ab5f54e32c790800000000000000
+      internalID: -7511372758304265152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_P_5
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 347
+        width: 332
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 149d6b01f32beff00800000000000000
+      internalID: 1152554538586528065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_P_6
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1
+        width: 332
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2055ef0969929c0800000000000000
+      internalID: -3951461648554458421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_P_7
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 10
+        width: 332
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71259b9e01d716d30800000000000000
+      internalID: 4422953820648722967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_P_8
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 13
+        width: 332
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fafd2f9fbfbd411a0800000000000000
+      internalID: -6839600058792222801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: efc2517b03cbdfa46a5f74682ca6e6fa
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Yellow_P_0: -6576206504194883709
+      Yellow_P_1: 8719179513591517708
+      Yellow_P_2: 1633145073603495079
+      Yellow_P_3: 7520621435908984310
+      Yellow_P_4: -7511372758304265152
+      Yellow_P_5: 1152554538586528065
+      Yellow_P_6: -3951461648554458421
+      Yellow_P_7: 4422953820648722967
+      Yellow_P_8: -6839600058792222801
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

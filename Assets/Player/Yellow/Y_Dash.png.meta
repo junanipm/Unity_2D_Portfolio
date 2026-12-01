@@ -1,0 +1,361 @@
+fileFormatVersion: 2
+guid: a19d46fd7d177ae4697fc0f64e519bd3
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 650
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Y_Dash_1
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 2193
+        width: 1801
+        height: 1283
+      alignment: 9
+      pivot: {x: 0.9353043, y: 0.4838388}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6d06fdb1419fd44fa02732bf7171c6c
+      internalID: -1731396725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Y_Dash_
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 2457
+        width: 755
+        height: 885
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f859bdf58fa149e4faf6e540d458ced5
+      internalID: 81352669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Y_Dash_2
+      rect:
+        serializedVersion: 2
+        x: 3199
+        y: 2025
+        width: 2652
+        height: 1579
+      alignment: 9
+      pivot: {x: 0.9395452, y: 0.5062901}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f364e1d842374b479e31d6e3661a1fe
+      internalID: -349379241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Y_Dash_3
+      rect:
+        serializedVersion: 2
+        x: 6059
+        y: 2107
+        width: 2965
+        height: 1646
+      alignment: 9
+      pivot: {x: 0.9371436, y: 0.4271188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c9ed379d68a09a4ba1c243d84c7eaab
+      internalID: -2074000034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Y_Dash_6
+      rect:
+        serializedVersion: 2
+        x: 5536
+        y: 389
+        width: 1429
+        height: 871
+      alignment: 9
+      pivot: {x: 0.7600721, y: 0.4491042}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a33c073b7354dd4b9e7eb553e4ff280
+      internalID: 1329681212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Y_Dash_7
+      rect:
+        serializedVersion: 2
+        x: 7649
+        y: 371
+        width: 764
+        height: 880
+      alignment: 9
+      pivot: {x: 0.5447953, y: 0.4508575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b72ea25ef1eaee24c85d5e89697abb5b
+      internalID: 1980126762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Y_Dash_4
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 168
+        width: 2771
+        height: 953
+      alignment: 9
+      pivot: {x: 0.9368988, y: 0.5858508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69badadaa5bc12b4b946fec49de34170
+      internalID: 2071028218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Y_Dash_5
+      rect:
+        serializedVersion: 2
+        x: 3646
+        y: 621
+        width: 1416
+        height: 237
+      alignment: 9
+      pivot: {x: 0.9123305, y: 0.4834361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76ea19060d979ca4eb9af8b10318bb29
+      internalID: -847657811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Y_Dash_: 81352669
+      Y_Dash_0: 1589589191
+      Y_Dash_1: -1731396725
+      Y_Dash_10: 869660687
+      Y_Dash_11: -1317495486
+      Y_Dash_12: -623087128
+      Y_Dash_13: -1924350147
+      Y_Dash_15: 140567390
+      Y_Dash_17: 852519056
+      Y_Dash_18: 462025749
+      Y_Dash_19: -593579900
+      Y_Dash_2: -349379241
+      Y_Dash_20: 1596715670
+      Y_Dash_21: 676057424
+      Y_Dash_22: 196662067
+      Y_Dash_23: 701214139
+      Y_Dash_24: 515116892
+      Y_Dash_25: -592076588
+      Y_Dash_26: -21300477
+      Y_Dash_27: 1164351275
+      Y_Dash_28: 1442226466
+      Y_Dash_29: -1101820551
+      Y_Dash_3: -2074000034
+      Y_Dash_30: -1919860557
+      Y_Dash_31: 267303266
+      Y_Dash_32: 1432359376
+      Y_Dash_33: -50647580
+      Y_Dash_34: -1692870203
+      Y_Dash_35: 114737471
+      Y_Dash_39: 384121169
+      Y_Dash_4: 2071028218
+      Y_Dash_41: -2146501163
+      Y_Dash_42: -1801139982
+      Y_Dash_43: 1799890407
+      Y_Dash_44: -1034963080
+      Y_Dash_45: -477643046
+      Y_Dash_46: 673933424
+      Y_Dash_5: -847657811
+      Y_Dash_6: 1329681212
+      Y_Dash_7: 1980126762
+      Y_Dash_8: 412435679
+      Y_Dash_9: 1181596438
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1118 @@
+fileFormatVersion: 2
+guid: 2c7c3f84ff3792746bd0eed8168c7b25
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2828495938962568768
+    second: Dungeon_B_Tilemaps_0
+  - first:
+      213: -1507602346472446643
+    second: Dungeon_B_Tilemaps_1
+  - first:
+      213: -3502804699211580785
+    second: Dungeon_B_Tilemaps_2
+  - first:
+      213: 5313625385784249437
+    second: Dungeon_B_Tilemaps_3
+  - first:
+      213: 2390089470671218372
+    second: Dungeon_B_Tilemaps_4
+  - first:
+      213: 3180516302325333221
+    second: Dungeon_B_Tilemaps_5
+  - first:
+      213: 7481500372292667941
+    second: Dungeon_B_Tilemaps_6
+  - first:
+      213: 9054557055917237162
+    second: Dungeon_B_Tilemaps_7
+  - first:
+      213: 640981723573595352
+    second: Dungeon_B_Tilemaps_8
+  - first:
+      213: -6895452412500747302
+    second: Dungeon_B_Tilemaps_9
+  - first:
+      213: 6899491046302030170
+    second: Dungeon_B_Tilemaps_10
+  - first:
+      213: -6062886506404129410
+    second: Dungeon_B_Tilemaps_11
+  - first:
+      213: -2289151581141070487
+    second: Dungeon_B_Tilemaps_12
+  - first:
+      213: -2809846033498618902
+    second: Dungeon_B_Tilemaps_13
+  - first:
+      213: -699152653193389791
+    second: Dungeon_B_Tilemaps_14
+  - first:
+      213: -3458274614098188404
+    second: Dungeon_B_Tilemaps_15
+  - first:
+      213: -6690517875328270989
+    second: Dungeon_B_Tilemaps_16
+  - first:
+      213: 227967008001956660
+    second: Dungeon_B_Tilemaps_17
+  - first:
+      213: -4011107835560738022
+    second: Dungeon_B_Tilemaps_18
+  - first:
+      213: -6945810229579858788
+    second: Dungeon_B_Tilemaps_19
+  - first:
+      213: 8006540263679829877
+    second: Dungeon_B_Tilemaps_20
+  - first:
+      213: -6425255366222356178
+    second: Dungeon_B_Tilemaps_21
+  - first:
+      213: -2170348670147803982
+    second: Dungeon_B_Tilemaps_22
+  - first:
+      213: 850682745843032048
+    second: Dungeon_B_Tilemaps_23
+  - first:
+      213: 8250983507078034922
+    second: Dungeon_B_Tilemaps_24
+  - first:
+      213: -8268675490368124952
+    second: Dungeon_B_Tilemaps_25
+  - first:
+      213: -6780469637795366708
+    second: Dungeon_B_Tilemaps_26
+  - first:
+      213: -7112198421421896388
+    second: Dungeon_B_Tilemaps_27
+  - first:
+      213: -548031349107535638
+    second: Dungeon_B_Tilemaps_28
+  - first:
+      213: -6658282573342648945
+    second: Dungeon_B_Tilemaps_29
+  - first:
+      213: 8276277723562487487
+    second: Dungeon_B_Tilemaps_30
+  - first:
+      213: -5838291821843902979
+    second: Dungeon_B_Tilemaps_31
+  - first:
+      213: -1983667650409671993
+    second: Dungeon_B_Tilemaps_32
+  - first:
+      213: -6438407417320162939
+    second: Dungeon_B_Tilemaps_33
+  - first:
+      213: -4292879386254611088
+    second: Dungeon_B_Tilemaps_34
+  - first:
+      213: -982423750873384328
+    second: Dungeon_B_Tilemaps_35
+  - first:
+      213: 5142616951004127841
+    second: Dungeon_B_Tilemaps_36
+  - first:
+      213: -6290177999686742489
+    second: Dungeon_B_Tilemaps_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dungeon_Floor00
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 311
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f4357e1f437c0249b01bc5ab356e9a8
+      internalID: 190728428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Floor01
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 311
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b6fab3293554fa419fc92b9c7841982
+      internalID: -796427673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Floor02
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 311
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4564dd331df6f494f8ff8a5f94ba7ac0
+      internalID: -1335624369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Deck00
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 311
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f792ea3ad2dfc7f4c9f5aeb02fea8d0b
+      internalID: -1781430304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Deck01
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 311
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07343abf6a4737740807369cf991f7bf
+      internalID: -1846335847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Deck02
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 311
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45fe1e03993f10f47a99e128bccde61b
+      internalID: 1544465229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall00
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 311
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56e699676845fcf4b90a8a4f9b03ddb3
+      internalID: -427643431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall01
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 311
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 294c63f90be3f7c4e9b8fcf96c43f904
+      internalID: 1271497434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall02
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 311
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d61eed2da69b74742944241eda6f6a16
+      internalID: -78705092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall03
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 311
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ef002eed8776784d906997ee8569453
+      internalID: -437643638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Ground09
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 243
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 561f3074cbd06154db59af557f46061c
+      internalID: -1775047037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Ground10
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 243
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d3a4271e1f8e594890e1c9589d4b3a4
+      internalID: -1328208876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Ground11
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 243
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 217217577e8e7fc40825abd41145d3a0
+      internalID: -216311292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall04
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 243
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3c50ecfa98b8594b8af23a7e61ea900
+      internalID: -1771547905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall05
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 243
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 862742cdb75f8b04eb83882a5731436d
+      internalID: 818682976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall06
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 243
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 405fac1fe631b9149a7c150803497735
+      internalID: -408172721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall07
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 243
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5c4df4c7a2f9114fb41210c25a0e35b
+      internalID: 956222391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Ground03
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 175
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92c68f8d796488a4496010cd603b8a50
+      internalID: 1109318960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Ground04
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 175
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e77853c0ed7a2714eaca83ec3afbbbdd
+      internalID: -1744048931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Ground05
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 175
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c61dfefa94d78641b7abda9f6e62001
+      internalID: 1259034256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall08
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 175
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bb615992297d384b93a81eeff5750cc
+      internalID: 1571683459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall09
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 175
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e3a815b8ee945b4187b52e3a33a8652
+      internalID: 2092182906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall10
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 175
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fad0ece371f4c1146b488d9ad4579526
+      internalID: 1802863719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall11
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 175
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efcd3009142a5ae46ac5524e1ef8e881
+      internalID: 1607844568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Ground06
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 107
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e14163ee280b2143b24a0bfa5615104
+      internalID: 839688355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Ground07
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 107
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbf34431ba78aa14ab8b130ae51cd1b0
+      internalID: 1597450052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Ground08
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 107
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d18922f0e86bf554fa58eff92b97aaa7
+      internalID: -1593275546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall12
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 107
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56ce7b1f1aa1b36458e5da92d3850712
+      internalID: -1453942148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall13
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 107
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0ac486ef2894a945b508a02e435eaac
+      internalID: -1456429061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall14
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 107
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 352e9aca016499741af514fc2d4cf2e6
+      internalID: 2087742528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall15
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 107
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcf01bccaa9c5d94587ac74f4c14e29f
+      internalID: -1442494828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Ground00
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 39
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6f6c40bd674dd44f9c7b94966fb82f7
+      internalID: 2096607667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Ground01
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 39
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2069ad79df4522544b38a6e4736fb4eb
+      internalID: -518563852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Ground02
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 39
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cee09a97d6e9494a86772db97badc94
+      internalID: -108193859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall16
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 39
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a4006f0a6e94304fb116966d0cf0c68
+      internalID: 267294417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall17
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 39
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65f5bbfe127f5e64fbbb142b39a2c440
+      internalID: -193934513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall18
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 39
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd75c42113015314fb351c03c4eeb9b4
+      internalID: -151519027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_Wall19
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 39
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82044f9f4131cc74eb9888c4b75a3c72
+      internalID: 1800797137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: daf121a956a90af4d87991a9a7392d97
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dungeon_Deck00: -1781430304
+      Dungeon_Deck01: -1846335847
+      Dungeon_Deck02: 1544465229
+      Dungeon_Floor00: 190728428
+      Dungeon_Floor01: -796427673
+      Dungeon_Floor02: -1335624369
+      Dungeon_Ground00: 2096607667
+      Dungeon_Ground01: -518563852
+      Dungeon_Ground02: -108193859
+      Dungeon_Ground03: 1109318960
+      Dungeon_Ground04: -1744048931
+      Dungeon_Ground05: 1259034256
+      Dungeon_Ground06: 839688355
+      Dungeon_Ground07: 1597450052
+      Dungeon_Ground08: -1593275546
+      Dungeon_Ground09: -1775047037
+      Dungeon_Ground10: -1328208876
+      Dungeon_Ground11: -216311292
+      Dungeon_Wall00: -427643431
+      Dungeon_Wall01: 1271497434
+      Dungeon_Wall02: -78705092
+      Dungeon_Wall03: -437643638
+      Dungeon_Wall04: -1771547905
+      Dungeon_Wall05: 818682976
+      Dungeon_Wall06: -408172721
+      Dungeon_Wall07: 956222391
+      Dungeon_Wall08: 1571683459
+      Dungeon_Wall09: 2092182906
+      Dungeon_Wall10: 1802863719
+      Dungeon_Wall11: 1607844568
+      Dungeon_Wall12: -1453942148
+      Dungeon_Wall13: -1456429061
+      Dungeon_Wall14: 2087742528
+      Dungeon_Wall15: -1442494828
+      Dungeon_Wall16: 267294417
+      Dungeon_Wall17: -193934513
+      Dungeon_Wall18: -151519027
+      Dungeon_Wall19: 1800797137
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

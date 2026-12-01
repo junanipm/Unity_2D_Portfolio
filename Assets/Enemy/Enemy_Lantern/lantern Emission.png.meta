@@ -1,0 +1,1404 @@
+fileFormatVersion: 2
+guid: 9c7383e308e8cbb4e82b27b79f3f837d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5612330632638393622
+    second: lantern Emission_0
+  - first:
+      213: 9033556275211456395
+    second: lantern Emission_1
+  - first:
+      213: -3476916437890220380
+    second: lantern Emission_2
+  - first:
+      213: 7672513723551098335
+    second: lantern Emission_3
+  - first:
+      213: 6581865349675733764
+    second: lantern Emission_4
+  - first:
+      213: 2933627968368326398
+    second: lantern Emission_5
+  - first:
+      213: 8865970213921733146
+    second: lantern Emission_6
+  - first:
+      213: 3746236013761835457
+    second: lantern Emission_7
+  - first:
+      213: 4614991778809048575
+    second: lantern Emission_8
+  - first:
+      213: -4023087033618512329
+    second: lantern Emission_9
+  - first:
+      213: -1929670223071153421
+    second: lantern Emission_10
+  - first:
+      213: -6217185634409088776
+    second: lantern Emission_11
+  - first:
+      213: 1480133301702945434
+    second: lantern Emission_12
+  - first:
+      213: 6548035229644657030
+    second: lantern Emission_13
+  - first:
+      213: -8561051481629782387
+    second: lantern Emission_14
+  - first:
+      213: -5919210665196636506
+    second: lantern Emission_15
+  - first:
+      213: -4376104144875089126
+    second: lantern Emission_16
+  - first:
+      213: -4451127919270755094
+    second: lantern Emission_17
+  - first:
+      213: 4890207055585305984
+    second: lantern Emission_18
+  - first:
+      213: -8991885212486495500
+    second: lantern Emission_19
+  - first:
+      213: 521705052741720333
+    second: lantern Emission_20
+  - first:
+      213: 5890490093438028170
+    second: lantern Emission_21
+  - first:
+      213: -7449055795073504561
+    second: lantern Emission_22
+  - first:
+      213: -757827393652438367
+    second: lantern Emission_23
+  - first:
+      213: 6068532766946222024
+    second: lantern Emission_24
+  - first:
+      213: -6986447269037268280
+    second: lantern Emission_25
+  - first:
+      213: 8765481384335380069
+    second: lantern Emission_26
+  - first:
+      213: -1314063209623205051
+    second: lantern Emission_27
+  - first:
+      213: 3606050308151559886
+    second: lantern Emission_28
+  - first:
+      213: 5437383001057094485
+    second: lantern Emission_29
+  - first:
+      213: 6927045206076993486
+    second: lantern Emission_30
+  - first:
+      213: -772614920588323255
+    second: lantern Emission_31
+  - first:
+      213: -8245939605332148281
+    second: lantern Emission_32
+  - first:
+      213: 706245787007092144
+    second: lantern Emission_33
+  - first:
+      213: -521224448430961497
+    second: lantern Emission_34
+  - first:
+      213: 2094466728351837338
+    second: lantern Emission_35
+  - first:
+      213: 6805842937526075101
+    second: lantern Emission_36
+  - first:
+      213: 6790108247283128956
+    second: lantern Emission_37
+  - first:
+      213: -7889747193674437435
+    second: lantern Emission_38
+  - first:
+      213: 2386452081164531220
+    second: lantern Emission_39
+  - first:
+      213: -6164064084130597166
+    second: lantern Emission_40
+  - first:
+      213: -1024547362992237522
+    second: lantern Emission_41
+  - first:
+      213: 2483944292084181060
+    second: lantern Emission_42
+  - first:
+      213: 4211485861522782720
+    second: lantern Emission_43
+  - first:
+      213: -5029501086359858
+    second: lantern Emission_44
+  - first:
+      213: 142342706308379489
+    second: lantern Emission_45
+  - first:
+      213: 4794358419703042441
+    second: lantern Emission_46
+  - first:
+      213: -6922295274590464916
+    second: lantern Emission_47
+  - first:
+      213: 7479429980529210842
+    second: lantern Emission_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lantern Emission_0
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 7079
+        width: 701
+        height: 1123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d647899f003ed40800000000000000
+      internalID: 5612330632638393622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_1
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 7086
+        width: 712
+        height: 1126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fca7a0293ad5d70800000000000000
+      internalID: 9033556275211456395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_2
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 7105
+        width: 728
+        height: 1125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae36d5dbe28fbfc0800000000000000
+      internalID: -3476916437890220380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_3
+      rect:
+        serializedVersion: 2
+        x: 2740
+        y: 7094
+        width: 720
+        height: 1127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5a292b49e3a7a60800000000000000
+      internalID: 7672513723551098335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_4
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 5733
+        width: 706
+        height: 1114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403dfdec9ab775b50800000000000000
+      internalID: 6581865349675733764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_5
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 5739
+        width: 698
+        height: 1114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6bebd181756b820800000000000000
+      internalID: 2933627968368326398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_6
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 5748
+        width: 694
+        height: 1111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1abff58fe04a0b70800000000000000
+      internalID: 8865970213921733146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_7
+      rect:
+        serializedVersion: 2
+        x: 2742
+        y: 5743
+        width: 688
+        height: 1111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1bc0d5ecd4df330800000000000000
+      internalID: 3746236013761835457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_8
+      rect:
+        serializedVersion: 2
+        x: 3570
+        y: 5738
+        width: 689
+        height: 1112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffde241529ebb0040800000000000000
+      internalID: 4614991778809048575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_9
+      rect:
+        serializedVersion: 2
+        x: 4355
+        y: 5732
+        width: 693
+        height: 1115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73640bc78af1b28c0800000000000000
+      internalID: -4023087033618512329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_10
+      rect:
+        serializedVersion: 2
+        x: 4822
+        y: 5347
+        width: 74
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2f13ce72f6835e0800000000000000
+      internalID: -1929670223071153421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_11
+      rect:
+        serializedVersion: 2
+        x: 6136
+        y: 5420
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f872660b9e18b9a0800000000000000
+      internalID: -6217185634409088776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_12
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 4266
+        width: 704
+        height: 1130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9aea34556d7a8410800000000000000
+      internalID: 1480133301702945434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_13
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 4265
+        width: 687
+        height: 1132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68196bf295b4fda50800000000000000
+      internalID: 6548035229644657030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_14
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 4279
+        width: 1226
+        height: 1120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e00ad2909013980800000000000000
+      internalID: -8561051481629782387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_15
+      rect:
+        serializedVersion: 2
+        x: 3351
+        y: 4279
+        width: 1209
+        height: 1120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a63046e24dbadda0800000000000000
+      internalID: -5919210665196636506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_16
+      rect:
+        serializedVersion: 2
+        x: 4615
+        y: 4278
+        width: 1209
+        height: 1120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a131b904774f443c0800000000000000
+      internalID: -4376104144875089126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_17
+      rect:
+        serializedVersion: 2
+        x: 5868
+        y: 4262
+        width: 1124
+        height: 1137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae40b029dba6a32c0800000000000000
+      internalID: -4451127919270755094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_18
+      rect:
+        serializedVersion: 2
+        x: 7116
+        y: 4262
+        width: 1047
+        height: 1137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085654a58618dd340800000000000000
+      internalID: 4890207055585305984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_19
+      rect:
+        serializedVersion: 2
+        x: 8430
+        y: 4266
+        width: 704
+        height: 1130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f297a05a08663380800000000000000
+      internalID: -8991885212486495500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_20
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 2893
+        width: 705
+        height: 1131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09523a3bf77d3700800000000000000
+      internalID: 521705052741720333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_21
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 2896
+        width: 687
+        height: 1128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89c454e7893fb150800000000000000
+      internalID: 5890490093438028170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_22
+      rect:
+        serializedVersion: 2
+        x: 2089
+        y: 2893
+        width: 756
+        height: 1131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca249e9833af9890800000000000000
+      internalID: -7449055795073504561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_23
+      rect:
+        serializedVersion: 2
+        x: 3052
+        y: 2894
+        width: 764
+        height: 1130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa49482008ab75f0800000000000000
+      internalID: -757827393652438367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_24
+      rect:
+        serializedVersion: 2
+        x: 4016
+        y: 2893
+        width: 756
+        height: 1131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfd5a92662c73450800000000000000
+      internalID: 6068532766946222024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_25
+      rect:
+        serializedVersion: 2
+        x: 4981
+        y: 2903
+        width: 757
+        height: 1129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2290f79372b0f90800000000000000
+      internalID: -6986447269037268280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_26
+      rect:
+        serializedVersion: 2
+        x: 6041
+        y: 3217
+        width: 1042
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e0c96a0ee35a970800000000000000
+      internalID: 8765481384335380069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_27
+      rect:
+        serializedVersion: 2
+        x: 7081
+        y: 2903
+        width: 757
+        height: 1129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bcff9197283cde0800000000000000
+      internalID: -1314063209623205051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_28
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 1813
+        width: 1216
+        height: 527
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6cf8b46a34b0230800000000000000
+      internalID: 3606050308151559886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_29
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 1567
+        width: 757
+        height: 1129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b61cde707757b40800000000000000
+      internalID: 5437383001057094485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_30
+      rect:
+        serializedVersion: 2
+        x: 2470
+        y: 1760
+        width: 1260
+        height: 655
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecfaa43f9eec12060800000000000000
+      internalID: 6927045206076993486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_31
+      rect:
+        serializedVersion: 2
+        x: 3726
+        y: 1567
+        width: 757
+        height: 1129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9469a2eb2de1745f0800000000000000
+      internalID: -772614920588323255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_32
+      rect:
+        serializedVersion: 2
+        x: 4830
+        y: 1800
+        width: 1251
+        height: 564
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf3ad82e99809d80800000000000000
+      internalID: -8245939605332148281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_33
+      rect:
+        serializedVersion: 2
+        x: 6086
+        y: 1557
+        width: 756
+        height: 1131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b58caa2dc61dc900800000000000000
+      internalID: 706245787007092144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_34
+      rect:
+        serializedVersion: 2
+        x: 7064
+        y: 1837
+        width: 1234
+        height: 468
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac060f202d34c8f0800000000000000
+      internalID: -521224448430961497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_35
+      rect:
+        serializedVersion: 2
+        x: 8302
+        y: 1557
+        width: 756
+        height: 1131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c2949746a011d10800000000000000
+      internalID: 2094466728351837338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_36
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 541
+        width: 446
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddeb750c716337e50800000000000000
+      internalID: 6805842937526075101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_37
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 553
+        width: 423
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ad2c1b97f4b3e50800000000000000
+      internalID: 6790108247283128956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_38
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 548
+        width: 307
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc6661aabcf18290800000000000000
+      internalID: -7889747193674437435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_39
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 152
+        width: 756
+        height: 1131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 416bd4b16816e1120800000000000000
+      internalID: 2386452081164531220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_40
+      rect:
+        serializedVersion: 2
+        x: 2708
+        y: 625
+        width: 320
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6f6a4cf58d47aa0800000000000000
+      internalID: -6164064084130597166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_41
+      rect:
+        serializedVersion: 2
+        x: 3130
+        y: 497
+        width: 283
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24d8450a9318c1f0800000000000000
+      internalID: -1024547362992237522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_42
+      rect:
+        serializedVersion: 2
+        x: 3473
+        y: 661
+        width: 42
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44869835c2eb87220800000000000000
+      internalID: 2483944292084181060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_43
+      rect:
+        serializedVersion: 2
+        x: 3632
+        y: 553
+        width: 131
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a35a0e314327a30800000000000000
+      internalID: 4211485861522782720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_44
+      rect:
+        serializedVersion: 2
+        x: 3865
+        y: 155
+        width: 687
+        height: 1128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece995602b12eeff0800000000000000
+      internalID: -5029501086359858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_45
+      rect:
+        serializedVersion: 2
+        x: 5149
+        y: 155
+        width: 687
+        height: 1128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163f0edefe3b9f100800000000000000
+      internalID: 142342706308379489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_46
+      rect:
+        serializedVersion: 2
+        x: 6372
+        y: 152
+        width: 705
+        height: 1131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9819d44c49bf88240800000000000000
+      internalID: 4794358419703042441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_47
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 446
+        width: 200
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c649ba7af111fef90800000000000000
+      internalID: -6922295274590464916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lantern Emission_48
+      rect:
+        serializedVersion: 2
+        x: 2623
+        y: 460
+        width: 160
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5b9d780f54cc760800000000000000
+      internalID: 7479429980529210842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lantern Emission_0: 5612330632638393622
+      lantern Emission_1: 9033556275211456395
+      lantern Emission_10: -1929670223071153421
+      lantern Emission_11: -6217185634409088776
+      lantern Emission_12: 1480133301702945434
+      lantern Emission_13: 6548035229644657030
+      lantern Emission_14: -8561051481629782387
+      lantern Emission_15: -5919210665196636506
+      lantern Emission_16: -4376104144875089126
+      lantern Emission_17: -4451127919270755094
+      lantern Emission_18: 4890207055585305984
+      lantern Emission_19: -8991885212486495500
+      lantern Emission_2: -3476916437890220380
+      lantern Emission_20: 521705052741720333
+      lantern Emission_21: 5890490093438028170
+      lantern Emission_22: -7449055795073504561
+      lantern Emission_23: -757827393652438367
+      lantern Emission_24: 6068532766946222024
+      lantern Emission_25: -6986447269037268280
+      lantern Emission_26: 8765481384335380069
+      lantern Emission_27: -1314063209623205051
+      lantern Emission_28: 3606050308151559886
+      lantern Emission_29: 5437383001057094485
+      lantern Emission_3: 7672513723551098335
+      lantern Emission_30: 6927045206076993486
+      lantern Emission_31: -772614920588323255
+      lantern Emission_32: -8245939605332148281
+      lantern Emission_33: 706245787007092144
+      lantern Emission_34: -521224448430961497
+      lantern Emission_35: 2094466728351837338
+      lantern Emission_36: 6805842937526075101
+      lantern Emission_37: 6790108247283128956
+      lantern Emission_38: -7889747193674437435
+      lantern Emission_39: 2386452081164531220
+      lantern Emission_4: 6581865349675733764
+      lantern Emission_40: -6164064084130597166
+      lantern Emission_41: -1024547362992237522
+      lantern Emission_42: 2483944292084181060
+      lantern Emission_43: 4211485861522782720
+      lantern Emission_44: -5029501086359858
+      lantern Emission_45: 142342706308379489
+      lantern Emission_46: 4794358419703042441
+      lantern Emission_47: -6922295274590464916
+      lantern Emission_48: 7479429980529210842
+      lantern Emission_5: 2933627968368326398
+      lantern Emission_6: 8865970213921733146
+      lantern Emission_7: 3746236013761835457
+      lantern Emission_8: 4614991778809048575
+      lantern Emission_9: -4023087033618512329
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

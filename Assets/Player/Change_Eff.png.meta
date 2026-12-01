@@ -1,0 +1,954 @@
+fileFormatVersion: 2
+guid: 5929b9daba496c043bfca77f9f9df2c7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8044530697222565515
+    second: Change_Eff_0
+  - first:
+      213: 5548877575129592922
+    second: Change_Eff_1
+  - first:
+      213: -3943769759229663184
+    second: Change_Eff_2
+  - first:
+      213: 6721021274436064508
+    second: Change_Eff_3
+  - first:
+      213: 6735215287115931637
+    second: Change_Eff_4
+  - first:
+      213: 7556159202724548532
+    second: Change_Eff_5
+  - first:
+      213: 7401451894248291158
+    second: Change_Eff_6
+  - first:
+      213: 205451043843412799
+    second: Change_Eff_7
+  - first:
+      213: 4425608403401912839
+    second: Change_Eff_8
+  - first:
+      213: -8756256606746107834
+    second: Change_Eff_9
+  - first:
+      213: -3178913373561367316
+    second: Change_Eff_10
+  - first:
+      213: -7478667853199813945
+    second: Change_Eff_11
+  - first:
+      213: -4850067401882688650
+    second: Change_Eff_12
+  - first:
+      213: -3143952925166388195
+    second: Change_Eff_13
+  - first:
+      213: 2227351538847315140
+    second: Change_Eff_14
+  - first:
+      213: 6880162843041992411
+    second: Change_Eff_15
+  - first:
+      213: 4279371560024227279
+    second: Change_Eff_16
+  - first:
+      213: -7844681626289049003
+    second: Change_Eff_17
+  - first:
+      213: 8861634811841378699
+    second: Change_Eff_18
+  - first:
+      213: -8413933556752852179
+    second: Change_Eff_19
+  - first:
+      213: -910162424662109791
+    second: Change_Eff_20
+  - first:
+      213: 6675462130383024701
+    second: Change_Eff_21
+  - first:
+      213: -5388200659838976260
+    second: Change_Eff_22
+  - first:
+      213: -1647962172572487868
+    second: Change_Eff_23
+  - first:
+      213: -1895925987290209165
+    second: Change_Eff_24
+  - first:
+      213: 450556951471876135
+    second: Change_Eff_25
+  - first:
+      213: -689611771994708755
+    second: Change_Eff_26
+  - first:
+      213: -3914372147964213890
+    second: Change_Eff_27
+  - first:
+      213: 2736178417775295183
+    second: Change_Eff_28
+  - first:
+      213: 49542788338614328
+    second: Change_Eff_29
+  - first:
+      213: -5226308162973365909
+    second: Change_Eff_30
+  - first:
+      213: 7817265080343931416
+    second: Change_Eff_31
+  - first:
+      213: 4425806505521405270
+    second: Change_Eff_32
+  - first:
+      213: 1919369287188675582
+    second: Change_Eff_33
+  - first:
+      213: 3296441395747690576
+    second: Change_Eff_34
+  - first:
+      213: 8350112719490331191
+    second: Change_Eff_35
+  - first:
+      213: 4979495135760206511
+    second: Change_Eff_36
+  - first:
+      213: 1089128231325237672
+    second: Change_Eff_37
+  - first:
+      213: -5490285735207845233
+    second: Change_Eff_38
+  - first:
+      213: -8075519528835836390
+    second: Change_Eff_39
+  - first:
+      213: 2693013402760747791
+    second: Change_Eff_40
+  - first:
+      213: 7833442552210640325
+    second: Change_Eff_41
+  - first:
+      213: -5146301296935849641
+    second: Change_Eff_42
+  - first:
+      213: 66124788912446491
+    second: Change_Eff_43
+  - first:
+      213: -7876085847874217931
+    second: Change_Eff_44
+  - first:
+      213: -5037151317383034899
+    second: Change_Eff_45
+  - first:
+      213: 1123490697235554611
+    second: Change_Eff_46
+  - first:
+      213: -9021542804111252570
+    second: Change_Eff_47
+  - first:
+      213: 3469791561164160413
+    second: Change_Eff_48
+  - first:
+      213: 2019303399599426224
+    second: Change_Eff_49
+  - first:
+      213: -1465664726185494113
+    second: Change_Eff_50
+  - first:
+      213: -6299436053675056781
+    second: Change_Eff_51
+  - first:
+      213: 7524333268673632240
+    second: Change_Eff_52
+  - first:
+      213: -6921645566472776961
+    second: Change_Eff_53
+  - first:
+      213: -7337212164690544355
+    second: Change_Eff_54
+  - first:
+      213: -1692191505765794179
+    second: Change_Eff_55
+  - first:
+      213: -5228663131841433130
+    second: Change_Eff_56
+  - first:
+      213: -3058386231435043973
+    second: Change_Eff_57
+  - first:
+      213: 4860498457958556604
+    second: Change_Eff_58
+  - first:
+      213: -5044016263187529634
+    second: Change_Eff_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Blue_Change00
+      rect:
+        serializedVersion: 2
+        x: 2299
+        y: 2210
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.47362444, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571d25fd3f51c5090800000000000000
+      internalID: -8044530697222565515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Change02
+      rect:
+        serializedVersion: 2
+        x: 4357
+        y: 2209
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.4807775, y: 0.15066011}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03820398c4ae449c0800000000000000
+      internalID: -3943769759229663184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Change03
+      rect:
+        serializedVersion: 2
+        x: 5408
+        y: 2202
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1533293}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4da965d3dd54d50800000000000000
+      internalID: 6721021274436064508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Change04
+      rect:
+        serializedVersion: 2
+        x: 6449
+        y: 2219
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13475764}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff53527e9a487d50800000000000000
+      internalID: 6735215287115931637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Change05
+      rect:
+        serializedVersion: 2
+        x: 7491
+        y: 2228
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.500002, y: 0.12856765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65bbfc2884d37b660800000000000000
+      internalID: 7401451894248291158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Change06
+      rect:
+        serializedVersion: 2
+        x: 8439
+        y: 2242
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.500002, y: 0.1285677}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70231cf156bea6d30800000000000000
+      internalID: 4425608403401912839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BC_00
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 2200
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.4912082, y: 0.1966631}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c254e0163f663890800000000000000
+      internalID: -7478667853199813945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BC_01
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 2198
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.42087352, y: 0.12856731}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673a41e056911bcb0800000000000000
+      internalID: -4850067401882688650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Change01
+      rect:
+        serializedVersion: 2
+        x: 3316
+        y: 2217
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.4648329, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c38e0d87f6e54d0800000000000000
+      internalID: -3143952925166388195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Change00
+      rect:
+        serializedVersion: 2
+        x: 2299
+        y: 1199
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a15b16d8147e53f0800000000000000
+      internalID: -910162424662109791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Change01
+      rect:
+        serializedVersion: 2
+        x: 3316
+        y: 1190
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d327d01807104ac50800000000000000
+      internalID: 6675462130383024701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Change02
+      rect:
+        serializedVersion: 2
+        x: 4353
+        y: 1194
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfeb5cb3c044935b0800000000000000
+      internalID: -5388200659838976260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Change03
+      rect:
+        serializedVersion: 2
+        x: 5408
+        y: 1186
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.49999902, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f2984a2234129e0800000000000000
+      internalID: -1647962172572487868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Change04
+      rect:
+        serializedVersion: 2
+        x: 6449
+        y: 1201
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1285677}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374a22f0c5150b5e0800000000000000
+      internalID: -1895925987290209165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Change05
+      rect:
+        serializedVersion: 2
+        x: 7491
+        y: 1201
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.5083324, y: 0.1285677}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4e3514fb10e66f0800000000000000
+      internalID: -689611771994708755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow_Change06
+      rect:
+        serializedVersion: 2
+        x: 8439
+        y: 1213
+        width: 489
+        height: 703
+      alignment: 9
+      pivot: {x: 0.500002, y: 0.1285677}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca369926cbd8f520800000000000000
+      internalID: 2736178417775295183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YC_00
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 1185
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.4912082, y: 0.1966631}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a27f44c218c7c60800000000000000
+      internalID: 7817265080343931416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YC_01
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 1183
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d573e519f9b6d30800000000000000
+      internalID: 4425806505521405270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Change01
+      rect:
+        serializedVersion: 2
+        x: 2299
+        y: 175
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b9beeeb618f5520800000000000000
+      internalID: 2693013402760747791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Change02
+      rect:
+        serializedVersion: 2
+        x: 3316
+        y: 158
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cdc1f47f7af5bc60800000000000000
+      internalID: 7833442552210640325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Change03
+      rect:
+        serializedVersion: 2
+        x: 4357
+        y: 166
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751b1099c3aa498b0800000000000000
+      internalID: -5146301296935849641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Change04
+      rect:
+        serializedVersion: 2
+        x: 5408
+        y: 159
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.49999902, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c59f9252ceae000800000000000000
+      internalID: 66124788912446491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Change05
+      rect:
+        serializedVersion: 2
+        x: 6441
+        y: 175
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1285677}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538d9f096a582b290800000000000000
+      internalID: -7876085847874217931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Change06
+      rect:
+        serializedVersion: 2
+        x: 7491
+        y: 178
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1285677}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3316e2d26d0779f00800000000000000
+      internalID: 1123490697235554611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Change07
+      rect:
+        serializedVersion: 2
+        x: 8439
+        y: 183
+        width: 489
+        height: 703
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1285677}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d76d78a0d272030800000000000000
+      internalID: 3469791561164160413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC_00
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 161
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.4912082, y: 0.1966631}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371e867f848e398a0800000000000000
+      internalID: -6299436053675056781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC_01
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 159
+        width: 495
+        height: 703
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f712f20e3dcb6860800000000000000
+      internalID: 7524333268673632240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Default
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 2031
+        width: 87
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5f42a468bf29dc46be2690e3c89b26b
+      internalID: -1179310509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5eb8272ba9d61d24ea02804b3ab6145a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BC_00: -7478667853199813945
+      BC_01: -4850067401882688650
+      Blue_Change00: -8044530697222565515
+      Blue_Change01: -3143952925166388195
+      Blue_Change02: -3943769759229663184
+      Blue_Change03: 6721021274436064508
+      Blue_Change04: 6735215287115931637
+      Blue_Change05: 7401451894248291158
+      Blue_Change06: 4425608403401912839
+      Default: -1179310509
+      PC_00: -6299436053675056781
+      PC_01: 7524333268673632240
+      Purple_Change01: 2693013402760747791
+      Purple_Change02: 7833442552210640325
+      Purple_Change03: -5146301296935849641
+      Purple_Change04: 66124788912446491
+      Purple_Change05: -7876085847874217931
+      Purple_Change06: 1123490697235554611
+      Purple_Change07: 3469791561164160413
+      YC_00: 7817265080343931416
+      YC_01: 4425806505521405270
+      Yellow_Change00: -910162424662109791
+      Yellow_Change01: 6675462130383024701
+      Yellow_Change02: -5388200659838976260
+      Yellow_Change03: -1647962172572487868
+      Yellow_Change04: -1895925987290209165
+      Yellow_Change05: -689611771994708755
+      Yellow_Change06: 2736178417775295183
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
