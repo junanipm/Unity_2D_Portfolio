@@ -1,0 +1,2028 @@
+fileFormatVersion: 2
+guid: 1ebbb1d4f827c2a45bf734875e7ca898
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8835430746853087993
+    second: Dungeon_B_Tilemaps 1 (2)_0
+  - first:
+      213: -7857833136466880789
+    second: Dungeon_B_Tilemaps 1 (2)_1
+  - first:
+      213: -4448345387561356193
+    second: Dungeon_B_Tilemaps 1 (2)_2
+  - first:
+      213: 5300749251827366542
+    second: Dungeon_B_Tilemaps 1 (2)_3
+  - first:
+      213: 2700545529170356849
+    second: Dungeon_B_Tilemaps 1 (2)_4
+  - first:
+      213: -5371686257468718697
+    second: Dungeon_B_Tilemaps 1 (2)_5
+  - first:
+      213: -3722331636813159675
+    second: Dungeon_B_Tilemaps 1 (2)_6
+  - first:
+      213: -728346967631185986
+    second: Dungeon_B_Tilemaps 1 (2)_7
+  - first:
+      213: -1988642699101233131
+    second: Dungeon_B_Tilemaps 1 (2)_8
+  - first:
+      213: 5668888128211241699
+    second: Dungeon_B_Tilemaps 1 (2)_9
+  - first:
+      213: -2646502971749808521
+    second: Dungeon_B_Tilemaps 1 (2)_10
+  - first:
+      213: -1435845939581975808
+    second: Dungeon_B_Tilemaps 1 (2)_11
+  - first:
+      213: 13839694174842282
+    second: Dungeon_B_Tilemaps 1 (2)_12
+  - first:
+      213: 7507511700534841319
+    second: Dungeon_B_Tilemaps 1 (2)_13
+  - first:
+      213: -4857146858448962330
+    second: Dungeon_B_Tilemaps 1 (2)_14
+  - first:
+      213: 8557068757073541366
+    second: Dungeon_B_Tilemaps 1 (2)_15
+  - first:
+      213: -4577503621514276348
+    second: Dungeon_B_Tilemaps 1 (2)_16
+  - first:
+      213: 3734926200109120191
+    second: Dungeon_B_Tilemaps 1 (2)_17
+  - first:
+      213: -1887051894745750555
+    second: Dungeon_B_Tilemaps 1 (2)_18
+  - first:
+      213: -5165072350228597752
+    second: Dungeon_B_Tilemaps 1 (2)_19
+  - first:
+      213: -7063608512891405739
+    second: Dungeon_B_Tilemaps 1 (2)_20
+  - first:
+      213: 6456076695935921559
+    second: Dungeon_B_Tilemaps 1 (2)_21
+  - first:
+      213: -6908380646240200283
+    second: Dungeon_B_Tilemaps 1 (2)_22
+  - first:
+      213: -3953104897886293481
+    second: Dungeon_B_Tilemaps 1 (2)_23
+  - first:
+      213: 595987158610826783
+    second: Dungeon_B_Tilemaps 1 (2)_24
+  - first:
+      213: -7259789811740166554
+    second: Dungeon_B_Tilemaps 1 (2)_25
+  - first:
+      213: 6836733979637307713
+    second: Dungeon_B_Tilemaps 1 (2)_26
+  - first:
+      213: 698819958162102202
+    second: Dungeon_B_Tilemaps 1 (2)_27
+  - first:
+      213: 6747869517604187768
+    second: Dungeon_B_Tilemaps 1 (2)_28
+  - first:
+      213: 943805310362902765
+    second: Dungeon_B_Tilemaps 1 (2)_29
+  - first:
+      213: 882537971086853803
+    second: Dungeon_B_Tilemaps 1 (2)_30
+  - first:
+      213: 2587726705264123342
+    second: Dungeon_B_Tilemaps 1 (2)_31
+  - first:
+      213: 3596067866794244805
+    second: Dungeon_B_Tilemaps 1 (2)_32
+  - first:
+      213: -6114706554438986448
+    second: Dungeon_B_Tilemaps 1 (2)_33
+  - first:
+      213: -9023955734386841037
+    second: Dungeon_B_Tilemaps 1 (2)_34
+  - first:
+      213: 6693210023909871048
+    second: Dungeon_B_Tilemaps 1 (2)_35
+  - first:
+      213: 1952476438634588562
+    second: Dungeon_B_Tilemaps 1 (2)_36
+  - first:
+      213: -6577973638108531389
+    second: Dungeon_B_Tilemaps 1 (2)_37
+  - first:
+      213: -1370697047455639856
+    second: Dungeon_B_Tilemaps 1 (2)_38
+  - first:
+      213: 7887999909415264495
+    second: Dungeon_B_Tilemaps 1 (2)_39
+  - first:
+      213: 2759081009150839880
+    second: Dungeon_B_Tilemaps 1 (2)_40
+  - first:
+      213: 5512890884032078337
+    second: Dungeon_B_Tilemaps 1 (2)_41
+  - first:
+      213: -1017721587153500850
+    second: Dungeon_B_Tilemaps 1 (2)_42
+  - first:
+      213: -2226476921777709445
+    second: Dungeon_B_Tilemaps 1 (2)_43
+  - first:
+      213: -4203874247587493214
+    second: Dungeon_B_Tilemaps 1 (2)_44
+  - first:
+      213: 5384326747801358997
+    second: Dungeon_B_Tilemaps 1 (2)_45
+  - first:
+      213: -6532241953366949542
+    second: Dungeon_B_Tilemaps 1 (2)_46
+  - first:
+      213: -1763411970208786482
+    second: Dungeon_B_Tilemaps 1 (2)_47
+  - first:
+      213: -5318450734509886784
+    second: Dungeon_B_Tilemaps 1 (2)_48
+  - first:
+      213: 1224931250701137314
+    second: Dungeon_B_Tilemaps 1 (2)_49
+  - first:
+      213: 1040943061074622002
+    second: Dungeon_B_Tilemaps 1 (2)_50
+  - first:
+      213: 4755268569910248976
+    second: Dungeon_B_Tilemaps 1 (2)_51
+  - first:
+      213: 1195193981106052652
+    second: Dungeon_B_Tilemaps 1 (2)_52
+  - first:
+      213: 8387113521709775803
+    second: Dungeon_B_Tilemaps 1 (2)_53
+  - first:
+      213: 7686863242450980984
+    second: Dungeon_B_Tilemaps 1 (2)_54
+  - first:
+      213: 5137081115931690788
+    second: Dungeon_B_Tilemaps 1 (2)_55
+  - first:
+      213: -737924056500688371
+    second: Dungeon_B_Tilemaps 1 (2)_56
+  - first:
+      213: 3117128292552147298
+    second: Dungeon_B_Tilemaps 1 (2)_57
+  - first:
+      213: -5878412353256718928
+    second: Dungeon_B_Tilemaps 1 (2)_58
+  - first:
+      213: -8369761949287068582
+    second: Dungeon_B_Tilemaps 1 (2)_59
+  - first:
+      213: -2834292935537189890
+    second: Dungeon_B_Tilemaps 1 (2)_60
+  - first:
+      213: -9126166047590127751
+    second: Dungeon_B_Tilemaps 1 (2)_61
+  - first:
+      213: 8393990114816404262
+    second: Dungeon_B_Tilemaps 1 (2)_62
+  - first:
+      213: 4636262836291184697
+    second: Dungeon_B_Tilemaps 1 (2)_63
+  - first:
+      213: 6096262980693189264
+    second: Dungeon_B_Tilemaps 1 (2)_64
+  - first:
+      213: -1953037261918354334
+    second: Dungeon_B_Tilemaps 1 (2)_65
+  - first:
+      213: 2752814481127384208
+    second: Dungeon_B_Tilemaps 1 (2)_66
+  - first:
+      213: 5554602435036204786
+    second: Dungeon_B_Tilemaps 1 (2)_67
+  - first:
+      213: 6994212692677553429
+    second: Dungeon_B_Tilemaps 1 (2)_68
+  - first:
+      213: -4538717485520199111
+    second: Dungeon_B_Tilemaps 1 (2)_69
+  - first:
+      213: 8292720067315093886
+    second: Dungeon_B_Tilemaps 1 (2)_70
+  - first:
+      213: 5539166751425301805
+    second: Dungeon_B_Tilemaps 1 (2)_71
+  - first:
+      213: -2366132200179032243
+    second: Dungeon_B_Tilemaps 1 (2)_72
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 512
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa1ebfb371cd9a70800000000000000
+      internalID: 8835430746853087993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_1
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 512
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6199c156e53f290800000000000000
+      internalID: -7857833136466880789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_2
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 512
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f547828307d4442c0800000000000000
+      internalID: -4448345387561356193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_3
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 512
+        width: 66
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a76962c5b009940800000000000000
+      internalID: 5300749251827366542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 527
+        width: 66
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ae7f5c9d34a7520800000000000000
+      internalID: 2700545529170356849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_5
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 512
+        width: 66
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791caba2fcfe375b0800000000000000
+      internalID: -5371686257468718697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_6
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 512
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 503ad8b191f975cc0800000000000000
+      internalID: -3722331636813159675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_7
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 512
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb73c19ba4464e5f0800000000000000
+      internalID: -728346967631185986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_8
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 512
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510a5ee500ce664e0800000000000000
+      internalID: -1988642699101233131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_9
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 512
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eac571b7bfebae40800000000000000
+      internalID: 5668888128211241699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_10
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 512
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77646d7a19bb54bd0800000000000000
+      internalID: -2646502971749808521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_11
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 512
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0038703b9b9d21ce0800000000000000
+      internalID: -1435845939581975808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_12
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 512
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad6717e02b213000800000000000000
+      internalID: 13839694174842282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_13
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 512
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7efc7797d1a003860800000000000000
+      internalID: 7507511700534841319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_14
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 444
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ecbe30aaa2f79cb0800000000000000
+      internalID: -4857146858448962330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_15
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 444
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f836ff72b0d0c670800000000000000
+      internalID: 8557068757073541366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_16
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 444
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402d39975b07970c0800000000000000
+      internalID: -4577503621514276348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_17
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 444
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbabdcb279f15d330800000000000000
+      internalID: 3734926200109120191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_18
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 444
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e3a3fcbc48dfc5e0800000000000000
+      internalID: -1887051894745750555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_19
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 444
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804be6d201af158b0800000000000000
+      internalID: -5165072350228597752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_20
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 444
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55abeac6b7509fd90800000000000000
+      internalID: -7063608512891405739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_21
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 444
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d20f79c87989950800000000000000
+      internalID: 6456076695935921559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_22
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 444
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a95ba787608020a0800000000000000
+      internalID: -6908380646240200283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_23
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 444
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71271a13a00c329c0800000000000000
+      internalID: -3953104897886293481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_24
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 444
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1651bfb92f554800800000000000000
+      internalID: 595987158610826783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_25
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 444
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6663a3751ab004b90800000000000000
+      internalID: -7259789811740166554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_26
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 444
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 149df18f455f0ee50800000000000000
+      internalID: 6836733979637307713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_27
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 444
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab79438ac05b2b900800000000000000
+      internalID: 698819958162102202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_28
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 376
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87eeb73139f35ad50800000000000000
+      internalID: 6747869517604187768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_29
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 376
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de0ee45ede1191d00800000000000000
+      internalID: 943805310362902765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_30
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 376
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba60d6bdb976f3c00800000000000000
+      internalID: 882537971086853803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_31
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 376
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd5f036ab379e320800000000000000
+      internalID: 2587726705264123342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_32
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 376
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cab77c0cacc7e130800000000000000
+      internalID: 3596067866794244805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_33
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 376
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03559ec29c2342ba0800000000000000
+      internalID: -6114706554438986448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_34
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 376
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ae50f021874c280800000000000000
+      internalID: -9023955734386841037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_35
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 376
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd4b3afd0f03ec50800000000000000
+      internalID: 6693210023909871048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_36
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 376
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299622de9f6981b10800000000000000
+      internalID: 1952476438634588562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_37
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 376
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34538a6e3d756b4a0800000000000000
+      internalID: -6577973638108531389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_38
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 376
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6dabf2c4e4afce0800000000000000
+      internalID: -1370697047455639856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_39
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 376
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0a20d002ec77d60800000000000000
+      internalID: 7887999909415264495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_40
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 376
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c46f04f893a4620800000000000000
+      internalID: 2759081009150839880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_41
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 376
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102a83cec09b18c40800000000000000
+      internalID: 5512890884032078337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_42
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 308
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e45087dcb9350e1f0800000000000000
+      internalID: -1017721587153500850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_43
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 308
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e95d83907f911e0800000000000000
+      internalID: -2226476921777709445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_44
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 308
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa822815a6d8a5c0800000000000000
+      internalID: -4203874247587493214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_45
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 308
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 592955556a8f8ba40800000000000000
+      internalID: 5384326747801358997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_46
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 308
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51c8ae7d80d855a0800000000000000
+      internalID: -6532241953366949542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_47
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 308
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec79803f72a1787e0800000000000000
+      internalID: -1763411970208786482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_48
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 308
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c27f1e3c311136b0800000000000000
+      internalID: -5318450734509886784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_49
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 308
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5f0588b74dff010800000000000000
+      internalID: 1224931250701137314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_50
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 308
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236b2cae23c227e00800000000000000
+      internalID: 1040943061074622002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_51
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 308
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0168411e19b1ef140800000000000000
+      internalID: 4755268569910248976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_52
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 308
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ed289e79e269010800000000000000
+      internalID: 1195193981106052652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_53
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 308
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbbf268af43056470800000000000000
+      internalID: 8387113521709775803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_54
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 308
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8705c4b64693daa60800000000000000
+      internalID: 7686863242450980984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_55
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 308
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 427c979be049a4740800000000000000
+      internalID: 5137081115931690788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_56
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 240
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0aaf05fafd52c5f0800000000000000
+      internalID: -737924056500688371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_57
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 240
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26104e4baa3424b20800000000000000
+      internalID: 3117128292552147298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_58
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 240
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd7dd02c1fab6ea0800000000000000
+      internalID: -5878412353256718928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_59
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 240
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5cc92e1ad1a8db80800000000000000
+      internalID: -8369761949287068582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_60
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 240
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb18e387919aa8d0800000000000000
+      internalID: -2834292935537189890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_61
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 240
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977e82c0558595180800000000000000
+      internalID: -9126166047590127751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_62
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 240
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ba5c149817d7470800000000000000
+      internalID: 8393990114816404262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_63
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 240
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9382b725c70575040800000000000000
+      internalID: 4636262836291184697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_64
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 240
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092e49da1e64a9450800000000000000
+      internalID: 6096262980693189264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_65
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 240
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 264414a35fa65e4e0800000000000000
+      internalID: -1953037261918354334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_66
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 240
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09426208f26f33620800000000000000
+      internalID: 2752814481127384208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_67
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 240
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe4ad03c79e51d40800000000000000
+      internalID: 5554602435036204786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_68
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 240
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51de296136f601160800000000000000
+      internalID: 6994212692677553429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_69
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 240
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932e6bb7e7c3301c0800000000000000
+      internalID: -4538717485520199111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_70
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 172
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71d11ae6f8a51370800000000000000
+      internalID: 8292720067315093886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_71
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 172
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d0c5a00d21fdc40800000000000000
+      internalID: 5539166751425301805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dungeon_B_Tilemaps 1 (2)_72
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 172
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f17bcdc4fc92fd0800000000000000
+      internalID: -2366132200179032243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dungeon_B_Tilemaps 1 (2)_0: 8835430746853087993
+      Dungeon_B_Tilemaps 1 (2)_1: -7857833136466880789
+      Dungeon_B_Tilemaps 1 (2)_10: -2646502971749808521
+      Dungeon_B_Tilemaps 1 (2)_11: -1435845939581975808
+      Dungeon_B_Tilemaps 1 (2)_12: 13839694174842282
+      Dungeon_B_Tilemaps 1 (2)_13: 7507511700534841319
+      Dungeon_B_Tilemaps 1 (2)_14: -4857146858448962330
+      Dungeon_B_Tilemaps 1 (2)_15: 8557068757073541366
+      Dungeon_B_Tilemaps 1 (2)_16: -4577503621514276348
+      Dungeon_B_Tilemaps 1 (2)_17: 3734926200109120191
+      Dungeon_B_Tilemaps 1 (2)_18: -1887051894745750555
+      Dungeon_B_Tilemaps 1 (2)_19: -5165072350228597752
+      Dungeon_B_Tilemaps 1 (2)_2: -4448345387561356193
+      Dungeon_B_Tilemaps 1 (2)_20: -7063608512891405739
+      Dungeon_B_Tilemaps 1 (2)_21: 6456076695935921559
+      Dungeon_B_Tilemaps 1 (2)_22: -6908380646240200283
+      Dungeon_B_Tilemaps 1 (2)_23: -3953104897886293481
+      Dungeon_B_Tilemaps 1 (2)_24: 595987158610826783
+      Dungeon_B_Tilemaps 1 (2)_25: -7259789811740166554
+      Dungeon_B_Tilemaps 1 (2)_26: 6836733979637307713
+      Dungeon_B_Tilemaps 1 (2)_27: 698819958162102202
+      Dungeon_B_Tilemaps 1 (2)_28: 6747869517604187768
+      Dungeon_B_Tilemaps 1 (2)_29: 943805310362902765
+      Dungeon_B_Tilemaps 1 (2)_3: 5300749251827366542
+      Dungeon_B_Tilemaps 1 (2)_30: 882537971086853803
+      Dungeon_B_Tilemaps 1 (2)_31: 2587726705264123342
+      Dungeon_B_Tilemaps 1 (2)_32: 3596067866794244805
+      Dungeon_B_Tilemaps 1 (2)_33: -6114706554438986448
+      Dungeon_B_Tilemaps 1 (2)_34: -9023955734386841037
+      Dungeon_B_Tilemaps 1 (2)_35: 6693210023909871048
+      Dungeon_B_Tilemaps 1 (2)_36: 1952476438634588562
+      Dungeon_B_Tilemaps 1 (2)_37: -6577973638108531389
+      Dungeon_B_Tilemaps 1 (2)_38: -1370697047455639856
+      Dungeon_B_Tilemaps 1 (2)_39: 7887999909415264495
+      Dungeon_B_Tilemaps 1 (2)_4: 2700545529170356849
+      Dungeon_B_Tilemaps 1 (2)_40: 2759081009150839880
+      Dungeon_B_Tilemaps 1 (2)_41: 5512890884032078337
+      Dungeon_B_Tilemaps 1 (2)_42: -1017721587153500850
+      Dungeon_B_Tilemaps 1 (2)_43: -2226476921777709445
+      Dungeon_B_Tilemaps 1 (2)_44: -4203874247587493214
+      Dungeon_B_Tilemaps 1 (2)_45: 5384326747801358997
+      Dungeon_B_Tilemaps 1 (2)_46: -6532241953366949542
+      Dungeon_B_Tilemaps 1 (2)_47: -1763411970208786482
+      Dungeon_B_Tilemaps 1 (2)_48: -5318450734509886784
+      Dungeon_B_Tilemaps 1 (2)_49: 1224931250701137314
+      Dungeon_B_Tilemaps 1 (2)_5: -5371686257468718697
+      Dungeon_B_Tilemaps 1 (2)_50: 1040943061074622002
+      Dungeon_B_Tilemaps 1 (2)_51: 4755268569910248976
+      Dungeon_B_Tilemaps 1 (2)_52: 1195193981106052652
+      Dungeon_B_Tilemaps 1 (2)_53: 8387113521709775803
+      Dungeon_B_Tilemaps 1 (2)_54: 7686863242450980984
+      Dungeon_B_Tilemaps 1 (2)_55: 5137081115931690788
+      Dungeon_B_Tilemaps 1 (2)_56: -737924056500688371
+      Dungeon_B_Tilemaps 1 (2)_57: 3117128292552147298
+      Dungeon_B_Tilemaps 1 (2)_58: -5878412353256718928
+      Dungeon_B_Tilemaps 1 (2)_59: -8369761949287068582
+      Dungeon_B_Tilemaps 1 (2)_6: -3722331636813159675
+      Dungeon_B_Tilemaps 1 (2)_60: -2834292935537189890
+      Dungeon_B_Tilemaps 1 (2)_61: -9126166047590127751
+      Dungeon_B_Tilemaps 1 (2)_62: 8393990114816404262
+      Dungeon_B_Tilemaps 1 (2)_63: 4636262836291184697
+      Dungeon_B_Tilemaps 1 (2)_64: 6096262980693189264
+      Dungeon_B_Tilemaps 1 (2)_65: -1953037261918354334
+      Dungeon_B_Tilemaps 1 (2)_66: 2752814481127384208
+      Dungeon_B_Tilemaps 1 (2)_67: 5554602435036204786
+      Dungeon_B_Tilemaps 1 (2)_68: 6994212692677553429
+      Dungeon_B_Tilemaps 1 (2)_69: -4538717485520199111
+      Dungeon_B_Tilemaps 1 (2)_7: -728346967631185986
+      Dungeon_B_Tilemaps 1 (2)_70: 8292720067315093886
+      Dungeon_B_Tilemaps 1 (2)_71: 5539166751425301805
+      Dungeon_B_Tilemaps 1 (2)_72: -2366132200179032243
+      Dungeon_B_Tilemaps 1 (2)_8: -1988642699101233131
+      Dungeon_B_Tilemaps 1 (2)_9: 5668888128211241699
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

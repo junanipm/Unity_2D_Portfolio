@@ -120,6 +120,8 @@ Thumbs.db
 /Assets/Live2D.meta
 /Assets/UI/Tex t/DOTween/
 /Assets/UI/Tex t/DOTween.meta
+/Assets/Plugins/DOTween/
+/Assets/Plugins/DOTween.meta
 
 # ===== 이미지 / 사운드 (원본 파일만, .meta는 유지) =====
 *.png
@@ -136,3 +138,4 @@ Thumbs.db
 
 # TextMeshPro 한글 폰트 에셋 (100MB 초과, 폰트에서 재생성 가능)
 /Assets/UI/**/*SDF.asset
+/Assets/_Project/**/*SDF.asset

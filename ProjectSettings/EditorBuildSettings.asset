@@ -6,64 +6,64 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/MainPage.unity
+    path: Assets/_Project/Scenes/MainPage.unity
     guid: 59085fc1056dd084089da97ab93bc89a
   - enabled: 1
-    path: Assets/Scenes/Stage00.unity
+    path: Assets/_Project/Scenes/Stage00.unity
     guid: 8c5cb1ba7a46e2a4dbada3214d0277f9
   - enabled: 1
-    path: Assets/Scenes/Stage01.unity
+    path: Assets/_Project/Scenes/Stage01.unity
     guid: c9f7acb6280e9524d918c577ee916bc4
   - enabled: 1
-    path: Assets/Scenes/Stage02.unity
+    path: Assets/_Project/Scenes/Stage02.unity
     guid: 05b9ddc0cf5036742b2aec92503e1526
   - enabled: 1
-    path: Assets/Scenes/Stage03.unity
+    path: Assets/_Project/Scenes/Stage03.unity
     guid: d4cb70b86d8ec0f49a81cf1214e466da
   - enabled: 1
-    path: Assets/Scenes/DungeonBlue_00.unity
+    path: Assets/_Project/Scenes/DungeonBlue_00.unity
     guid: 97bd9e4bd98ad9f4f88f8af3b003b25a
   - enabled: 1
-    path: Assets/Scenes/DungeonBlue_01.unity
+    path: Assets/_Project/Scenes/DungeonBlue_01.unity
     guid: 5a0d624269b495a4ebf8754a2feb1fe7
   - enabled: 0
-    path: Assets/Scenes/Dungeon00.unity
+    path: Assets/_Project/Scenes/Dungeon00.unity
     guid: 3b2d3cc9ab2b01d4bbe730c1244f1716
   - enabled: 0
-    path: Assets/Scenes/Dungeon01.unity
+    path: Assets/_Project/Scenes/Dungeon01.unity
     guid: c586f9856b7cfee4a83176f9ce014ff7
   - enabled: 1
-    path: Assets/Scenes/Stage04.unity
+    path: Assets/_Project/Scenes/Stage04.unity
     guid: b75695a37d7db9e4d9b717224ee4cb8e
   - enabled: 1
-    path: Assets/Scenes/Stage04.5.unity
+    path: Assets/_Project/Scenes/Stage04.5.unity
     guid: c90c86643ab49b343ae573fbead55898
   - enabled: 1
-    path: Assets/Scenes/Stage05.unity
+    path: Assets/_Project/Scenes/Stage05.unity
     guid: 671f00161178a9c4b8c608d884605767
   - enabled: 1
-    path: Assets/Scenes/Stage06.unity
+    path: Assets/_Project/Scenes/Stage06.unity
     guid: 69a1dead919c8a5489f05dffe60dd794
   - enabled: 1
-    path: Assets/Scenes/Stage07.unity
+    path: Assets/_Project/Scenes/Stage07.unity
     guid: ac47ff6d86347d345b1f6ef1d8f3e968
   - enabled: 1
-    path: Assets/Scenes/Stage08.unity
+    path: Assets/_Project/Scenes/Stage08.unity
     guid: ac67ed3f38f039047aa3a353f75e0494
   - enabled: 1
-    path: Assets/Scenes/DungeonYellow.unity
+    path: Assets/_Project/Scenes/DungeonYellow.unity
     guid: ba25b8a9d52745042bc1edece984c83b
   - enabled: 1
-    path: Assets/Scenes/DungeonPurple.unity
+    path: Assets/_Project/Scenes/DungeonPurple.unity
     guid: 8fedf4377a779b94e92938bfb00640fd
   - enabled: 1
-    path: Assets/Scenes/Stage09.unity
+    path: Assets/_Project/Scenes/Stage09.unity
     guid: 92b0cca58142b1344b52bcfd76aea277
   - enabled: 1
-    path: Assets/Scenes/Stage10.unity
+    path: Assets/_Project/Scenes/Stage10.unity
     guid: 7c99c41835609ac46a3d9553e7d59d29
   - enabled: 0
-    path: Assets/Scenes/Stage11.unity
+    path: Assets/_Project/Scenes/Stage11.unity
     guid: 12536cc1d2273fb48b5912269f51b99b
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 99f9c9493070a9d4c979a8fec7c5a8d3, type: 2}
