@@ -10,12 +10,14 @@ public static class HitUtility
         SpawnEffect(hitEffect, target.Position);
     }
 
-    public static void SpawnEffect(GameObject hitEffect, Vector3 position)
+    public static void SpawnEffect(GameObject hitEffect, Vector3 position, float lifetime = EffectLifetime, bool randomRotation = true)
     {
         if(hitEffect == null)
             return;
         
-        GameObject effect = Object.Instantiate(hitEffect, position, RandomZRotation());
+        Quaternion rotation = randomRotation ? RandomZRotation() : Quaternion.identity;
+
+        GameObject effect = Object.Instantiate(hitEffect, position, rotation);
         Object.Destroy(effect, EffectLifetime);
     }
 

@@ -558,63 +558,24 @@ public class PlayerCombat : MonoBehaviour
         float distance = Vector2.Distance(startPosition, endPosition);
         float height = 3f;
  
+        Collider2D[] hits = Physics2D.OverlapBoxAll(center, new Vector2(distance, height), 0, LayerMask.GetMask("Enemy"));
+        
+        var dashTargets = new HashSet<IDamageable>();
+        foreach (Collider2D hit in hits)
+        {
+            if(hit.TryGetComponent(out IDamageable target) && target.IsValidTarget())
+            {
+                dashTargets.Add(target);
+            }
+        }
 
+        foreach(IDamageable target in dashTargets)
+        {
+            HitUtility.Hit(target, new DamageInfo(attackPower *2, 3f, transform.position), strikeEffect);
+            HitUtility.SpawnEffect(slashEffect, target.Position, 0.5f);
+            SoundManager.instance.SFXPlay("hit", blueSkillHit);
+        }
  
- 
-        Collider2D[] hitEnemies = Physics2D.OverlapBoxAll(center, new Vector2(distance, height), 0, LayerMask.GetMask("Enemy"));
-
-        foreach (Collider2D enemy in hitEnemies)
-        {
-            Enemy dmg = enemy.GetComponent<Enemy>();
-            if (dmg != null)
-            {
-                dmg.EnemyOnDamaged(attackPower * 2, 3);
-
-                float rotationValue = Random.Range(0f, 360f);
-                Quaternion randomRotation = Quaternion.Euler(0, rotationValue, 0);
-
-                SoundManager.instance.SFXPlay("hit", blueSkillHit);
-                GameObject effect = Instantiate(strikeEffect, enemy.gameObject.transform.position, randomRotation);
-                GameObject slEffect = Instantiate(slashEffect, enemy.gameObject.transform.position, randomRotation);
-                Destroy(effect, 0.32f);
-                Destroy(slEffect, 0.5f);
-            }
-
-        }
-        foreach (Collider2D boss in hitEnemies)
-        {
-            YellowBossCombat dmg_boss = boss.GetComponent<YellowBossCombat>();
-            if (dmg_boss != null)
-            {
-                dmg_boss.OnDamaged(attackPower * 2);
-
-                float rotationValue = Random.Range(0f, 360f);
-                Quaternion randomRotation = Quaternion.Euler(0, rotationValue, 0);
-
-                SoundManager.instance.SFXPlay("hit", blueSkillHit);
-                GameObject effect = Instantiate(strikeEffect, boss.gameObject.transform.position, randomRotation);
-                GameObject slEffect = Instantiate(slashEffect, boss.gameObject.transform.position, randomRotation);
-                Destroy(effect, 0.32f);
-                Destroy(slEffect, 0.5f);
-            }
-        }
-
-        foreach (Collider2D fBoss in hitEnemies)
-        {
-            FinalBossCombat dmg_boss = fBoss.GetComponent<FinalBossCombat>();
-            if (dmg_boss != null)
-            {
-                dmg_boss.OnDamaged(attackPower * 2);
-
-                float rotationValue = Random.Range(0f, 360f);
-                Quaternion randomRotation = Quaternion.Euler(0, rotationValue, 0);
-                SoundManager.instance.SFXPlay("hit", blueSkillHit);
-                GameObject effect = Instantiate(strikeEffect, fBoss.gameObject.transform.position, randomRotation);
-                GameObject slEffect = Instantiate(slashEffect, fBoss.gameObject.transform.position, randomRotation);
-                Destroy(effect, 0.32f);
-                Destroy(slEffect, 0.5f);
-            }
-        }
 
         playerController.isDashing = false;
         yield return new WaitForSeconds(0.5f);
