@@ -11,8 +11,17 @@ public enum BossID
     secondBoss = 2,
     thirdBoss = 3
 }
-public class BlueBossCombat : MonoBehaviour
+public class BlueBossCombat : MonoBehaviour, IDamageable
 {
+    public bool IsAlive => bossCurrentHP > 0;
+    public Vector3 Position => transform.position;
+
+    public void TakeDamage(in DamageInfo info)
+    {
+        if (!IsAlive) return;          // 이미 죽었으면 무시
+        OnDamaged(info.Amount);        // 기존 피격 처리 그대로
+    }
+
     Animator anim;
     SpriteRenderer spriteRenderer;
     AnimatorConverter animatorConverter;
