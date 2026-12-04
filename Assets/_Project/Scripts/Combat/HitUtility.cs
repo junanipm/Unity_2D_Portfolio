@@ -18,7 +18,7 @@ public static class HitUtility
         Quaternion rotation = randomRotation ? RandomZRotation() : Quaternion.identity;
 
         GameObject effect = Object.Instantiate(hitEffect, position, rotation);
-        Object.Destroy(effect, EffectLifetime);
+        Object.Destroy(effect, lifetime); 
     }
 
     public static Quaternion RandomZRotation() => Quaternion.Euler(0f, 0f, Random.Range(0f,360f));
