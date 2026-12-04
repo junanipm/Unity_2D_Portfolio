@@ -16,8 +16,13 @@ public class RangeCheck : MonoBehaviour
     public List<BlueBossCombat> bossesInRange = new List<BlueBossCombat>();
     public List<YellowBossCombat> yBossInRanage = new List<YellowBossCombat>();
     public List<FinalBossCombat> fBossInRanage = new List<FinalBossCombat>();
+
+    protected readonly HashSet<IDamageable> targets = new HashSet<IDamageable>();
+    private readonly List<IDamageable> iterationBuffer  = new List<IDamageable>();
+
     protected virtual void OnTriggerEnter2D(Collider2D other)
     {
+        AddTarget(other);
         Enemy enemy = other.GetComponent<Enemy>();
  
         if (enemy != null)
@@ -49,6 +54,7 @@ public class RangeCheck : MonoBehaviour
     }
     protected virtual void OnTriggerExit2D(Collider2D other)
     {
+        RemoveTarget(other);
         Enemy enemy = other.GetComponent<Enemy>();
         
         if(enemy != null)
@@ -97,4 +103,38 @@ public class RangeCheck : MonoBehaviour
             boxCollider2D.offset = new Vector2(2f, 0.5f);
         }
     }
+
+    protected void AddTarget(Collider2D other)
+    {
+        if (other.TryGetComponent(out IDamageable target))
+        {
+            targets.Add(target);
+        }
+    }
+
+    protected void RemoveTarget(Collider2D other)
+    {
+        if (other.TryGetComponent(out IDamageable target))
+        {
+            targets.Remove(target);
+        }
+    }
+
+    public bool HasTarget => targets.Count >0;
+
+    public void ForEachTarget(System.Action<IDamageable> action)
+    {
+        iterationBuffer.Clear();
+        iterationBuffer.AddRange(targets);
+        foreach(var t in iterationBuffer)
+        {
+            if(!t.IsValidTarget())
+            {
+                targets.Remove(t);
+                continue;
+            }
+            action(t);
+        }
+    }
+    public void ClearTargets() => targets.Clear();
 }

@@ -17,6 +17,7 @@ public class P_SkillRangeCheck : RangeCheck
     }
     protected override void OnTriggerEnter2D(Collider2D other)
     {
+        AddTarget(other);
         Enemy enemy = other.GetComponent<Enemy>();
  
         if (enemy != null)
@@ -36,6 +37,7 @@ public class P_SkillRangeCheck : RangeCheck
     }
     protected override void OnTriggerExit2D(Collider2D other)
     {
+        RemoveTarget(other);
         Enemy enemy = other.GetComponent<Enemy>();
 
         if (enemy != null)
