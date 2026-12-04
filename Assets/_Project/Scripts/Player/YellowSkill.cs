@@ -17,54 +17,14 @@ public class YellowSkill : MonoBehaviour
 
     void OnTriggerStay2D(Collider2D collision)
     {
-        if (collision.CompareTag("Enemy") && !hasHit)
-        {
-            Enemy enemy = collision.GetComponent<Enemy>();
-            hasHit = true;
-
-
-            Vector3 hitPosition = collision.ClosestPoint(transform.position);
-            if (enemy != null)
-            {
-                enemy.EnemyOnDamaged(damage, 3);
-            }
-            if (hitEffect != null)
-            {
-                GameObject effect = Instantiate(hitEffect, hitPosition, Quaternion.identity);
-                Destroy(effect, 0.32f);
-            }
-            StartCoroutine(hitTurmCheck());
-        }
-        else if (collision.CompareTag("Boss") && !hasHit)
-        {
-            FinalBossCombat finalBossCombat = collision.GetComponent<FinalBossCombat>();
-            YellowBossCombat yellowBossCombat = collision.GetComponent<YellowBossCombat>();
-            hasHit = true;
-            
-
-            Vector3 hitPosition = collision.ClosestPoint(transform.position);
-            if (yellowBossCombat != null)
-            {
-                yellowBossCombat.OnDamaged(damage);
-            }
-            if (hitEffect != null)
-            {
-                GameObject effect = Instantiate(hitEffect, hitPosition, Quaternion.identity);
-                Destroy(effect, 0.32f);
-            }
-
-            if (finalBossCombat != null)
-            {
-                finalBossCombat.OnDamaged(damage);
-            }
-            if (hitEffect != null)
-            {
-                GameObject effect = Instantiate(hitEffect, hitPosition, Quaternion.identity);
-                Destroy(effect, 0.32f);
-            }
-
-            StartCoroutine(hitTurmCheck());
-        }
+        if(hasHit) return;
+        if(!collision.TryGetComponent(out IDamageable target) || !target.IsValidTarget())
+            return;
+        
+        hasHit = true;
+        target.TakeDamage(new DamageInfo(damage, 3f, transform.position));
+        HitUtility.SpawnEffect(hitEffect, collision.ClosestPoint(transform.position), randomRotation: false);
+        StartCoroutine(hitTurmCheck());
     }
     IEnumerator hitTurmCheck()
     {
