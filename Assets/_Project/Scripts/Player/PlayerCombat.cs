@@ -258,74 +258,11 @@ public class PlayerCombat : MonoBehaviour
 
     void AttackEnemies()
     {
-        foreach (Enemy enemy in rangeCheck.enemiesInRange)
-        {
-            if (animConverter.currentState == PlayerState.Blue)
-            {
-                float rotationValue = Random.Range(0f, 360f);
-                Quaternion randomRotation = Quaternion.Euler(0, rotationValue, 0);
+        bool isPurple = animConverter.currentState == PlayerState.Purple;
+        float damage = isPurple ? attackPower *3.5f : attackPower;
+        GameObject effect = isPurple ? smashHitEffect : strikeEffect;
 
-                enemy.EnemyOnDamaged(attackPower, 3);
-                GameObject effect = Instantiate(strikeEffect, enemy.gameObject.transform.position, randomRotation);
-                Destroy(effect, 0.32f);
-            }
-            else if (animConverter.currentState == PlayerState.Purple)
-            {
-                float rotationValue = Random.Range(0f, 360f);
-                Quaternion randomRotation = Quaternion.Euler(0, rotationValue, 0);
-
-                enemy.EnemyOnDamaged(attackPower * 3.5f, 3);
-                GameObject effect = Instantiate(smashHitEffect, enemy.gameObject.transform.position, randomRotation);
-                Destroy(effect, 0.32f);
-            }
-
-        }
-        foreach (BlueBossCombat boss in rangeCheck.bossesInRange)
-        {
-            float rotationValue = Random.Range(0f, 360f);
-            Quaternion randomRotation = Quaternion.Euler(0, rotationValue, 0);
-
- 
-            boss.OnDamaged(attackPower);
-            GameObject effect = Instantiate(strikeEffect, boss.transform.position, randomRotation);
-            Destroy(effect, 0.32f);
-        }
-
-        foreach (YellowBossCombat yellowBoss in rangeCheck.yBossInRanage)
-        {
-            float rotationValue = Random.Range(0f, 360f);
-            Quaternion randomRotation = Quaternion.Euler(0, rotationValue, 0);
-
- 
-            yellowBoss.OnDamaged(attackPower);
-            GameObject effect = Instantiate(strikeEffect, yellowBoss.transform.position, randomRotation);
-            Destroy(effect, 0.32f);
-        }
-
-        foreach (FinalBossCombat finalBossCombat in rangeCheck.fBossInRanage)
-        {
-            if (finalBossCombat == null) return;
-            if (animConverter.currentState == PlayerState.Blue)
-                {
-                    float rotationValue = Random.Range(0f, 360f);
-                    Quaternion randomRotation = Quaternion.Euler(0, rotationValue, 0);
-
-                    finalBossCombat.OnDamaged(attackPower);
-                    GameObject effect = Instantiate(strikeEffect, finalBossCombat.gameObject.transform.position, randomRotation);
-                    Destroy(effect, 0.32f);
-                }
-                else if (animConverter.currentState == PlayerState.Purple)
-                {
-                    float rotationValue = Random.Range(0f, 360f);
-                    Quaternion randomRotation = Quaternion.Euler(0, rotationValue, 0);
-
-                    finalBossCombat.OnDamaged(attackPower * 3.5f);
-                    GameObject effect = Instantiate(smashHitEffect, finalBossCombat.gameObject.transform.position, randomRotation);
-                    Destroy(effect, 0.32f);
-                }
-
-        }
-
+        rangeCheck.ForEachTarget(target => HitUtility.Hit(target, new DamageInfo(damage, 3f, transform.position), effect));
     }
     void OnCollisionEnter2D(Collision2D collision)
     {
@@ -350,12 +287,8 @@ public class PlayerCombat : MonoBehaviour
             
             Enemy enemy = other.gameObject.GetComponentInParent<Enemy>();
             if(enemy != null) TakeDamage(other.transform.position, enemy.enemyAttackP);
-
-
             
         }
-        
-        
     }
 
 
@@ -625,63 +558,24 @@ public class PlayerCombat : MonoBehaviour
         float distance = Vector2.Distance(startPosition, endPosition);
         float height = 3f;
  
+        Collider2D[] hits = Physics2D.OverlapBoxAll(center, new Vector2(distance, height), 0, LayerMask.GetMask("Enemy"));
+        
+        var dashTargets = new HashSet<IDamageable>();
+        foreach (Collider2D hit in hits)
+        {
+            if(hit.TryGetComponent(out IDamageable target) && target.IsValidTarget())
+            {
+                dashTargets.Add(target);
+            }
+        }
 
+        foreach(IDamageable target in dashTargets)
+        {
+            HitUtility.Hit(target, new DamageInfo(attackPower *2, 3f, transform.position), strikeEffect);
+            HitUtility.SpawnEffect(slashEffect, target.Position, 0.5f);
+            SoundManager.instance.SFXPlay("hit", blueSkillHit);
+        }
  
- 
-        Collider2D[] hitEnemies = Physics2D.OverlapBoxAll(center, new Vector2(distance, height), 0, LayerMask.GetMask("Enemy"));
-
-        foreach (Collider2D enemy in hitEnemies)
-        {
-            Enemy dmg = enemy.GetComponent<Enemy>();
-            if (dmg != null)
-            {
-                dmg.EnemyOnDamaged(attackPower * 2, 3);
-
-                float rotationValue = Random.Range(0f, 360f);
-                Quaternion randomRotation = Quaternion.Euler(0, rotationValue, 0);
-
-                SoundManager.instance.SFXPlay("hit", blueSkillHit);
-                GameObject effect = Instantiate(strikeEffect, enemy.gameObject.transform.position, randomRotation);
-                GameObject slEffect = Instantiate(slashEffect, enemy.gameObject.transform.position, randomRotation);
-                Destroy(effect, 0.32f);
-                Destroy(slEffect, 0.5f);
-            }
-
-        }
-        foreach (Collider2D boss in hitEnemies)
-        {
-            YellowBossCombat dmg_boss = boss.GetComponent<YellowBossCombat>();
-            if (dmg_boss != null)
-            {
-                dmg_boss.OnDamaged(attackPower * 2);
-
-                float rotationValue = Random.Range(0f, 360f);
-                Quaternion randomRotation = Quaternion.Euler(0, rotationValue, 0);
-
-                SoundManager.instance.SFXPlay("hit", blueSkillHit);
-                GameObject effect = Instantiate(strikeEffect, boss.gameObject.transform.position, randomRotation);
-                GameObject slEffect = Instantiate(slashEffect, boss.gameObject.transform.position, randomRotation);
-                Destroy(effect, 0.32f);
-                Destroy(slEffect, 0.5f);
-            }
-        }
-
-        foreach (Collider2D fBoss in hitEnemies)
-        {
-            FinalBossCombat dmg_boss = fBoss.GetComponent<FinalBossCombat>();
-            if (dmg_boss != null)
-            {
-                dmg_boss.OnDamaged(attackPower * 2);
-
-                float rotationValue = Random.Range(0f, 360f);
-                Quaternion randomRotation = Quaternion.Euler(0, rotationValue, 0);
-                SoundManager.instance.SFXPlay("hit", blueSkillHit);
-                GameObject effect = Instantiate(strikeEffect, fBoss.gameObject.transform.position, randomRotation);
-                GameObject slEffect = Instantiate(slashEffect, fBoss.gameObject.transform.position, randomRotation);
-                Destroy(effect, 0.32f);
-                Destroy(slEffect, 0.5f);
-            }
-        }
 
         playerController.isDashing = false;
         yield return new WaitForSeconds(0.5f);
@@ -772,10 +666,8 @@ public class PlayerCombat : MonoBehaviour
         isSkillUsing = false;
 
  
-        skillRangeCheck.enemiesInSkillRange.Clear();
-        skillRangeCheck.finalBossInSkillRange.Clear();
+        skillRangeCheck.ClearTargets();
 
- 
         skillRangeCheck.processCheck(0);
     }
 
@@ -826,29 +718,19 @@ public class PlayerCombat : MonoBehaviour
     }
     void SkillDamagePerTime(int value)
     {
-        Debug.Log("보라스킬");
-        Debug.Log($"현재 스킬 범위 내 적의 수: {skillRangeCheck.enemiesInSkillRange.Count}");
-        foreach (Enemy enemy in skillRangeCheck.enemiesInSkillRange)
-        {
-            Debug.Log("보라스킬22");
-            float rotationValue = Random.Range(0f, 360f);
-            Quaternion randomRotation = Quaternion.Euler(0, rotationValue, 0);
-            if (value == 1) enemy.EnemyOnDamaged(attackPower * 4, 20);
-            else if (value == 2) enemy.EnemyOnDamaged(attackPower * 8, 20);
-            GameObject effect = Instantiate(smashHitEffect, enemy.gameObject.transform.position, randomRotation);
-            Destroy(effect, 0.32f);
-        }
+        float multiplier = value == 2 ? 8f : value == 1 ? 4f : 0f;
 
-        foreach (FinalBossCombat fBoss in skillRangeCheck.finalBossInSkillRange)
+        skillRangeCheck.ForEachTarget( target =>
         {
-            Debug.Log("보라스킬22");
-            float rotationValue = Random.Range(0f, 360f);
-            Quaternion randomRotation = Quaternion.Euler(0, rotationValue, 0);
-            if (value == 1) fBoss.OnDamaged(attackPower * 4);
-            else if (value == 2) fBoss.OnDamaged(attackPower * 8);
-            GameObject effect = Instantiate(smashHitEffect, fBoss.gameObject.transform.position, randomRotation);
-            Destroy(effect, 0.32f);
-        }
+            if(multiplier > 0f)
+            {
+                HitUtility.Hit(target, new DamageInfo(attackPower * multiplier, 20f, transform.position), smashHitEffect);
+            }
+            else
+            {
+                HitUtility.SpawnEffect(smashHitEffect, target.Position);
+            }
+        });
     }
 
 

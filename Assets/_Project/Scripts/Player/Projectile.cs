@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.AI;
 
 public class Projectile : MonoBehaviour
 {
@@ -37,49 +38,12 @@ public class Projectile : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        if (hasHit) return;
-        if (other.CompareTag("Enemy"))
-        {
-            hasHit = true;
-            Enemy enemy = other.GetComponent<Enemy>();
-            if (enemy != null)
-            {
-                enemy.EnemyOnDamaged(damage, 3);
-            }
+        if(hasHit) return;
+        if(!other.TryGetComponent(out IDamageable target) || !target.IsValidTarget()) return;
 
-            Debug.Log("ArrowHit");
-            Vector3 hitPosition = other.ClosestPoint(transform.position);
-                          if (hitEffect != null)
-            {
-                GameObject effect = Instantiate(hitEffect, hitPosition, Quaternion.identity);
-                Destroy(effect, 0.32f);
-            }
-            Destroy(gameObject);
-        }
-        else if (other.CompareTag("Boss"))
-        {
-            hasHit = true;
-            YellowBossCombat yellowBossCombat = other.GetComponent<YellowBossCombat>();
-            if (yellowBossCombat != null)
-            {
-                yellowBossCombat.OnDamaged(damage);
-            }
-            FinalBossCombat finalBossCombat = other.GetComponent<FinalBossCombat>();
-            if (finalBossCombat != null)
-            {
-                finalBossCombat.OnDamaged(damage);
-            }
-
-            Debug.Log("ArrowHit");
-            Vector3 hitPosition = other.ClosestPoint(transform.position);
-            
-           
-            if (hitEffect != null)
-            {
-                GameObject effect = Instantiate(hitEffect, hitPosition, Quaternion.identity);
-                Destroy(effect, 0.32f);
-            }
-            Destroy(gameObject);
-        }
+        hasHit = true;
+        target.TakeDamage(new DamageInfo(damage, 3f, transform.position));
+        HitUtility.SpawnEffect(hitEffect, other.ClosestPoint(transform.position), randomRotation: false);
+        Destroy(gameObject);
     }
 }

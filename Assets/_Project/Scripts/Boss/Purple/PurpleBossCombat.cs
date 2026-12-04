@@ -12,7 +12,6 @@ using System.Linq;
 
 public class PurpleBossCombat : YellowBossCombat
 {
- 
     PurpleBoss purpleBoss;
     [SerializeField]
     protected GameObject firePrecursor;
