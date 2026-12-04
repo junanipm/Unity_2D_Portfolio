@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using System.Net.Http.Headers;
 using UnityEngine;
 
 public class P_SkillRangeCheck : RangeCheck
@@ -8,54 +7,13 @@ public class P_SkillRangeCheck : RangeCheck
 
     protected PlayerCombat playerCombat;
 
-    public List<Enemy> enemiesInSkillRange = new List<Enemy>();
-    public List<FinalBossCombat> finalBossInSkillRange = new List<FinalBossCombat>();
+
     protected override void Start()
     {
         base.Start();
         playerCombat = GetComponentInParent<PlayerCombat>();
     }
-    protected override void OnTriggerEnter2D(Collider2D other)
-    {
-        AddTarget(other);
-        Enemy enemy = other.GetComponent<Enemy>();
- 
-        if (enemy != null)
-        {
-            enemiesInSkillRange.Add(enemy);
-            Debug.Log("적이 스킬 사정거리 내에 있음");
-        }
-
-        FinalBossCombat fBoss = other.GetComponent<FinalBossCombat>();
-        if (fBoss != null)
-        {
-            finalBossInSkillRange.Add(fBoss);
-
-        }
-
-
-    }
-    protected override void OnTriggerExit2D(Collider2D other)
-    {
-        RemoveTarget(other);
-        Enemy enemy = other.GetComponent<Enemy>();
-
-        if (enemy != null)
-        {
-            enemiesInSkillRange.Remove(enemy);
- 
-        }
-
-        FinalBossCombat fBoss = other.GetComponent<FinalBossCombat>();
-        if (fBoss != null)
-        {
-            finalBossInSkillRange.Remove(fBoss);
-            
-        }
-  
-
-    }
-    public bool EnemyInSkillRange => enemiesInSkillRange.Count > 0;
+    
 
     protected override void Update()
     {

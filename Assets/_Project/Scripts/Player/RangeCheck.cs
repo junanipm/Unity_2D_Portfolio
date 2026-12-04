@@ -1,6 +1,5 @@
 using System.Collections;
 using System.Collections.Generic;
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class RangeCheck : MonoBehaviour
@@ -12,10 +11,7 @@ public class RangeCheck : MonoBehaviour
         animConverter = GetComponentInParent<AnimatorConverter>();
         boxCollider2D = GetComponent<BoxCollider2D>();
     }
-    public List<Enemy> enemiesInRange = new List<Enemy>();
-    public List<BlueBossCombat> bossesInRange = new List<BlueBossCombat>();
-    public List<YellowBossCombat> yBossInRanage = new List<YellowBossCombat>();
-    public List<FinalBossCombat> fBossInRanage = new List<FinalBossCombat>();
+    
 
     protected readonly HashSet<IDamageable> targets = new HashSet<IDamageable>();
     private readonly List<IDamageable> iterationBuffer  = new List<IDamageable>();
@@ -23,68 +19,12 @@ public class RangeCheck : MonoBehaviour
     protected virtual void OnTriggerEnter2D(Collider2D other)
     {
         AddTarget(other);
-        Enemy enemy = other.GetComponent<Enemy>();
- 
-        if (enemy != null)
-        {
-            enemiesInRange.Add(enemy);
- 
-        }
-        if (other.CompareTag("Boss"))
-        {
-            BlueBossCombat boss = other.GetComponent<BlueBossCombat>();
-            if (boss != null)
-            {
-                bossesInRange.Add(boss);
- 
-            }
-            YellowBossCombat yBoss = other.GetComponent<YellowBossCombat>();
-            if (yBoss != null)
-            {
-                yBossInRanage.Add(yBoss);
- 
-            }
-            FinalBossCombat fBoss = other.GetComponent<FinalBossCombat>();
-            if (fBoss != null)
-            {
-                fBossInRanage.Add(fBoss);
-            }
-        }
-
     }
     protected virtual void OnTriggerExit2D(Collider2D other)
     {
         RemoveTarget(other);
-        Enemy enemy = other.GetComponent<Enemy>();
-        
-        if(enemy != null)
-        {
-            enemiesInRange.Remove(enemy);
-  
-        }
-
-        if (other.CompareTag("Boss"))
-        {
-            BlueBossCombat boss = other.GetComponent<BlueBossCombat>();
-            if (boss != null)
-            {
-                bossesInRange.Remove(boss);
-            }
-            YellowBossCombat yBoss = other.GetComponent<YellowBossCombat>();
-            if (yBoss != null)
-            {
-                yBossInRanage.Remove(yBoss);
- 
-            }
-            FinalBossCombat fBoss = other.GetComponent<FinalBossCombat>();
-            if (fBoss != null)
-            {
-                fBossInRanage.Remove(fBoss);
-            }
-        }
-        
     }
-    public bool EnemyInRange => enemiesInRange.Count > 0 || bossesInRange.Count > 0;
+
 
     protected virtual void Update()
     {

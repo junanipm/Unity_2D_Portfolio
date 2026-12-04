@@ -231,7 +231,6 @@ public class PlayerController : MonoBehaviour
         }
         if (Input.GetKeyDown(KeyCode.Space) && Input.GetKey(KeyCode.S))
         {
-            Debug.Log("1");
             StartCoroutine(DownJump());
         }
 
@@ -344,7 +343,7 @@ public class PlayerController : MonoBehaviour
 
         if (hit.collider != null)
         {
-            Debug.LogWarning("tlqkftoRldi");
+            
  
             Physics2D.IgnoreCollision(playerCollider, hit.collider, true);
 
