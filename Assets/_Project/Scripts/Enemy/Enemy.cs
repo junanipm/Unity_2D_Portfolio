@@ -5,8 +5,18 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
 using Random = UnityEngine.Random;
-public class Enemy : MonoBehaviour
+public class Enemy : MonoBehaviour, IDamageable
 {
+
+    public bool IsAlive => !enemyDead;
+    public Vector3 Position => transform.position;
+
+    public void TakeDamage(in DamageInfo info)
+    {
+        if (enemyDead) return;                       // 죽은 뒤 다시 맞는 것 차단
+        EnemyOnDamaged(info.Amount, info.Knockback); // 기존 피격 처리 그대로 사용
+    }
+
     protected Rigidbody2D rigid;
     protected SpriteRenderer spriteRenderer;
     protected Animator animator;
@@ -349,7 +359,7 @@ public class Enemy : MonoBehaviour
             {
                 player.TakeDamage(gameObject.transform.position, enemyAttackP * 2);
             }
-            Debug.Log("TLQKF");
+            
         }
     }
     protected virtual IEnumerator EnemyAttackCool()
