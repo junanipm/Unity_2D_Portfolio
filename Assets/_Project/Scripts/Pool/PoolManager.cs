@@ -18,9 +18,21 @@ public class PoolManager : MonoBehaviour
         instance = this;
     }
 
+    private static PoolManager Instance
+    {
+        get
+        {
+            if(instance == null)
+            {
+                instance = new GameObject("PoolManager").AddComponent<PoolManager>();
+            }
+            return instance;
+        }
+    }
+
     public static T Spawn<T>(T prefab, Vector3 position, Quaternion rotation) where T : PooledObject
     {
-        var obj = instance.GetPool(prefab).Get();
+        var obj = Instance.GetPool(prefab).Get();
         obj.transform.SetPositionAndRotation(position, rotation);
         obj.OnTakenFromPool();
         return (T)obj;
