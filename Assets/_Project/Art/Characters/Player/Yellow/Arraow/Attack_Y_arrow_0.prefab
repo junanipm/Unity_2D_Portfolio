@@ -171,9 +171,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1f7141779f18f44479deec1e18b33f61, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoReleaseTime: 0
   speed: 30
+  hitEffect: {fileID: 3555957575897725271, guid: fb55eb84cdd7e8b4c83d7e0563789497, type: 3}
   lifeTime: 0.6
-  hitEffect: {fileID: 6397539565814119829, guid: fb55eb84cdd7e8b4c83d7e0563789497, type: 3}
 --- !u!50 &-1959129869467844417
 Rigidbody2D:
   serializedVersion: 5

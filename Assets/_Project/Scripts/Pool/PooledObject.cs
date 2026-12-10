@@ -28,7 +28,7 @@ public class PooledObject : MonoBehaviour
             Release();
         }
     }
-
+    public void ReleaseAfter(float seconds) => releaseAt = Time.time + seconds;
     public void Release()
     {
         if(isReleased) return;

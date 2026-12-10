@@ -42,8 +42,8 @@ public class PlayerCombat : MonoBehaviour
     float targetX;
     bool isSlashable;
     [Header("파랑이용")]
-    public GameObject strikeEffect;
-    public GameObject slashEffect;
+    public PooledObject strikeEffect;
+    public PooledObject slashEffect;
     public bool isSkillUsing;
 
     [Header("원거리용")]
@@ -55,7 +55,7 @@ public class PlayerCombat : MonoBehaviour
     [Header("보라용")]
     public bool isCharging { get; private set; } = false;
     public GameObject purpleEffect;
-    public GameObject smashHitEffect;
+    public PooledObject smashHitEffect;
     float fullChargeThreshold = 2f;
     private int chargingProcess = 0;
     private float purpleChargeStartTime;
@@ -260,7 +260,7 @@ public class PlayerCombat : MonoBehaviour
     {
         bool isPurple = animConverter.currentState == PlayerState.Purple;
         float damage = isPurple ? attackPower *3.5f : attackPower;
-        GameObject effect = isPurple ? smashHitEffect : strikeEffect;
+        PooledObject effect = isPurple ? smashHitEffect : strikeEffect;
 
         rangeCheck.ForEachTarget(target => HitUtility.Hit(target, new DamageInfo(damage, 3f, transform.position), effect));
     }
