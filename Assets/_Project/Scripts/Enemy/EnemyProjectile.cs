@@ -1,35 +1,22 @@
 using UnityEngine;
 
-public class EnemyProjectile : MonoBehaviour
+public class EnemyProjectile : HostileProjectile
 {
  
     public float speed = 25f;
     public float lifeTime = 2f;
 
-    protected float damage;
-    protected bool hasHit = false;
     protected Vector2 direction;
     
-    public void OnTriggerEnter2D(Collider2D other)
+
+    protected override void Move(float dt)
     {
-        if(other.gameObject.CompareTag("Player"))
-        {
-            PlayerCombat playerCombat = other.GetComponent<PlayerCombat>();
-            if(playerCombat != null)
-            {
-                playerCombat.TakeDamage(gameObject.transform.position, damage);
-                Destroy(gameObject);
-            }
-        }
-    }
-    protected void Update()
-    {
-        transform.Translate(direction * speed * Time.deltaTime);
+        transform.Translate(direction * speed * dt);
     }
 
     public virtual void Init(float damage, Vector2 direction)
     {
-        this.damage = damage;
+        SetDamage(damage);
         this.direction = direction.normalized;
 
         if(direction.x >0)
@@ -44,7 +31,7 @@ public class EnemyProjectile : MonoBehaviour
             scale.x = Mathf.Abs(scale.x);
             transform.localScale = scale;
         }
-        Destroy(gameObject, lifeTime);
+        SetLifetime(lifeTime);
     }
 
 }

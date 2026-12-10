@@ -20,7 +20,7 @@ public class Enemy_Monster_Meteor : EnemyProjectile
             scale.x = -Mathf.Abs(scale.x);
             transform.localScale = scale;
         }
-        Destroy(gameObject, lifeTime);
+        SetLifetime(lifeTime);
     }
 
 }

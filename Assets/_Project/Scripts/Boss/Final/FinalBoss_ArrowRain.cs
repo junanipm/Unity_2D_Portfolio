@@ -69,7 +69,7 @@ public class FinalBoss_ArrowRain : FinalBoss_Projectile
         yield return new WaitForSeconds(rand);
         isDelayed = false;
     }
-    public override void OnTriggerEnter2D(Collider2D other)
+    protected override void OnTriggerEnter2D(Collider2D other)
     {
         if (other.gameObject.CompareTag("Player"))
         {

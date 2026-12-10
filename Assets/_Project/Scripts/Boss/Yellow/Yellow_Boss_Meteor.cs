@@ -24,7 +24,7 @@ public class Yellow_Boss_Meteor : Yellow_Boss_Projectile
         transform.position += initialDirection * projectileSpeed * Time.deltaTime;
 
     }
-    public override void OnTriggerEnter2D(Collider2D other)
+    protected override void OnTriggerEnter2D(Collider2D other)
     {
         if (other.gameObject.CompareTag("Player"))
         {

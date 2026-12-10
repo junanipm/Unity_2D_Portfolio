@@ -54,7 +54,7 @@ public class FinalBoss_Vertical : FinalBoss_Projectile
 
     }
  
-    public override void OnTriggerEnter2D(Collider2D other)
+    protected override void OnTriggerEnter2D(Collider2D other)
     {
         if (other.gameObject.CompareTag("Player"))
         {

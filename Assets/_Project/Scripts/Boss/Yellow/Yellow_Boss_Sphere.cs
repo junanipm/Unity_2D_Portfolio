@@ -29,7 +29,7 @@ public class Yellow_Boss_Sphere : Yellow_Boss_Projectile
         
 
     }
-    public override void OnTriggerEnter2D(Collider2D other)
+    protected override void OnTriggerEnter2D(Collider2D other)
     {
         if (other.gameObject.CompareTag("Player"))
         {
