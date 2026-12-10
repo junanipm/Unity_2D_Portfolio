@@ -836,7 +836,7 @@ MonoBehaviour:
   strikeEffect: {fileID: 7345690210282506713, guid: 2c821ae925679ec479d6f13e9607111a, type: 3}
   slashEffect: {fileID: 6766401564185654202, guid: f2df5f7cf87bd45479af0a619ee52662, type: 3}
   isSkillUsing: 0
-  arrowPrefab: {fileID: 9027709164784580828, guid: d1e9d0ebc9e26514a8cd12e003a7a1c3, type: 3}
+  arrowPrefab: {fileID: 2659798467112797121, guid: d1e9d0ebc9e26514a8cd12e003a7a1c3, type: 3}
   firePoint: {fileID: 5533177106638957484}
   y_SkillPrefab: {fileID: 5052478917269359055, guid: 1307236df74099a4e9656a1a586d9fe7, type: 3}
   y_SkillAnimObject: {fileID: 5995458966613598161}

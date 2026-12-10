@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 
@@ -29,13 +30,19 @@ public class Projectile : PooledObject
             scale.x = Mathf.Abs(scale.x);
             transform.localScale = scale;
         }
-        Destroy(gameObject, lifeTime);
+        ReleaseAfter(lifeTime);
     }
 
-    void Update()
+    protected override void Update()
     {
-        transform.Translate(direction * speed * Time.deltaTime);
+        base.Update();
+        transform.Translate(direction*speed*Time.deltaTime);
     }
+    protected override void OnSpawned()
+    {
+        hasHit = false;
+    }
+    
 
     void OnTriggerEnter2D(Collider2D other)
     {
@@ -46,7 +53,7 @@ public class Projectile : PooledObject
         hasHit = true;
         target.TakeDamage(new DamageInfo(damage, 3f, transform.position));
         HitUtility.SpawnEffect(hitEffect, other.ClosestPoint(transform.position), randomRotation: false);
-        Destroy(gameObject);
+        Release();
 
     }
 }

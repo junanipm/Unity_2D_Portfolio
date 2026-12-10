@@ -47,7 +47,7 @@ public class PlayerCombat : MonoBehaviour
     public bool isSkillUsing;
 
     [Header("원거리용")]
-    public GameObject arrowPrefab;
+    public Projectile arrowPrefab;
     public Transform firePoint;
     public GameObject y_SkillPrefab;
     public GameObject y_SkillAnimObject;
@@ -445,8 +445,8 @@ public class PlayerCombat : MonoBehaviour
     void RangeAttack()
     {
 
-        GameObject arrow = Instantiate(arrowPrefab, firePoint.position, transform.rotation);
-        arrow.GetComponent<Projectile>().Init(attackPower, playerController.lastMoveDirc * firePoint.right);
+        Projectile  arrow = PoolManager.Spawn(arrowPrefab, firePoint.position, transform.rotation);
+        arrow.Init(attackPower, playerController.lastMoveDirc * firePoint.right);
         StartCoroutine(RangeAttackDelay());
     }
     IEnumerator RangeAttackDelay()
