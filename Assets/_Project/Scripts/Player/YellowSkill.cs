@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class YellowSkill : MonoBehaviour
 {
-    public GameObject hitEffect;
+    public PooledObject hitEffect;
     private float damage;
     private bool hasHit = false;
     private float hitTurm;

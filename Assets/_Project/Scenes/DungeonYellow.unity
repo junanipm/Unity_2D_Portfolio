@@ -9903,6 +9903,9 @@ MonoBehaviour:
   dashClip: {fileID: 0}
   groundedMat: {fileID: 0}
   slipperyMat: {fileID: 0}
+  platformLayer:
+    serializedVersion: 2
+    m_Bits: 0
   groundLayers:
     serializedVersion: 2
     m_Bits: 0

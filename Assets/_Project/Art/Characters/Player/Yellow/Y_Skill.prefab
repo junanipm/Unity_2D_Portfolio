@@ -170,4 +170,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e90c11d4e56a834eaaf4e942132ccf3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  hitEffect: {fileID: 6397539565814119829, guid: fb55eb84cdd7e8b4c83d7e0563789497, type: 3}
+  hitEffect: {fileID: 3555957575897725271, guid: fb55eb84cdd7e8b4c83d7e0563789497, type: 3}

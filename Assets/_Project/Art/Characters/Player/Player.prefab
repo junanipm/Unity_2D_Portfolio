@@ -239,12 +239,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f549b4d88d9cee04192d347950519b4c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  enemiesInRange: []
-  bossesInRange: []
-  yBossInRanage: []
-  fBossInRanage: []
-  enemiesInSkillRange: []
-  finalBossInSkillRange: []
 --- !u!61 &6341322225023630959
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -586,10 +580,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: df662030a9554014da8eecd89c271d22, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  enemiesInRange: []
-  bossesInRange: []
-  yBossInRanage: []
-  fBossInRanage: []
 --- !u!1 &3913408431176522753
 GameObject:
   m_ObjectHideFlags: 0
@@ -833,7 +823,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   anim: {fileID: 0}
-  playerMaxHP: 200
+  playerMaxHP: 300
   currentHP: 200
   playerMaxST: 150
   currentST: 150
@@ -843,15 +833,15 @@ MonoBehaviour:
   rangeCheck: {fileID: 0}
   skillRangeCheck: {fileID: 0}
   slashCoolTime: 3
-  strikeEffect: {fileID: 6397539565814119829, guid: 2c821ae925679ec479d6f13e9607111a, type: 3}
-  slashEffect: {fileID: 4487137441494837283, guid: f2df5f7cf87bd45479af0a619ee52662, type: 3}
+  strikeEffect: {fileID: 7345690210282506713, guid: 2c821ae925679ec479d6f13e9607111a, type: 3}
+  slashEffect: {fileID: 6766401564185654202, guid: f2df5f7cf87bd45479af0a619ee52662, type: 3}
   isSkillUsing: 0
-  arrowPrefab: {fileID: 9027709164784580828, guid: d1e9d0ebc9e26514a8cd12e003a7a1c3, type: 3}
+  arrowPrefab: {fileID: 2659798467112797121, guid: d1e9d0ebc9e26514a8cd12e003a7a1c3, type: 3}
   firePoint: {fileID: 5533177106638957484}
   y_SkillPrefab: {fileID: 5052478917269359055, guid: 1307236df74099a4e9656a1a586d9fe7, type: 3}
   y_SkillAnimObject: {fileID: 5995458966613598161}
   purpleEffect: {fileID: 8128468472726001323}
-  smashHitEffect: {fileID: 2456245699118923260, guid: 184ec6d1c21b4ee43891140d75665d5e, type: 3}
+  smashHitEffect: {fileID: 4541016464487568456, guid: 184ec6d1c21b4ee43891140d75665d5e, type: 3}
   cameraController: {fileID: 0}
   healEffect: {fileID: 251354863343553328, guid: 409116d632ce1a142b3851558040a8be, type: 3}
   graceTime: 0.7
