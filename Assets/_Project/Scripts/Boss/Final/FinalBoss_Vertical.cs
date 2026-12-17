@@ -54,18 +54,5 @@ public class FinalBoss_Vertical : FinalBoss_Projectile
 
     }
  
-    protected override void OnTriggerEnter2D(Collider2D other)
-    {
-        if (other.gameObject.CompareTag("Player"))
-        {
-            PlayerCombat playerCombat = other.GetComponent<PlayerCombat>();
-            if (playerCombat != null)
-            {
-                playerCombat.TakeDamage(gameObject.transform.position, damage);
 
-                Debug.Log("playerHit");
-            }
-
-        }
-    }
 }

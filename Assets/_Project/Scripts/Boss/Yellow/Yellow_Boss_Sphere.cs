@@ -1,4 +1,3 @@
-using System.Collections;
 using UnityEngine;
 
 public class Yellow_Boss_Sphere : Yellow_Boss_Projectile
@@ -12,56 +11,33 @@ public class Yellow_Boss_Sphere : Yellow_Boss_Projectile
     public AudioClip audioClip;
 
  
-    void Update()
+    protected override void Move(float dt)
     {
         if (target != null)
         {
             Vector3 direction = (target.position - transform.position).normalized;
 
-            transform.position += direction * speed * Time.deltaTime;
+            transform.position += direction * speed * dt;
         }
+    }
+
+    protected override void OnHitPlayer() => Explode();
+    protected override void OnExpire() => Explode();
+
+    void Explode()
+    {
+        SoundManager.instance.SFXPlay("Explode", audioClip);
+        GameObject spExplosion = Instantiate(explosion, transform.position, Quaternion.identity);
+        Destroy(spExplosion, 1f);
+        Destroy(gameObject);
     }
 
     public void SetTarget(Transform playerTransform)
     {
         target = playerTransform;
-        StartCoroutine(SelfDestroy());
+        SetLifetime(lifeTime);
         
 
     }
-    protected override void OnTriggerEnter2D(Collider2D other)
-    {
-        if (other.gameObject.CompareTag("Player"))
-        {
-            PlayerCombat playerCombat = other.GetComponent<PlayerCombat>();
-            if (playerCombat != null && !hasHit)
-            {
-                playerCombat.TakeDamage(gameObject.transform.position, damage);
-                hasHit = true;
 
-                SoundManager.instance.SFXPlay("Explode", audioClip);
-                GameObject spExplosion = Instantiate(explosion, gameObject.transform.position, Quaternion.identity);
-                StopCoroutine(SelfDestroy());
-                Destroy(spExplosion, 1f);
-                Destroy(gameObject);
-            }
-        }
-
-    }
-    IEnumerator SelfDestroy()
-    {
-        if (!hasHit)
-        {
-            yield return new WaitForSeconds(lifeTime);
-            SoundManager.instance.SFXPlay("Explode", audioClip);
-            GameObject spExplosion = Instantiate(explosion, gameObject.transform.position, Quaternion.identity);
-            Destroy(spExplosion, 1f);
-            Destroy(gameObject);
-            yield break;
-        }
-        if (hasHit)
-        {
-            yield return null;
-        }
-    }
 }
