@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class EnemyProjectile : HostileProjectile
@@ -9,13 +10,11 @@ public class EnemyProjectile : HostileProjectile
     protected Vector2 direction;
     
 
-    protected override void Move(float dt)
-    {
-        transform.Translate(direction * speed * dt);
-    }
-
+    
     public virtual void Init(float damage, Vector2 direction)
     {
+       
+
         SetDamage(damage);
         this.direction = direction.normalized;
 
@@ -31,6 +30,7 @@ public class EnemyProjectile : HostileProjectile
             scale.x = Mathf.Abs(scale.x);
             transform.localScale = scale;
         }
+        motion = new StraightMotion(this.direction, speed, 0f, Space.Self);
         SetLifetime(lifeTime);
     }
 

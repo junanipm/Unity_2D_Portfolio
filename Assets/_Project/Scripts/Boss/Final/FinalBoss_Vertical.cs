@@ -1,19 +1,17 @@
-
-using System.Collections;
 using UnityEngine;
 
 public class FinalBoss_Vertical : FinalBoss_Projectile
-{
-
+{   
+    const float LaunchDelay = 0.8f;
     public float speed;
     public float lifeTime;
 
     private Vector2 direction;
 
-    bool isDelayed;
+    
     public void Init(int direction, bool isdelay)
     {
-        isDelayed = isdelay;
+        
         if (direction < 0)
         {
             this.direction = Vector2.left;
@@ -30,29 +28,13 @@ public class FinalBoss_Vertical : FinalBoss_Projectile
             scale.x = -Mathf.Abs(scale.x);
             transform.localScale = scale;
         }
-            
-        if (!isDelayed)
-        {
-
-            Destroy(gameObject, lifeTime);
-        }
-        else
-        {
-            StartCoroutine(DelayCoroutine());
-        }
-        
+        float delay = isdelay ? LaunchDelay : 0f;
+        motion = new StraightMotion(this.direction, speed, delay, Space.Self);
+        SetLifetime(delay + lifeTime);
     }
-    protected IEnumerator DelayCoroutine()
-    {
-        yield return new WaitForSeconds(0.8f);
-        isDelayed = false;
-    }
+    
 
-    protected virtual void Update()
-    {
-        if (!isDelayed) transform.Translate(direction * speed * Time.deltaTime);
-
-    }
+    
  
 
 }

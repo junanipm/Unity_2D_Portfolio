@@ -20,6 +20,8 @@ public class Enemy_Monster_Meteor : EnemyProjectile
             scale.x = -Mathf.Abs(scale.x);
             transform.localScale = scale;
         }
+        motion = new StraightMotion(this.direction, speed, 0f, Space.Self);
+        
         SetLifetime(lifeTime);
     }
 

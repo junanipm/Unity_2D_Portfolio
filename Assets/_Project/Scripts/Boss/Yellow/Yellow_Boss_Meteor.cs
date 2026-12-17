@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Yellow_Boss_Meteor : Yellow_Boss_Projectile
 {
-    private Vector3 initialDirection;
+    
     public float projectileSpeed = 10f;
     [SerializeField]
     GameObject explosion;
@@ -13,17 +13,9 @@ public class Yellow_Boss_Meteor : Yellow_Boss_Projectile
     
     public void SetTarget(Vector3 target)
     {
- 
- 
-        initialDirection = (target - transform.position).normalized;
+        motion = new StraightMotion(target - transform.position, projectileSpeed);
     }
-    protected override void Move(float dt)
-    {
- 
- 
-        transform.position += initialDirection * projectileSpeed * dt;
-
-    }
+    
     protected override void OnTriggerEnter2D(Collider2D other)
     {
         base.OnTriggerEnter2D(other);           // 플레이어 피격은 기반 클래스가
