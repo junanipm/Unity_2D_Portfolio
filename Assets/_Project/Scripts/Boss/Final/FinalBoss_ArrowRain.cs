@@ -1,4 +1,3 @@
-using System.Collections;
 using UnityEngine;
 
 public class FinalBoss_ArrowRain : FinalBoss_Projectile
@@ -9,41 +8,19 @@ public class FinalBoss_ArrowRain : FinalBoss_Projectile
     Animator animator;
     CapsuleCollider2D capCol;
 
-    bool isDelayed =false;
-    float targetLandY;
-    bool isLanded;
     void Start()
     {
         animator = GetComponent<Animator>();
         capCol = GetComponent<CapsuleCollider2D>();
-
-        targetLandY = UnityEngine.Random.Range(-5.1f, -4.3f);
-
-        isLanded = false;
-        isDelayed = true;
-        cor();
+        
+        float delay = Random.Range(0.5f, 4.5f);
+        float landY = Random.Range(-5.1f, -4.3f);
+        motion = new FallMotion(delay, speed, landY, arrowLanding);
     }
 
-    void Update()
-    {
-        if (!isDelayed && !isLanded) transform.Translate(Vector2.down * speed * Time.deltaTime);
-
-        if (transform.position.y < targetLandY && !isLanded)
-        {
-
-            transform.position = new Vector3(transform.position.x, targetLandY, transform.position.z);
-            
-            arrowLanding();
-        }
-    }
-    void cor()
-    {
-        StartCoroutine(DelayCoroutine());
-    }
+   
     void arrowLanding()
     {
-
-        isLanded = true;
 
         capCol.enabled = false;
 
@@ -58,16 +35,7 @@ public class FinalBoss_ArrowRain : FinalBoss_Projectile
         }
 
 
-        Destroy(gameObject, 1.5f);
-    }
-
-    protected IEnumerator DelayCoroutine()
-    {
-        float rand;
-
-        rand = UnityEngine.Random.Range(0.5f, 4.5f);
-        yield return new WaitForSeconds(rand);
-        isDelayed = false;
+        SetLifetime(1.5f);
     }
 
 }
