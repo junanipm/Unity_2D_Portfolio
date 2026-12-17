@@ -191,5 +191,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   damage: 0
   destroyOnHit: 1
+  spriteFacesRight: 1
   speed: 7.5
   lifeTime: 3

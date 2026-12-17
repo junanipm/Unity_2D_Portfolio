@@ -1,9 +1,10 @@
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class EnemyProjectile : HostileProjectile
 {
- 
+    [SerializeField] 
+    bool spriteFacesRight = false;
+
     public float speed = 25f;
     public float lifeTime = 2f;
 
@@ -18,18 +19,7 @@ public class EnemyProjectile : HostileProjectile
         SetDamage(damage);
         this.direction = direction.normalized;
 
-        if(direction.x >0)
-        {
-            var scale = transform.localScale;
-            scale.x = -Mathf.Abs(scale.x);
-            transform.localScale = scale;
-        }
-        else
-        {
-            var scale = transform.localScale;
-            scale.x = Mathf.Abs(scale.x);
-            transform.localScale = scale;
-        }
+        transform.FaceX(direction.x, spriteFacesRight);
         motion = new StraightMotion(this.direction, speed, 0f, Space.Self);
         SetLifetime(lifeTime);
     }
