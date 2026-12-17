@@ -3,6 +3,10 @@ using UnityEngine;
 
 public class BlueBossLaser : MonoBehaviour
 {
+
+    [SerializeField] 
+    float damage = 20f;
+    
     private LineRenderer lr;
 
     public GameObject startPointParticle;
@@ -40,6 +44,8 @@ public class BlueBossLaser : MonoBehaviour
 
     private IEnumerator MoveEndPoint(Vector3 initialEndPoint, Vector3 targetEndPoint, float duration)
     {
+        bool hasHit = false;
+
         float elapsedTime = 0f;
 
         while (elapsedTime < duration)
@@ -52,17 +58,10 @@ public class BlueBossLaser : MonoBehaviour
  
             RaycastHit2D hit = Physics2D.Raycast(lr.GetPosition(0), currentEndPoint - lr.GetPosition(0), Vector3.Distance(lr.GetPosition(0), currentEndPoint), collisionMask);
 
-            if (hit.collider != null)
+            if (!hasHit && hit.collider != null && hit.collider.TryGetComponent(out PlayerCombat playerCombat))
             {
-                PlayerCombat playerCombat = hit.collider.gameObject.GetComponent<PlayerCombat>();
-
- 
-                if (playerCombat != null)
-                {
-                    Debug.Log("Player를 감지했습니다. PlayerCombat 스크립트의 함수를 호출합니다.");
-                    playerCombat.TakeDamage(gameObject.transform.position, 20);
-                }
-                
+                hasHit = true;
+                playerCombat.TakeDamage(transform.position, damage);
             }
 
  
