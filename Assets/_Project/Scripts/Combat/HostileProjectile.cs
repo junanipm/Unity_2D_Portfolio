@@ -8,12 +8,15 @@ public abstract class HostileProjectile : MonoBehaviour
     [SerializeField]
     private bool destroyOnHit = false;
 
+    protected IProjectileMotion motion;
+
     protected bool hasHit;
     private float dieAt = float.MaxValue;
 
     public void SetDamage(float value) => damage = value;
     protected void SetLifetime(float seconds) => dieAt = Time.time + seconds;
-
+    protected virtual void OnEnable() => hasHit = false;
+    
     protected virtual void Update()
     {
         if(Time.time >= dieAt)
@@ -24,7 +27,7 @@ public abstract class HostileProjectile : MonoBehaviour
         Move(Time.deltaTime);
     }
 
-    protected virtual void Move(float dt) {}
+    protected virtual void Move(float dt) => motion?.Tick(transform, dt);
 
     protected virtual void OnTriggerEnter2D(Collider2D other)
     {
