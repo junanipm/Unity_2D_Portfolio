@@ -18,18 +18,8 @@ public class Projectile : PooledObject
         this.damage = damage;
         this.direction = direction.normalized;
 
-        if(direction.x <0)
-        {
-            var scale = transform.localScale;
-            scale.x = -Mathf.Abs(scale.x);
-            transform.localScale = scale;
-        }
-        else
-        {
-            var scale = transform.localScale;
-            scale.x = Mathf.Abs(scale.x);
-            transform.localScale = scale;
-        }
+        transform.FaceX(direction.x);
+        
         ReleaseAfter(lifeTime);
     }
 

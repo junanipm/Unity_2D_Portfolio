@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Yellow_Boss_Meteor : Yellow_Boss_Projectile
 {
-    private Vector3 initialDirection;
+    
     public float projectileSpeed = 10f;
     [SerializeField]
     GameObject explosion;
@@ -13,55 +13,34 @@ public class Yellow_Boss_Meteor : Yellow_Boss_Projectile
     
     public void SetTarget(Vector3 target)
     {
- 
- 
-        initialDirection = (target - transform.position).normalized;
+        motion = new StraightMotion(target - transform.position, projectileSpeed);
     }
-    void Update()
+    
+    protected override void OnTriggerEnter2D(Collider2D other)
     {
- 
- 
-        transform.position += initialDirection * projectileSpeed * Time.deltaTime;
+        base.OnTriggerEnter2D(other);           // 플레이어 피격은 기반 클래스가
+        if (!hasHit && other.CompareTag("Ground")) { hasHit = true; LandOnGround(); }
+        
+    }
+    protected override void OnHitPlayer()
+    {
+        SoundManager.instance.SFXPlay("Explode", audioClip);
+        GameObject m_explosion = Instantiate(explosion, transform.position, Quaternion.identity);
+        Destroy(m_explosion, 1f);
+        Destroy(gameObject);
+    }
+    void LandOnGround()
+    {
+        SoundManager.instance.SFXPlay("Explode", audioClip);
+        GameObject m_explosion = Instantiate(explosion, transform.position + new Vector3(0, 1, 0), Quaternion.identity);
+        Destroy(m_explosion, 1f);
 
-    }
-    public override void OnTriggerEnter2D(Collider2D other)
-    {
-        if (other.gameObject.CompareTag("Player"))
+        if (meteorType != 0)
         {
-            PlayerCombat playerCombat = other.GetComponent<PlayerCombat>();
-            if (playerCombat != null && !hasHit)
-            {
-                playerCombat.TakeDamage(gameObject.transform.position, damage);
-                hasHit = true;
-
-                SoundManager.instance.SFXPlay("Explode", audioClip);
-                GameObject m_explosion = Instantiate(explosion, gameObject.transform.position, Quaternion.identity);
-                Destroy(m_explosion, 1f);
-                Destroy(gameObject);
-            }
+            GameObject m_Fire = Instantiate(meteorFire, new Vector3(transform.position.x, -4.7f, 0), Quaternion.identity);
+            Destroy(m_Fire, 3f);
         }
-        else if (other.gameObject.CompareTag("Ground"))
-        {
-  
-            if (meteorType == 0)
-            {
-                SoundManager.instance.SFXPlay("Explode", audioClip);
-                GameObject m_explosion = Instantiate(explosion, gameObject.transform.position + new Vector3(0, 1, 0), Quaternion.identity);
-                Destroy(m_explosion, 1f);
-                Destroy(gameObject);
-            }
-            else
-            {
-                SoundManager.instance.SFXPlay("Explode", audioClip);
-                GameObject m_explosion = Instantiate(explosion, gameObject.transform.position + new Vector3(0, 1, 0), Quaternion.identity);
-                GameObject m_Fire = Instantiate(meteorFire, new Vector3(gameObject.transform.position.x, -4.7f, 0), Quaternion.identity);
-                Destroy(m_explosion, 1f);
-                Destroy(m_Fire, 3f);
-                Destroy(gameObject);
 
-            }
-            
-            
-        } 
+        Destroy(gameObject);
     }
 }
