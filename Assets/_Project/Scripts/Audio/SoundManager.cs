@@ -7,16 +7,16 @@ public class SoundManager : MonoBehaviour
     public AudioMixer mixer;
     public AudioSource bgMusic;
     public AudioClip[] bgList;
-    public static SoundManager instance;
+    public static SoundManager Instance;
 
     public const string PREF_KEY_BG_VOLUME = "BG_Volume";
     public const string PREF_KEY_SFX_VOLUME = "SFX_Volume";
     private void Awake()
     {
-        if (instance == null)
+        if (Instance == null)
         {
-            instance = this;
-            DontDestroyOnLoad(instance);
+            Instance = this;
+            DontDestroyOnLoad(Instance);
             SceneManager.sceneLoaded += OnSceneLoaded;
 
             float bgVol = PlayerPrefs.GetFloat(PREF_KEY_BG_VOLUME, 1.0f);

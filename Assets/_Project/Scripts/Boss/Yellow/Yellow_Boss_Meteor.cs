@@ -24,14 +24,14 @@ public class Yellow_Boss_Meteor : Yellow_Boss_Projectile
     }
     protected override void OnHitPlayer()
     {
-        SoundManager.instance.SFXPlay("Explode", audioClip);
+        SoundManager.Instance.SFXPlay("Explode", audioClip);
         GameObject m_explosion = Instantiate(explosion, transform.position, Quaternion.identity);
         Destroy(m_explosion, 1f);
         Destroy(gameObject);
     }
     void LandOnGround()
     {
-        SoundManager.instance.SFXPlay("Explode", audioClip);
+        SoundManager.Instance.SFXPlay("Explode", audioClip);
         GameObject m_explosion = Instantiate(explosion, transform.position + new Vector3(0, 1, 0), Quaternion.identity);
         Destroy(m_explosion, 1f);
 

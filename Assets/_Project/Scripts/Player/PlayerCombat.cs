@@ -573,7 +573,7 @@ public class PlayerCombat : MonoBehaviour
         {
             HitUtility.Hit(target, new DamageInfo(attackPower *2, 3f, transform.position), strikeEffect);
             HitUtility.SpawnEffect(slashEffect, target.Position, 0.5f);
-            SoundManager.instance.SFXPlay("hit", blueSkillHit);
+            SoundManager.Instance.SFXPlay("hit", blueSkillHit);
         }
  
 
@@ -598,7 +598,7 @@ public class PlayerCombat : MonoBehaviour
         isArrowRainReady = false;
         float launchDistance = 7f;
         Vector2 launchPoint = new Vector2(gameObject.transform.position.x + vec * launchDistance, gameObject.transform.position.y + 2f);
-        SoundManager.instance.SFXPlay("Y_s", y_s);
+        SoundManager.Instance.SFXPlay("Y_s", y_s);
         GameObject arrowRain = Instantiate(y_SkillPrefab, launchPoint, transform.rotation);
         arrowRain.GetComponent<YellowSkill>().Init(attackPower, 0.15f);
         yield return null;

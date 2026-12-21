@@ -371,7 +371,7 @@ public class Enemy : MonoBehaviour, IDamageable
     }
     public virtual void EnemySoundPlay()
     {
-        SoundManager.instance.SFXPlay("Attack", audioClip);
+        SoundManager.Instance.SFXPlay("Attack", audioClip);
     }
     
 }

@@ -209,6 +209,6 @@ public class Enemy_Lantern : Enemy
 
     public virtual void EnemySoundPlay2()
     {
-        SoundManager.instance.SFXPlay("Attack2", audioClip2);
+        SoundManager.Instance.SFXPlay("Attack2", audioClip2);
     }
 }

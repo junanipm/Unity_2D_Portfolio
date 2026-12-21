@@ -99,7 +99,7 @@ public class YellowBossCrystal : Enemy
         {
             StartCoroutine(EnemyDie());
             enemyDead = true;
-            SoundManager.instance.SFXPlay("crystal", audioClip);
+            SoundManager.Instance.SFXPlay("crystal", audioClip);
         }
     }
     protected override IEnumerator EnemyDie()

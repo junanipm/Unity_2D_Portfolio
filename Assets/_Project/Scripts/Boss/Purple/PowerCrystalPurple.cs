@@ -53,7 +53,7 @@ public class PowerCrystalPurple : PowerCrystyal
         if (collision.gameObject.CompareTag("Player"))
         {
             GameObject clearEf = Instantiate(clearEffect, transform.position, transform.rotation);
-            SoundManager.instance.SFXPlay("clear", audioClip);
+            SoundManager.Instance.SFXPlay("clear", audioClip);
             Destroy(clearEf, 2f);
             GetComponent<Collider2D>().enabled = false;
             GetComponent<SpriteRenderer>().enabled = false;

@@ -471,7 +471,7 @@ public class UIManager : MonoBehaviour
             return;
         }
 
-        SoundManager.instance.SFXPlay("Heal", healClip);
+        SoundManager.Instance.SFXPlay("Heal", healClip);
 
         Debug.Log("포션을 사용했습니다.");
         playerCombat.healEffectActive();

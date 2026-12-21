@@ -23,47 +23,47 @@ public class FinalBossAudio : MonoBehaviour
 
         if (sound == 0)
         {
-            SoundManager.instance.SFXPlay("a1", a1);
+            SoundManager.Instance.SFXPlay("a1", a1);
         }
         else if (sound == 1)
         {
-            SoundManager.instance.SFXPlay("a2", a2);
+            SoundManager.Instance.SFXPlay("a2", a2);
         }
         else if (sound == 2)
         {
-            SoundManager.instance.SFXPlay("hor", hor);
+            SoundManager.Instance.SFXPlay("hor", hor);
         }
         else if (sound == 3)
         {
-            SoundManager.instance.SFXPlay("swordAura", swordAura);
+            SoundManager.Instance.SFXPlay("swordAura", swordAura);
         }
         else if (sound == 4)
         {
-            SoundManager.instance.SFXPlay("ham", ham);
+            SoundManager.Instance.SFXPlay("ham", ham);
         }
         else if (sound == 5)
         {
-            SoundManager.instance.SFXPlay("arrow", arrow);
+            SoundManager.Instance.SFXPlay("arrow", arrow);
         }
         else if (sound == 6)
         {
-            SoundManager.instance.SFXPlay("dash", dash);
+            SoundManager.Instance.SFXPlay("dash", dash);
         }
         else if (sound == 7)
         {
-            SoundManager.instance.SFXPlay("arrowrain", arrowrain);
+            SoundManager.Instance.SFXPlay("arrowrain", arrowrain);
         }
         else if (sound == 8)
         {
-            SoundManager.instance.SFXPlay("intro", intro);
+            SoundManager.Instance.SFXPlay("intro", intro);
         }
         else if (sound == 9)
         {
-            SoundManager.instance.SFXPlay("landing", landing);
+            SoundManager.Instance.SFXPlay("landing", landing);
         }
         else if (sound == 10)
         {
-            SoundManager.instance.SFXPlay("mapbreakdown", mapbreakdown);
+            SoundManager.Instance.SFXPlay("mapbreakdown", mapbreakdown);
         }
 
 

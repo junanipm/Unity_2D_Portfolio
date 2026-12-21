@@ -17,7 +17,7 @@ public class PowerCrystyal : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Player"))
         {
-            SoundManager.instance.SFXPlay("GetColor", colorClip);
+            SoundManager.Instance.SFXPlay("GetColor", colorClip);
             GameObject clearEf = Instantiate(clearEffect, transform.position, transform.rotation);
             Destroy(clearEf, 2f);
             GetComponent<Collider2D>().enabled = false;

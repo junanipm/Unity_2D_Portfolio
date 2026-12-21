@@ -428,7 +428,7 @@ public class PlayerController : MonoBehaviour
     {
 
         isDashing = true;
-        SoundManager.instance.SFXPlay("Dash", dashClip);
+        SoundManager.Instance.SFXPlay("Dash", dashClip);
         float dashSpeed = 40f; 
         float dashTime = 0.23f; 
         float elapsedTime = 0f; 

@@ -15,6 +15,6 @@ public class Explosion : HostileProjectile
     
     public virtual void EnemySoundPlay()
     {
-        SoundManager.instance.SFXPlay("Attack", audioClip);
+        SoundManager.Instance.SFXPlay("Attack", audioClip);
     }
 }
