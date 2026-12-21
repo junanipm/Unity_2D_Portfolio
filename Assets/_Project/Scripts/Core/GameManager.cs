@@ -1,14 +1,12 @@
 using System.Collections;
 using UnityEngine;
-using UnityEngine.LowLevel;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 
-public class GameManager : MonoBehaviour
+public class GameManager : Singleton<GameManager>
 {
 
-    public static GameManager Instance;
     UIManager uiManager;
     public bool bossCleared01;
     public bool bossCleared02;
@@ -31,18 +29,9 @@ public class GameManager : MonoBehaviour
     public float fadeDuration;
     public Image fadeImage;
     public GameObject manualSet;
-    void Awake()
+    protected override void OnInitialize()
     {
-        if (Instance == null)
-        {
-            Instance = this;
-            DontDestroyOnLoad(gameObject);
-            SceneManager.sceneLoaded += OnSceneLoaded;
-        }
-        else
-        {
-            Destroy(gameObject);
-        }
+        SceneManager.sceneLoaded += OnSceneLoaded;
         savedState = PlayerState.Blue;
 
         playerInstanceCurrentHP = 100;
@@ -58,14 +47,14 @@ public class GameManager : MonoBehaviour
         Application.targetFrameRate = 120;
         ResetGameStats();
     }
-    
-
-    void OnDestroy()
+    protected override void OnRelease()
     {
-        
         SceneManager.sceneLoaded -= OnSceneLoaded;
+    }
 
-
+    protected override void OnDestroy()
+    {
+        base.OnDestroy();
 
         PlayerCombat playerCombat = GameObject.Find("Player").GetComponent<PlayerCombat>();
 
