@@ -186,6 +186,7 @@ public class UIManager : MonoBehaviour
                     playerCombat.playerMaxHP = 300;
                     playerCombat.currentHP = 300;
                     playerCombat.playerMaxST = 200;
+                    playerCombat.currentST = 200;
                     playerCombat.attackPower = 25;
 
                     DecoUIActivate();
@@ -543,15 +544,8 @@ public class UIManager : MonoBehaviour
             if (testbool || !Input.GetKey(KeyCode.F3) || !Input.GetKeyDown(KeyCode.F4)) return;
             testbool = true;
 
-            AnimatorConverter animatorConverter = GameObject.FindGameObjectWithTag("Player").GetComponent<AnimatorConverter>();
-            SetCurrentPlayerState(PlayerState.Blue);
-
             for (int i = 1; i <= 3; i++)
-            {
-                GameManager.Instance.Bosses.Clear((BossID)i);
-                animatorConverter.UnlockState(i);
-                UpdateUIOnBossClear(i);
-            }
+            GameManager.Instance.ClearBoss((BossID)i);
     #endif
     }
     public void DecoUIActivate()

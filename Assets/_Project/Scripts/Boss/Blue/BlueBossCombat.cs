@@ -1,10 +1,9 @@
 using System;
 using System.Collections;
-using Unity.AppUI.UI;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.Events;
-using System.Linq;
+
 
 public class BlueBossCombat : MonoBehaviour, IDamageable
 {
@@ -216,36 +215,12 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
     }
     public IEnumerator BossClearCoroutine()
     {
-        BossID currentBoss = BossID.firstBoss;
 
         blueBoss.PlayerPause(true);
         powerCrystalBlue.SetActive(true);
         yield return Wait.Seconds(6.5f);
 
-        IBossClearObserver[] observers = FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include, FindObjectsSortMode.None)
-                                             .OfType<IBossClearObserver>()
-                                             .ToArray();
-        foreach (var observer in observers)
-        {
-            observer.OnBossClear(0);
-        }
-
-
- 
-        GameManager.Instance.Bosses.Clear(BossID.firstBoss);
-        animatorConverter.UnlockState((int)BossID.firstBoss);
-
-
-        if ((int)currentBoss == 1 && uiManager != null)
-        {
-            uiManager.SetCurrentPlayerState(PlayerState.Blue);
-        }
-
- 
-        if (uiManager != null)
-        {
-            uiManager.UpdateUIOnBossClear((int)currentBoss);
-        }
+        GameManager.Instance.ClearBoss(BossID.firstBoss, 0);
         blueBoss.PlayerPause(false);
         backlight[0].gameObject.SetActive(true);
         backlight[1].gameObject.SetActive(true);

@@ -1,13 +1,12 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using System.Linq;
 using UnityEngine.UI;
 
 
 public class GameManager : Singleton<GameManager>
 {
-
-    UIManager uiManager;
 
     public BossProgress Bosses { get; } = new BossProgress();
 
@@ -38,7 +37,7 @@ public class GameManager : Singleton<GameManager>
         menuUI = GameObject.Find("Settings");
         Transform manualSetTransform = menuUI.transform.Find("ManualSet");
         manualSet = manualSetTransform.gameObject;
-        uiManager = GameObject.Find("GameManager").GetComponent<UIManager>();
+        UIManager uiManager = GameObject.Find("GameManager").GetComponent<UIManager>();
 
         currentScene = SceneManager.GetActiveScene();
         fadeDuration = uiManager.fadeDuration;
@@ -209,5 +208,21 @@ public class GameManager : Singleton<GameManager>
         currentPotion = 0;
 
         Bosses.Reset();
+    }
+    public void ClearBoss(BossID id, int backgroundIndex = -1)
+    {
+        // 처음 잡았을 때만 보상
+        if (Bosses.Clear(id))
+        {
+            UIManager uiManager = GameObject.Find("GameManager").GetComponent<UIManager>();
+            uiManager.UpdateUIOnBossClear((int)id);
+            FindFirstObjectByType<AnimatorConverter>().UnlockState((int)id);
+        }
+
+        // 배경 변경 알림
+        var observers = FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include, FindObjectsSortMode.None)
+                            .OfType<IBossClearObserver>();
+        foreach (var observer in observers)
+            observer.OnBossClear(backgroundIndex);
     }
 }
