@@ -131,7 +131,7 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
         }
 
         color.a = 1;
-        yield return new WaitForSeconds(1f);
+        yield return Wait.Seconds(1f);
         blueBoss.PlayerPause(false);
         isAttacking = false;
         fightBegin = true;
@@ -214,9 +214,9 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
         bossTrigger.BossClearCam();
         bossHPSlider.gameObject.SetActive(false);
         gameObject.layer = 11;
-        SoundManager.instance.SFXPlay("die", die);
+        SoundManager.Instance.SFXPlay("die", die);
         StartCoroutine(BossClearCoroutine());
-        SoundManager.instance.PlayMusicByName("Stage00");
+        SoundManager.Instance.PlayMusicByName("Stage00");
 
     }
     public IEnumerator BossClearCoroutine()
@@ -225,7 +225,7 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
 
         blueBoss.PlayerPause(true);
         powerCrystalBlue.SetActive(true);
-        yield return new WaitForSeconds(6.5f);
+        yield return Wait.Seconds(6.5f);
 
         IBossClearObserver[] observers = FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include, FindObjectsSortMode.None)
                                              .OfType<IBossClearObserver>()
@@ -389,23 +389,23 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
 
         if (sound == 0)
         {
-            SoundManager.instance.SFXPlay("laser", laser);
+            SoundManager.Instance.SFXPlay("laser", laser);
         }
         else if (sound == 1)
         {
-            SoundManager.instance.SFXPlay("op", op);
+            SoundManager.Instance.SFXPlay("op", op);
         }
         else if (sound == 2)
         {
-            SoundManager.instance.SFXPlay("punch", punch);
+            SoundManager.Instance.SFXPlay("punch", punch);
         }
         else if (sound == 3)
         {
-            SoundManager.instance.SFXPlay("smash", smash);
+            SoundManager.Instance.SFXPlay("smash", smash);
         }
         else
         {
-            SoundManager.instance.SFXPlay("wind", wind);
+            SoundManager.Instance.SFXPlay("wind", wind);
         }
 
         

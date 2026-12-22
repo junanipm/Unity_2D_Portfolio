@@ -86,10 +86,10 @@ public class EnemyDash : Enemy
     }
     IEnumerator EnemyDashControl() 
     {
-        yield return new WaitForSeconds(0.5f);
+        yield return Wait.Seconds(0.5f);
         attackCol.enabled = true;
         rigid.linearVelocity = new Vector2(nextMove * 20f, rigid.linearVelocity.y);
-        yield return new WaitForSeconds(0.3f);
+        yield return Wait.Seconds(0.3f);
         attackCol.enabled = false;
         rigid.linearVelocity = Vector2.zero;
         firstPoint.x = transform.position.x -5;
@@ -99,7 +99,7 @@ public class EnemyDash : Enemy
     IEnumerator EnemyDashCoolDown() 
     {
         isDashAble = false;
-        yield return new WaitForSeconds(5f);
+        yield return Wait.Seconds(5f);
         isDashAble = true;
     }
     protected override void OnTriggerEnter2D(Collider2D other)

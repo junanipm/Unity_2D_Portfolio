@@ -81,7 +81,7 @@ public class BlueBossLaser : MonoBehaviour
             endPointParticle.transform.position = targetEndPoint;
         }
 
-        yield return new WaitForSeconds(0.2f);
+        yield return Wait.Seconds(0.2f);
         lr.enabled = false;
         if (endPointParticle != null && startPointParticle != null)
         {

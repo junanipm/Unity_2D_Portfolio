@@ -87,7 +87,7 @@ public class FinalBossTrigger : MonoBehaviour
     }
     void BackgroundChanger()
     {
-        SoundManager.instance.SFXPlay("mapbreakdown", mapbreakdown);
+        SoundManager.Instance.SFXPlay("mapbreakdown", mapbreakdown);
         wallAnim.enabled = true;
         pillarAnim.enabled = true;
     }
@@ -161,7 +161,7 @@ public class FinalBossTrigger : MonoBehaviour
         inter.gameObject.SetActive(false);
         fadeGroup.gameObject.SetActive(false);
 
-        yield return new WaitForSeconds(1f);
+        yield return Wait.Seconds(1f);
         StartCoroutine(UIOpen());
     }
 
@@ -211,7 +211,7 @@ public class FinalBossTrigger : MonoBehaviour
         text.text = talk;
         TMPDOText(text, 1);
 
-        yield return new WaitForSeconds(1.5f);
+        yield return Wait.Seconds(1.5f);
         
     }
     

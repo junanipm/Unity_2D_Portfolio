@@ -165,7 +165,7 @@ public class FinalBossCombat : MonoBehaviour, IDamageable
     }
     IEnumerator FadeOutStart()
     {
-        yield return new WaitForSeconds(2f);
+        yield return Wait.Seconds(2f);
         uiManager.FadeOutStart();
     }
     void ClearSceneChange()
@@ -367,10 +367,10 @@ public class FinalBossCombat : MonoBehaviour, IDamageable
     protected IEnumerator TeleportComeBack()
     {
         anim.SetTrigger("Teleport");
-        yield return new WaitForSeconds(0.33f);
+        yield return Wait.Seconds(0.33f);
         TeleportToSide();
         anim.SetTrigger("Appear");
-        yield return new WaitForSeconds(0.33f);
+        yield return Wait.Seconds(0.33f);
         OnSkillFinished();
     }
     protected void TeleportDown()
@@ -399,7 +399,7 @@ public class FinalBossCombat : MonoBehaviour, IDamageable
 
         anim.SetBool("isWalking", false);
         anim.SetTrigger("Teleport");
-        yield return new WaitForSeconds(0.33f); 
+        yield return Wait.Seconds(0.33f); 
 
 
         Vector3 targetPos;
@@ -427,7 +427,7 @@ public class FinalBossCombat : MonoBehaviour, IDamageable
 
       
         anim.SetTrigger("Appear");
-        yield return new WaitForSeconds(1f);
+        yield return Wait.Seconds(1f);
 
 
         OnSkillFinished();
@@ -438,10 +438,10 @@ public class FinalBossCombat : MonoBehaviour, IDamageable
         isAttacking = true;
         isSkillCool = true;
         anim.SetTrigger("Teleport");
-        yield return new WaitForSeconds(0.33f);
+        yield return Wait.Seconds(0.33f);
         anim.SetTrigger("Appear");
         TeleportToTopCenter();
-        yield return new WaitForSeconds(0.33f);
+        yield return Wait.Seconds(0.33f);
         anim.SetTrigger("Hor");
 
     }
@@ -453,11 +453,11 @@ public class FinalBossCombat : MonoBehaviour, IDamageable
 
         anim.SetTrigger("Teleport");
 
-        yield return new WaitForSeconds(0.33f);
+        yield return Wait.Seconds(0.33f);
         TeleportToSide();
 
         anim.SetTrigger("Appear");
-        yield return new WaitForSeconds(1f);
+        yield return Wait.Seconds(1f);
 
 
         anim.SetTrigger("Ver");
@@ -493,10 +493,10 @@ public class FinalBossCombat : MonoBehaviour, IDamageable
 
 
         anim.SetTrigger("Teleport");
-        yield return new WaitForSeconds(0.33f);
+        yield return Wait.Seconds(0.33f);
         TeleportToSide();
         anim.SetTrigger("Appear");
-        yield return new WaitForSeconds(1f);
+        yield return Wait.Seconds(1f);
 
         Vector3 startPosition = transform.position;
 
@@ -507,7 +507,7 @@ public class FinalBossCombat : MonoBehaviour, IDamageable
         float elapsedTime = 0f;
         float duration = 0.2f;
 
-        yield return new WaitForSeconds(0.66f);
+        yield return Wait.Seconds(0.66f);
 
         while (elapsedTime < duration)
         {
@@ -534,13 +534,13 @@ public class FinalBossCombat : MonoBehaviour, IDamageable
 
 
         anim.SetTrigger("Teleport");
-        yield return new WaitForSeconds(0.33f);
+        yield return Wait.Seconds(0.33f);
 
 
         Debug.Log(playerPosition.x);
 
         gameObject.transform.position = new Vector3(0, 12, 0);
-        yield return new WaitForSeconds(2f);
+        yield return Wait.Seconds(2f);
         Vector3 startPosition = new Vector3(playerPosition.x, 12, 0);
         Vector3 endPosition = new Vector3(playerPosition.x, -3, 0);
         gameObject.transform.position = startPosition;
@@ -581,11 +581,11 @@ public class FinalBossCombat : MonoBehaviour, IDamageable
 
         anim.SetTrigger("Teleport");
 
-        yield return new WaitForSeconds(0.33f);
+        yield return Wait.Seconds(0.33f);
         TeleportToSide();
    
         anim.SetTrigger("Appear");
-        yield return new WaitForSeconds(1f);
+        yield return Wait.Seconds(1f);
 
 
         anim.SetTrigger("Hammer");
@@ -619,10 +619,10 @@ public class FinalBossCombat : MonoBehaviour, IDamageable
         isSkillCool = true;
 
         anim.SetTrigger("Teleport");
-        yield return new WaitForSeconds(0.33f);
+        yield return Wait.Seconds(0.33f);
         TeleportToSide();
         anim.SetTrigger("Appear");
-        yield return new WaitForSeconds(1f);
+        yield return Wait.Seconds(1f);
 
 
         anim.SetTrigger("Arrow");

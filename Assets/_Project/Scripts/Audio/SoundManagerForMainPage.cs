@@ -7,7 +7,7 @@ public class SoundManagerForMainPage : MonoBehaviour
     public AudioMixer mixer;
     public AudioSource bgMusic;
     public AudioClip[] bgList;
-    public static SoundManager instance; 
+     
 
     
     public const string PREF_KEY_BG_VOLUME = "BG_Volume";

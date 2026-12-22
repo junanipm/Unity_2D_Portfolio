@@ -348,7 +348,7 @@ public class PlayerController : MonoBehaviour
             Physics2D.IgnoreCollision(playerCollider, hit.collider, true);
 
  
-            yield return new WaitForSeconds(0.3f);
+            yield return Wait.Seconds(0.3f);
 
  
             if (hit.collider != null)
@@ -375,7 +375,7 @@ public class PlayerController : MonoBehaviour
         currentScene = SceneManager.GetActiveScene();
         string sceneName = currentScene.name;
         uiManager.FadeOutStart();
-        yield return new WaitForSeconds(2);
+        yield return Wait.Seconds(2);
         if (sceneName == "Stage01")
         {
             SceneManager.LoadScene("Stage01");
@@ -428,7 +428,7 @@ public class PlayerController : MonoBehaviour
     {
 
         isDashing = true;
-        SoundManager.instance.SFXPlay("Dash", dashClip);
+        SoundManager.Instance.SFXPlay("Dash", dashClip);
         float dashSpeed = 40f; 
         float dashTime = 0.23f; 
         float elapsedTime = 0f; 
@@ -456,7 +456,7 @@ public class PlayerController : MonoBehaviour
 
         gameObject.transform.rotation = Quaternion.Euler(0, 0, 0);
 
-        yield return new WaitForSeconds(0.37f);
+        yield return Wait.Seconds(0.37f);
         gameObject.layer = 7;
 
     }

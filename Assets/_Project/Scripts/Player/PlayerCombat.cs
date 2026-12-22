@@ -451,7 +451,7 @@ public class PlayerCombat : MonoBehaviour
     }
     IEnumerator RangeAttackDelay()
     {
-        var WaitForSeconds = new WaitForSeconds(0.6f);
+        var WaitForSeconds = Wait.Seconds(0.6f);
         isArrowLoading = true;
         yield return WaitForSeconds;
         isArrowLoading = false;
@@ -515,7 +515,7 @@ public class PlayerCombat : MonoBehaviour
         rigid.linearDamping = 0;
 
 
-        yield return new WaitForSeconds(0.2f);
+        yield return Wait.Seconds(0.2f);
 
         rigid.linearVelocity = direction * slashSpeed;
         float checkDistance = 0.7f;
@@ -546,7 +546,7 @@ public class PlayerCombat : MonoBehaviour
 
         rigid.linearVelocity = Vector2.zero;
         Vector2 endPosition = transform.position;
-        yield return new WaitForSeconds(0.3f);
+        yield return Wait.Seconds(0.3f);
         rigid.gravityScale = originalGravity;
 
 
@@ -573,12 +573,12 @@ public class PlayerCombat : MonoBehaviour
         {
             HitUtility.Hit(target, new DamageInfo(attackPower *2, 3f, transform.position), strikeEffect);
             HitUtility.SpawnEffect(slashEffect, target.Position, 0.5f);
-            SoundManager.instance.SFXPlay("hit", blueSkillHit);
+            SoundManager.Instance.SFXPlay("hit", blueSkillHit);
         }
  
 
         playerController.isDashing = false;
-        yield return new WaitForSeconds(0.5f);
+        yield return Wait.Seconds(0.5f);
         SetLayer();
         isSkillUsing = false;
     }
@@ -598,7 +598,7 @@ public class PlayerCombat : MonoBehaviour
         isArrowRainReady = false;
         float launchDistance = 7f;
         Vector2 launchPoint = new Vector2(gameObject.transform.position.x + vec * launchDistance, gameObject.transform.position.y + 2f);
-        SoundManager.instance.SFXPlay("Y_s", y_s);
+        SoundManager.Instance.SFXPlay("Y_s", y_s);
         GameObject arrowRain = Instantiate(y_SkillPrefab, launchPoint, transform.rotation);
         arrowRain.GetComponent<YellowSkill>().Init(attackPower, 0.15f);
         yield return null;

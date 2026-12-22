@@ -103,7 +103,7 @@ public class Portal : MonoBehaviour
     }
     void SoundPlay()
     {
-        SoundManager.instance.SFXPlay("portal", audioClip);
+        SoundManager.Instance.SFXPlay("portal", audioClip);
 
     }
     IEnumerator FadeOutBeforeSceneChange()

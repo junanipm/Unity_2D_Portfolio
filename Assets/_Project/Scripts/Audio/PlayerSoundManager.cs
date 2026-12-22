@@ -19,46 +19,46 @@ public class PlayerSoundManager : MonoBehaviour
 
     void Play_B_A1()
     {
-        SoundManager.instance.SFXPlay("B_A1", b_a1);
+        SoundManager.Instance.SFXPlay("B_A1", b_a1);
     }
     void Play_B_A2()
     {
-        SoundManager.instance.SFXPlay("B_A2", b_a2);
+        SoundManager.Instance.SFXPlay("B_A2", b_a2);
     }
     void Play_B_A3()
     {
-        SoundManager.instance.SFXPlay("B_A3", b_a3);
+        SoundManager.Instance.SFXPlay("B_A3", b_a3);
     }
     void Play_B_S()
     {
-        SoundManager.instance.SFXPlay("B_Skill", b_s);
+        SoundManager.Instance.SFXPlay("B_Skill", b_s);
     }
     void Play_P_A()
     {
-        SoundManager.instance.SFXPlay("P_A", p_a);
+        SoundManager.Instance.SFXPlay("P_A", p_a);
     }
     void Play_P_S()
     {
-        SoundManager.instance.SFXPlay("P_Skill", p_s);
+        SoundManager.Instance.SFXPlay("P_Skill", p_s);
     }
     void Play_Y_A()
     {
-        SoundManager.instance.SFXPlay("y_A", y_a);
+        SoundManager.Instance.SFXPlay("y_A", y_a);
     }
     void Play_Y_S()
     {
-        SoundManager.instance.SFXPlay("y_Skill", y_s);
+        SoundManager.Instance.SFXPlay("y_Skill", y_s);
     }
     void Play_Dash()
     {
-        SoundManager.instance.SFXPlay("Dash", dashClip);
+        SoundManager.Instance.SFXPlay("Dash", dashClip);
     }
     void Play_Die()
     {
-        SoundManager.instance.SFXPlay("Die", dieClip);
+        SoundManager.Instance.SFXPlay("Die", dieClip);
     }
     void Play_Jump()
     {
-        SoundManager.instance.SFXPlay("Jump", jumpClip);
+        SoundManager.Instance.SFXPlay("Jump", jumpClip);
     }
 }

@@ -40,7 +40,7 @@ public class PortalBreakDown : MonoBehaviour
             hasPaused = true;
             playerController.playerPaused = true;
             playerController.PlayerIdlePlay();
-            SoundManager.instance.SFXPlay("breakdown", audioClip);
+            SoundManager.Instance.SFXPlay("breakdown", audioClip);
 
             StartCoroutine(ShakeCamera());
         }

@@ -20,43 +20,43 @@ public class YPBossSoundPlayer : MonoBehaviour
 
         if (sound == 0)
         {
-            SoundManager.instance.SFXPlay("fire", fire);
+            SoundManager.Instance.SFXPlay("fire", fire);
         }
         else if (sound == 1)
         {
-            SoundManager.instance.SFXPlay("crystal", crystal);
+            SoundManager.Instance.SFXPlay("crystal", crystal);
         }
         else if (sound == 2)
         {
-            SoundManager.instance.SFXPlay("change", change);
+            SoundManager.Instance.SFXPlay("change", change);
         }
         else if (sound == 3)
         {
-            SoundManager.instance.SFXPlay("meteor", meteor);
+            SoundManager.Instance.SFXPlay("meteor", meteor);
         }
         else if (sound == 4)
         {
-            SoundManager.instance.SFXPlay("sphere", sphere);
+            SoundManager.Instance.SFXPlay("sphere", sphere);
         }
         else if (sound == 5)
         {
-            SoundManager.instance.SFXPlay("spinespawn", spinespawn);
+            SoundManager.Instance.SFXPlay("spinespawn", spinespawn);
         }
         else if (sound == 6)
         {
-            SoundManager.instance.SFXPlay("spinefly", spinefly);
+            SoundManager.Instance.SFXPlay("spinefly", spinefly);
         }
         else if (sound == 7)
         {
-            SoundManager.instance.SFXPlay("thunder", thunder);
+            SoundManager.Instance.SFXPlay("thunder", thunder);
         }
         else if (sound == 8)
         {
-            SoundManager.instance.SFXPlay("teleport", teleport);
+            SoundManager.Instance.SFXPlay("teleport", teleport);
         }
         else if (sound == 9)
         {
-            SoundManager.instance.SFXPlay("clear", clear);
+            SoundManager.Instance.SFXPlay("clear", clear);
         }
 
 

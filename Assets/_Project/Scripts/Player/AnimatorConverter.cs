@@ -289,7 +289,7 @@ public class AnimatorConverter : MonoBehaviour
     IEnumerator SpriteEnable()
     {
         spriteRenderer.enabled = false;
-        yield return new WaitForSeconds(0.25f);
+        yield return Wait.Seconds(0.25f);
         spriteRenderer.enabled = true;
     }
 }

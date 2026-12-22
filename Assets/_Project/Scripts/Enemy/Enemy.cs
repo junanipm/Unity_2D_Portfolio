@@ -190,9 +190,9 @@ public class Enemy : MonoBehaviour, IDamageable
         isChanging = true;
         movementFlag = 0;
         animator.SetBool("isMoving", false);
-        yield return new WaitForSeconds(2f);
+        yield return Wait.Seconds(2f);
         isChanging = false;
-        yield return new WaitForSeconds(0.5f);
+        yield return Wait.Seconds(0.5f);
         movementFlag = wayPoint;
 
         animator.SetBool("isMoving", true);
@@ -271,7 +271,7 @@ public class Enemy : MonoBehaviour, IDamageable
 
         rigid.linearVelocity = new Vector2(playerVec * distance, 10);
   
-        yield return new WaitForSeconds(0.5f);
+        yield return Wait.Seconds(0.5f);
 
         enemyDamaged = false;
     }
@@ -287,7 +287,7 @@ public class Enemy : MonoBehaviour, IDamageable
     {
         animator.SetTrigger("EnemyDie");
         gameObject.layer = 11;
-        yield return new WaitForSeconds(2f);
+        yield return Wait.Seconds(2f);
         Destroy(gameObject);
 
     }
@@ -364,14 +364,14 @@ public class Enemy : MonoBehaviour, IDamageable
     }
     protected virtual IEnumerator EnemyAttackCool()
     {
-        var WaitForSeconds = new WaitForSeconds(2f);
+        var WaitForSeconds = Wait.Seconds(2f);
         hasAttacked = true;
         yield return WaitForSeconds;
         hasAttacked = false;
     }
     public virtual void EnemySoundPlay()
     {
-        SoundManager.instance.SFXPlay("Attack", audioClip);
+        SoundManager.Instance.SFXPlay("Attack", audioClip);
     }
     
 }

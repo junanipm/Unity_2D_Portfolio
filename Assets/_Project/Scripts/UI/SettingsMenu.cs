@@ -40,7 +40,7 @@ public class SettingsMenu : MonoBehaviour
         }
 
 
-        SoundManager soundInstance = SoundManager.instance;
+        SoundManager soundInstance = SoundManager.Instance;
 
         if (soundInstance != null)
         {

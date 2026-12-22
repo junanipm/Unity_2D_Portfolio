@@ -1,34 +1,29 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.Audio;
-public class SoundManager : MonoBehaviour
+public class SoundManager : Singleton<SoundManager>
 {
 
     public AudioMixer mixer;
     public AudioSource bgMusic;
     public AudioClip[] bgList;
-    public static SoundManager instance;
+    
 
     public const string PREF_KEY_BG_VOLUME = "BG_Volume";
     public const string PREF_KEY_SFX_VOLUME = "SFX_Volume";
-    private void Awake()
+    protected override void OnInitialize()
     {
-        if (instance == null)
-        {
-            instance = this;
-            DontDestroyOnLoad(instance);
-            SceneManager.sceneLoaded += OnSceneLoaded;
+        SceneManager.sceneLoaded += OnSceneLoaded;
 
-            float bgVol = PlayerPrefs.GetFloat(PREF_KEY_BG_VOLUME, 1.0f);
-            float sfxVol = PlayerPrefs.GetFloat(PREF_KEY_SFX_VOLUME, 1.0f);
+        float bgVol = PlayerPrefs.GetFloat(PREF_KEY_BG_VOLUME, 1.0f);
+        float sfxVol = PlayerPrefs.GetFloat(PREF_KEY_SFX_VOLUME, 1.0f);
+        SetVolume("BG", bgVol);
+        SetVolume("SFX", sfxVol);
+    }
 
-            SetVolume("BG", bgVol);
-            SetVolume("SFX", sfxVol);
-        }
-        else
-        {
-            Destroy(gameObject);
-        }
+    protected override void OnRelease()
+    {
+        SceneManager.sceneLoaded -= OnSceneLoaded;
     }
     public void PlayMusicByName(string clipName)
     {

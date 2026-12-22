@@ -65,7 +65,7 @@ public class BlueBoss : MonoBehaviour
     void MatChange()
     {
         startEffect.SetActive(true);
-        SoundManager.instance.SFXPlay("ch", change);
+        SoundManager.Instance.SFXPlay("ch", change);
     }
     void BossClearMatchange()
     {
