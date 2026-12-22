@@ -1,6 +1,5 @@
 using UnityEngine;
 using UnityEngine.UI;
-using System.Linq;
 using System.Collections;
 
 public class PowerCrystalPurple : PowerCrystyal
@@ -67,15 +66,8 @@ public class PowerCrystalPurple : PowerCrystyal
         backGround[0].SetActive(true);
         backGround[1].SetActive(true);
         backGround[2].SetActive(true);
-        IBossClearObserver[] observers = FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include, FindObjectsSortMode.None)
-                                             .OfType<IBossClearObserver>()
-                                             .ToArray();
-        foreach (var observer in observers)
-        {
-            observer.OnBossClear(1);
-        }
+        
         purpleBoss.purpleBossClear();
-
     }
     
     protected override IEnumerator FadeIn()

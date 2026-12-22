@@ -1,16 +1,10 @@
 using System;
 using System.Collections;
-using Unity.AppUI.UI;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.Events;
-using System.Linq;
-public enum BossID
-{
-    firstBoss = 1,
-    secondBoss = 2,
-    thirdBoss = 3
-}
+
+
 public class BlueBossCombat : MonoBehaviour, IDamageable
 {
     public bool IsAlive => bossCurrentHP > 0;
@@ -221,37 +215,12 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
     }
     public IEnumerator BossClearCoroutine()
     {
-        BossID currentBoss = BossID.firstBoss;
 
         blueBoss.PlayerPause(true);
         powerCrystalBlue.SetActive(true);
         yield return Wait.Seconds(6.5f);
 
-        IBossClearObserver[] observers = FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include, FindObjectsSortMode.None)
-                                             .OfType<IBossClearObserver>()
-                                             .ToArray();
-        foreach (var observer in observers)
-        {
-            observer.OnBossClear(0);
-        }
-
-
- 
-
-        animatorConverter.UnlockState((int)BossID.firstBoss);
-
-
-        if ((int)currentBoss == 1 && uiManager != null)
-        {
-            uiManager.SetCurrentPlayerState(PlayerState.Blue);
-            GameManager.Instance.clearedBossesCount = (int)currentBoss;
-        }
-
- 
-        if (uiManager != null)
-        {
-            uiManager.UpdateUIOnBossClear((int)currentBoss);
-        }
+        GameManager.Instance.ClearBoss(BossID.firstBoss, 0);
         blueBoss.PlayerPause(false);
         backlight[0].gameObject.SetActive(true);
         backlight[1].gameObject.SetActive(true);
@@ -259,31 +228,7 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
         uiManager.ToolTipUIActive();
     }
 
-    void testSecondBoss()
-    {
-        BossID currentBoss = BossID.secondBoss;
 
-        if (uiManager != null)
-        {
-            GameManager.Instance.clearedBossesCount = (int)currentBoss;
-            uiManager.UpdateUIOnBossClear((int)currentBoss);
-
-        }
-        animatorConverter.UnlockState((int)currentBoss);
-        Invoke("testThirdBoss", 0.1f);
-    }
-    void testThirdBoss()
-    {
-        BossID currentBoss = BossID.thirdBoss;
-
-        if (uiManager != null)
-        {
-            GameManager.Instance.clearedBossesCount = (int)currentBoss;
-            uiManager.UpdateUIOnBossClear((int)currentBoss);
-
-        }
-        animatorConverter.UnlockState((int)currentBoss);
-    }
     void FarPattern(int rand)
     {
         if (rand < 80) 

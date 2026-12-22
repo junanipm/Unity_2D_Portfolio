@@ -1,8 +1,6 @@
 using Unity.Mathematics;
 using UnityEngine;
-
 using UnityEngine.Events;
-using System.Linq;
 using System.Collections;
   
 using UnityEngine.UI;
@@ -67,32 +65,13 @@ public class PurpleBoss : YellowBoss
 
     IEnumerator YellowUnlock()
     {
-
-
-        BossID currentBoss = BossID.secondBoss;
-
-
         anim.SetTrigger("Clear");
- 
         powerCrystalYellow.SetActive(true);
 
         yield return Wait.Seconds(7.05f);
-        if (uiManager != null)
-        {
 
-            GameManager.Instance.clearedBossesCount = (int)currentBoss;
-            uiManager.UpdateUIOnBossClear((int)currentBoss);
+        GameManager.Instance.ClearBoss(BossID.secondBoss, 0);
 
-        }
-        animatorConverter.UnlockState(2);
-
-        IBossClearObserver[] observers = FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include, FindObjectsSortMode.None)
-                                             .OfType<IBossClearObserver>()
-                                             .ToArray();
-        foreach (var observer in observers)
-        {
-            observer.OnBossClear(0);
-        }
         playerController.PlayerResume();
         uiManager.ToolTipUIActive();
     }
@@ -209,14 +188,6 @@ public class PurpleBoss : YellowBoss
     }
     public void purpleUnlock()
     {
-        BossID currentBoss = BossID.thirdBoss;
-        if (uiManager != null)
-        {
-
-            GameManager.Instance.clearedBossesCount = (int)currentBoss;
-            uiManager.UpdateUIOnBossClear((int)currentBoss);
-
-        }
-        animatorConverter.UnlockState(3);
+        GameManager.Instance.ClearBoss(BossID.thirdBoss, 1);
     }
 }

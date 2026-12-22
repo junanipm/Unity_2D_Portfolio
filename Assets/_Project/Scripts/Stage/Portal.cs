@@ -9,7 +9,7 @@ public class Portal : MonoBehaviour
     public string nextScene;
     int StageNum;
     public Slider portalSlider;
-    public SceneMover sceneMover;
+    bool isMoving;
 
     float interTime = 0.5f;
     float currentTime;
@@ -81,9 +81,9 @@ public class Portal : MonoBehaviour
             currentTime += Time.deltaTime;
             portalSlider.value = currentTime;
 
-            if (portalSlider.value == interTime)
+            if (!isMoving && portalSlider.value == interTime)
             {
-
+                isMoving = true;
                 StartCoroutine(FadeOutBeforeSceneChange());
             }
         }
@@ -111,13 +111,8 @@ public class Portal : MonoBehaviour
         playerController.playerPaused = true;
         uiManager.FadeOutStart();
         yield return new WaitForSeconds(uiManager.fadeDuration);
-        GameManager.Instance.playerInstanceMaxHP = playerCombat.playerMaxHP;
-        GameManager.Instance.playerInstanceMaxST = playerCombat.playerMaxST;
-        GameManager.Instance.playerInstanceCurrentHP = playerCombat.currentHP;
-        GameManager.Instance.playerInstanceCurrentST = playerCombat.currentST;
-
-        sceneMover.SceneMove(nextScene);
-
+        
+        GameManager.Instance.MoveScene(nextScene);
     }
     
 }

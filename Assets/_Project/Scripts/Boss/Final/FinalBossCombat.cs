@@ -170,9 +170,7 @@ public class FinalBossCombat : MonoBehaviour, IDamageable
     }
     void ClearSceneChange()
     {
-        GameManager.Instance.playerInstanceCurrentHP = GameObject.Find("Player").GetComponent<PlayerCombat>().currentHP;
-        GameManager.Instance.playerInstanceCurrentST = GameObject.Find("Player").GetComponent<PlayerCombat>().currentST;
-        SceneManager.LoadScene("Stage10");
+        GameManager.Instance.MoveScene("Stage10");
     }
 
     protected virtual void UpdatePosition()

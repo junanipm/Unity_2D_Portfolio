@@ -1,17 +1,15 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using System.Linq;
 using UnityEngine.UI;
 
 
 public class GameManager : Singleton<GameManager>
 {
 
-    UIManager uiManager;
-    public bool bossCleared01;
-    public bool bossCleared02;
-    public bool bossCleared03;
-    public int clearedBossesCount;
+    public BossProgress Bosses { get; } = new BossProgress();
+
     public bool isPaused;
     public bool isToolTipOn;
     public GameObject menuUI;
@@ -25,6 +23,10 @@ public class GameManager : Singleton<GameManager>
     public float playerInstanceMaxST;
     public float playerInstanceCurrentHP;
     public float playerInstanceCurrentST;
+
+    public float playerInstanceAttackPower;
+    bool isLoading;
+    
     Scene currentScene;
     public float fadeDuration;
     public Image fadeImage;
@@ -39,7 +41,7 @@ public class GameManager : Singleton<GameManager>
         menuUI = GameObject.Find("Settings");
         Transform manualSetTransform = menuUI.transform.Find("ManualSet");
         manualSet = manualSetTransform.gameObject;
-        uiManager = GameObject.Find("GameManager").GetComponent<UIManager>();
+        UIManager uiManager = GameObject.Find("GameManager").GetComponent<UIManager>();
 
         currentScene = SceneManager.GetActiveScene();
         fadeDuration = uiManager.fadeDuration;
@@ -50,22 +52,6 @@ public class GameManager : Singleton<GameManager>
     protected override void OnRelease()
     {
         SceneManager.sceneLoaded -= OnSceneLoaded;
-    }
-
-    protected override void OnDestroy()
-    {
-        base.OnDestroy();
-
-        PlayerCombat playerCombat = GameObject.Find("Player").GetComponent<PlayerCombat>();
-
-        if (playerCombat != null && playerCombat.currentHP > 0)
-        {
-            playerInstanceCurrentHP = playerCombat.currentHP;
-            playerInstanceCurrentST = playerCombat.currentST;
-            playerInstanceMaxHP = playerCombat.playerMaxHP;
-            playerInstanceMaxST = playerCombat.playerMaxST;
-        }
-
     }
 
 
@@ -89,7 +75,7 @@ public class GameManager : Singleton<GameManager>
 
     void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        
+        isLoading = false;
 
         currentScene = SceneManager.GetActiveScene();
         string sceneName = currentScene.name;
@@ -116,6 +102,7 @@ public class GameManager : Singleton<GameManager>
 
         playerCombat.currentST = playerInstanceCurrentST;
         playerCombat.currentHP = playerInstanceCurrentHP;
+        playerCombat.attackPower = playerInstanceAttackPower;
 
         if (fadeImage == null)
         {
@@ -167,6 +154,27 @@ public class GameManager : Singleton<GameManager>
     {
         return savedState;
     }
+    public void SavePlayer()
+    {
+        PlayerCombat player = GameObject.Find("Player").GetComponent<PlayerCombat>();
+        if (player.currentHP <= 0) return;
+
+        playerInstanceMaxHP = player.playerMaxHP;
+        playerInstanceMaxST = player.playerMaxST;
+        playerInstanceCurrentHP = player.currentHP;
+        playerInstanceCurrentST = player.currentST;
+        playerInstanceAttackPower = player.attackPower;
+    }
+
+    // 저장하고 씬 이동
+    public void MoveScene(string sceneName)
+    {
+        if (isLoading) return;
+        isLoading = true;
+
+        SavePlayer();
+        SceneManager.LoadScene(sceneName);
+    }
 
     private IEnumerator FadeIn()
     {
@@ -205,14 +213,28 @@ public class GameManager : Singleton<GameManager>
         playerInstanceCurrentST = 100;
         playerInstanceMaxHP = 100; 
         playerInstanceMaxST = 100;
+        playerInstanceAttackPower = 10;
 
         currentPotionMax = 0; 
         currentPotion = 0;
 
-        bossCleared01 = false;
-        bossCleared02 = false;
-        bossCleared03 = false;
-        clearedBossesCount = 0;
+        Bosses.Reset();
+    }
+    public void ClearBoss(BossID id, int backgroundIndex = -1)
+    {
+        // 처음 잡았을 때만 보상
+        if (Bosses.Clear(id))
+        {
+            UIManager uiManager = GameObject.Find("GameManager").GetComponent<UIManager>();
+            uiManager.UpdateUIOnBossClear((int)id);
+            FindFirstObjectByType<AnimatorConverter>().UnlockState((int)id);
+            SavePlayer();
+        }
 
+        // 배경 변경 알림
+        var observers = FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include, FindObjectsSortMode.None)
+                            .OfType<IBossClearObserver>();
+        foreach (var observer in observers)
+            observer.OnBossClear(backgroundIndex);
     }
 }

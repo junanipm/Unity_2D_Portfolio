@@ -150,9 +150,8 @@ public class UIManager : MonoBehaviour
     }
     public void UpdateUIOnBossClear(int bossesCleared)
     {
-        GameManager.Instance.clearedBossesCount = bossesCleared;
 
-        switch (GameManager.Instance.clearedBossesCount)
+        switch (bossesCleared)
         {
             case 1:
                 
@@ -171,8 +170,6 @@ public class UIManager : MonoBehaviour
                     playerCombat.currentST = 150;
                     playerCombat.playerMaxST = 150;
                     playerCombat.attackPower = 20;
-                    GameManager.Instance.playerInstanceMaxHP = playerCombat.playerMaxHP;
-                    GameManager.Instance.playerInstanceMaxST = playerCombat.playerMaxST;
 
                     DecoUIActivate();
                 }
@@ -187,11 +184,10 @@ public class UIManager : MonoBehaviour
                     playerCombat.playerMaxHP = 300;
                     playerCombat.currentHP = 300;
                     playerCombat.playerMaxST = 200;
+                    playerCombat.currentST = 200;
                     playerCombat.attackPower = 25;
 
                     DecoUIActivate();
-                    GameManager.Instance.playerInstanceMaxHP = playerCombat.playerMaxHP;
-                    GameManager.Instance.playerInstanceMaxST = playerCombat.playerMaxST;
                 }
              
                 break;
@@ -275,18 +271,14 @@ public class UIManager : MonoBehaviour
             yield return null;
         }
 
- 
-        Debug.Log("화면 완전 어두워짐");
     }
 
     public void UpdateStateIcons(PlayerState current, PlayerState left, PlayerState right)
     {
 
-        Debug.Log(GameManager.Instance.clearedBossesCount);
-
         SetIcon(currentIcon, current, new Vector2(-818.7f, 447.2f), new Vector2(100f, 100f), false);
 
-        if (GameManager.Instance.clearedBossesCount < 2)
+        if (!GameManager.Instance.Bosses.IsCleared(BossID.secondBoss))
         {
             SetIcon(rightIcon, right, new Vector2(-746f, 396f), new Vector2(41f, 51f), true);
 
@@ -298,7 +290,7 @@ public class UIManager : MonoBehaviour
         }
 
 
-        if (GameManager.Instance.clearedBossesCount < 3)
+        if (!GameManager.Instance.Bosses.IsCleared(BossID.thirdBoss))
         {
             SetIcon(leftIcon, left, new Vector2(-889f, 396f), new Vector2(41f, 51f), true);
             SetFrameAndSkill(current, false);
@@ -544,36 +536,26 @@ public class UIManager : MonoBehaviour
 
     void testhamsu()
     {
-        if (Input.GetKeyDown(KeyCode.F3) && Input.GetKeyDown(KeyCode.F4) && !testbool)
-        {
-            AnimatorConverter animatorConverter = GameObject.FindGameObjectWithTag("Player").GetComponent<AnimatorConverter>();
-
-            animatorConverter.UnlockState(1);
-            SetCurrentPlayerState(PlayerState.Blue);
-
-            GameManager.Instance.clearedBossesCount = 1;
-            UpdateUIOnBossClear(1);
-            animatorConverter.UnlockState(2);
-            GameManager.Instance.clearedBossesCount = 2;
-            UpdateUIOnBossClear(2);
-            animatorConverter.UnlockState(3);
-            GameManager.Instance.clearedBossesCount = 3;
-            UpdateUIOnBossClear(3);
+    #if UNITY_EDITOR
+            if (testbool || !Input.GetKey(KeyCode.F3) || !Input.GetKeyDown(KeyCode.F4)) return;
             testbool = true;
-        }
+
+            for (int i = 1; i <= 3; i++)
+            GameManager.Instance.ClearBoss((BossID)i);
+    #endif
     }
     public void DecoUIActivate()
     {
         int decoint = 0;
-        if (GameManager.Instance.clearedBossesCount == 0)
+        if (GameManager.Instance.Bosses.ClearedCount == 0)
         {
             decoint = 0;
         }
-        else if (GameManager.Instance.clearedBossesCount == 1)
+        else if (GameManager.Instance.Bosses.ClearedCount == 1)
         {
             decoint = 2;
         }
-        else if (GameManager.Instance.clearedBossesCount == 2)
+        else if (GameManager.Instance.Bosses.ClearedCount == 2)
         {
             decoint = 5;
         }
