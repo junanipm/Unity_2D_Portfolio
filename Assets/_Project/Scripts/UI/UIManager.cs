@@ -170,8 +170,6 @@ public class UIManager : MonoBehaviour
                     playerCombat.currentST = 150;
                     playerCombat.playerMaxST = 150;
                     playerCombat.attackPower = 20;
-                    GameManager.Instance.playerInstanceMaxHP = playerCombat.playerMaxHP;
-                    GameManager.Instance.playerInstanceMaxST = playerCombat.playerMaxST;
 
                     DecoUIActivate();
                 }
@@ -190,8 +188,6 @@ public class UIManager : MonoBehaviour
                     playerCombat.attackPower = 25;
 
                     DecoUIActivate();
-                    GameManager.Instance.playerInstanceMaxHP = playerCombat.playerMaxHP;
-                    GameManager.Instance.playerInstanceMaxST = playerCombat.playerMaxST;
                 }
              
                 break;

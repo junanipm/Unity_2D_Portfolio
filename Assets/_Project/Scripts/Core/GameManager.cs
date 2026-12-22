@@ -23,6 +23,10 @@ public class GameManager : Singleton<GameManager>
     public float playerInstanceMaxST;
     public float playerInstanceCurrentHP;
     public float playerInstanceCurrentST;
+
+    public float playerInstanceAttackPower;
+    bool isLoading;
+    
     Scene currentScene;
     public float fadeDuration;
     public Image fadeImage;
@@ -50,22 +54,6 @@ public class GameManager : Singleton<GameManager>
         SceneManager.sceneLoaded -= OnSceneLoaded;
     }
 
-    protected override void OnDestroy()
-    {
-        base.OnDestroy();
-
-        PlayerCombat playerCombat = GameObject.Find("Player").GetComponent<PlayerCombat>();
-
-        if (playerCombat != null && playerCombat.currentHP > 0)
-        {
-            playerInstanceCurrentHP = playerCombat.currentHP;
-            playerInstanceCurrentST = playerCombat.currentST;
-            playerInstanceMaxHP = playerCombat.playerMaxHP;
-            playerInstanceMaxST = playerCombat.playerMaxST;
-        }
-
-    }
-
 
     void Update()
     {
@@ -87,7 +75,7 @@ public class GameManager : Singleton<GameManager>
 
     void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        
+        isLoading = false;
 
         currentScene = SceneManager.GetActiveScene();
         string sceneName = currentScene.name;
@@ -114,6 +102,7 @@ public class GameManager : Singleton<GameManager>
 
         playerCombat.currentST = playerInstanceCurrentST;
         playerCombat.currentHP = playerInstanceCurrentHP;
+        playerCombat.attackPower = playerInstanceAttackPower;
 
         if (fadeImage == null)
         {
@@ -165,6 +154,27 @@ public class GameManager : Singleton<GameManager>
     {
         return savedState;
     }
+    public void SavePlayer()
+    {
+        PlayerCombat player = GameObject.Find("Player").GetComponent<PlayerCombat>();
+        if (player.currentHP <= 0) return;
+
+        playerInstanceMaxHP = player.playerMaxHP;
+        playerInstanceMaxST = player.playerMaxST;
+        playerInstanceCurrentHP = player.currentHP;
+        playerInstanceCurrentST = player.currentST;
+        playerInstanceAttackPower = player.attackPower;
+    }
+
+    // 저장하고 씬 이동
+    public void MoveScene(string sceneName)
+    {
+        if (isLoading) return;
+        isLoading = true;
+
+        SavePlayer();
+        SceneManager.LoadScene(sceneName);
+    }
 
     private IEnumerator FadeIn()
     {
@@ -203,6 +213,7 @@ public class GameManager : Singleton<GameManager>
         playerInstanceCurrentST = 100;
         playerInstanceMaxHP = 100; 
         playerInstanceMaxST = 100;
+        playerInstanceAttackPower = 10;
 
         currentPotionMax = 0; 
         currentPotion = 0;
@@ -217,6 +228,7 @@ public class GameManager : Singleton<GameManager>
             UIManager uiManager = GameObject.Find("GameManager").GetComponent<UIManager>();
             uiManager.UpdateUIOnBossClear((int)id);
             FindFirstObjectByType<AnimatorConverter>().UnlockState((int)id);
+            SavePlayer();
         }
 
         // 배경 변경 알림

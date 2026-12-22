@@ -2,7 +2,6 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine.SceneManagement;
-using NUnit.Framework;
 using Unity.Collections;
   
 using Unity.VisualScripting;
@@ -224,9 +223,7 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
     }
     void SceneLoad()
     {
-        GameManager.Instance.playerInstanceCurrentHP = GameObject.Find("Player").GetComponent<PlayerCombat>().currentHP;
-        GameManager.Instance.playerInstanceCurrentST = GameObject.Find("Player").GetComponent<PlayerCombat>().currentST;
-        SceneManager.LoadScene("Stage04.5");
+        GameManager.Instance.MoveScene("Stage04.5");
     }
 
     protected virtual IEnumerator GroggyCoroutine()
