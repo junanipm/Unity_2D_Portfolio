@@ -232,14 +232,13 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
 
 
  
-
+        GameManager.Instance.Bosses.Clear(BossID.firstBoss);
         animatorConverter.UnlockState((int)BossID.firstBoss);
 
 
         if ((int)currentBoss == 1 && uiManager != null)
         {
             uiManager.SetCurrentPlayerState(PlayerState.Blue);
-            GameManager.Instance.clearedBossesCount = (int)currentBoss;
         }
 
  
@@ -254,31 +253,7 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
         uiManager.ToolTipUIActive();
     }
 
-    void testSecondBoss()
-    {
-        BossID currentBoss = BossID.secondBoss;
 
-        if (uiManager != null)
-        {
-            GameManager.Instance.clearedBossesCount = (int)currentBoss;
-            uiManager.UpdateUIOnBossClear((int)currentBoss);
-
-        }
-        animatorConverter.UnlockState((int)currentBoss);
-        Invoke("testThirdBoss", 0.1f);
-    }
-    void testThirdBoss()
-    {
-        BossID currentBoss = BossID.thirdBoss;
-
-        if (uiManager != null)
-        {
-            GameManager.Instance.clearedBossesCount = (int)currentBoss;
-            uiManager.UpdateUIOnBossClear((int)currentBoss);
-
-        }
-        animatorConverter.UnlockState((int)currentBoss);
-    }
     void FarPattern(int rand)
     {
         if (rand < 80) 

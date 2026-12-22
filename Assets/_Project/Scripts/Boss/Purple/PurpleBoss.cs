@@ -77,10 +77,11 @@ public class PurpleBoss : YellowBoss
         powerCrystalYellow.SetActive(true);
 
         yield return Wait.Seconds(7.05f);
+        GameManager.Instance.Bosses.Clear(currentBoss);
+        
         if (uiManager != null)
         {
 
-            GameManager.Instance.clearedBossesCount = (int)currentBoss;
             uiManager.UpdateUIOnBossClear((int)currentBoss);
 
         }
@@ -210,10 +211,10 @@ public class PurpleBoss : YellowBoss
     public void purpleUnlock()
     {
         BossID currentBoss = BossID.thirdBoss;
+        GameManager.Instance.Bosses.Clear(currentBoss);
         if (uiManager != null)
         {
 
-            GameManager.Instance.clearedBossesCount = (int)currentBoss;
             uiManager.UpdateUIOnBossClear((int)currentBoss);
 
         }

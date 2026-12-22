@@ -8,10 +8,7 @@ public class GameManager : Singleton<GameManager>
 {
 
     UIManager uiManager;
-    public bool bossCleared01;
-    public bool bossCleared02;
-    public bool bossCleared03;
-    public int clearedBossesCount;
+
     public BossProgress Bosses { get; } = new BossProgress();
 
     public bool isPaused;
@@ -211,10 +208,6 @@ public class GameManager : Singleton<GameManager>
         currentPotionMax = 0; 
         currentPotion = 0;
 
-        bossCleared01 = false;
-        bossCleared02 = false;
-        bossCleared03 = false;
-        clearedBossesCount = 0;
         Bosses.Reset();
     }
 }

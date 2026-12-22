@@ -117,10 +117,8 @@ public class AnimatorConverter : MonoBehaviour
 
     public void UnlockState(int bossIndex)
     {
-        if (bossIndex == 1 && !GameManager.Instance.bossCleared01)
-        {
-            GameManager.Instance.bossCleared01 = true;
-            
+        if (bossIndex == 1)
+        {            
             currentState = PlayerState.Blue;
             SetupNeighbors(currentState);
             ApplyState(currentState);
@@ -130,17 +128,15 @@ public class AnimatorConverter : MonoBehaviour
             GameManager.Instance.SavePlayerState(currentState);
             animator.SetInteger("CurrentMode", 1);
         }
-        else if (bossIndex == 2  && !GameManager.Instance.bossCleared02)
+        else if (bossIndex == 2)
         {
-            GameManager.Instance.bossCleared02 = true;
             SetupNeighbors(currentState);
             uIManager.UpdateStateIcons(currentState, leftState, rightState);
 
             
         }
-        else if (bossIndex == 3 && !GameManager.Instance.bossCleared03)
+        else if (bossIndex == 3)
         {
-            GameManager.Instance.bossCleared03 = true;
             SetupNeighbors(currentState);
             uIManager.UpdateStateIcons(currentState, leftState, rightState);
 
@@ -152,13 +148,13 @@ public class AnimatorConverter : MonoBehaviour
     {
         if (currentState == PlayerState.White) return;
         
-        if (Input.GetKeyDown(KeyCode.Q) && GameManager.Instance.bossCleared03 && !playerCombat.isCharging)
+        if (Input.GetKeyDown(KeyCode.Q) && GameManager.Instance.Bosses.IsCleared(BossID.thirdBoss) && !playerCombat.isCharging)
         {
             changeAnimator.gameObject.SetActive(true);
             SwapState(leftState);
             
         }
-        else if (Input.GetKeyDown(KeyCode.E) && GameManager.Instance.bossCleared02&& !playerCombat.isCharging)
+        else if (Input.GetKeyDown(KeyCode.E) && GameManager.Instance.Bosses.IsCleared(BossID.secondBoss) && !playerCombat.isCharging)
         {
             changeAnimator.gameObject.SetActive(true);
             SwapState(rightState);
@@ -168,7 +164,7 @@ public class AnimatorConverter : MonoBehaviour
 
     void SwapState(PlayerState targetState)
     {
-        if (currentState == PlayerState.White || !GameManager.Instance.bossCleared02) return;
+        if (currentState == PlayerState.White || !GameManager.Instance.Bosses.IsCleared(BossID.secondBoss)) return;
         if (converting || currentState == targetState) return;
 
         StartCoroutine(ConvertTime(0.5f)); 
@@ -197,7 +193,7 @@ public class AnimatorConverter : MonoBehaviour
     void SetupNeighbors(PlayerState state)
     {
        
-        if (!GameManager.Instance.bossCleared02) { leftState = rightState = state; return; }
+        if (!GameManager.Instance.Bosses.IsCleared(BossID.secondBoss)) { leftState = rightState = state; return; }
 
         switch (state)
         {
