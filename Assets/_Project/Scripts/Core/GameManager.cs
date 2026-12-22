@@ -12,6 +12,8 @@ public class GameManager : Singleton<GameManager>
     public bool bossCleared02;
     public bool bossCleared03;
     public int clearedBossesCount;
+    public BossProgress Bosses { get; } = new BossProgress();
+
     public bool isPaused;
     public bool isToolTipOn;
     public GameObject menuUI;
@@ -213,6 +215,6 @@ public class GameManager : Singleton<GameManager>
         bossCleared02 = false;
         bossCleared03 = false;
         clearedBossesCount = 0;
-
+        Bosses.Reset();
     }
 }

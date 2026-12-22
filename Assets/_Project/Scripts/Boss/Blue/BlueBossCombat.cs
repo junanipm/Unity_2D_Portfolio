@@ -5,12 +5,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.Events;
 using System.Linq;
-public enum BossID
-{
-    firstBoss = 1,
-    secondBoss = 2,
-    thirdBoss = 3
-}
+
 public class BlueBossCombat : MonoBehaviour, IDamageable
 {
     public bool IsAlive => bossCurrentHP > 0;
