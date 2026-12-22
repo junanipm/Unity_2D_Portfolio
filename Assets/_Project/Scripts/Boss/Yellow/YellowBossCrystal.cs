@@ -88,7 +88,7 @@ public class YellowBossCrystal : Enemy
 
 
  
-        yield return new WaitForSeconds(0.5f);
+        yield return Wait.Seconds(0.5f);
 
 
         enemyDamaged = false;
@@ -107,7 +107,7 @@ public class YellowBossCrystal : Enemy
  
         animator.SetTrigger("Break02");
         gameObject.layer = 11;
-        yield return new WaitForSeconds(1f);
+        yield return Wait.Seconds(1f);
         yellowBossCombat.crystalLife -= 1;
         Destroy(gameObject);
 

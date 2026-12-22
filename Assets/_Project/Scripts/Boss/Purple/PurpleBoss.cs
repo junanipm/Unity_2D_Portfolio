@@ -76,7 +76,7 @@ public class PurpleBoss : YellowBoss
  
         powerCrystalYellow.SetActive(true);
 
-        yield return new WaitForSeconds(7.05f);
+        yield return Wait.Seconds(7.05f);
         if (uiManager != null)
         {
 
@@ -157,7 +157,7 @@ public class PurpleBoss : YellowBoss
         }
 
         color.a = 1;
-        yield return new WaitForSeconds(1f);
+        yield return Wait.Seconds(1f);
 
  
         StartCoroutine(BossUIFadeIn());

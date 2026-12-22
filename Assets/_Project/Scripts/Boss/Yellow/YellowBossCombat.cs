@@ -167,7 +167,7 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
         }
 
         color.a = 1;
-        yield return new WaitForSeconds(1f);
+        yield return Wait.Seconds(1f);
 
         isAttacking = false;
         StartCoroutine(BossUIFadeIn());
@@ -236,7 +236,7 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
         anim.SetBool("isGroggy", true);
         groggyCoroutineStart();
         boxCollider.enabled = true;
-        yield return new WaitForSeconds(5f);
+        yield return Wait.Seconds(5f);
         crystalLife = 3;
         Instantiate(bossCrystal[0], new Vector3(8, 1.3f, 0), Quaternion.Euler(0, 0, 0));
         Instantiate(bossCrystal[1], new Vector3(14, -0.77f, 0), Quaternion.Euler(0, 0, 0));
@@ -304,7 +304,7 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
     }
     protected virtual IEnumerator BossPatternMaster()
     {
-        yield return new WaitForSeconds(1f); 
+        yield return Wait.Seconds(1f); 
 
         while (true) 
         {
@@ -321,7 +321,7 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
                 
             }
 
-            yield return new WaitForSeconds(0.5f);
+            yield return Wait.Seconds(0.5f);
 
             if (bossLocation == 0)
             {
@@ -557,7 +557,7 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
                 activeSpines.Add(spineScript);
             }
 
-            yield return new WaitForSeconds(0.5f);
+            yield return Wait.Seconds(0.5f);
         }
         foreach (var spine in activeSpines)
         {
@@ -578,9 +578,9 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
                 spine.Launch();
                 soundPlayer.SoundPlay(6);
             }
-            yield return new WaitForSeconds(0.5f);
+            yield return Wait.Seconds(0.5f);
         }
-        yield return new WaitForSeconds(1.0f); 
+        yield return Wait.Seconds(1.0f); 
 
  
         isAttacking = false; 
@@ -598,21 +598,21 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
         if (pattern == 0)
         {
             GameObject precursor00 = Instantiate(PatternPrecursor[0]);
-            yield return new WaitForSeconds(1f);
+            yield return Wait.Seconds(1f);
             Destroy(precursor00);
             GameObject ThunderPattern00 = Instantiate(bossThunder[0]);
             soundPlayer.SoundPlay(7);
-            yield return new WaitForSeconds(1f);
+            yield return Wait.Seconds(1f);
             Destroy(ThunderPattern00);
         }
         else if (pattern == 1)
         {
             GameObject precursor01 = Instantiate(PatternPrecursor[1]);
-            yield return new WaitForSeconds(1f);
+            yield return Wait.Seconds(1f);
             Destroy(precursor01);
             GameObject ThunderPattern01 = Instantiate(bossThunder[1]);
             soundPlayer.SoundPlay(7);
-            yield return new WaitForSeconds(1f);
+            yield return Wait.Seconds(1f);
             Destroy(ThunderPattern01);
         }
     }

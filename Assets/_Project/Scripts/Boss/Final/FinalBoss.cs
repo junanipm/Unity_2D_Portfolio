@@ -62,29 +62,29 @@ public class FinalBoss : MonoBehaviour
     }
     protected virtual IEnumerator BossStartCoroutine()
     {
-        yield return new WaitForSeconds(1);
+        yield return Wait.Seconds(1);
 
         finalBossAudio.SoundPlay(8);
         GameObject bossOP = Instantiate(bossOPParticle, new Vector3(10, -1.4f, 0), Quaternion.identity);
         Destroy(bossOP, 2f);
-        yield return new WaitForSeconds(0.5f);
+        yield return Wait.Seconds(0.5f);
         gameObject.transform.position = new Vector3(10, -3f, 0);
         anim.SetTrigger("OP");
         
-        yield return new WaitForSeconds(1f);
+        yield return Wait.Seconds(1f);
         StartCoroutine(BossUIFadeOut());
-        yield return new WaitForSeconds(1f);
+        yield return Wait.Seconds(1f);
         anim.SetTrigger("Teleport");
         playerController.playerPaused = false;
         
-        yield return new WaitForSeconds(0.3f);
+        yield return Wait.Seconds(0.3f);
         gameObject.transform.position = new Vector3(10, 20f, 0);
         animWallAfter.SetActive(true);
-        yield return new WaitForSeconds(0.66f);
+        yield return Wait.Seconds(0.66f);
         animWallBefore.SetActive(false);
-        yield return new WaitForSeconds(1.34f);
+        yield return Wait.Seconds(1.34f);
         animWallAfter.SetActive(false);
-        yield return new WaitForSeconds(1f);
+        yield return Wait.Seconds(1f);
         finalBossCombat.FinalBossCombatStart();
     }
     IEnumerator BossUIFadeOut()

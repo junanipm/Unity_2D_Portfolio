@@ -121,9 +121,9 @@ public class ArcherEnemy : Enemy
         isChanging = true;
         movementFlag = 0;
         animator.SetBool("isMoving", false);
-        yield return new WaitForSeconds(2f);
+        yield return Wait.Seconds(2f);
         isChanging = false;
-        yield return new WaitForSeconds(0.5f);
+        yield return Wait.Seconds(0.5f);
         movementFlag = wayPoint;
         if(playerInRange)
         {
@@ -200,7 +200,7 @@ public class ArcherEnemy : Enemy
 
         rigid.linearVelocity = new Vector2(playerVec * distance, 10);
 
-        yield return new WaitForSeconds(0.4f);
+        yield return Wait.Seconds(0.4f);
 
         enemyDamaged = false;
     }

@@ -131,7 +131,7 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
         }
 
         color.a = 1;
-        yield return new WaitForSeconds(1f);
+        yield return Wait.Seconds(1f);
         blueBoss.PlayerPause(false);
         isAttacking = false;
         fightBegin = true;
@@ -225,7 +225,7 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
 
         blueBoss.PlayerPause(true);
         powerCrystalBlue.SetActive(true);
-        yield return new WaitForSeconds(6.5f);
+        yield return Wait.Seconds(6.5f);
 
         IBossClearObserver[] observers = FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include, FindObjectsSortMode.None)
                                              .OfType<IBossClearObserver>()

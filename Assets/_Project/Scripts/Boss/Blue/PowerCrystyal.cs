@@ -64,7 +64,7 @@ public class PowerCrystyal : MonoBehaviour
             yield return null;
         }
 
-        yield return new WaitForSeconds(1f);
+        yield return Wait.Seconds(1f);
         StartCoroutine(FadeIn());
     }
 }

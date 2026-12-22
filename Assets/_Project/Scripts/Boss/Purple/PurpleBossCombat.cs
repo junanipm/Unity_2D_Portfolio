@@ -103,7 +103,7 @@ public class PurpleBossCombat : YellowBossCombat
         }
         transform.position = DieLocation;
         anim.SetTrigger("BossClear");
-        yield return new WaitForSeconds(1f);
+        yield return Wait.Seconds(1f);
         gameObject.layer = 11;
         bossHPSlider.gameObject.SetActive(false);
         GameObject crystal = Instantiate(powerCrystalPurple, transform.position, transform.rotation);
@@ -121,7 +121,7 @@ public class PurpleBossCombat : YellowBossCombat
     }
     protected override IEnumerator BossPatternMaster()
     {
-        yield return new WaitForSeconds(1f);
+        yield return Wait.Seconds(1f);
 
         while (true)
         {
@@ -138,7 +138,7 @@ public class PurpleBossCombat : YellowBossCombat
 
             }
 
-            yield return new WaitForSeconds(0.5f);
+            yield return Wait.Seconds(0.5f);
 
             if (bossLocation == 0)
             {
@@ -234,28 +234,28 @@ public class PurpleBossCombat : YellowBossCombat
         if (pattern == 0)
         {
             GameObject precursor00 = Instantiate(PatternPrecursor[0]);
-            yield return new WaitForSeconds(1f);
+            yield return Wait.Seconds(1f);
             Destroy(precursor00);
             GameObject ThunderPattern00 = Instantiate(bossThunder[0]);
-            yield return new WaitForSeconds(1f);
+            yield return Wait.Seconds(1f);
             Destroy(ThunderPattern00);
         }
         else if (pattern == 1)
         {
             GameObject precursor01 = Instantiate(PatternPrecursor[1]);
-            yield return new WaitForSeconds(1f);
+            yield return Wait.Seconds(1f);
             Destroy(precursor01);
             GameObject ThunderPattern01 = Instantiate(bossThunder[1]);
-            yield return new WaitForSeconds(1f);
+            yield return Wait.Seconds(1f);
             Destroy(ThunderPattern01);
         }
         else if (pattern == 2)
         {
             GameObject precursor02 = Instantiate(PatternPrecursor[2]);
-            yield return new WaitForSeconds(1f);
+            yield return Wait.Seconds(1f);
             Destroy(precursor02);
             GameObject ThunderPattern02 = Instantiate(bossThunder[2]);
-            yield return new WaitForSeconds(1f);
+            yield return Wait.Seconds(1f);
             Destroy(ThunderPattern02);
         }
     }
@@ -299,7 +299,7 @@ public class PurpleBossCombat : YellowBossCombat
     {
         Vector3 targetPosition = playerPosition + new Vector3(0, 1F, 0);
         GameObject firePrecursorObject = Instantiate(firePrecursor, targetPosition -new Vector3(0,2.0f,0), gameObject.transform.rotation);
-        yield return new WaitForSeconds(1f);
+        yield return Wait.Seconds(1f);
         Destroy(firePrecursorObject);
         GameObject fireObject = Instantiate(fire, targetPosition, gameObject.transform.rotation);
         soundPlayer.SoundPlay(0);
@@ -308,7 +308,7 @@ public class PurpleBossCombat : YellowBossCombat
     
     protected IEnumerator MeteorSecond(int direction)
     {
-        yield return new WaitForSeconds(1f);
+        yield return Wait.Seconds(1f);
         Vector3  playerPosition = target.position;
         if (direction == -1) 
         {
@@ -384,7 +384,7 @@ public class PurpleBossCombat : YellowBossCombat
                 activeSpines.Add(spineScript);
             }
 
-            yield return new WaitForSeconds(0.3f);
+            yield return Wait.Seconds(0.3f);
         }
         foreach (var spine in activeSpines)
         {
@@ -405,9 +405,9 @@ public class PurpleBossCombat : YellowBossCombat
                 soundPlayer.SoundPlay(6);
                 spine.Launch();
             }
-            yield return new WaitForSeconds(0.3f);
+            yield return Wait.Seconds(0.3f);
         }
-        yield return new WaitForSeconds(1.0f); 
+        yield return Wait.Seconds(1.0f); 
 
  
         isAttacking = false; 

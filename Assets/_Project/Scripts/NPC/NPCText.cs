@@ -165,7 +165,7 @@ public class NPCText : TextChanger
             yield return null;
         }
 
-        yield return new WaitForSeconds(2f);
+        yield return Wait.Seconds(2f);
         GameManager.Instance.ResetGameStats();
         SceneManager.LoadScene("MainPage");
     }

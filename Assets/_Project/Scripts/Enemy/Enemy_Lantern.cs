@@ -105,7 +105,7 @@ public class Enemy_Lantern : Enemy
 
         rigid.linearVelocity = new Vector2(playerVec * distance, 10);
 
-        yield return new WaitForSeconds(0.5f);
+        yield return Wait.Seconds(0.5f);
         
         spriteRenderer.color = Color.white;
         enemyDamaged = false;
@@ -170,7 +170,7 @@ public class Enemy_Lantern : Enemy
     }
     protected IEnumerator EnemyFireattackCool()
     {
-        var WaitForSeconds = new WaitForSeconds(4.3f);
+        var WaitForSeconds = Wait.Seconds(4.3f);
         
         hasFireAttacked = true;
         yield return WaitForSeconds;
@@ -179,7 +179,7 @@ public class Enemy_Lantern : Enemy
     }
     protected override IEnumerator EnemyAttackCool()
     {
-        var WaitForSeconds = new WaitForSeconds(2f);
+        var WaitForSeconds = Wait.Seconds(2f);
         hasAttacked = true;
         yield return WaitForSeconds;
         hasAttacked = false;

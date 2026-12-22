@@ -451,7 +451,7 @@ public class PlayerCombat : MonoBehaviour
     }
     IEnumerator RangeAttackDelay()
     {
-        var WaitForSeconds = new WaitForSeconds(0.6f);
+        var WaitForSeconds = Wait.Seconds(0.6f);
         isArrowLoading = true;
         yield return WaitForSeconds;
         isArrowLoading = false;
@@ -515,7 +515,7 @@ public class PlayerCombat : MonoBehaviour
         rigid.linearDamping = 0;
 
 
-        yield return new WaitForSeconds(0.2f);
+        yield return Wait.Seconds(0.2f);
 
         rigid.linearVelocity = direction * slashSpeed;
         float checkDistance = 0.7f;
@@ -546,7 +546,7 @@ public class PlayerCombat : MonoBehaviour
 
         rigid.linearVelocity = Vector2.zero;
         Vector2 endPosition = transform.position;
-        yield return new WaitForSeconds(0.3f);
+        yield return Wait.Seconds(0.3f);
         rigid.gravityScale = originalGravity;
 
 
@@ -578,7 +578,7 @@ public class PlayerCombat : MonoBehaviour
  
 
         playerController.isDashing = false;
-        yield return new WaitForSeconds(0.5f);
+        yield return Wait.Seconds(0.5f);
         SetLayer();
         isSkillUsing = false;
     }
