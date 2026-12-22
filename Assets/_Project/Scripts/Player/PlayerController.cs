@@ -376,34 +376,12 @@ public class PlayerController : MonoBehaviour
         string sceneName = currentScene.name;
         uiManager.FadeOutStart();
         yield return Wait.Seconds(2);
-        if (sceneName == "Stage01")
-        {
-            SceneManager.LoadScene("Stage01");
-        }
-        else if (sceneName == "DungeonBlue_00" || sceneName == "DungeonBlue_01")
-        {
-            SceneManager.LoadScene("Stage03");
-        }
-        else if (sceneName == "Stage04")
-        {
-            SceneManager.LoadScene("Stage04");
-        }
-        else if (sceneName == "Stage04.5")
-        {
+        
 
-            gameManager.savedState = PlayerState.Blue;
-            SceneManager.LoadScene("Stage04.5");
-        }
-        else if (sceneName == "DungeonPurple" || sceneName == "DungeonYellow")
-        {
-            SceneManager.LoadScene("Stage06");
-        }
-        else if (sceneName == "Stage09")
-        {
-            SceneManager.LoadScene("Stage09");
-        }
+        if (sceneName == "Stage04.5")
+            GameManager.Instance.SavePlayerState(PlayerState.Blue);
 
-
+        GameManager.Instance.MoveScene(RespawnTable.GetScene(sceneName));
     }
     void DashControl(float dashST)
     {
