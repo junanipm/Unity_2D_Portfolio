@@ -97,12 +97,8 @@ public class GameManager : Singleton<GameManager>
             manualSet.gameObject.SetActive(false);
         }
 
-        playerCombat.playerMaxHP = playerInstanceMaxHP;
-        playerCombat.playerMaxST = playerInstanceMaxST;
-
-        playerCombat.currentST = playerInstanceCurrentST;
-        playerCombat.currentHP = playerInstanceCurrentHP;
-        playerCombat.attackPower = playerInstanceAttackPower;
+        playerCombat.LoadStats(playerInstanceMaxHP, playerInstanceMaxST,
+            playerInstanceCurrentHP, playerInstanceCurrentST, playerInstanceAttackPower);
 
         if (fadeImage == null)
         {

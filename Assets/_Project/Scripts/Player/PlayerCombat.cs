@@ -8,12 +8,12 @@ public class PlayerCombat : MonoBehaviour
 
     public Animator anim;
  
-    public float playerMaxHP = 100;
-    public float currentHP;
-    public float playerMaxST = 50;
-    public float currentST;
+    [field: SerializeField] public float playerMaxHP { get; private set; } = 100;
+    [field: SerializeField] public float currentHP { get; private set; }
+    [field: SerializeField] public float playerMaxST { get; private set; } = 50;
+    [field: SerializeField] public float currentST { get; private set; }
+    [field: SerializeField] public float attackPower { get; private set; } = 10;
     public float stPerSec = 5;
-    public float attackPower = 10;
     [SerializeField] private float skillStaminaCost = 20f;
 
 
@@ -99,10 +99,6 @@ public class PlayerCombat : MonoBehaviour
         animator = GetComponent<Animator>();
         animConverter = GetComponent<AnimatorConverter>();
         cameraController = GameObject.Find("Virtual Camera").GetComponent<CameraController>();
-
-
-        currentHP = GameManager.Instance.playerInstanceCurrentHP;
-        currentST = GameManager.Instance.playerInstanceCurrentST;
 
         attackCount = 0;
 
@@ -354,6 +350,39 @@ public class PlayerCombat : MonoBehaviour
         skillCoolManager.StartCooldown(state);
         return true;
     }
+    public void SetStats(float maxHP, float maxST, float attack)
+    {
+        playerMaxHP = maxHP;
+        playerMaxST = maxST;
+        attackPower = attack;
+    }
+    public void LoadStats(float maxHP, float maxST, float hp, float st, float attack)
+    {
+        SetStats(maxHP, maxST, attack);
+        currentHP = hp;
+        currentST = st;
+    }
+
+    public void Heal(float amount)
+    {
+        currentHP = Mathf.Min(currentHP + amount, playerMaxHP);
+    }
+
+    public void RestoreAll()
+    {
+        currentHP = playerMaxHP;
+        currentST = playerMaxST;
+    }
+
+    // 스태미나가 충분하면 쓰고 true, 부족하면 그대로 두고 false
+    public bool TryUseStamina(float amount)
+    {
+        if (currentST < amount) return false;
+
+        currentST -= amount;
+        return true;
+    }
+
     // 애니메이션 이벤트가 이름으로 부르는 함수들. 이름을 바꾸거나 지우면 안 된다
     void RangeAttack() => yellowMode.ShootArrow();
     public void YellowSkill() => yellowMode.LaunchArrowRain();

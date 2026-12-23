@@ -121,8 +121,7 @@ public class NPCText : TextChanger
             {
                 uiManager.PotionCharging(3);
                 PlayerCombat playerCombat = playerController.gameObject.GetComponent<PlayerCombat>();
-                playerCombat.currentHP = GameManager.Instance.playerInstanceMaxHP;
-                playerCombat.currentST = GameManager.Instance.playerInstanceMaxST;
+                playerCombat.RestoreAll();
                 Debug.Log("포션");
             }
 
