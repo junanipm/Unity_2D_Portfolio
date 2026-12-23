@@ -23,8 +23,8 @@ public class PlayerCombat : MonoBehaviour
     [SerializeField] private float skillStaminaCost = 20f;
 
 
-    private bool isAttackBuffered;
-    private bool isArrowLoading;
+    public bool isAttackBuffered { get; private set; }
+    public bool isArrowLoading { get; private set; }
 
     public bool isAttacking;
     private bool comboEnable;
@@ -71,6 +71,8 @@ public class PlayerCombat : MonoBehaviour
     AnimatorConverter animConverter;
     public CameraController cameraController;
     private SkillCoolManager skillCoolManager;
+    private Dictionary<PlayerState, CombatMode> modes;
+    private CombatMode CurrentMode => modes[animConverter.currentState];
 
     public GameObject healEffect;
 
@@ -90,7 +92,14 @@ public class PlayerCombat : MonoBehaviour
     void Awake()
     {
         skillCoolManager = GetComponent<SkillCoolManager>();
-
+        
+        modes = new Dictionary<PlayerState, CombatMode>
+        {
+            { PlayerState.White, new WhiteMode(this) },
+            { PlayerState.Blue, new BlueMode(this) },
+            { PlayerState.Yellow, new YellowMode(this) },
+            { PlayerState.Purple, new PurpleMode(this) }
+        };
     }
 
     private void Start()
@@ -121,93 +130,13 @@ public class PlayerCombat : MonoBehaviour
     void Update()
     {
         if (isDied || playerController.playerPaused || GameManager.Instance.isPaused) return;
-        if (Input.GetKeyDown(KeyCode.Mouse0))
-        {
-            if (animConverter.currentState == PlayerState.Blue)
-            {
-                if (!isAttackBuffered)
-                {
-                    anim.SetTrigger("Attack");
-                }
-            }
-            else if (animConverter.currentState == PlayerState.Yellow)
-            {
- 
- 
-                if (!isArrowLoading)
-                {
-                    anim.SetTrigger("Attack");
- 
-                }
-                    
 
-            }
-            else if (animConverter.currentState == PlayerState.Purple)
-            {
-                if (!isAttacking)
-                {
-                    anim.SetTrigger("Attack");
- 
-                }
-            }
-                else if (animConverter.currentState == PlayerState.White)
-                {
-                if (!isAttackBuffered)
-                {
-                    anim.SetTrigger("Attack");
- 
-                }
-            }
-        }
-
-        if (Input.GetKeyUp(KeyCode.Mouse0))
-        {
-            if(animConverter.currentState == PlayerState.Yellow)
-                anim.ResetTrigger("Attack");
-        }
-        
-
-        if (Input.GetKeyDown(KeyCode.Mouse1))
-        {
-            if (animConverter.currentState == PlayerState.Blue)
-                BlueSkill();
-            else if (animConverter.currentState == PlayerState.Yellow)
-            {
-                if (CanUseSkill(PlayerState.Yellow))
-                {
- 
-                    yellowSkillVec = playerController.lastMoveDirc;
-                    anim.SetTrigger("Skill");
-                    y_SkillAnimObject.SetActive(true);
-                }
-            }
-            else if (animConverter.currentState == PlayerState.Purple)
-            {
-                PurpleSkill();
-
-            }
-        }
-        if (animConverter.currentState == PlayerState.Purple)
-        {
-            if (Input.GetKeyUp(KeyCode.Mouse1) && isCharging)
-            {
-                OnPurpleSkillReleased();
- 
-            }
-
-
-
-        }
-
-
-
-
-
+        if (Input.GetKeyDown(KeyCode.Mouse0)) CurrentMode.OnAttackPressed();
+        if (Input.GetKeyUp(KeyCode.Mouse0)) CurrentMode.OnAttackReleased();
+        if (Input.GetKeyDown(KeyCode.Mouse1)) CurrentMode.OnSkillPressed();
+        if (Input.GetKeyUp(KeyCode.Mouse1)) CurrentMode.OnSkillReleased();
 
         StaminaRecovry();
-        Vector2 direction = new Vector2(playerController.lastMoveDirc, 0).normalized;
-
-
     }
 
     void SetLayer()
@@ -255,12 +184,12 @@ public class PlayerCombat : MonoBehaviour
 
     void AttackEnemies()
     {
-        bool isPurple = animConverter.currentState == PlayerState.Purple;
-        float damage = isPurple ? attackPower *3.5f : attackPower;
-        PooledObject effect = isPurple ? smashHitEffect : strikeEffect;
+        float damage = attackPower * CurrentMode.AttackMultiplier;
+        PooledObject effect = CurrentMode.HitEffect;
 
         rangeCheck.ForEachTarget(target => HitUtility.Hit(target, new DamageInfo(damage, 3f, transform.position), effect));
     }
+
     void OnCollisionEnter2D(Collision2D collision)
     {
         
@@ -293,7 +222,7 @@ public class PlayerCombat : MonoBehaviour
 
     public void TakeDamage(Vector2 targetPos, float damage)
     {
-        bool isSuperArmor = (animConverter.currentState == PlayerState.Purple);
+        bool isSuperArmor = CurrentMode.HasSuperArmor;
 
         isDamaged = true;
         currentHP -= damage;
@@ -423,19 +352,8 @@ public class PlayerCombat : MonoBehaviour
     }
     IEnumerator ComboWaitTime()
     {
-        float waitTime;
-        if (animConverter.currentState == PlayerState.White)
-        {
-            waitTime = 0.75f;
-        }
-        else
-        {
-            waitTime = 0.6f;
-        }
-        var WaitForSeconds = new WaitForSeconds(waitTime);
         isAttackBuffered = true;
-
-        yield return WaitForSeconds;
+        yield return Wait.Seconds(CurrentMode.ComboWaitTime);
         isAttackBuffered = false;
 
     }
@@ -473,11 +391,20 @@ public class PlayerCombat : MonoBehaviour
         return true;
     }
 
-    void BlueSkill()
+    public void BlueSkill()
     {
         if (!TryUseSkill(PlayerState.Blue)) return;
 
         StartCoroutine(Slashing());
+    }
+
+    public void StartYellowSkill()
+    {
+        if (!CanUseSkill(PlayerState.Yellow)) return;
+
+        yellowSkillVec = playerController.lastMoveDirc;
+        anim.SetTrigger("Skill");
+        y_SkillAnimObject.SetActive(true);
     }
 
     public void YellowSkill()
@@ -589,7 +516,7 @@ public class PlayerCombat : MonoBehaviour
         yield return null;
     }
 
-    void PurpleSkill()
+    public void PurpleSkill()
     {
         if (!TryUseSkill(PlayerState.Purple)) return;
 
@@ -602,7 +529,7 @@ public class PlayerCombat : MonoBehaviour
     }
 
 
-    void OnPurpleSkillReleased()
+    public void OnPurpleSkillReleased()
     {
         isCharging = false;
         anim.SetBool("isCharging", false);
