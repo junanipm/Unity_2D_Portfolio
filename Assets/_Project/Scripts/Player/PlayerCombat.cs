@@ -25,8 +25,6 @@ public class PlayerCombat : MonoBehaviour
 
     private bool isAttackBuffered;
     private bool isArrowLoading;
-    private bool isArrowRainReady = true;
-    private bool isSamshingReady = true;
 
     public bool isAttacking;
     private bool comboEnable;
@@ -40,7 +38,7 @@ public class PlayerCombat : MonoBehaviour
     public float slashCoolTime = 3;
 
     float targetX;
-    bool isSlashable;
+
     [Header("파랑이용")]
     public PooledObject strikeEffect;
     public PooledObject slashEffect;
@@ -117,7 +115,6 @@ public class PlayerCombat : MonoBehaviour
         isAttackBuffered = false;
         animator.SetInteger("CurrentMode", (int)animConverter.currentState);
 
-        isSlashable = true;
         isDied = false;
     }
 
@@ -176,7 +173,7 @@ public class PlayerCombat : MonoBehaviour
                 BlueSkill();
             else if (animConverter.currentState == PlayerState.Yellow)
             {
-                if (isArrowRainReady && !isDamaged && !playerController.isDashing && !isAttacking)
+                if (skillCoolManager.CanUseSkill(PlayerState.Yellow) && !isDamaged && !playerController.isDashing && !isAttacking)
                 {
  
                     yellowSkillVec = playerController.lastMoveDirc;
@@ -459,14 +456,13 @@ public class PlayerCombat : MonoBehaviour
     }
     void BlueSkill()
     {
-        if (isSlashable && !isDamaged && !playerController.isDashing && !isAttacking)
+        if (!isDamaged && !playerController.isDashing && !isAttacking)
         {
             PlayerState currentState = skillCoolManager.GetCurrentState();
             if (skillCoolManager.CanUseSkill(currentState))
             {
                 StartCoroutine(Slashing());
                 skillCoolManager.StartCooldown(currentState);
-                StartCoroutine(SlashCoolDown(skillCoolManager.GetCooldownDuration(currentState)));
             }
 
         }
@@ -474,7 +470,7 @@ public class PlayerCombat : MonoBehaviour
     }
     public void YellowSkill()
     {
-        if (isArrowRainReady && !isDamaged && !playerController.isDashing && !isAttacking)
+        if (!isDamaged && !playerController.isDashing && !isAttacking)
         {
             float vec = yellowSkillVec;
             
@@ -484,8 +480,6 @@ public class PlayerCombat : MonoBehaviour
                 currentST -= 20;
                 StartCoroutine(ArrowRain(vec));
                 skillCoolManager.StartCooldown(currentState);
-                StartCoroutine(ArrowRainCoolDown(skillCoolManager.GetCooldownDuration(currentState)));
-
             }
         }
     }
@@ -582,20 +576,9 @@ public class PlayerCombat : MonoBehaviour
         SetLayer();
         isSkillUsing = false;
     }
-    IEnumerator SlashCoolDown(float cool)
-    {
-
-        isSlashable = false;
-        yield return new WaitForSeconds(cool);
-        isSlashable = true;
-
-    }
 
     IEnumerator ArrowRain(float vec)
     {
-        
-
-        isArrowRainReady = false;
         float launchDistance = 7f;
         Vector2 launchPoint = new Vector2(gameObject.transform.position.x + vec * launchDistance, gameObject.transform.position.y + 2f);
         SoundManager.Instance.SFXPlay("Y_s", y_s);
@@ -603,17 +586,10 @@ public class PlayerCombat : MonoBehaviour
         arrowRain.GetComponent<YellowSkill>().Init(attackPower, 0.15f);
         yield return null;
     }
-    IEnumerator ArrowRainCoolDown(float cool)
-    {
-        isArrowRainReady = false;
-
-        yield return new WaitForSeconds(cool);
-        isArrowRainReady = true;
-    }
 
     void PurpleSkill()
     {
-        if (isSamshingReady && !isDamaged && !playerController.isDashing && !isAttacking)
+        if (!isDamaged && !playerController.isDashing && !isAttacking)
         {
             PlayerState currentState = skillCoolManager.GetCurrentState();
             if (skillCoolManager.CanUseSkill(currentState))
@@ -628,7 +604,6 @@ public class PlayerCombat : MonoBehaviour
                 isSkillUsing = true;
 
                 skillCoolManager.StartCooldown(currentState);
-                StartCoroutine(PurpleSkillCooldown(skillCoolManager.GetCooldownDuration(currentState)));
             }
         }
     }
@@ -671,14 +646,6 @@ public class PlayerCombat : MonoBehaviour
         skillRangeCheck.processCheck(0);
     }
 
-
-    IEnumerator PurpleSkillCooldown(float cool)
-    {
-
-        isSamshingReady = false;
-        yield return new WaitForSeconds(cool);
-        isSamshingReady = true;
-    }
 
     IEnumerator PurpleSkillCorutine()
     {
