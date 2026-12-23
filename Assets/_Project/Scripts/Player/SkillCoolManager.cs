@@ -1,13 +1,11 @@
-using System;
 using System.Collections.Generic;
-using System.Linq;
 using UnityEngine;
 
 public class SkillCoolManager : MonoBehaviour
 {
-    private AnimatorConverter animConverter;
+
     
-    private Dictionary<PlayerState, float> cooldownDurations = new Dictionary<PlayerState, float>()
+    private readonly Dictionary<PlayerState, float> durations = new Dictionary<PlayerState, float>()
     {
         {PlayerState.Blue,5f},
         {PlayerState.Yellow, 10f},
@@ -15,58 +13,27 @@ public class SkillCoolManager : MonoBehaviour
         {PlayerState.White, 0f}
     };
 
-    private Dictionary<PlayerState, float> currentCooldown = new Dictionary<PlayerState, float>()
-    {
-        {PlayerState.Blue,0f},
-        {PlayerState.Yellow, 0f},
-        {PlayerState.Purple, 0f},
-        {PlayerState.White, 0f}
-    };
 
-    void Awake()
-    {
-        animConverter = GameObject.FindGameObjectWithTag("Player").GetComponent<AnimatorConverter>();
-    }
-    void Update()
-    {
-        UpdateCooldown(Time.deltaTime);
-    }
-    public PlayerState GetCurrentState()
-    {
-        return animConverter.currentState;
-    }
+    private readonly Dictionary<PlayerState, float> readyTimes = new Dictionary<PlayerState, float>();
 
-    public bool CanUseSkill(PlayerState state)
-    {
-        return currentCooldown[state] <= 0f;
-    }
-    
+
+    public bool CanUseSkill(PlayerState state) => GetRemaining(state) <= 0f;
 
     public void StartCooldown(PlayerState state)
     {
-        
-        currentCooldown[state] = cooldownDurations[state];
-
-    }
-
-    public void UpdateCooldown(float deltaTime)
-    {
-        foreach (var state in currentCooldown.Keys.ToList())
-        {
-            if(currentCooldown[state] > 0f)
-                currentCooldown[state] -= deltaTime;
-        }
+        readyTimes[state] = Time.time + durations[state];
     }
 
     public float GetCooldownProgress(PlayerState state)
     {
-        float current = currentCooldown[state];
-        float max = cooldownDurations[state];
+        float duration = durations[state];
+        if(duration <= 0f) return 0f;
 
-        return Mathf.Clamp01(current / max);
+        return Mathf.Clamp01(GetRemaining(state) / duration);
     }
-    public float GetCooldownDuration(PlayerState state)
+
+    private float GetRemaining(PlayerState state)
     {
-        return cooldownDurations[state];
+        return readyTimes.TryGetValue(state, out float readyTime) ? readyTime - Time.time : 0f;
     }
 }

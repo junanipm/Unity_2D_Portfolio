@@ -165,11 +165,8 @@ public class UIManager : MonoBehaviour
 
                     rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, 70f);
                     rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, 58f);
-                    playerCombat.playerMaxHP = 200;
-                    playerCombat.currentHP = 200;
-                    playerCombat.currentST = 150;
-                    playerCombat.playerMaxST = 150;
-                    playerCombat.attackPower = 20;
+                    playerCombat.SetStats(200, 150, 20);
+                    playerCombat.RestoreAll();
 
                     DecoUIActivate();
                 }
@@ -181,11 +178,8 @@ public class UIManager : MonoBehaviour
                 if (rightIcon != null)
                 {
                     rightIcon.sprite = yellowIcon;
-                    playerCombat.playerMaxHP = 300;
-                    playerCombat.currentHP = 300;
-                    playerCombat.playerMaxST = 200;
-                    playerCombat.currentST = 200;
-                    playerCombat.attackPower = 25;
+                    playerCombat.SetStats(300, 200, 25);
+                    playerCombat.RestoreAll();
 
                     DecoUIActivate();
                 }
@@ -195,10 +189,9 @@ public class UIManager : MonoBehaviour
             
                 if (leftIcon != null)
                 {
-                    playerCombat.currentHP = playerCombat.playerMaxHP;
-                    playerCombat.currentST = playerCombat.playerMaxST;
-                    leftIcon.sprite = purpleIcon; 
-                    playerCombat.attackPower = 30;
+                    leftIcon.sprite = purpleIcon;
+                    playerCombat.SetStats(playerCombat.playerMaxHP, playerCombat.playerMaxST, 30);
+                    playerCombat.RestoreAll();
                 }
                 break;
         }
@@ -468,7 +461,7 @@ public class UIManager : MonoBehaviour
         Debug.Log("포션을 사용했습니다.");
         playerCombat.healEffectActive();
 
-        playerCombat.currentHP = Mathf.Min(playerCombat.currentHP + 40, playerCombat.playerMaxHP);
+        playerCombat.Heal(40);
         
         potionCurrent--;
         GameManager.Instance.currentPotion = potionCurrent;

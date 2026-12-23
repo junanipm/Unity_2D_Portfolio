@@ -259,8 +259,6 @@ public class PlayerController : MonoBehaviour
                 }
             }
 
-            
-
         }
 
         RaycastHit2D groundHit = CheckGrounded();
@@ -386,7 +384,7 @@ public class PlayerController : MonoBehaviour
     void DashControl(float dashST)
     {
 
-        if (Input.GetKeyDown(KeyCode.LeftShift) && isDashAble && playerCombat.currentST >= dashST)
+        if (Input.GetKeyDown(KeyCode.LeftShift) && isDashAble && playerCombat.TryUseStamina(dashST))
         {
 
             isDashing = true;
@@ -397,12 +395,12 @@ public class PlayerController : MonoBehaviour
 
             gameObject.layer = 9;
 
-            StartCoroutine(Dash(lastMoveDirc, dashST));
+            StartCoroutine(Dash(lastMoveDirc));
             StartCoroutine(DashCoolTimeCheck());
         }
     }
 
-    IEnumerator Dash(float dasDirc, float dashST)
+    IEnumerator Dash(float dasDirc)
     {
 
         isDashing = true;
@@ -415,7 +413,6 @@ public class PlayerController : MonoBehaviour
         rigid.gravityScale = 0;
         gameObject.transform.rotation = Quaternion.Euler(0, 0, 0);
 
-        playerCombat.currentST -= dashST; 
         while (elapsedTime < dashTime)
         {
             float t = elapsedTime / dashTime;

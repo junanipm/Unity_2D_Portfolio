@@ -1,32 +1,23 @@
-using System;
 using System.Collections;
 using System.Collections.Generic;
-using Unity.Mathematics;
-using Unity.VisualScripting;
 using UnityEngine;
-using UnityEngine.InputSystem;
-using UnityEngine.UI;
-using Random = UnityEngine.Random;
 
 
 public class PlayerCombat : MonoBehaviour
 {
-    CapsuleCollider2D capsuleCollider;
+
     public Animator anim;
  
-    public float playerMaxHP = 100;
-    public float currentHP;
-    public float playerMaxST = 50;
-    public float currentST;
+    [field: SerializeField] public float playerMaxHP { get; private set; } = 100;
+    [field: SerializeField] public float currentHP { get; private set; }
+    [field: SerializeField] public float playerMaxST { get; private set; } = 50;
+    [field: SerializeField] public float currentST { get; private set; }
+    [field: SerializeField] public float attackPower { get; private set; } = 10;
     public float stPerSec = 5;
-    public float attackPower = 10;
+    [SerializeField] private float skillStaminaCost = 20f;
 
 
-
-    private bool isAttackBuffered;
-    private bool isArrowLoading;
-    private bool isArrowRainReady = true;
-    private bool isSamshingReady = true;
+    public bool isAttackBuffered { get; private set; }
 
     public bool isAttacking;
     private bool comboEnable;
@@ -37,10 +28,7 @@ public class PlayerCombat : MonoBehaviour
     public RangeCheck rangeCheck;
     public P_SkillRangeCheck skillRangeCheck;
 
-    public float slashCoolTime = 3;
 
-    float targetX;
-    bool isSlashable;
     [Header("파랑이용")]
     public PooledObject strikeEffect;
     public PooledObject slashEffect;
@@ -53,18 +41,11 @@ public class PlayerCombat : MonoBehaviour
     public GameObject y_SkillAnimObject;
 
     [Header("보라용")]
-    public bool isCharging { get; private set; } = false;
+    public bool isCharging => purpleMode.IsCharging;
     public GameObject purpleEffect;
-    public PooledObject smashHitEffect;
-    float fullChargeThreshold = 2f;
-    private int chargingProcess = 0;
-    private float purpleChargeStartTime;
-    private Coroutine purpleChargeCoroutine;
-
- 
+    public PooledObject smashHitEffect; 
 
 
-    KeyCode attackKey = KeyCode.LeftControl;
     Rigidbody2D rigid;
     SpriteRenderer spriteRenderer;
     PlayerController playerController;
@@ -73,6 +54,10 @@ public class PlayerCombat : MonoBehaviour
     AnimatorConverter animConverter;
     public CameraController cameraController;
     private SkillCoolManager skillCoolManager;
+    private Dictionary<PlayerState, CombatMode> modes;
+    private YellowMode yellowMode;
+    private PurpleMode purpleMode;
+    private CombatMode CurrentMode => modes[animConverter.currentState];
 
     public GameObject healEffect;
 
@@ -82,17 +67,25 @@ public class PlayerCombat : MonoBehaviour
     private float knockbackTime = 0.2f;
     [SerializeField]
     private float graceTime = 0.7f;
-    [SerializeField]
-    float originalGravity = 8;
+    public float originalGravity = 8;
     public AudioClip blueSkillHit;
     public AudioClip y_s;
-    float yellowSkillVec;
     
     
     void Awake()
     {
         skillCoolManager = GetComponent<SkillCoolManager>();
-
+        
+        yellowMode = new YellowMode(this);
+        purpleMode = new PurpleMode(this);
+        modes = new Dictionary<PlayerState, CombatMode>
+        {
+            { PlayerState.White, new WhiteMode(this) },
+            { PlayerState.Blue, new BlueMode(this) },
+            { PlayerState.Yellow, yellowMode },
+            { PlayerState.Purple, purpleMode }
+        };
+        
     }
 
     private void Start()
@@ -106,10 +99,6 @@ public class PlayerCombat : MonoBehaviour
         animator = GetComponent<Animator>();
         animConverter = GetComponent<AnimatorConverter>();
         cameraController = GameObject.Find("Virtual Camera").GetComponent<CameraController>();
-        capsuleCollider = GetComponent<CapsuleCollider2D>();
-
-        currentHP = GameManager.Instance.playerInstanceCurrentHP;
-        currentST = GameManager.Instance.playerInstanceCurrentST;
 
         attackCount = 0;
 
@@ -117,103 +106,22 @@ public class PlayerCombat : MonoBehaviour
         isAttackBuffered = false;
         animator.SetInteger("CurrentMode", (int)animConverter.currentState);
 
-        isSlashable = true;
         isDied = false;
     }
 
     void Update()
     {
         if (isDied || playerController.playerPaused || GameManager.Instance.isPaused) return;
-        if (Input.GetKeyDown(KeyCode.Mouse0))
-        {
-            if (animConverter.currentState == PlayerState.Blue)
-            {
-                if (!isAttackBuffered)
-                {
-                    anim.SetTrigger("Attack");
-                }
-            }
-            else if (animConverter.currentState == PlayerState.Yellow)
-            {
- 
- 
-                if (!isArrowLoading)
-                {
-                    anim.SetTrigger("Attack");
- 
-                }
-                    
 
-            }
-            else if (animConverter.currentState == PlayerState.Purple)
-            {
-                if (!isAttacking)
-                {
-                    anim.SetTrigger("Attack");
- 
-                }
-            }
-                else if (animConverter.currentState == PlayerState.White)
-                {
-                if (!isAttackBuffered)
-                {
-                    anim.SetTrigger("Attack");
- 
-                }
-            }
-        }
-
-        if (Input.GetKeyUp(KeyCode.Mouse0))
-        {
-            if(animConverter.currentState == PlayerState.Yellow)
-                anim.ResetTrigger("Attack");
-        }
-        
-
-        if (Input.GetKeyDown(KeyCode.Mouse1))
-        {
-            if (animConverter.currentState == PlayerState.Blue)
-                BlueSkill();
-            else if (animConverter.currentState == PlayerState.Yellow)
-            {
-                if (isArrowRainReady && !isDamaged && !playerController.isDashing && !isAttacking)
-                {
- 
-                    yellowSkillVec = playerController.lastMoveDirc;
-                    anim.SetTrigger("Skill");
-                    y_SkillAnimObject.SetActive(true);
-                }
-            }
-            else if (animConverter.currentState == PlayerState.Purple)
-            {
-                PurpleSkill();
-                anim.SetTrigger("Skill");
-            }
-        }
-        if (animConverter.currentState == PlayerState.Purple)
-        {
-            if (Input.GetKeyUp(KeyCode.Mouse1) && isCharging)
-            {
-                OnPurpleSkillReleased();
- 
-            }
-
-
-
-        }
-
-
-
-
-
+        if (Input.GetKeyDown(KeyCode.Mouse0)) CurrentMode.OnAttackPressed();
+        if (Input.GetKeyUp(KeyCode.Mouse0)) CurrentMode.OnAttackReleased();
+        if (Input.GetKeyDown(KeyCode.Mouse1)) CurrentMode.OnSkillPressed();
+        if (Input.GetKeyUp(KeyCode.Mouse1)) CurrentMode.OnSkillReleased();
 
         StaminaRecovry();
-        Vector2 direction = new Vector2(playerController.lastMoveDirc, 0).normalized;
-
-
     }
 
-    void SetLayer()
+    public void SetLayer()
     {
         if (playerController.isDashing || isDamaged || isDied)
         {
@@ -258,12 +166,12 @@ public class PlayerCombat : MonoBehaviour
 
     void AttackEnemies()
     {
-        bool isPurple = animConverter.currentState == PlayerState.Purple;
-        float damage = isPurple ? attackPower *3.5f : attackPower;
-        PooledObject effect = isPurple ? smashHitEffect : strikeEffect;
+        float damage = attackPower * CurrentMode.AttackMultiplier;
+        PooledObject effect = CurrentMode.HitEffect;
 
         rangeCheck.ForEachTarget(target => HitUtility.Hit(target, new DamageInfo(damage, 3f, transform.position), effect));
     }
+
     void OnCollisionEnter2D(Collision2D collision)
     {
         
@@ -296,7 +204,7 @@ public class PlayerCombat : MonoBehaviour
 
     public void TakeDamage(Vector2 targetPos, float damage)
     {
-        bool isSuperArmor = (animConverter.currentState == PlayerState.Purple);
+        bool isSuperArmor = CurrentMode.HasSuperArmor;
 
         isDamaged = true;
         currentHP -= damage;
@@ -316,15 +224,7 @@ public class PlayerCombat : MonoBehaviour
             isDied = true;
             gameObject.layer = 9;
 
-            if (isCharging)
-            {
-                if (purpleChargeCoroutine != null)
-                {
-                    StopCoroutine(purpleChargeCoroutine);
-                    purpleChargeCoroutine = null;
-                }
-                PurpleSkillEnd();
-            }
+            if (isCharging) purpleMode.EndSkill();
 
             playerController.PlayerDie();
         }
@@ -426,335 +326,71 @@ public class PlayerCombat : MonoBehaviour
     }
     IEnumerator ComboWaitTime()
     {
-        float waitTime;
-        if (animConverter.currentState == PlayerState.White)
-        {
-            waitTime = 0.75f;
-        }
-        else
-        {
-            waitTime = 0.6f;
-        }
-        var WaitForSeconds = new WaitForSeconds(waitTime);
         isAttackBuffered = true;
-
-        yield return WaitForSeconds;
+        yield return Wait.Seconds(CurrentMode.ComboWaitTime);
         isAttackBuffered = false;
 
     }
-    void RangeAttack()
+    
+    public bool CanUseSkill(PlayerState state)
     {
-
-        Projectile  arrow = PoolManager.Spawn(arrowPrefab, firePoint.position, transform.rotation);
-        arrow.Init(attackPower, playerController.lastMoveDirc * firePoint.right);
-        StartCoroutine(RangeAttackDelay());
-    }
-    IEnumerator RangeAttackDelay()
-    {
-        var WaitForSeconds = Wait.Seconds(0.6f);
-        isArrowLoading = true;
-        yield return WaitForSeconds;
-        isArrowLoading = false;
-
-    }
-    void BlueSkill()
-    {
-        if (isSlashable && !isDamaged && !playerController.isDashing && !isAttacking)
-        {
-            PlayerState currentState = skillCoolManager.GetCurrentState();
-            if (skillCoolManager.CanUseSkill(currentState))
-            {
-                StartCoroutine(Slashing());
-                skillCoolManager.StartCooldown(currentState);
-                StartCoroutine(SlashCoolDown(skillCoolManager.GetCooldownDuration(currentState)));
-            }
-
-        }
-
-    }
-    public void YellowSkill()
-    {
-        if (isArrowRainReady && !isDamaged && !playerController.isDashing && !isAttacking)
-        {
-            float vec = yellowSkillVec;
-            
-            PlayerState currentState = skillCoolManager.GetCurrentState();
-            if (skillCoolManager.CanUseSkill(currentState))
-            {
-                currentST -= 20;
-                StartCoroutine(ArrowRain(vec));
-                skillCoolManager.StartCooldown(currentState);
-                StartCoroutine(ArrowRainCoolDown(skillCoolManager.GetCooldownDuration(currentState)));
-
-            }
-        }
-    }
-    void YellowSkillDisabled()
-    {
-        y_SkillAnimObject.SetActive(false);
-    }
-    IEnumerator Slashing()
-    {
-        isSkillUsing = true;
-        float slashDistance = 3;
-        float slashSpeed = 150;
-        float movedDistance = 0f;
-        float originalDrag = rigid.linearDamping;
-
-        Vector2 direction = new Vector2(playerController.lastMoveDirc, 0).normalized;
-        Vector2 startPosition = transform.position;
-
-        playerController.isDashing = true;
-        gameObject.layer = 9;
- 
-        rigid.linearVelocity = Vector2.zero;
-        currentST -= 20;
-        rigid.gravityScale = 0;
-        gameObject.transform.rotation = Quaternion.Euler(0, 0, 0);
-        anim.SetTrigger("Skill");
-        rigid.linearDamping = 0;
-
-
-        yield return Wait.Seconds(0.2f);
-
-        rigid.linearVelocity = direction * slashSpeed;
-        float checkDistance = 0.7f;
-        while (movedDistance < slashDistance)
-        {
-              
-            Vector2 origin = (Vector2)transform.position + capsuleCollider.offset;
-            Vector2 size = new Vector2(capsuleCollider.size.x, 0.8f);
-
-
-            movedDistance = Vector2.Distance(startPosition, transform.position);
-            RaycastHit2D hit = Physics2D.BoxCast(origin, size, 0f,
-            direction, checkDistance, LayerMask.GetMask("Wall", "Platform", "Board"));
-
-
-
-
-
-
-
-            if (hit.collider != null)
-            {
-                Debug.Log("Wall or Platform Detacted");
-                break;
-            }
-            yield return null;
-        }
-
-        rigid.linearVelocity = Vector2.zero;
-        Vector2 endPosition = transform.position;
-        yield return Wait.Seconds(0.3f);
-        rigid.gravityScale = originalGravity;
-
-
-        rigid.linearDamping = originalDrag;
-
-
-
-        Vector2 center = (startPosition + endPosition) / 2f;
-        float distance = Vector2.Distance(startPosition, endPosition);
-        float height = 3f;
- 
-        Collider2D[] hits = Physics2D.OverlapBoxAll(center, new Vector2(distance, height), 0, LayerMask.GetMask("Enemy"));
-        
-        var dashTargets = new HashSet<IDamageable>();
-        foreach (Collider2D hit in hits)
-        {
-            if(hit.TryGetComponent(out IDamageable target) && target.IsValidTarget())
-            {
-                dashTargets.Add(target);
-            }
-        }
-
-        foreach(IDamageable target in dashTargets)
-        {
-            HitUtility.Hit(target, new DamageInfo(attackPower *2, 3f, transform.position), strikeEffect);
-            HitUtility.SpawnEffect(slashEffect, target.Position, 0.5f);
-            SoundManager.Instance.SFXPlay("hit", blueSkillHit);
-        }
- 
-
-        playerController.isDashing = false;
-        yield return Wait.Seconds(0.5f);
-        SetLayer();
-        isSkillUsing = false;
-    }
-    IEnumerator SlashCoolDown(float cool)
-    {
-
-        isSlashable = false;
-        yield return new WaitForSeconds(cool);
-        isSlashable = true;
-
+        return !isDamaged
+            && !playerController.isDashing
+            && !isAttacking
+            && currentST >= skillStaminaCost
+            && skillCoolManager.CanUseSkill(state);
     }
 
-    IEnumerator ArrowRain(float vec)
+    // 쓸 수 있으면 스태미나를 쓰고 쿨타임을 시작한다
+    public bool TryUseSkill(PlayerState state)
     {
-        
+        if (!CanUseSkill(state)) return false;
 
-        isArrowRainReady = false;
-        float launchDistance = 7f;
-        Vector2 launchPoint = new Vector2(gameObject.transform.position.x + vec * launchDistance, gameObject.transform.position.y + 2f);
-        SoundManager.Instance.SFXPlay("Y_s", y_s);
-        GameObject arrowRain = Instantiate(y_SkillPrefab, launchPoint, transform.rotation);
-        arrowRain.GetComponent<YellowSkill>().Init(attackPower, 0.15f);
-        yield return null;
+        currentST -= skillStaminaCost;
+        skillCoolManager.StartCooldown(state);
+        return true;
     }
-    IEnumerator ArrowRainCoolDown(float cool)
+    public void SetStats(float maxHP, float maxST, float attack)
     {
-        isArrowRainReady = false;
-
-        yield return new WaitForSeconds(cool);
-        isArrowRainReady = true;
+        playerMaxHP = maxHP;
+        playerMaxST = maxST;
+        attackPower = attack;
     }
-
-    void PurpleSkill()
+    public void LoadStats(float maxHP, float maxST, float hp, float st, float attack)
     {
-        if (isSamshingReady && !isDamaged && !playerController.isDashing && !isAttacking)
-        {
-            PlayerState currentState = skillCoolManager.GetCurrentState();
-            if (skillCoolManager.CanUseSkill(currentState))
-            {
-                currentST -= 20;
-                isCharging = true;
-                purpleChargeStartTime = Time.time;
-                purpleChargeCoroutine = StartCoroutine(PurpleSkillCorutine()); 
-                
-                ShakeCam(0.25f);
-
-                isSkillUsing = true;
-
-                skillCoolManager.StartCooldown(currentState);
-                StartCoroutine(PurpleSkillCooldown(skillCoolManager.GetCooldownDuration(currentState)));
-            }
-        }
+        SetStats(maxHP, maxST, attack);
+        currentHP = hp;
+        currentST = st;
     }
 
-
-    void OnPurpleSkillReleased()
+    public void Heal(float amount)
     {
-        isCharging = false;
-        anim.SetBool("isCharging", false);
-        StopCoroutine(purpleChargeCoroutine); 
-        StopShake();
-        purpleEffect.SetActive(false);
-
- 
-        float chargedTime = Time.time - purpleChargeStartTime;
-        int damageValue = 0;
-        if (chargedTime >= fullChargeThreshold)
-        {
-            damageValue = 2;
-        }
-        else if (chargedTime >= fullChargeThreshold / 2)
-        {
-            damageValue = 1;
-        }
-        else
-        {
-            damageValue = 0; 
-        }
-        anim.SetInteger("chargingProcess", chargingProcess);
-
- 
-        skillRangeCheck.processCheck(damageValue);
-        SkillDamagePerTime(damageValue);
-
-        isSkillUsing = false;
-
- 
-        skillRangeCheck.ClearTargets();
-
-        skillRangeCheck.processCheck(0);
+        currentHP = Mathf.Min(currentHP + amount, playerMaxHP);
     }
 
-
-    IEnumerator PurpleSkillCooldown(float cool)
+    public void RestoreAll()
     {
-
-        isSamshingReady = false;
-        yield return new WaitForSeconds(cool);
-        isSamshingReady = true;
+        currentHP = playerMaxHP;
+        currentST = playerMaxST;
     }
 
-    IEnumerator PurpleSkillCorutine()
+    // 스태미나가 충분하면 쓰고 true, 부족하면 그대로 두고 false
+    public bool TryUseStamina(float amount)
     {
+        if (currentST < amount) return false;
 
-        skillRangeCheck.processCheck(1); 
-        anim.SetBool("isCharging", true);
-
-        while (isCharging)
-        {
-            float elapsedTime = Time.time - purpleChargeStartTime;
-            anim.SetFloat("chargingTime", elapsedTime);
-
-            if (elapsedTime >= fullChargeThreshold)
-            {
-                if (chargingProcess != 2)
-                {
-                    ShakeCam(1);
-                    chargingProcess = 2;
-                }
-            }
-            else if (elapsedTime >= fullChargeThreshold / 2)
-            {
-                if (chargingProcess != 1)
-                {
-                    chargingProcess = 1;
-                }
-            }
-            else
-            {
-                if (chargingProcess != 0)
-                {
-                    chargingProcess = 0;
-                }
-            }
-            yield return null;
-        }
-    }
-    void SkillDamagePerTime(int value)
-    {
-        float multiplier = value == 2 ? 8f : value == 1 ? 4f : 0f;
-
-        skillRangeCheck.ForEachTarget( target =>
-        {
-            if(multiplier > 0f)
-            {
-                HitUtility.Hit(target, new DamageInfo(attackPower * multiplier, 20f, transform.position), smashHitEffect);
-            }
-            else
-            {
-                HitUtility.SpawnEffect(smashHitEffect, target.Position);
-            }
-        });
+        currentST -= amount;
+        return true;
     }
 
+    // 애니메이션 이벤트가 이름으로 부르는 함수들. 이름을 바꾸거나 지우면 안 된다
+    void RangeAttack() => yellowMode.ShootArrow();
+    public void YellowSkill() => yellowMode.LaunchArrowRain();
+    void PurpleSkillEnd() => purpleMode.EndSkill();
+    void PurpleEffectToggle(int i) => purpleEffect.SetActive(i == 0);
 
-
-    void PurpleSkillEnd()
-    {
-        isCharging = false;
-        anim.SetFloat("chargingTime", 0);
-        anim.SetBool("isCharging", false);
-        purpleEffect.SetActive(false);
-        chargingProcess = 0;
-        skillRangeCheck.processCheck(0);
-        StopShake();
-    }
-    void PurpleFullSkil()
-    {
-        anim.SetFloat("chargingTime", 0);
-    }
-    void PurpleEffectToggle(int i)
-    {
-        bool toggle;
-        toggle = i == 0 ? true : false;
-        purpleEffect.SetActive(toggle);
-    }
+    void PurpleSkill() { }
+    void SkillDamagePerTime(int value) { }
 
     public void AttackBool(int value)
     {
@@ -769,11 +405,11 @@ public class PlayerCombat : MonoBehaviour
         isSkillUsing = value == 0 ? true : false;
 
     }
-    void ShakeCam(float a)
+    public void ShakeCam(float a)
     {
         cameraController.ShakeCamera(a, 1f);
     }
-    void StopShake()
+    public void StopShake()
     {
         cameraController.StopShake();
     }
