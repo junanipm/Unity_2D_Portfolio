@@ -18712,10 +18712,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 45680694cd6e93146993774a227ddbd8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bossCleared01: 0
-  bossCleared02: 0
-  bossCleared03: 0
-  clearedBossesCount: 0
   isPaused: 0
   isToolTipOn: 0
   menuUI: {fileID: 0}
@@ -18726,6 +18722,7 @@ MonoBehaviour:
   playerInstanceMaxST: 0
   playerInstanceCurrentHP: 0
   playerInstanceCurrentST: 0
+  playerInstanceAttackPower: 0
   fadeDuration: 0
   fadeImage: {fileID: 0}
   manualSet: {fileID: 0}
@@ -20205,10 +20202,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 45680694cd6e93146993774a227ddbd8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bossCleared01: 0
-  bossCleared02: 0
-  bossCleared03: 0
-  clearedBossesCount: 0
   isPaused: 0
   isToolTipOn: 0
   menuUI: {fileID: 1030479445}
@@ -20219,6 +20212,7 @@ MonoBehaviour:
   playerInstanceMaxST: 0
   playerInstanceCurrentHP: 0
   playerInstanceCurrentST: 0
+  playerInstanceAttackPower: 0
   fadeDuration: 0
   fadeImage: {fileID: 0}
   manualSet: {fileID: 0}
@@ -20249,7 +20243,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93647cfcb5d24d64a93dcf4842895569, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  mixer: {fileID: 0}
+  mixer: {fileID: 24100000, guid: bb2f6204de49e244c860943f06164886, type: 2}
   bgMusic: {fileID: 0}
   bgList: []
 --- !u!114 &2082654267 stripped
