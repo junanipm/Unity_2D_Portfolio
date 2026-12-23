@@ -1,10 +1,12 @@
 public abstract class CombatMode
 {
     protected readonly PlayerCombat player;
-    
+    protected readonly PlayerController controller;
+
     protected CombatMode(PlayerCombat player)
     {
         this.player = player;
+        controller = player.GetComponent<PlayerController>();
     }
 
     public virtual float AttackMultiplier => 1f;
@@ -18,7 +20,7 @@ public abstract class CombatMode
         if (CanAttack) player.anim.SetTrigger("Attack");
     }
 
-    public virtual void OnAttackReleased() {}
-    public virtual void OnSkillPressed() {}
-    public virtual void OnSkillReleased() {}
+    public virtual void OnAttackReleased() { }
+    public virtual void OnSkillPressed() { }
+    public virtual void OnSkillReleased() { }
 }
