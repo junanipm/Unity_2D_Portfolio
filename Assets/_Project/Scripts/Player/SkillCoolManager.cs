@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class SkillCoolManager : MonoBehaviour
 {
-    private AnimatorConverter animConverter;
+
     
     private readonly Dictionary<PlayerState, float> durations = new Dictionary<PlayerState, float>()
     {
@@ -16,13 +16,7 @@ public class SkillCoolManager : MonoBehaviour
 
     private readonly Dictionary<PlayerState, float> readyTimes = new Dictionary<PlayerState, float>();
 
-    void Awake()
-    {
-        animConverter = GameObject.FindGameObjectWithTag("Player").GetComponent<AnimatorConverter>();
-    }
-    
-    public PlayerState GetCurrentState() => animConverter.currentState;
-    
+
     public bool CanUseSkill(PlayerState state) => GetRemaining(state) <= 0f;
 
     public void StartCooldown(PlayerState state)

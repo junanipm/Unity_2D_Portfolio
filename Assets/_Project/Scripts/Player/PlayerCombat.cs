@@ -20,7 +20,7 @@ public class PlayerCombat : MonoBehaviour
     public float currentST;
     public float stPerSec = 5;
     public float attackPower = 10;
-
+    [SerializeField] private float skillStaminaCost = 20f;
 
 
     private bool isAttackBuffered;
@@ -173,7 +173,7 @@ public class PlayerCombat : MonoBehaviour
                 BlueSkill();
             else if (animConverter.currentState == PlayerState.Yellow)
             {
-                if (skillCoolManager.CanUseSkill(PlayerState.Yellow) && !isDamaged && !playerController.isDashing && !isAttacking)
+                if (CanUseSkill(PlayerState.Yellow))
                 {
  
                     yellowSkillVec = playerController.lastMoveDirc;
@@ -184,7 +184,7 @@ public class PlayerCombat : MonoBehaviour
             else if (animConverter.currentState == PlayerState.Purple)
             {
                 PurpleSkill();
-                anim.SetTrigger("Skill");
+
             }
         }
         if (animConverter.currentState == PlayerState.Purple)
@@ -454,34 +454,37 @@ public class PlayerCombat : MonoBehaviour
         isArrowLoading = false;
 
     }
+    bool CanUseSkill(PlayerState state)
+    {
+        return !isDamaged
+            && !playerController.isDashing
+            && !isAttacking
+            && currentST >= skillStaminaCost
+            && skillCoolManager.CanUseSkill(state);
+    }
+
+    // 쓸 수 있으면 스태미나를 쓰고 쿨타임을 시작한다
+    bool TryUseSkill(PlayerState state)
+    {
+        if (!CanUseSkill(state)) return false;
+
+        currentST -= skillStaminaCost;
+        skillCoolManager.StartCooldown(state);
+        return true;
+    }
+
     void BlueSkill()
     {
-        if (!isDamaged && !playerController.isDashing && !isAttacking)
-        {
-            PlayerState currentState = skillCoolManager.GetCurrentState();
-            if (skillCoolManager.CanUseSkill(currentState))
-            {
-                StartCoroutine(Slashing());
-                skillCoolManager.StartCooldown(currentState);
-            }
+        if (!TryUseSkill(PlayerState.Blue)) return;
 
-        }
-
+        StartCoroutine(Slashing());
     }
+
     public void YellowSkill()
     {
-        if (!isDamaged && !playerController.isDashing && !isAttacking)
-        {
-            float vec = yellowSkillVec;
-            
-            PlayerState currentState = skillCoolManager.GetCurrentState();
-            if (skillCoolManager.CanUseSkill(currentState))
-            {
-                currentST -= 20;
-                StartCoroutine(ArrowRain(vec));
-                skillCoolManager.StartCooldown(currentState);
-            }
-        }
+        if (!TryUseSkill(PlayerState.Yellow)) return;
+
+        StartCoroutine(ArrowRain(yellowSkillVec));
     }
     void YellowSkillDisabled()
     {
@@ -502,7 +505,6 @@ public class PlayerCombat : MonoBehaviour
         gameObject.layer = 9;
  
         rigid.linearVelocity = Vector2.zero;
-        currentST -= 20;
         rigid.gravityScale = 0;
         gameObject.transform.rotation = Quaternion.Euler(0, 0, 0);
         anim.SetTrigger("Skill");
@@ -589,23 +591,14 @@ public class PlayerCombat : MonoBehaviour
 
     void PurpleSkill()
     {
-        if (!isDamaged && !playerController.isDashing && !isAttacking)
-        {
-            PlayerState currentState = skillCoolManager.GetCurrentState();
-            if (skillCoolManager.CanUseSkill(currentState))
-            {
-                currentST -= 20;
-                isCharging = true;
-                purpleChargeStartTime = Time.time;
-                purpleChargeCoroutine = StartCoroutine(PurpleSkillCorutine()); 
-                
-                ShakeCam(0.25f);
+        if (!TryUseSkill(PlayerState.Purple)) return;
 
-                isSkillUsing = true;
-
-                skillCoolManager.StartCooldown(currentState);
-            }
-        }
+        isCharging = true;
+        isSkillUsing = true;
+        purpleChargeStartTime = Time.time;
+        purpleChargeCoroutine = StartCoroutine(PurpleSkillCorutine());
+        ShakeCam(0.25f);
+        anim.SetTrigger("Skill");
     }
 
 
