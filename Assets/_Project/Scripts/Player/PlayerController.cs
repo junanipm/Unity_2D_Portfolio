@@ -11,14 +11,11 @@ using UnityEngine.EventSystems;
 public class PlayerController : MonoBehaviour
 {
     [Header("플레이어 스테이터스 조절")]
-    public float maxSpeed;
+
     public float walkSpeed = 3;
 
     public float jumpForce = 20f;
     public int jumpCount = 0;
-    public float dropDuration = 0.5f;
-    public float downForce = 100f;
-    private bool isDropping = false;
 
     public float dashCoolDown = 0.9f;
  
@@ -32,15 +29,10 @@ public class PlayerController : MonoBehaviour
     public float lastMoveDirc = 1f;
 
 
-    private bool isWalking = true;
  
     public bool isDashing = false;
     public bool playerPaused = false;
     private bool isDashAble = true;
-
- 
- 
- 
 
     private Collider2D currentBoard = null;
     CapsuleCollider2D playerCollider;
@@ -93,83 +85,47 @@ public class PlayerController : MonoBehaviour
 
     }
 
+    private MoveLock GetLocks()
+    {
+        MoveLock locks = MoveLock.None;
+
+        if (playerPaused) locks |= MoveLock.Paused;
+        if (playerCombat.isDied) locks |= MoveLock.Dead;
+        if (playerCombat.isAttacking) locks |= MoveLock.Attacking;
+        if (playerCombat.isKnockedBack) locks |= MoveLock.Knockback;
+        if (isDashing) locks |= MoveLock.Dashing;
+        if (playerCombat.isSkillUsing) locks |= MoveLock.Skill;
+        if (animCon.converting) locks |= MoveLock.Converting;
+
+        return locks;
+    }
+
+    // mask에 적은 이유 중 하나라도 걸려 있는지
+    private static bool Has(MoveLock locks, MoveLock mask) => (locks & mask) != 0;
+
     private void FixedUpdate()
     {
-        float moveDirection = 0;
-        if (playerPaused)
+        MoveLock locks = GetLocks();
+
+        if (Has(locks, MoveLock.Paused))
         {
             rigid.linearVelocity = new Vector2(0, rigid.linearVelocity.y);
-
             playerCollider.sharedMaterial = groundedMat;
             return;
         }
 
-        if (playerCombat.isDied || playerCombat.isAttacking)
+        // 공격, 넉백, 대시, 스킬은 속도를 각자 정하므로 건드리지 않는다
+        if (Has(locks, MoveLock.Dead | MoveLock.Attacking | MoveLock.Knockback | MoveLock.Dashing | MoveLock.Skill)) return;
+
+        if (Has(locks, MoveLock.Converting))
         {
+            rigid.linearVelocity = Vector2.zero;
             return;
         }
 
-
-
-        if (playerCombat.isKnockedBack || isDashing || animCon.converting || playerCombat.isSkillUsing)
-        {
-            if (playerCombat.isKnockedBack || isDashing || playerCombat.isSkillUsing)
-                return;
-            else if (animCon.converting)
-            {
-                rigid.linearVelocity = Vector2.zero;
-                return;
-            }
-        }
-
-
-
-
-        bool isA_Pressed = Input.GetKey(KeyCode.A);
-        bool isD_Pressed = Input.GetKey(KeyCode.D);
-
- 
-        if (isA_Pressed && isD_Pressed) 
-        {
-            isWalking = false;
-            moveDirection = 0;
-            animator.SetBool("isWalking", false);
-        }
-        else if (isA_Pressed) 
-        {
-            isWalking = true;
-            moveDirection = -1;
-            animator.SetBool("isWalking", true);
-        }
-        else if (isD_Pressed) 
-        {
-            isWalking = true;
-            moveDirection = 1;
-            animator.SetBool("isWalking", true);
-        }
-        else 
-        {
-            isWalking = false;
-            moveDirection = 0;
-            animator.SetBool("isWalking", false);
-        }
-        
-
- 
-            float speed = walkSpeed;
-
- 
- 
-        rigid.linearVelocity = new Vector2(moveDirection * speed, rigid.linearVelocity.y);
-
-
- 
-        if (rigid.linearVelocity.x > maxSpeed)
-            rigid.linearVelocity = new Vector2(maxSpeed, rigid.linearVelocity.y);
-        else if (rigid.linearVelocity.x < -maxSpeed)
-            rigid.linearVelocity = new Vector2(-maxSpeed, rigid.linearVelocity.y);
-
-
+        float moveDirection = Input.GetAxisRaw("Horizontal");
+        animator.SetBool("isWalking", moveDirection != 0);
+        rigid.linearVelocity = new Vector2(moveDirection * walkSpeed, rigid.linearVelocity.y);
     }
 
 
@@ -179,34 +135,20 @@ public class PlayerController : MonoBehaviour
     private void Update()
     {
 
-        if (playerCombat.isDied || animCon.converting || playerPaused)
-        {
+        MoveLock locks = GetLocks();
 
-            return;
-        }
-        if (isDashing || playerCombat.isAttacking)
+        if (Has(locks, MoveLock.Paused | MoveLock.Dead | MoveLock.Converting)) return;
+
+        if (Has(locks, MoveLock.Dashing | MoveLock.Attacking))
         {
             playerCollider.sharedMaterial = groundedMat;
             animator.SetBool("isWalking", false);
             return;
         }
-        if (isDashing)
-        {
-            backLight.gameObject.SetActive(false);
-            shadow.gameObject.SetActive(false);
 
-        }
-        else if (currentSceneName == "Stage07")
-        {
- 
+        if (currentSceneName != "Stage07") backLight.gameObject.SetActive(true);
 
- 
-        }
-        else
-        {
-            backLight.gameObject.SetActive(true);
-        }
-        if (Input.GetKeyDown(KeyCode.Space) && !Input.GetKey(KeyCode.S) && !playerCombat.isSkillUsing) 
+        if (Input.GetKeyDown(KeyCode.Space) && !Input.GetKey(KeyCode.S) && !Has(locks, MoveLock.Skill)) 
         {
 
             if (jumpCount == 0)
@@ -243,7 +185,7 @@ public class PlayerController : MonoBehaviour
 
         if (Input.GetButton("Horizontal"))
         {
-            if (playerCombat.isSkillUsing) return;
+            if (Has(locks, MoveLock.Skill)) return;
 
             if (!isDashing)
             {
@@ -298,12 +240,9 @@ public class PlayerController : MonoBehaviour
 
 
         if (Input.GetKeyUp(KeyCode.A) || Input.GetKeyUp(KeyCode.D))
-        {
-
- 
+        { 
             animator.SetBool("isWalking", false);
 
-            isWalking = false;
  
             gameObject.transform.rotation = Quaternion.Euler(0, 0, 0);
         }
