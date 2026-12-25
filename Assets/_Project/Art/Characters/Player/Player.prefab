@@ -856,25 +856,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b508c57509f1a1c40b4fec2d9c7eb748, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  BlueAnim: {fileID: 9100000, guid: e410d1f8e820a644aac027717d4a272a, type: 2}
-  YellowAnim: {fileID: 22100000, guid: 4daf93749eef713428585d428147d3d8, type: 2}
-  PurpleAnim: {fileID: 22100000, guid: de97d10f8d0490d48a9905d9f7ef3491, type: 2}
-  WhiteAnim: {fileID: 22100000, guid: 0367f7b1229dadc4d8619168c795fe55, type: 2}
+  modes:
+  - {fileID: 11400000, guid: 18d2c523b43ae32419f59bddd17ad05c, type: 2}
+  - {fileID: 11400000, guid: f5e8a3ffc3b83fa46bfd9564ccd6b5b4, type: 2}
+  - {fileID: 11400000, guid: 4ba05fb3991a68049b07ff3bec56613d, type: 2}
+  - {fileID: 11400000, guid: 8d2076850327ad240a7027e94f6f3c17, type: 2}
   animator: {fileID: 0}
   changeAnimator: {fileID: 4909510508324457263}
   converting: 0
-  blueMat: {fileID: 2100000, guid: d8398ec0fcb061d4db470f23f23af8de, type: 2}
-  purpleMat: {fileID: 2100000, guid: 3356f30ab515f114dbc1a929c1ebac1d, type: 2}
-  yellowMat: {fileID: 2100000, guid: 843f18f7a2a972e46846b449c361b192, type: 2}
-  whiteMat: {fileID: 2100000, guid: 71dfd76774bab2843b9d4a3104130789, type: 2}
   trailObj: {fileID: 2736232508830639156}
   trail: {fileID: 0}
-  emiMat:
-  - {fileID: 2100000, guid: ad151564bb925a44e970afaeb9ac1e73, type: 2}
-  - {fileID: 2100000, guid: f94aa96f13b0b274b949d738a4751a98, type: 2}
-  - {fileID: 2100000, guid: 735514636c0dcf74d9031e63f1e9b755, type: 2}
-  - {fileID: 2100000, guid: 3c66ed843e52f8e4e86d959d3ac8eeb1, type: 2}
-  changeMaterial: {fileID: 2100000, guid: 34665e943565f994cb94bbbebda9f260, type: 2}
 --- !u!114 &1621221797418256819
 MonoBehaviour:
   m_ObjectHideFlags: 0

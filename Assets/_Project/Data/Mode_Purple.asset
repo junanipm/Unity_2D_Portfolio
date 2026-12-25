@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e5b100ba9e6dc843bcb94812917e660, type: 3}
+  m_Name: Mode_Purple
+  m_EditorClassIdentifier: 
+  state: 3
+  animator: {fileID: 22100000, guid: de97d10f8d0490d48a9905d9f7ef3491, type: 2}
+  emissionMaterial: {fileID: 2100000, guid: 735514636c0dcf74d9031e63f1e9b755, type: 2}
+  trailMaterial: {fileID: 2100000, guid: 3356f30ab515f114dbc1a929c1ebac1d, type: 2}
+  trailPosition: {x: -0.021, y: 0.189, z: 0}
+  changeTrigger: ToPurple
+  changeColor: {r: 0.6666667, g: 0.13725491, b: 1, a: 1}
+  icon: {fileID: 21300000, guid: 54cebbc657941d948a587061b5be1bb6, type: 3}
+  stateFrame: {fileID: 21300000, guid: ff54314f62c48cf42a123b8f70dfb486, type: 3}
+  skillFrame: {fileID: 21300000, guid: 6c524d11e326e274fb74853ba4162d6d, type: 3}
+  staminaBar: {fileID: 21300000, guid: a17bd765f3a4a4e48aa3a57cc5b31cf8, type: 3}
+  skillIcon: {fileID: 21300000, guid: 68febd702ba2b6a499bcdb6058e8fac2, type: 3}
+  skillIconSize: {x: 63, y: 64}
+  skillIconOffset: {x: 0, y: 0}
+  attackSize: {x: 4.7, y: 1.4}
+  attackOffset: {x: 2, y: 0.5}
+  skillCooldown: 5

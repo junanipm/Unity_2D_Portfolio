@@ -24,13 +24,10 @@ public class AnimatorConverter : MonoBehaviour
     
 
 
-    [Header("애니메이터")]
+    [Header("모드 데이터")]
+    [SerializeField] private PlayerModeData[] modes;
 
-    public RuntimeAnimatorController BlueAnim;
-    public RuntimeAnimatorController YellowAnim;
-    public RuntimeAnimatorController PurpleAnim;
-    public RuntimeAnimatorController WhiteAnim;
-    
+    [Header("애니메이터")]
     public Animator animator;
     public Animator changeAnimator;
     PlayerController playerController;
@@ -39,22 +36,17 @@ public class AnimatorConverter : MonoBehaviour
     public bool converting = false;
 
     [Header("트레일 렌더러")]
-    public Material blueMat;
-    public Material purpleMat;
-    public Material yellowMat;
-    public Material whiteMat;
     public GameObject trailObj;
     public TrailRenderer trail;
 
-    [Header("이미션 메테리얼")]
-    public Material [] emiMat;
     SpriteRenderer spriteRenderer;
 
-    public Material changeMaterial;
+    private Material changeMaterial;
 
     UIManager uIManager;
 
-    string triggerNamePerColor = "";
+    private PlayerModeData currentMode;
+    private RangeCheck rangeCheck;
     void Awake()
     {
         animator = GetComponent<Animator>();
@@ -64,6 +56,8 @@ public class AnimatorConverter : MonoBehaviour
         spriteRenderer = GetComponent<SpriteRenderer>();
         playerCombat = GetComponent<PlayerCombat>();
         changeAnimator = transform.Find("Effect").GetComponent<Animator>();
+        changeMaterial = changeAnimator.GetComponent<SpriteRenderer>().material;
+        rangeCheck = GetComponentInChildren<RangeCheck>();
 
         uIManager = GameObject.Find("GameManager").GetComponent<UIManager>();
         
@@ -78,8 +72,6 @@ public class AnimatorConverter : MonoBehaviour
         else if (GameManager.Instance != null)
         {
             currentState = GameManager.Instance.LoadPlayerState();
-
-            
         }
 
         else
@@ -96,7 +88,7 @@ public class AnimatorConverter : MonoBehaviour
 
         ApplyState(currentState);
 
-        uIManager.UpdateStateIcons(currentState, leftState, rightState);
+        UpdateIcons();
 
         
         animator.SetInteger("CurrentMode", (int)currentState);
@@ -122,8 +114,7 @@ public class AnimatorConverter : MonoBehaviour
             currentState = PlayerState.Blue;
             SetupNeighbors(currentState);
             ApplyState(currentState);
-            uIManager.UpdateStateIcons(currentState, leftState, rightState);
-            uIManager.SetCurrentPlayerState(PlayerState.Blue);
+            UpdateIcons();
            
             GameManager.Instance.SavePlayerState(currentState);
             animator.SetInteger("CurrentMode", 1);
@@ -131,16 +122,12 @@ public class AnimatorConverter : MonoBehaviour
         else if (bossIndex == 2)
         {
             SetupNeighbors(currentState);
-            uIManager.UpdateStateIcons(currentState, leftState, rightState);
-
-            
+            UpdateIcons();
         }
         else if (bossIndex == 3)
         {
             SetupNeighbors(currentState);
-            uIManager.UpdateStateIcons(currentState, leftState, rightState);
-
-            
+            UpdateIcons();
         }
     }
 
@@ -174,19 +161,17 @@ public class AnimatorConverter : MonoBehaviour
         {
             PlayerState temp = currentState;
             currentState = leftState;
-            uIManager.currentState = leftState;
             leftState = temp;
         }
         else if(rightState == targetState)
         {
             PlayerState temp = currentState;
             currentState = rightState;
-            uIManager.currentState = rightState;
             rightState = temp;
         }
         ApplyState(currentState);
-        uIManager.UpdateStateIcons(currentState, leftState, rightState);
-        changeAnimator.SetTrigger(triggerNamePerColor);
+        UpdateIcons();
+        changeAnimator.SetTrigger(currentMode.changeTrigger);
         GameManager.Instance.SavePlayerState(currentState);
     }
 
@@ -211,67 +196,27 @@ public class AnimatorConverter : MonoBehaviour
                 break;
         }
     }
-
+    void UpdateIcons() => uIManager.UpdateStateIcons(FindMode(currentState), FindMode(leftState), FindMode(rightState));
     void ApplyState(PlayerState state)
     {
-        RuntimeAnimatorController selectedAnim = null;        
-        Material trailMat = null;
-        Material emissionMat = null;
-        Vector3 trailPos = Vector3.zero;
-        
+        currentMode = FindMode(state);
 
-        switch (state)
-        {
-            case PlayerState.Blue:
-                selectedAnim = BlueAnim;
-                trailMat = blueMat;
-                emissionMat = emiMat[0];
-                triggerNamePerColor = "ToBlue";
-                ColorUtility.TryParseHtmlString("#416AF1", out Color blueColor);
-                changeMaterial.SetColor("_Color", blueColor);
-                trailPos = new Vector3(-0.036f, 0.291f, 0);
-                break;
-            case PlayerState.Yellow:
-                selectedAnim = YellowAnim;
-                trailMat = yellowMat;
-                emissionMat = emiMat[1];
-                triggerNamePerColor = "ToYellow";
-                ColorUtility.TryParseHtmlString("#F1EC41", out Color yellowColor);
-                changeMaterial.SetColor("_Color", yellowColor);
-                trailPos = new Vector3(-0.036f, 0.309f, 0);
-                break;
-            case PlayerState.Purple:
-                selectedAnim = PurpleAnim;
-                trailMat = purpleMat;
-                emissionMat = emiMat[2];
-                triggerNamePerColor = "ToPurple";
-                ColorUtility.TryParseHtmlString("#AA23FF", out Color purpleColor);
-                changeMaterial.SetColor("_Color", purpleColor);
-                trailPos = new Vector3(-0.021f, 0.189f, 0);
-                break;
-                
-            case PlayerState.White:
-                selectedAnim = WhiteAnim ?? selectedAnim;
-                trailMat = whiteMat ?? trailMat;
-                if (emiMat != null && emiMat.Length > 3 && emiMat[3] != null)
-                    emissionMat = emiMat[3];
-
-                triggerNamePerColor = "ToWhite";
-
-                if (ColorUtility.TryParseHtmlString("#FFFFFF", out var whiteColor) && changeMaterial != null)
-                    changeMaterial.SetColor("_Color", whiteColor);
-
-                
-                trailPos = new Vector3(-0.03f, 0.25f, 0);
-                break;
-        }
-
-        animator.runtimeAnimatorController = selectedAnim;
+        animator.runtimeAnimatorController = currentMode.animator;
         animator.SetInteger("CurrentMode", (int)state);
-        spriteRenderer.material = emissionMat;
-        trail.material = trailMat;
-        trailObj.transform.localPosition = trailPos;
-        
+        spriteRenderer.material = currentMode.emissionMaterial;
+        trail.material = currentMode.trailMaterial;
+        trailObj.transform.localPosition = currentMode.trailPosition;
+        changeMaterial.SetColor("_Color", currentMode.changeColor);
+        rangeCheck.SetArea(currentMode.attackSize, currentMode.attackOffset);
+    }
+
+    public PlayerModeData FindMode(PlayerState state)
+    {
+        foreach (PlayerModeData mode in modes)
+            if (mode.state == state) return mode;
+
+        Debug.LogError($"{state} 모드 데이터가 없습니다. Player 프리팹의 Modes를 확인하세요.");
+        return null;
     }
 
     IEnumerator ConvertTime(float delay)

@@ -5,10 +5,8 @@ using UnityEngine;
 public class RangeCheck : MonoBehaviour
 {
     protected BoxCollider2D boxCollider2D;
-    protected AnimatorConverter animConverter;
-    protected virtual void Start()
+    protected virtual void Awake()
     {
-        animConverter = GetComponentInParent<AnimatorConverter>();
         boxCollider2D = GetComponent<BoxCollider2D>();
     }
     
@@ -26,22 +24,10 @@ public class RangeCheck : MonoBehaviour
     }
 
 
-    protected virtual void Update()
+    public void SetArea(Vector2 size, Vector2 offset)
     {
-        colliderPerMode(animConverter.currentState);
-    }
-    void colliderPerMode(PlayerState playerState)
-    {
-        if((int)playerState == 1)
-        {
-            boxCollider2D.size = new Vector2(3.12f, 1.4f);
-            boxCollider2D.offset = new Vector2(0.46f, 0.8f);
-        }
-        else if((int)playerState == 3)
-        {
-            boxCollider2D.size = new Vector2(4.7f, 1.4f);
-            boxCollider2D.offset = new Vector2(2f, 0.5f);
-        }
+        boxCollider2D.size = size;
+        boxCollider2D.offset = offset;
     }
 
     protected void AddTarget(Collider2D other)
