@@ -114,12 +114,12 @@ public class NPCText : TextChanger
                 }
 
 
-                uiManager.potionUnlock();
+                GameManager.Instance.Potions.Unlock(); 
 
             }
             else if (sceneName == "Stage08")
             {
-                uiManager.PotionCharging(3);
+                GameManager.Instance.Potions.Refill();
                 PlayerCombat playerCombat = playerController.gameObject.GetComponent<PlayerCombat>();
                 playerCombat.RestoreAll();
                 Debug.Log("포션");

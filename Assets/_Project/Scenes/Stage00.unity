@@ -5459,20 +5459,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 45680694cd6e93146993774a227ddbd8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bossCleared01: 0
-  bossCleared02: 0
-  bossCleared03: 0
-  clearedBossesCount: 0
   isPaused: 0
   isToolTipOn: 0
   menuUI: {fileID: 614208615}
   savedState: 0
-  currentPotionMax: 0
-  currentPotion: 0
   playerInstanceMaxHP: 100
   playerInstanceMaxST: 100
   playerInstanceCurrentHP: 0
   playerInstanceCurrentST: 0
+  playerInstanceAttackPower: 0
   fadeDuration: 0
   fadeImage: {fileID: 0}
   manualSet: {fileID: 0}
@@ -7149,17 +7144,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d3c488272aa1b984cbd6c3680a71b45f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxSpeed: 12
   walkSpeed: 8
   jumpForce: 200
   jumpCount: 0
-  dropDuration: 0.5
-  downForce: 100
   dashCoolDown: 3
   originalGravity: 8
   lastMoveDirc: 1
   isDashing: 0
-  playerPaused: 0
   backLight: {fileID: 0}
   shadow: {fileID: 0}
   uiManager: {fileID: 0}
@@ -7167,6 +7158,9 @@ MonoBehaviour:
   dashClip: {fileID: 0}
   groundedMat: {fileID: 0}
   slipperyMat: {fileID: 0}
+  platformLayer:
+    serializedVersion: 2
+    m_Bits: 0
   groundLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -7341,16 +7335,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   anim: {fileID: 0}
-  playerMaxHP: 100
-  currentHP: 0
-  playerMaxST: 50
-  currentST: 0
+  <playerMaxHP>k__BackingField: 100
+  <currentHP>k__BackingField: 0
+  <playerMaxST>k__BackingField: 50
+  <currentST>k__BackingField: 0
+  <attackPower>k__BackingField: 10
   stPerSec: 0
-  attackPower: 10
+  skillStaminaCost: 20
   isAttacking: 0
   rangeCheck: {fileID: 0}
   skillRangeCheck: {fileID: 0}
-  slashCoolTime: 3
   strikeEffect: {fileID: 0}
   slashEffect: {fileID: 0}
   isSkillUsing: 0
@@ -7366,6 +7360,7 @@ MonoBehaviour:
   originalGravity: 8
   blueSkillHit: {fileID: 0}
   y_s: {fileID: 0}
+  healClip: {fileID: 0}
 --- !u!1 &949502231
 GameObject:
   m_ObjectHideFlags: 0
@@ -9249,7 +9244,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   nextScene: Stage01
   portalSlider: {fileID: 1005969015}
-  sceneMover: {fileID: 1247013453}
   interUI: {fileID: 1972540273}
   playerOnPortal: 0
   audioClip: {fileID: 0}

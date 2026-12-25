@@ -8,11 +8,39 @@ public class PlayerCombat : MonoBehaviour
 
     public Animator anim;
  
-    [field: SerializeField] public float playerMaxHP { get; private set; } = 100;
-    [field: SerializeField] public float currentHP { get; private set; }
+        [field: SerializeField] public float playerMaxHP { get; private set; } = 100;
     [field: SerializeField] public float playerMaxST { get; private set; } = 50;
-    [field: SerializeField] public float currentST { get; private set; }
     [field: SerializeField] public float attackPower { get; private set; } = 10;
+
+    [SerializeField] private float _currentHP;
+    [SerializeField] private float _currentST;
+
+    // 값이 바뀌면 UI에 알린다
+    public event System.Action HPChanged;
+    public event System.Action STChanged;
+
+    public float currentHP
+    {
+        get => _currentHP;
+        private set
+        {
+            if (_currentHP == value) return;
+            _currentHP = value;
+            HPChanged?.Invoke();
+        }
+    }
+
+    public float currentST
+    {
+        get => _currentST;
+        private set
+        {
+            if (_currentST == value) return;
+            _currentST = value;
+            STChanged?.Invoke();
+        }
+    }
+    
     public float stPerSec = 5;
     [SerializeField] private float skillStaminaCost = 20f;
 
@@ -70,7 +98,8 @@ public class PlayerCombat : MonoBehaviour
     public float originalGravity = 8;
     public AudioClip blueSkillHit;
     public AudioClip y_s;
-    
+    public AudioClip healClip;
+    private const float PotionHealAmount = 40f;
     
     void Awake()
     {
@@ -117,6 +146,7 @@ public class PlayerCombat : MonoBehaviour
         if (Input.GetKeyUp(KeyCode.Mouse0)) CurrentMode.OnAttackReleased();
         if (Input.GetKeyDown(KeyCode.Mouse1)) CurrentMode.OnSkillPressed();
         if (Input.GetKeyUp(KeyCode.Mouse1)) CurrentMode.OnSkillReleased();
+        if (Input.GetKeyDown(KeyCode.R)) DrinkPotion();
 
         StaminaRecovry();
     }
@@ -285,17 +315,9 @@ public class PlayerCombat : MonoBehaviour
 
     void StaminaRecovry()
     {
-
-        if (currentST != playerMaxST)
-        {
-            currentST += Time.deltaTime * stPerSec;
-        }
-
-        if (currentST > playerMaxST)
-        {
-            currentST = playerMaxST;
-        }
+        currentST = Mathf.Min(currentST + Time.deltaTime * stPerSec, playerMaxST);
     }
+
     void AttackDash()
     {
  
@@ -355,6 +377,10 @@ public class PlayerCombat : MonoBehaviour
         playerMaxHP = maxHP;
         playerMaxST = maxST;
         attackPower = attack;
+
+        // 최대치가 바뀌면 바의 길이도 바뀐다
+        HPChanged?.Invoke();
+        STChanged?.Invoke();
     }
     public void LoadStats(float maxHP, float maxST, float hp, float st, float attack)
     {
@@ -417,5 +443,14 @@ public class PlayerCombat : MonoBehaviour
     {
         GameObject healEff = Instantiate(healEffect, gameObject.transform);
         Destroy(healEff, 1f);
+    }
+    private void DrinkPotion()
+    {
+        if (currentHP <= 0 || currentHP >= playerMaxHP) return;
+        if (!GameManager.Instance.Potions.TryUse()) return;
+
+        SoundManager.Instance.SFXPlay("Heal", healClip);
+        healEffectActive();
+        Heal(PotionHealAmount);
     }
 }

@@ -7,7 +7,6 @@ using UnityEngine.UI;
 public class UIManager : MonoBehaviour
 {
 
-    public Transform canvasTransform;
     PlayerCombat playerCombat;
     public Slider hpSlider;
     public Slider stSlider;
@@ -16,8 +15,7 @@ public class UIManager : MonoBehaviour
     public SkillCoolManager skillCoolManager;
     public PlayerState currentState { get; private set; }
     private Vector2 skillIconPosition;
-    public bool isFadeIn;
-    public bool isFadeOut;
+    
     public Image fadeImage;
     public float fadeDuration = 1.5f;
 
@@ -34,16 +32,14 @@ public class UIManager : MonoBehaviour
 
 
     [Header("포션")]
-    public int potionCurrent;
-    public int potionMax;
     public Image[] potionSlot;
     public Sprite potionEmpty;
     public Sprite potionFull;
+    private PotionBag potions;
     [Header("툴팁")]
     public Image toolTipUI;
     bool toolTipOn;
-    [Header("오디오")]
-    public AudioClip healClip;
+    [Header("장식")]
     public Image[] decoImage;
 
     void Awake()
@@ -54,20 +50,13 @@ public class UIManager : MonoBehaviour
     }
     void Start()
     {
+        playerCombat.HPChanged += HPUIUpdate;
+        playerCombat.STChanged += STUIUpdate;
         HPUIUpdate();
         STUIUpdate();
 
-        if (GameManager.Instance.currentPotionMax == 0)
-        {
-            SetPotionMax(0);
-
-        }
-        else
-        {
-            SetPotionMax(GameManager.Instance.currentPotionMax);
-            SetCurrentPotion(GameManager.Instance.currentPotion);
-
-        }
+        potions = GameManager.Instance.Potions;
+        potions.Changed += UpdatePotionUI;
         UpdatePotionUI();
   
         DecoUIActivate();
@@ -78,74 +67,28 @@ public class UIManager : MonoBehaviour
         float progress = skillCoolManager.GetCooldownProgress(currentState);
         cooldownImage.fillAmount = progress;
 
-        HPUIUpdate();
-        STUIUpdate();
+        if (toolTipOn && Input.GetKeyDown(KeyCode.F)) CloseToolTip();
 
-
-        if (Input.GetKeyDown(KeyCode.R) && playerCombat.currentHP < playerCombat.playerMaxHP)
-        {
-            UsePotion();
-
-
-        }
-        if (Input.GetKeyDown(KeyCode.U))
-        {
-            PotionUpgrade(3);
-
-        }
-
-        if (toolTipUI != null)
-        {
-            if (Input.GetKeyDown(KeyCode.F))
-            {
-                Color color = toolTipUI.color;
-                color.a = 0;
-                toolTipUI.color = color;
-                toolTipUI.gameObject.SetActive(false);
-                Time.timeScale = 1f;
-                GameManager.Instance.isPaused = false;
-                GameManager.Instance.isToolTipOn = false;
-            }
-
-        }
-        testhamsu();
+    #if UNITY_EDITOR
+        CheckCheatKeys();
+    #endif
     }
 
-    public void UpdateUIOnBossClear(int bossesCleared)
+
+    void HPUIUpdate() => SetBar(hpSlider, playerCombat.currentHP, playerCombat.playerMaxHP, 3f);
+    void STUIUpdate() => SetBar(stSlider, playerCombat.currentST, playerCombat.playerMaxST, 2f);
+
+    void SetBar(Slider bar, float value, float max, float widthPerPoint)
     {
-        switch (bossesCleared)
-        {
-            case 1:
-                playerCombat.SetStats(200, 150, 20);
-                break;
-            case 2:
-                playerCombat.SetStats(300, 200, 25);
-                break;
-            case 3:
-                playerCombat.SetStats(playerCombat.playerMaxHP, playerCombat.playerMaxST, 30);
-                break;
-        }
+        RectTransform rect = (RectTransform)bar.transform;
+        float width = widthPerPoint * max;
 
-        playerCombat.RestoreAll();
-        DecoUIActivate();
-    }
+        // 길이는 최대치가 바뀔 때만 다시 맞춘다
+        if (!Mathf.Approximately(rect.rect.width, width))
+            rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, width);
 
-    void HPUIUpdate()
-    {
-        RectTransform hpRectTran = hpSlider.GetComponent<RectTransform>();
-
-        hpRectTran.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, 3f * playerCombat.playerMaxHP);
-        hpSlider.maxValue = playerCombat.playerMaxHP;
-        hpSlider.value = playerCombat.currentHP;
-    }
-
-    void STUIUpdate()
-    {
-        RectTransform stRectTran = stSlider.GetComponent<RectTransform>();
-
-        stRectTran.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, 2f * playerCombat.playerMaxST);
-        stSlider.maxValue = playerCombat.playerMaxST;
-        stSlider.value = playerCombat.currentST;
+        bar.maxValue = max;
+        bar.value = value;
     }
     public void FadeInStart()
     {
@@ -244,136 +187,34 @@ public class UIManager : MonoBehaviour
         image.rectTransform.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, size.y);
     }
     
-    public void SetPotionMax(int newMax)
-    {
-        potionMax = newMax;
-        GameManager.Instance.currentPotionMax = potionMax;
-        UpdatePotionUI();
-    }
-    public void SetCurrentPotion(int current)
-    {
-        potionCurrent = current;
-    }
-
-    public void PotionCharging(int newMax)
-    {
-        potionCurrent = newMax;
-        GameManager.Instance.currentPotion = potionCurrent;
-        UpdatePotionUI();
-    }
-
-
     void UpdatePotionUI()
     {
         for (int i = 0; i < potionSlot.Length; i++)
         {
-            if (i < potionMax)
-            {
-                potionSlot[i].gameObject.SetActive(true); 
-
-
-                if (i < potionCurrent)
-                {
-                    potionSlot[i].sprite = potionFull;
-                }
-                else
-                {
-                    potionSlot[i].sprite = potionEmpty;
-                }
-            }
-            else
-            {
-
-                potionSlot[i].gameObject.SetActive(false);
-            }
-        }
-
-    }
-    public void potionUnlock()
-    {
-        if (potionMax == 0)
-        {
-            potionMax = 1;
-            SetPotionMax(1); 
-            GameManager.Instance.currentPotion = 1;
-            SetCurrentPotion(1);
-            UpdatePotionUI();
-        }
-        else if (potionMax == 1)
-        {
-            potionMax = 3;
-            SetPotionMax(3);
-            GameManager.Instance.currentPotion = 3;
-            SetCurrentPotion(3);
-            UpdatePotionUI();
-        }
-        else
-        {
-
-        }
-
-    }
-
-    public void UsePotion()
-    {
-
-        if (potionCurrent <= 0 || playerCombat.currentHP <= 0)
-        {
-            Debug.Log("포션이 없습니다.");
-            return;
-        }
-
-        SoundManager.Instance.SFXPlay("Heal", healClip);
-
-        Debug.Log("포션을 사용했습니다.");
-        playerCombat.healEffectActive();
-
-        playerCombat.Heal(40);
-        
-        potionCurrent--;
-        GameManager.Instance.currentPotion = potionCurrent;
-
-       
-        if (potionMax == 1)
-        {
-           
-            potionSlot[0].sprite = potionEmpty;
-        }
-        else if (potionMax == 3)
-        {
-            
-            potionSlot[potionCurrent].sprite = potionEmpty;
+            potionSlot[i].gameObject.SetActive(i < potions.Max);
+            potionSlot[i].sprite = i < potions.Count ? potionFull : potionEmpty;
         }
     }
 
-    public void PotionUpgrade(int max)
-
+    void OnDestroy()
     {
-
-        potionMax = max;
-        potionUnlock();
-        SetCurrentPotion(potionMax);
-        UpdatePotionUI();
+        if (potions != null) potions.Changed -= UpdatePotionUI;
+        if (playerCombat != null)
+        {
+            playerCombat.HPChanged -= HPUIUpdate;
+            playerCombat.STChanged -= STUIUpdate;
+        }
     }
 
-    public void ToolTipUIActive()
+        public void ToolTipUIActive()
     {
-        Debug.Log($"[ToolTip] 1. ToolTipUIActive() 호출됨. toolTipOn={toolTipOn}, toolTipUI={toolTipUI != null}");
-        if (!toolTipOn && toolTipUI != null)
-        {
-            toolTipUI.gameObject.SetActive(true);
+        if (toolTipUI == null || GameManager.Instance.isToolTipOn) return;
 
-            Time.timeScale = 0f;         
-            GameManager.Instance.isPaused = true;
-            GameManager.Instance.isToolTipOn = true;
-            StartCoroutine(ToolTipUICoroutine());
-        }
-        else
-        {
-            Debug.LogWarning("[ToolTip] 2. 조건 실패로 코루틴 실행 안 함!");
-        }
-
-
+        toolTipUI.gameObject.SetActive(true);
+        Time.timeScale = 0f;
+        GameManager.Instance.isPaused = true;
+        GameManager.Instance.isToolTipOn = true;
+        StartCoroutine(ToolTipUICoroutine());
     }
 
     IEnumerator ToolTipUICoroutine()
@@ -381,52 +222,61 @@ public class UIManager : MonoBehaviour
         float elapsed = 0;
         float duration = 0.5f;
 
-        Color og = toolTipUI.color;
-
         while (elapsed < duration)
         {
             elapsed += Time.unscaledDeltaTime;
-            float newA = Mathf.Lerp(0, 1, elapsed / duration);
-            toolTipUI.color = new Color(og.r, og.g, og.b, newA);
+            SetToolTipAlpha(elapsed / duration);
             yield return null;
         }
-        toolTipOn = true;
-    }
-    bool testbool = false;
 
-    void testhamsu()
+        toolTipOn = true;   // 다 나타난 뒤부터 F로 닫을 수 있다
+    }
+
+    void CloseToolTip()
     {
-    #if UNITY_EDITOR
-            if (testbool || !Input.GetKey(KeyCode.F3) || !Input.GetKeyDown(KeyCode.F4)) return;
-            testbool = true;
+        toolTipOn = false;
+        SetToolTipAlpha(0f);
+        toolTipUI.gameObject.SetActive(false);
 
-            for (int i = 1; i <= 3; i++)
-            GameManager.Instance.ClearBoss((BossID)i);
-    #endif
+        Time.timeScale = 1f;
+        GameManager.Instance.isPaused = false;
+        GameManager.Instance.isToolTipOn = false;
     }
+
+    void SetToolTipAlpha(float alpha)
+    {
+        Color color = toolTipUI.color;
+        color.a = Mathf.Clamp01(alpha);
+        toolTipUI.color = color;
+    }
+
+#if UNITY_EDITOR
+    // 에디터에서만 되는 테스트용 키
+    void CheckCheatKeys()
+    {
+        // U: 포션 3개
+        if (Input.GetKeyDown(KeyCode.U))
+        {
+            potions.Unlock();
+            potions.Unlock();
+            potions.Refill();
+        }
+
+        // F3을 누른 채 F4: 보스 3마리 클리어
+        if (Input.GetKey(KeyCode.F3) && Input.GetKeyDown(KeyCode.F4))
+        {
+            for (int i = 1; i <= 3; i++)
+                GameManager.Instance.ClearBoss((BossID)i);
+        }
+    }
+    #endif
+    private static readonly int[] DecoCounts = { 0, 2, 5, 5 };
+
     public void DecoUIActivate()
     {
-        int decoint = 0;
-        if (GameManager.Instance.Bosses.ClearedCount == 0)
-        {
-            decoint = 0;
-        }
-        else if (GameManager.Instance.Bosses.ClearedCount == 1)
-        {
-            decoint = 2;
-        }
-        else if (GameManager.Instance.Bosses.ClearedCount == 2)
-        {
-            decoint = 5;
-        }
-        else
-        {
-            decoint = 5;
-        }
+        int count = DecoCounts[GameManager.Instance.Bosses.ClearedCount];
 
-        for (int i = 0; i < decoint; i++)
-            {
-                decoImage[i].gameObject.SetActive(true);
-            }
+        for (int i = 0; i < count; i++)
+            decoImage[i].gameObject.SetActive(true);
     }
 }

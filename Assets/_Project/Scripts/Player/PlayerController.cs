@@ -221,7 +221,7 @@ public class PlayerController : MonoBehaviour
     }
     IEnumerator Respawn()
     {
-        GameManager.Instance.currentPotion = GameManager.Instance.currentPotionMax;
+        GameManager.Instance.Potions.Refill();
         GameManager.Instance.playerInstanceCurrentHP = GameManager.Instance.playerInstanceMaxHP;
         GameManager.Instance.playerInstanceCurrentST = GameManager.Instance.playerInstanceMaxST;
 
