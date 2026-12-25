@@ -70,7 +70,8 @@ public class PlayerCombat : MonoBehaviour
     public float originalGravity = 8;
     public AudioClip blueSkillHit;
     public AudioClip y_s;
-    
+    public AudioClip healClip;
+    private const float PotionHealAmount = 40f;
     
     void Awake()
     {
@@ -117,6 +118,7 @@ public class PlayerCombat : MonoBehaviour
         if (Input.GetKeyUp(KeyCode.Mouse0)) CurrentMode.OnAttackReleased();
         if (Input.GetKeyDown(KeyCode.Mouse1)) CurrentMode.OnSkillPressed();
         if (Input.GetKeyUp(KeyCode.Mouse1)) CurrentMode.OnSkillReleased();
+        if (Input.GetKeyDown(KeyCode.R)) DrinkPotion();
 
         StaminaRecovry();
     }
@@ -417,5 +419,14 @@ public class PlayerCombat : MonoBehaviour
     {
         GameObject healEff = Instantiate(healEffect, gameObject.transform);
         Destroy(healEff, 1f);
+    }
+    private void DrinkPotion()
+    {
+        if (currentHP <= 0 || currentHP >= playerMaxHP) return;
+        if (!GameManager.Instance.Potions.TryUse()) return;
+
+        SoundManager.Instance.SFXPlay("Heal", healClip);
+        healEffectActive();
+        Heal(PotionHealAmount);
     }
 }

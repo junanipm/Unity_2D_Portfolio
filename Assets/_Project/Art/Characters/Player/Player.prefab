@@ -844,6 +844,7 @@ MonoBehaviour:
   originalGravity: 8
   blueSkillHit: {fileID: 8300000, guid: 48a9f46bef0767b43a2637f1e4cf539a, type: 3}
   y_s: {fileID: 8300000, guid: 49c000ab45d4a5b4dab1291e157345c9, type: 3}
+  healClip: {fileID: 8300000, guid: 4a98bff82daa39b49b5a9be083332a81, type: 3}
 --- !u!114 &6034402963328317959
 MonoBehaviour:
   m_ObjectHideFlags: 0

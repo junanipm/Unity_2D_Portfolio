@@ -34,16 +34,14 @@ public class UIManager : MonoBehaviour
 
 
     [Header("포션")]
-    public int potionCurrent;
-    public int potionMax;
     public Image[] potionSlot;
     public Sprite potionEmpty;
     public Sprite potionFull;
+    private PotionBag potions;
     [Header("툴팁")]
     public Image toolTipUI;
     bool toolTipOn;
-    [Header("오디오")]
-    public AudioClip healClip;
+    [Header("장식")]
     public Image[] decoImage;
 
     void Awake()
@@ -57,17 +55,8 @@ public class UIManager : MonoBehaviour
         HPUIUpdate();
         STUIUpdate();
 
-        if (GameManager.Instance.currentPotionMax == 0)
-        {
-            SetPotionMax(0);
-
-        }
-        else
-        {
-            SetPotionMax(GameManager.Instance.currentPotionMax);
-            SetCurrentPotion(GameManager.Instance.currentPotion);
-
-        }
+        potions = GameManager.Instance.Potions;
+        potions.Changed += UpdatePotionUI;
         UpdatePotionUI();
   
         DecoUIActivate();
@@ -82,17 +71,15 @@ public class UIManager : MonoBehaviour
         STUIUpdate();
 
 
-        if (Input.GetKeyDown(KeyCode.R) && playerCombat.currentHP < playerCombat.playerMaxHP)
-        {
-            UsePotion();
-
-
-        }
+        #if UNITY_EDITOR
+        // 테스트용: 포션 3개
         if (Input.GetKeyDown(KeyCode.U))
         {
-            PotionUpgrade(3);
-
+            potions.Unlock();
+            potions.Unlock();
+            potions.Refill();
         }
+        #endif
 
         if (toolTipUI != null)
         {
@@ -226,116 +213,18 @@ public class UIManager : MonoBehaviour
         image.rectTransform.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, size.y);
     }
     
-    public void SetPotionMax(int newMax)
-    {
-        potionMax = newMax;
-        GameManager.Instance.currentPotionMax = potionMax;
-        UpdatePotionUI();
-    }
-    public void SetCurrentPotion(int current)
-    {
-        potionCurrent = current;
-    }
-
-    public void PotionCharging(int newMax)
-    {
-        potionCurrent = newMax;
-        GameManager.Instance.currentPotion = potionCurrent;
-        UpdatePotionUI();
-    }
-
-
     void UpdatePotionUI()
     {
         for (int i = 0; i < potionSlot.Length; i++)
         {
-            if (i < potionMax)
-            {
-                potionSlot[i].gameObject.SetActive(true); 
-
-
-                if (i < potionCurrent)
-                {
-                    potionSlot[i].sprite = potionFull;
-                }
-                else
-                {
-                    potionSlot[i].sprite = potionEmpty;
-                }
-            }
-            else
-            {
-
-                potionSlot[i].gameObject.SetActive(false);
-            }
-        }
-
-    }
-    public void potionUnlock()
-    {
-        if (potionMax == 0)
-        {
-            potionMax = 1;
-            SetPotionMax(1); 
-            GameManager.Instance.currentPotion = 1;
-            SetCurrentPotion(1);
-            UpdatePotionUI();
-        }
-        else if (potionMax == 1)
-        {
-            potionMax = 3;
-            SetPotionMax(3);
-            GameManager.Instance.currentPotion = 3;
-            SetCurrentPotion(3);
-            UpdatePotionUI();
-        }
-        else
-        {
-
-        }
-
-    }
-
-    public void UsePotion()
-    {
-
-        if (potionCurrent <= 0 || playerCombat.currentHP <= 0)
-        {
-            Debug.Log("포션이 없습니다.");
-            return;
-        }
-
-        SoundManager.Instance.SFXPlay("Heal", healClip);
-
-        Debug.Log("포션을 사용했습니다.");
-        playerCombat.healEffectActive();
-
-        playerCombat.Heal(40);
-        
-        potionCurrent--;
-        GameManager.Instance.currentPotion = potionCurrent;
-
-       
-        if (potionMax == 1)
-        {
-           
-            potionSlot[0].sprite = potionEmpty;
-        }
-        else if (potionMax == 3)
-        {
-            
-            potionSlot[potionCurrent].sprite = potionEmpty;
+            potionSlot[i].gameObject.SetActive(i < potions.Max);
+            potionSlot[i].sprite = i < potions.Count ? potionFull : potionEmpty;
         }
     }
 
-    public void PotionUpgrade(int max)
-
+    void OnDestroy()
     {
-
-        potionMax = max;
-        potionUnlock();
-        SetCurrentPotion(potionMax);
-        UpdatePotionUI();
+        if (potions != null) potions.Changed -= UpdatePotionUI;
     }
 
     public void ToolTipUIActive()

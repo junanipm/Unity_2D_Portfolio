@@ -16,8 +16,7 @@ public class GameManager : Singleton<GameManager>
 
     public PlayerState savedState = PlayerState.Blue; 
 
-    public int currentPotionMax;
-    public int currentPotion;
+    public PotionBag Potions { get; } = new PotionBag();
 
     public float playerInstanceMaxHP;
     public float playerInstanceMaxST;
@@ -211,8 +210,7 @@ public class GameManager : Singleton<GameManager>
         playerInstanceMaxST = 100;
         playerInstanceAttackPower = 10;
 
-        currentPotionMax = 0; 
-        currentPotion = 0;
+        Potions.Reset();
 
         Bosses.Reset();
     }
