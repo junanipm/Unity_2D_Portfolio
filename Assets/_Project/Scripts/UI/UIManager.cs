@@ -111,24 +111,6 @@ public class UIManager : MonoBehaviour
         testhamsu();
     }
 
-    public void UpdateUIOnBossClear(int bossesCleared)
-    {
-        switch (bossesCleared)
-        {
-            case 1:
-                playerCombat.SetStats(200, 150, 20);
-                break;
-            case 2:
-                playerCombat.SetStats(300, 200, 25);
-                break;
-            case 3:
-                playerCombat.SetStats(playerCombat.playerMaxHP, playerCombat.playerMaxST, 30);
-                break;
-        }
-
-        playerCombat.RestoreAll();
-        DecoUIActivate();
-    }
 
     void HPUIUpdate()
     {
@@ -404,29 +386,13 @@ public class UIManager : MonoBehaviour
             GameManager.Instance.ClearBoss((BossID)i);
     #endif
     }
+    private static readonly int[] DecoCounts = { 0, 2, 5, 5 };
+
     public void DecoUIActivate()
     {
-        int decoint = 0;
-        if (GameManager.Instance.Bosses.ClearedCount == 0)
-        {
-            decoint = 0;
-        }
-        else if (GameManager.Instance.Bosses.ClearedCount == 1)
-        {
-            decoint = 2;
-        }
-        else if (GameManager.Instance.Bosses.ClearedCount == 2)
-        {
-            decoint = 5;
-        }
-        else
-        {
-            decoint = 5;
-        }
+        int count = DecoCounts[GameManager.Instance.Bosses.ClearedCount];
 
-        for (int i = 0; i < decoint; i++)
-            {
-                decoImage[i].gameObject.SetActive(true);
-            }
+        for (int i = 0; i < count; i++)
+            decoImage[i].gameObject.SetActive(true);
     }
 }

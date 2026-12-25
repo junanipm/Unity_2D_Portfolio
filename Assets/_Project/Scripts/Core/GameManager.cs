@@ -221,8 +221,8 @@ public class GameManager : Singleton<GameManager>
         // 처음 잡았을 때만 보상
         if (Bosses.Clear(id))
         {
-            UIManager uiManager = GameObject.Find("GameManager").GetComponent<UIManager>();
-            uiManager.UpdateUIOnBossClear((int)id);
+            GiveBossReward(id);
+            GameObject.Find("GameManager").GetComponent<UIManager>().DecoUIActivate();
             FindFirstObjectByType<AnimatorConverter>().UnlockState((int)id);
             SavePlayer();
         }
@@ -232,5 +232,27 @@ public class GameManager : Singleton<GameManager>
                             .OfType<IBossClearObserver>();
         foreach (var observer in observers)
             observer.OnBossClear(backgroundIndex);
+    }
+
+    
+    // 새 색이 해금되면 능력치가 오르고 체력과 스태미나가 가득 찬다
+    private void GiveBossReward(BossID id)
+    {
+        PlayerCombat player = GameObject.Find("Player").GetComponent<PlayerCombat>();
+
+        switch (id)
+        {
+            case BossID.firstBoss:
+                player.SetStats(200, 150, 20);
+                break;
+            case BossID.secondBoss:
+                player.SetStats(300, 200, 25);
+                break;
+            case BossID.thirdBoss:
+                player.SetStats(player.playerMaxHP, player.playerMaxST, 30);
+                break;
+        }
+
+        player.RestoreAll();
     }
 }
