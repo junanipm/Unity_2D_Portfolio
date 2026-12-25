@@ -15,4 +15,14 @@ public class PlayerModeData : ScriptableObject
     [Header("색 전환 이펙트")]
     public string changeTrigger;
     public Color changeColor = Color.white;
+
+    [Header("UI")]
+    public Sprite icon;
+    public Sprite stateFrame;
+    public Sprite skillFrame;
+    public Sprite staminaBar;
+    public Sprite skillIcon;
+    public Vector2 skillIconSize;
+    public Vector2 skillIconOffset;
+    
 }

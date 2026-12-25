@@ -86,7 +86,7 @@ public class AnimatorConverter : MonoBehaviour
 
         ApplyState(currentState);
 
-        uIManager.UpdateStateIcons(currentState, leftState, rightState);
+        UpdateIcons();
 
         
         animator.SetInteger("CurrentMode", (int)currentState);
@@ -112,8 +112,7 @@ public class AnimatorConverter : MonoBehaviour
             currentState = PlayerState.Blue;
             SetupNeighbors(currentState);
             ApplyState(currentState);
-            uIManager.UpdateStateIcons(currentState, leftState, rightState);
-            uIManager.SetCurrentPlayerState(PlayerState.Blue);
+            UpdateIcons();
            
             GameManager.Instance.SavePlayerState(currentState);
             animator.SetInteger("CurrentMode", 1);
@@ -121,16 +120,12 @@ public class AnimatorConverter : MonoBehaviour
         else if (bossIndex == 2)
         {
             SetupNeighbors(currentState);
-            uIManager.UpdateStateIcons(currentState, leftState, rightState);
-
-            
+            UpdateIcons();
         }
         else if (bossIndex == 3)
         {
             SetupNeighbors(currentState);
-            uIManager.UpdateStateIcons(currentState, leftState, rightState);
-
-            
+            UpdateIcons();
         }
     }
 
@@ -164,18 +159,16 @@ public class AnimatorConverter : MonoBehaviour
         {
             PlayerState temp = currentState;
             currentState = leftState;
-            uIManager.currentState = leftState;
             leftState = temp;
         }
         else if(rightState == targetState)
         {
             PlayerState temp = currentState;
             currentState = rightState;
-            uIManager.currentState = rightState;
             rightState = temp;
         }
         ApplyState(currentState);
-        uIManager.UpdateStateIcons(currentState, leftState, rightState);
+        UpdateIcons();
         changeAnimator.SetTrigger(currentMode.changeTrigger);
         GameManager.Instance.SavePlayerState(currentState);
     }
@@ -201,7 +194,7 @@ public class AnimatorConverter : MonoBehaviour
                 break;
         }
     }
-
+    void UpdateIcons() => uIManager.UpdateStateIcons(FindMode(currentState), FindMode(leftState), FindMode(rightState));
     void ApplyState(PlayerState state)
     {
         currentMode = FindMode(state);

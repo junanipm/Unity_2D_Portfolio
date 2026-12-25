@@ -19,3 +19,10 @@ MonoBehaviour:
   trailPosition: {x: -0.036, y: 0.309, z: 0}
   changeTrigger: ToYellow
   changeColor: {r: 0.94509804, g: 0.9254902, b: 0.25490198, a: 1}
+  icon: {fileID: 21300000, guid: 290e07a9f22fa51459378e7067bc1155, type: 3}
+  stateFrame: {fileID: 21300000, guid: bb17cbe1d2be13f4280790007e6ffb5c, type: 3}
+  skillFrame: {fileID: 21300000, guid: f7d32d601a11d6c4ca9860e505080908, type: 3}
+  staminaBar: {fileID: 21300000, guid: 7ed5f29c1a6c1d64a995cd5ac14ee70b, type: 3}
+  skillIcon: {fileID: 21300000, guid: d4bd3cb7f9f910041bd6831c7be2179f, type: 3}
+  skillIconSize: {x: 62, y: 62}
+  skillIconOffset: {x: 0, y: 0}

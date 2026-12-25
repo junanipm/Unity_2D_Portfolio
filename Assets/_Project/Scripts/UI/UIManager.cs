@@ -14,8 +14,8 @@ public class UIManager : MonoBehaviour
     public Image stFillImage;
     public Image cooldownImage;
     public SkillCoolManager skillCoolManager;
-    public PlayerState currentState;
-
+    public PlayerState currentState { get; private set; }
+    private Vector2 skillIconPosition;
     public bool isFadeIn;
     public bool isFadeOut;
     public Image fadeImage;
@@ -29,26 +29,9 @@ public class UIManager : MonoBehaviour
     public Image stateFrame;
     public Image skillFrame;
 
-    public Sprite blueIcon;
-    public Sprite yellowIcon;
-    public Sprite purpleIcon;
-    public Sprite whiteIcon;
     public Sprite lockedIcon;
 
-    public Sprite blueStateFrame;
-    public Sprite blueSkillFrame;
-    public Sprite blueSkillIcon;
-    public Sprite blueStemina;
-    public Sprite yellowStateFrame;
-    public Sprite yellowSkillFrame;
-    public Sprite yellowStemina;
-    public Sprite yellowSkillIcon;
-    public Sprite purpleStateFrame;
-    public Sprite purpleSkillFrame;
-    public Sprite purpleSkillIcon;
-    public Sprite purpleStemina;
 
-    public Sprite whiteStemina;
 
     [Header("포션")]
     public int potionCurrent;
@@ -67,12 +50,10 @@ public class UIManager : MonoBehaviour
     {
         playerCombat = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerCombat>();
         skillCoolManager = GameObject.FindGameObjectWithTag("Player").GetComponent<SkillCoolManager>();
+        skillIconPosition = skillIcon.rectTransform.anchoredPosition;
     }
     void Start()
     {
-        if (currentState == PlayerState.White)
-            SetInitialLockState();
-
         HPUIUpdate();
         STUIUpdate();
 
@@ -129,72 +110,24 @@ public class UIManager : MonoBehaviour
         }
         testhamsu();
     }
-    public void SetInitialLockState()
-    {
-        if (leftIcon != null) leftIcon.sprite = lockedIcon;
-        if (rightIcon != null) rightIcon.sprite = lockedIcon;
-        if (skillIcon != null)
-        {
-            skillIcon.sprite = lockedIcon;
-            RectTransform rect = skillIcon.GetComponent<RectTransform>();
 
-            rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, 41f);
-            rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, 51f);
-
-        }
-
-    }
-    public void SetCurrentPlayerState(PlayerState state)
-    {
-        currentState = state;
-    }
     public void UpdateUIOnBossClear(int bossesCleared)
     {
-
         switch (bossesCleared)
         {
             case 1:
-                
-                if (currentIcon != null)
-                {
-                    currentIcon.sprite = blueIcon;
-                    stateFrame.sprite = blueStateFrame;
-                    skillFrame.sprite = blueSkillFrame;
-                    skillIcon.sprite = blueSkillIcon;
-                    RectTransform rect = skillIcon.GetComponent<RectTransform>();
-
-                    rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, 70f);
-                    rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, 58f);
-                    playerCombat.SetStats(200, 150, 20);
-                    playerCombat.RestoreAll();
-
-                    DecoUIActivate();
-                }
-                
+                playerCombat.SetStats(200, 150, 20);
                 break;
             case 2:
-                
-
-                if (rightIcon != null)
-                {
-                    rightIcon.sprite = yellowIcon;
-                    playerCombat.SetStats(300, 200, 25);
-                    playerCombat.RestoreAll();
-
-                    DecoUIActivate();
-                }
-             
+                playerCombat.SetStats(300, 200, 25);
                 break;
             case 3:
-            
-                if (leftIcon != null)
-                {
-                    leftIcon.sprite = purpleIcon;
-                    playerCombat.SetStats(playerCombat.playerMaxHP, playerCombat.playerMaxST, 30);
-                    playerCombat.RestoreAll();
-                }
+                playerCombat.SetStats(playerCombat.playerMaxHP, playerCombat.playerMaxST, 30);
                 break;
         }
+
+        playerCombat.RestoreAll();
+        DecoUIActivate();
     }
 
     void HPUIUpdate()
@@ -266,117 +199,51 @@ public class UIManager : MonoBehaviour
 
     }
 
-    public void UpdateStateIcons(PlayerState current, PlayerState left, PlayerState right)
+        public void UpdateStateIcons(PlayerModeData current, PlayerModeData left, PlayerModeData right)
     {
+        currentState = current.state;
 
-        SetIcon(currentIcon, current, new Vector2(-818.7f, 447.2f), new Vector2(100f, 100f), false);
-
-        if (!GameManager.Instance.Bosses.IsCleared(BossID.secondBoss))
-        {
-            SetIcon(rightIcon, right, new Vector2(-746f, 396f), new Vector2(41f, 51f), true);
-
-        }
-        else
-        {
-            SetIcon(rightIcon, right, new Vector2(-746f, 396f), new Vector2(80f, 80f), false);
-            SetFrameAndSkill(current, false);
-        }
-
-
-        if (!GameManager.Instance.Bosses.IsCleared(BossID.thirdBoss))
-        {
-            SetIcon(leftIcon, left, new Vector2(-889f, 396f), new Vector2(41f, 51f), true);
-            SetFrameAndSkill(current, false);
-        }
-        else
-        {
-            SetIcon(leftIcon, left, new Vector2(-889f, 396f), new Vector2(80f, 80f), false);
-            SetFrameAndSkill(current, false);
-        }
+        SetIcon(currentIcon, current.icon, new Vector2(-818.7f, 447.2f), new Vector2(100f, 100f));
+        SetSideIcon(rightIcon, right, BossID.secondBoss, new Vector2(-746f, 396f));
+        SetSideIcon(leftIcon, left, BossID.thirdBoss, new Vector2(-889f, 396f));
+        SetFrameAndSkill(current);
     }
 
-    void SetIcon(Image img, PlayerState state, Vector2 anchoredPos, Vector2 size, bool isLocked)
+    // 보스를 잡아야 열리는 양옆 아이콘
+    void SetSideIcon(Image image, PlayerModeData mode, BossID requiredBoss, Vector2 position)
     {
-        
-        if (isLocked)
-        {
-            img.sprite = lockedIcon;
-            RectTransform rect = img.GetComponent<RectTransform>();
-            rect.anchoredPosition = anchoredPos;
-            rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, 41f);
-            rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, 51f);
-        }
+        if (GameManager.Instance.Bosses.IsCleared(requiredBoss))
+            SetIcon(image, mode.icon, position, new Vector2(80f, 80f));
         else
-        {
-
-            switch (state)
-            {
-                case PlayerState.Blue:
-                    img.sprite = blueIcon;
-                    SetFrameAndSkill(PlayerState.Blue, false);
-                    
-
-                    break;
-                case PlayerState.Yellow:
-                    img.sprite = yellowIcon;
-
-                   
-                    break;
-                case PlayerState.Purple:
-                    img.sprite = purpleIcon;
-                   
-                    break;
-                case PlayerState.White:
-                    img.sprite = whiteIcon;
-                    break;
-            }
-            RectTransform rect = img.GetComponent<RectTransform>();
-            rect.anchoredPosition = anchoredPos;
-            rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, size.x);
-            rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, size.y);
-        }
+            SetIcon(image, lockedIcon, position, new Vector2(41f, 51f));
     }
-    void SetFrameAndSkill(PlayerState state, bool isLocked)
+
+    void SetIcon(Image image, Sprite sprite, Vector2 position, Vector2 size)
     {
-        if (isLocked) return;
-        else
-        {
-            switch (state)
-            {
-                case PlayerState.Blue:
-                    stateFrame.sprite = blueStateFrame;
-                    skillFrame.sprite = blueSkillFrame;
-                    stFillImage.sprite = blueStemina;
-                    skillIcon.sprite = blueSkillIcon;
-                    RectTransform b_rect = skillIcon.GetComponent<RectTransform>();
-
-                    b_rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, 70f);
-                    b_rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, 58f);
-                    break;
-                case PlayerState.Yellow:
-                    stateFrame.sprite = yellowStateFrame;
-                    skillFrame.sprite = yellowSkillFrame;
-                    stFillImage.sprite = yellowStemina;
-                    skillIcon.sprite = yellowSkillIcon;
-                    RectTransform y_rect = skillIcon.GetComponent<RectTransform>();
-
-                    y_rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, 62f);
-                    y_rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, 62f);
-                    break;
-                case PlayerState.Purple:
-
-                    stateFrame.sprite = purpleStateFrame;
-                    skillFrame.sprite = purpleSkillFrame;
-                    stFillImage.sprite = purpleStemina;
-                    skillIcon.sprite = purpleSkillIcon;
-                    RectTransform p_rect = skillIcon.GetComponent<RectTransform>();
-
-                    p_rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, 63f);
-                    p_rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, 64f);
-                    break;
-            }
-        }
+        image.sprite = sprite;
+        image.rectTransform.anchoredPosition = position;
+        SetSize(image, size);
     }
+
+    void SetFrameAndSkill(PlayerModeData mode)
+    {
+        skillIcon.sprite = mode.skillIcon;
+        skillIcon.rectTransform.anchoredPosition = skillIconPosition + mode.skillIconOffset;
+        SetSize(skillIcon, mode.skillIconSize);
+
+        if (mode.stateFrame == null) return;   // 화이트는 처음 틀을 그대로 쓴다
+
+        stateFrame.sprite = mode.stateFrame;
+        skillFrame.sprite = mode.skillFrame;
+        stFillImage.sprite = mode.staminaBar;
+    }
+
+    void SetSize(Image image, Vector2 size)
+    {
+        image.rectTransform.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, size.x);
+        image.rectTransform.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, size.y);
+    }
+    
     public void SetPotionMax(int newMax)
     {
         potionMax = newMax;
