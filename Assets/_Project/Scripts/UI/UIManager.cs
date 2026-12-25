@@ -52,6 +52,8 @@ public class UIManager : MonoBehaviour
     }
     void Start()
     {
+        playerCombat.HPChanged += HPUIUpdate;
+        playerCombat.STChanged += STUIUpdate;
         HPUIUpdate();
         STUIUpdate();
 
@@ -66,10 +68,6 @@ public class UIManager : MonoBehaviour
     {
         float progress = skillCoolManager.GetCooldownProgress(currentState);
         cooldownImage.fillAmount = progress;
-
-        HPUIUpdate();
-        STUIUpdate();
-
 
         #if UNITY_EDITOR
         // 테스트용: 포션 3개
@@ -99,22 +97,20 @@ public class UIManager : MonoBehaviour
     }
 
 
-    void HPUIUpdate()
+    void HPUIUpdate() => SetBar(hpSlider, playerCombat.currentHP, playerCombat.playerMaxHP, 3f);
+    void STUIUpdate() => SetBar(stSlider, playerCombat.currentST, playerCombat.playerMaxST, 2f);
+
+    void SetBar(Slider bar, float value, float max, float widthPerPoint)
     {
-        RectTransform hpRectTran = hpSlider.GetComponent<RectTransform>();
+        RectTransform rect = (RectTransform)bar.transform;
+        float width = widthPerPoint * max;
 
-        hpRectTran.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, 3f * playerCombat.playerMaxHP);
-        hpSlider.maxValue = playerCombat.playerMaxHP;
-        hpSlider.value = playerCombat.currentHP;
-    }
+        // 길이는 최대치가 바뀔 때만 다시 맞춘다
+        if (!Mathf.Approximately(rect.rect.width, width))
+            rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, width);
 
-    void STUIUpdate()
-    {
-        RectTransform stRectTran = stSlider.GetComponent<RectTransform>();
-
-        stRectTran.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, 2f * playerCombat.playerMaxST);
-        stSlider.maxValue = playerCombat.playerMaxST;
-        stSlider.value = playerCombat.currentST;
+        bar.maxValue = max;
+        bar.value = value;
     }
     public void FadeInStart()
     {
@@ -225,6 +221,11 @@ public class UIManager : MonoBehaviour
     void OnDestroy()
     {
         if (potions != null) potions.Changed -= UpdatePotionUI;
+        if (playerCombat != null)
+        {
+            playerCombat.HPChanged -= HPUIUpdate;
+            playerCombat.STChanged -= STUIUpdate;
+        }
     }
 
     public void ToolTipUIActive()
