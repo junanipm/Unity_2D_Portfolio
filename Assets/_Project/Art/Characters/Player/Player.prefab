@@ -784,21 +784,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d3c488272aa1b984cbd6c3680a71b45f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxSpeed: 12
   walkSpeed: 9.5
   jumpForce: 1250
   jumpCount: 0
-  dropDuration: 0.5
-  downForce: 100
   dashCoolDown: 0.5
   originalGravity: 7.5
   lastMoveDirc: 1
   isDashing: 0
-  playerPaused: 0
   backLight: {fileID: 358973582818884639}
   shadow: {fileID: 6478154656666781639}
   uiManager: {fileID: 0}
-  jumpEffect: {fileID: 157018353706957404, guid: 45acb074a0d50af4e804a256145a6a38, type: 3}
+  jumpEffect: {fileID: 8578915635135482917, guid: 45acb074a0d50af4e804a256145a6a38, type: 3}
   dashClip: {fileID: 8300000, guid: 3f808486c621108479eb067b26658262, type: 3}
   groundedMat: {fileID: 6200000, guid: 34e995451f995eb488fb625eda2f8c09, type: 2}
   slipperyMat: {fileID: 6200000, guid: 8f0acae7f1319a84ab10bbbb69dbc806, type: 2}
@@ -823,16 +819,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   anim: {fileID: 0}
-  playerMaxHP: 300
-  currentHP: 200
-  playerMaxST: 150
-  currentST: 150
+  <playerMaxHP>k__BackingField: 100
+  <currentHP>k__BackingField: 0
+  <playerMaxST>k__BackingField: 50
+  <currentST>k__BackingField: 0
+  <attackPower>k__BackingField: 10
   stPerSec: 7
-  attackPower: 30
+  skillStaminaCost: 20
   isAttacking: 0
   rangeCheck: {fileID: 0}
   skillRangeCheck: {fileID: 0}
-  slashCoolTime: 3
   strikeEffect: {fileID: 7345690210282506713, guid: 2c821ae925679ec479d6f13e9607111a, type: 3}
   slashEffect: {fileID: 6766401564185654202, guid: f2df5f7cf87bd45479af0a619ee52662, type: 3}
   isSkillUsing: 0

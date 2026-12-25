@@ -1,15 +1,15 @@
 using System.Collections;
-using System.Collections.Generic;
-using Unity.Mathematics;
 using UnityEngine.SceneManagement;
-  
 using UnityEngine;
-using UnityEngine.EventSystems;
-  
-
 
 public class PlayerController : MonoBehaviour
 {
+    private const float DashStamina = 15f;
+    private const float DashSpeed = 40f;
+    private const float DashTime = 0.23f;
+    private const int PlayerLayer = 7;
+    private const int InvincibleLayer = 9;
+
     [Header("플레이어 스테이터스 조절")]
 
     public float walkSpeed = 3;
@@ -45,8 +45,8 @@ public class PlayerController : MonoBehaviour
     PlayerCombat playerCombat;
     AnimatorConverter animCon;
     public UIManager uiManager;
-    public GameObject jumpEffect;
 
+    public PooledObject jumpEffect;
     string currentSceneName;
 
     public AudioClip dashClip;
@@ -71,9 +71,7 @@ public class PlayerController : MonoBehaviour
         
         animCon = GetComponent<AnimatorConverter>();
         uiManager = GameObject.Find("GameManager").GetComponent<UIManager>();
-        currentScene = SceneManager.GetActiveScene();
-        currentSceneName = currentScene.name;
-
+        currentSceneName = SceneManager.GetActiveScene().name;
         playerCollider = GetComponent<CapsuleCollider2D>();
 
     }
@@ -146,35 +144,17 @@ public class PlayerController : MonoBehaviour
 
         if (currentSceneName != "Stage07") backLight.gameObject.SetActive(true);
 
-        if (Input.GetKeyDown(KeyCode.Space) && !Input.GetKey(KeyCode.S) && !Has(locks, MoveLock.Skill)) 
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            if (Input.GetKey(KeyCode.S)) StartCoroutine(DownJump());
+            else if (jumpCount == 0 && !Has(locks, MoveLock.Skill)) Jump();
+        }
+        else if (Input.GetKeyUp(KeyCode.Space) && rigid.linearVelocity.y > 0)
         {
 
-            if (jumpCount == 0)
-            {
-                animator.ResetTrigger("Attack");
-                animator.SetTrigger("Jump");
-
-                jumpCount++;
-                rigid.linearVelocity = Vector2.zero;
-                rigid.AddForce(new Vector2(0, jumpForce));
-                
-                GameObject jumpeffectobj = Instantiate(jumpEffect, gameObject.transform.position + new Vector3(0, 0.5f, 0), quaternion.identity);
-                Destroy(jumpeffectobj, 1f);
-            }
-
-
+            rigid.linearVelocity *= 0.5f;
         }
-        else if (Input.GetKeyUp(KeyCode.Space) && rigid.linearVelocity.y > 0) 
-        {
-            rigid.linearVelocity = rigid.linearVelocity * 0.5f;
-
-        }
-        if (Input.GetKeyDown(KeyCode.Space) && Input.GetKey(KeyCode.S))
-        {
-            StartCoroutine(DownJump());
-        }
-
-
+        
         if (Input.GetButtonUp("Horizontal"))
         {
             rigid.linearVelocity = new Vector2(rigid.linearVelocity.normalized.x * 0.5f, rigid.linearVelocity.y);
@@ -185,18 +165,11 @@ public class PlayerController : MonoBehaviour
         {
             if (Has(locks, MoveLock.Skill)) return;
 
-            if (!isDashing)
+            float moveDirection = Input.GetAxisRaw("Horizontal");
+            if (moveDirection != 0)
             {
-                float moveDirection = Input.GetAxisRaw("Horizontal");
-                if (moveDirection != 0)
-                {
-                    transform.localScale = new Vector3(1f * moveDirection, transform.localScale.y, transform.localScale.z);
-
-                }
-                if (moveDirection != 0)
-                {
-                    lastMoveDirc = moveDirection;
-                }
+                lastMoveDirc = moveDirection;
+                transform.localScale = new Vector3(moveDirection, transform.localScale.y, transform.localScale.z);
             }
 
         }
@@ -213,41 +186,31 @@ public class PlayerController : MonoBehaviour
             gameObject.transform.rotation = Quaternion.Euler(0, 0, 0);
         }
 
-        DashControl(15);
+        TryDash();
     }
-    Scene currentScene;
+    void Jump()
+    {
+        jumpCount++;
+        animator.ResetTrigger("Attack");
+        animator.SetTrigger("Jump");
+
+        rigid.linearVelocity = Vector2.zero;
+        rigid.AddForce(new Vector2(0, jumpForce));
+
+        HitUtility.SpawnEffect(jumpEffect, transform.position + new Vector3(0, 0.5f, 0), 1f, false);
+    }
 
     IEnumerator DownJump()
     {
-        LayerMask boardLayerMask = 1 << LayerMask.NameToLayer("Board");
+        float distance = playerCollider.bounds.extents.y + 0.1f;
+        Collider2D board = Physics2D.Raycast(playerCollider.bounds.center, Vector2.down, distance, platformLayer).collider;
+        if (board == null) yield break;
 
-        Vector2 rayOrigin = playerCollider.bounds.center;
-        float rayDistance = playerCollider.bounds.extents.y + 0.1f; 
-
-        RaycastHit2D hit = Physics2D.Raycast(rayOrigin, Vector2.down, rayDistance, boardLayerMask);
-
- 
-        Debug.DrawRay(rayOrigin, Vector2.down * rayDistance, Color.red, 1.0f);
-
-
-
-        if (hit.collider != null)
-        {
-            
- 
-            Physics2D.IgnoreCollision(playerCollider, hit.collider, true);
-
- 
-            yield return Wait.Seconds(0.3f);
-
- 
-            if (hit.collider != null)
-            {
-                Physics2D.IgnoreCollision(playerCollider, hit.collider, false);
-            }
-        }
-
+        Physics2D.IgnoreCollision(playerCollider, board, true);
+        yield return Wait.Seconds(0.3f);
+        if (board != null) Physics2D.IgnoreCollision(playerCollider, board, false);
     }
+
     public void PlayerDie()
     {
 
@@ -262,8 +225,7 @@ public class PlayerController : MonoBehaviour
         GameManager.Instance.playerInstanceCurrentHP = GameManager.Instance.playerInstanceMaxHP;
         GameManager.Instance.playerInstanceCurrentST = GameManager.Instance.playerInstanceMaxST;
 
-        currentScene = SceneManager.GetActiveScene();
-        string sceneName = currentScene.name;
+        string sceneName = currentSceneName;
         uiManager.FadeOutStart();
         yield return Wait.Seconds(2);
         
@@ -273,59 +235,42 @@ public class PlayerController : MonoBehaviour
 
         GameManager.Instance.MoveScene(RespawnTable.GetScene(sceneName));
     }
-    void DashControl(float dashST)
+    void TryDash()
     {
+        if (!Input.GetKeyDown(KeyCode.LeftShift) || !isDashAble) return;
+        if (!playerCombat.TryUseStamina(DashStamina)) return;
 
-        if (Input.GetKeyDown(KeyCode.LeftShift) && isDashAble && playerCombat.TryUseStamina(dashST))
-        {
-
-            isDashing = true;
-            float moveDirection = Input.GetAxisRaw("Horizontal");
-
-            animator.SetTrigger("Dash");
-            gameObject.transform.rotation = Quaternion.Euler(0, 0, 0);
-
-            gameObject.layer = 9;
-
-            StartCoroutine(Dash(lastMoveDirc));
-            StartCoroutine(DashCoolTimeCheck());
-        }
+        StartCoroutine(Dash(lastMoveDirc));
+        StartCoroutine(DashCoolTimeCheck());
     }
 
-    IEnumerator Dash(float dasDirc)
+    IEnumerator Dash(float direction)
     {
-
         isDashing = true;
+        gameObject.layer = InvincibleLayer;
+        transform.rotation = Quaternion.identity;
+        animator.SetTrigger("Dash");
         SoundManager.Instance.SFXPlay("Dash", dashClip);
-        float dashSpeed = 40f; 
-        float dashTime = 0.23f; 
-        float elapsedTime = 0f; 
 
-        rigid.linearVelocity = Vector2.zero;
+        // 처음엔 빠르게, 끝으로 갈수록 느려진다
         rigid.gravityScale = 0;
-        gameObject.transform.rotation = Quaternion.Euler(0, 0, 0);
-
-        while (elapsedTime < dashTime)
+        float elapsedTime = 0f;
+        while (elapsedTime < DashTime)
         {
-            float t = elapsedTime / dashTime;
-            float currentSpeed = Mathf.Lerp(dashSpeed, 0f, t);
-            rigid.linearVelocity = new Vector2(dasDirc * currentSpeed, 0);
+            float speed = Mathf.Lerp(DashSpeed, 0f, elapsedTime / DashTime);
+            rigid.linearVelocity = new Vector2(direction * speed, 0);
 
             elapsedTime += Time.deltaTime;
-
             yield return null;
-
         }
 
         rigid.gravityScale = originalGravity;
-
+        transform.rotation = Quaternion.identity;
         isDashing = false;
 
-        gameObject.transform.rotation = Quaternion.Euler(0, 0, 0);
-
+        // 대시가 끝나도 잠깐 더 무적
         yield return Wait.Seconds(0.37f);
-        gameObject.layer = 7;
-
+        gameObject.layer = PlayerLayer;
     }
 
     IEnumerator DashCoolTimeCheck()
