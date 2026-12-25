@@ -50,7 +50,7 @@ public class AnimatorConverter : MonoBehaviour
     public Material [] emiMat;
     SpriteRenderer spriteRenderer;
 
-    public Material changeMaterial;
+    private Material changeMaterial;
 
     UIManager uIManager;
 
@@ -64,6 +64,7 @@ public class AnimatorConverter : MonoBehaviour
         spriteRenderer = GetComponent<SpriteRenderer>();
         playerCombat = GetComponent<PlayerCombat>();
         changeAnimator = transform.Find("Effect").GetComponent<Animator>();
+        changeMaterial = changeAnimator.GetComponent<SpriteRenderer>().material;
 
         uIManager = GameObject.Find("GameManager").GetComponent<UIManager>();
         
@@ -78,8 +79,6 @@ public class AnimatorConverter : MonoBehaviour
         else if (GameManager.Instance != null)
         {
             currentState = GameManager.Instance.LoadPlayerState();
-
-            
         }
 
         else
