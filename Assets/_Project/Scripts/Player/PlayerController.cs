@@ -31,7 +31,8 @@ public class PlayerController : MonoBehaviour
 
  
     public bool isDashing = false;
-    public bool playerPaused = false;
+    private MoveLock pauseLocks;
+    public bool IsPaused => pauseLocks != MoveLock.None;
     private bool isDashAble = true;
 
     private Collider2D currentBoard = null;
@@ -87,9 +88,8 @@ public class PlayerController : MonoBehaviour
 
     private MoveLock GetLocks()
     {
-        MoveLock locks = MoveLock.None;
+        MoveLock locks = pauseLocks;
 
-        if (playerPaused) locks |= MoveLock.Paused;
         if (playerCombat.isDied) locks |= MoveLock.Dead;
         if (playerCombat.isAttacking) locks |= MoveLock.Attacking;
         if (playerCombat.isKnockedBack) locks |= MoveLock.Knockback;
@@ -431,14 +431,12 @@ public class PlayerController : MonoBehaviour
         animator.ResetTrigger("Dash");
         animator.SetInteger("CurrentMode", (int)animCon.currentState);
     }
-    public void PlayerPause()
+    public void Lock(MoveLock reason) => pauseLocks |= reason;
+
+    // 자기가 건 이유만 푼다. 다른 이유가 남아 있으면 계속 멈춰 있다
+    public void Unlock(MoveLock reason)
     {
-        playerPaused = true;
-        PlayerIdlePlay();
-    }
-    public void PlayerResume()
-    {
-        playerPaused = false;
+        pauseLocks &= ~reason;
         animator.SetInteger("CurrentMode", (int)animCon.currentState);
     }
 

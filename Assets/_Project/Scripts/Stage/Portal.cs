@@ -108,7 +108,7 @@ public class Portal : MonoBehaviour
     }
     IEnumerator FadeOutBeforeSceneChange()
     {
-        playerController.playerPaused = true;
+        playerController.Lock(MoveLock.SceneMove);
         uiManager.FadeOutStart();
         yield return new WaitForSeconds(uiManager.fadeDuration);
         

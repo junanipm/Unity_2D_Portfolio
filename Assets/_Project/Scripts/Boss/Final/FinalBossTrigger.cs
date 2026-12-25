@@ -53,7 +53,7 @@ public class FinalBossTrigger : MonoBehaviour
 
         finalBoss = GameObject.Find("FinalBoss").GetComponent<FinalBoss>();
         
-        playerController.playerPaused = true;
+        playerController.Lock(MoveLock.Dialogue);
         isTalking = true;
         StartTalk(talkDialogue);
     }
@@ -76,7 +76,7 @@ public class FinalBossTrigger : MonoBehaviour
         {
             hasPaused = true;
 
-            playerController.playerPaused = true;
+            playerController.Lock(MoveLock.Cutscene);
             playerController.PlayerIdlePlay();
             finalBoss.BossStart();
             bossWall.SetActive(true);
@@ -194,7 +194,7 @@ public class FinalBossTrigger : MonoBehaviour
 
         topImage.gameObject.SetActive(false);
         bottomImage.gameObject.SetActive(false);
-        playerController.playerPaused = false;
+        playerController.Unlock(MoveLock.Dialogue);
     }
 
     public static void TMPDOText(TextMeshProUGUI text, float duration)

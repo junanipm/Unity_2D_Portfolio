@@ -75,7 +75,7 @@ public class FinalBoss : MonoBehaviour
         StartCoroutine(BossUIFadeOut());
         yield return Wait.Seconds(1f);
         anim.SetTrigger("Teleport");
-        playerController.playerPaused = false;
+        playerController.Unlock(MoveLock.Cutscene);
         
         yield return Wait.Seconds(0.3f);
         gameObject.transform.position = new Vector3(10, 20f, 0);

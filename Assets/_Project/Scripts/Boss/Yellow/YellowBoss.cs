@@ -66,7 +66,7 @@ public class YellowBoss : MonoBehaviour
         bossCamera.Priority = 1;
 
         
-        playerController.playerPaused = true;
+        playerController.Lock(MoveLock.Cutscene);
         Invoke("BossEntry", 5f);
         Invoke("BossIntro", 1.5f);
 
@@ -78,7 +78,7 @@ public class YellowBoss : MonoBehaviour
     public virtual void BossEntry()
     {
         cineCamConfiner.BoundingShape2D = bossMap;
-        playerController.PlayerResume();
+        playerController.Unlock(MoveLock.Cutscene);
         cineCam.Priority = 1;
         cineCam.Lens.OrthographicSize = 7.52f;
         bossCamera.Priority = 0;
@@ -92,7 +92,7 @@ public class YellowBoss : MonoBehaviour
         bossCamera.Follow = gameObject.transform;
         cineCam.Priority = 0;
         bossCamera.Priority = 1;
-        playerController.playerPaused = true;
+        playerController.Lock(MoveLock.Cutscene);
         
     }
     
