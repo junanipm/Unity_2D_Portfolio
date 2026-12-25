@@ -4,14 +4,12 @@ using UnityEngine;
 public class SkillCoolManager : MonoBehaviour
 {
 
-    
-    private readonly Dictionary<PlayerState, float> durations = new Dictionary<PlayerState, float>()
+  private AnimatorConverter animConverter;
+
+    void Awake()
     {
-        {PlayerState.Blue,5f},
-        {PlayerState.Yellow, 10f},
-        {PlayerState.Purple, 5f},
-        {PlayerState.White, 0f}
-    };
+        animConverter = GetComponent<AnimatorConverter>();
+    }
 
 
     private readonly Dictionary<PlayerState, float> readyTimes = new Dictionary<PlayerState, float>();
@@ -21,12 +19,12 @@ public class SkillCoolManager : MonoBehaviour
 
     public void StartCooldown(PlayerState state)
     {
-        readyTimes[state] = Time.time + durations[state];
+        readyTimes[state] = Time.time + GetDuration(state);
     }
 
     public float GetCooldownProgress(PlayerState state)
     {
-        float duration = durations[state];
+        float duration = GetDuration(state); 
         if(duration <= 0f) return 0f;
 
         return Mathf.Clamp01(GetRemaining(state) / duration);
@@ -36,4 +34,5 @@ public class SkillCoolManager : MonoBehaviour
     {
         return readyTimes.TryGetValue(state, out float readyTime) ? readyTime - Time.time : 0f;
     }
+    private float GetDuration(PlayerState state) => animConverter.FindMode(state).skillCooldown;
 }

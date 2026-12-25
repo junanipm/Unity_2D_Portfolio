@@ -46,6 +46,7 @@ public class AnimatorConverter : MonoBehaviour
     UIManager uIManager;
 
     private PlayerModeData currentMode;
+    private RangeCheck rangeCheck;
     void Awake()
     {
         animator = GetComponent<Animator>();
@@ -56,6 +57,7 @@ public class AnimatorConverter : MonoBehaviour
         playerCombat = GetComponent<PlayerCombat>();
         changeAnimator = transform.Find("Effect").GetComponent<Animator>();
         changeMaterial = changeAnimator.GetComponent<SpriteRenderer>().material;
+        rangeCheck = GetComponentInChildren<RangeCheck>();
 
         uIManager = GameObject.Find("GameManager").GetComponent<UIManager>();
         
@@ -205,9 +207,10 @@ public class AnimatorConverter : MonoBehaviour
         trail.material = currentMode.trailMaterial;
         trailObj.transform.localPosition = currentMode.trailPosition;
         changeMaterial.SetColor("_Color", currentMode.changeColor);
+        rangeCheck.SetArea(currentMode.attackSize, currentMode.attackOffset);
     }
 
-    PlayerModeData FindMode(PlayerState state)
+    public PlayerModeData FindMode(PlayerState state)
     {
         foreach (PlayerModeData mode in modes)
             if (mode.state == state) return mode;

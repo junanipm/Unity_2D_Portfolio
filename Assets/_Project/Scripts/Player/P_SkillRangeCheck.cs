@@ -3,21 +3,11 @@ using UnityEngine;
 
 public class P_SkillRangeCheck : RangeCheck
 {
- 
-
-    protected PlayerCombat playerCombat;
-
-
-    protected override void Start()
+    private AnimatorConverter animConverter;
+    protected override void Awake()
     {
-        base.Start();
-        playerCombat = GetComponentInParent<PlayerCombat>();
-    }
-    
-
-    protected override void Update()
-    {
- 
+        base.Awake();
+        animConverter = GetComponentInParent<AnimatorConverter>();
     }
     public void processCheck(int value)
     {

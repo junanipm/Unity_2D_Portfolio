@@ -26,3 +26,6 @@ MonoBehaviour:
   skillIcon: {fileID: 21300000, guid: 964405d592f4c6d4b92a55d67d60b01f, type: 3}
   skillIconSize: {x: 70, y: 58}
   skillIconOffset: {x: 0, y: 0}
+  attackSize: {x: 3.12, y: 1.4}
+  attackOffset: {x: 0.46, y: 0.8}
+  skillCooldown: 5

@@ -24,5 +24,9 @@ public class PlayerModeData : ScriptableObject
     public Sprite skillIcon;
     public Vector2 skillIconSize;
     public Vector2 skillIconOffset;
-    
+
+    [Header("전투")]
+    public Vector2 attackSize;     // 기본 공격 범위의 크기
+    public Vector2 attackOffset;   // 기본 공격 범위의 위치
+    public float skillCooldown;    // 스킬 쿨타임(초)
 }
