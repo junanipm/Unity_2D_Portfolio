@@ -41,14 +41,15 @@ public class PurpleBoss : YellowBoss
         cineCam.Priority = 0;
         bossCamera.Priority = 1;
         animatorConverter = GameObject.Find("Player").GetComponent<AnimatorConverter>();
-        playerController.playerPaused = true;
+        playerController.Lock(MoveLock.Cutscene);
         cineCamConfiner.BoundingShape2D = bossMap;
         uiManager.FadeInStart();
     }
 
     public void PlayerPause(bool pause)
     {
-        playerController.playerPaused = pause;
+        if (pause) playerController.Lock(MoveLock.Cutscene);
+        else playerController.Unlock(MoveLock.Cutscene);
     }
     public override void BossStart()
     {
@@ -72,13 +73,13 @@ public class PurpleBoss : YellowBoss
 
         GameManager.Instance.ClearBoss(BossID.secondBoss, 0);
 
-        playerController.PlayerResume();
+        playerController.Unlock(MoveLock.Cutscene);
         uiManager.ToolTipUIActive();
     }
 
     public void BossRevival()
     {
-        playerController.playerPaused = true;
+        playerController.Lock(MoveLock.Cutscene);
         anim.Play("P_Boss_Revival");
 
 
@@ -168,7 +169,7 @@ public class PurpleBoss : YellowBoss
 
     public override void BossEntry()
     {
-        playerController.PlayerResume();
+        playerController.Unlock(MoveLock.Cutscene);
         anim.Play("Idle");
 
         BossTP();

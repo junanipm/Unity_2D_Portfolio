@@ -45,7 +45,7 @@ public class NPCText : TextChanger
         {
             interUI.gameObject.SetActive(false);
             isTalking = true;
-            playerController.playerPaused = true;
+            playerController.Lock(MoveLock.Dialogue);
             if (npcCanvas != null)
             {
                 npcCanvas.gameObject.SetActive(true);
@@ -53,7 +53,7 @@ public class NPCText : TextChanger
             }
 
             StartTalk(talkDialogue);
-            playerController.PlayerPause();
+            playerController.PlayerIdlePlay();
         }
     }
 
@@ -64,7 +64,7 @@ public class NPCText : TextChanger
             if (npcType >= 1)
             {
                 isTalking = true;
-                playerController.playerPaused = true;
+                playerController.Lock(MoveLock.Dialogue);
                 if (npcCanvas != null)
                 {
                     npcCanvas.gameObject.SetActive(true);
@@ -72,7 +72,7 @@ public class NPCText : TextChanger
                 }
 
                 StartTalk(talkDialogue);
-                playerController.PlayerPause();
+                playerController.PlayerIdlePlay();
             }
             else
             {
@@ -97,7 +97,7 @@ public class NPCText : TextChanger
     {
         talkNum = 0;
         npcCanvas.gameObject.SetActive(false);
-        playerController.PlayerResume();
+        playerController.Unlock(MoveLock.Dialogue);
         isTalking = false;
         talkInt++;
         if (npcType == 1)
@@ -132,7 +132,7 @@ public class NPCText : TextChanger
         else if (npcType == 2)
         {
             uiManager.FadeOutStart();
-            playerController.playerPaused = true;
+            playerController.Lock(MoveLock.SceneMove);
             Invoke("LogoReveal", uiManager.fadeDuration + 1f);
         }
     }

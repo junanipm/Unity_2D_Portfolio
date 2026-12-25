@@ -1,24 +1,21 @@
 using System.Collections;
-using System.Collections.Generic;
-using Unity.Mathematics;
 using UnityEngine.SceneManagement;
-  
 using UnityEngine;
-using UnityEngine.EventSystems;
-  
-
 
 public class PlayerController : MonoBehaviour
 {
+    private const float DashStamina = 15f;
+    private const float DashSpeed = 40f;
+    private const float DashTime = 0.23f;
+    private const int PlayerLayer = 7;
+    private const int InvincibleLayer = 9;
+
     [Header("플레이어 스테이터스 조절")]
-    public float maxSpeed;
+
     public float walkSpeed = 3;
 
     public float jumpForce = 20f;
     public int jumpCount = 0;
-    public float dropDuration = 0.5f;
-    public float downForce = 100f;
-    private bool isDropping = false;
 
     public float dashCoolDown = 0.9f;
  
@@ -26,23 +23,15 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     float originalGravity = 8;
 
-
-    private bool isGrounded = false;
-    private bool playerOnBoard = false;
     public float lastMoveDirc = 1f;
 
 
-    private bool isWalking = true;
  
     public bool isDashing = false;
-    public bool playerPaused = false;
+    private MoveLock pauseLocks;
+    public bool IsPaused => pauseLocks != MoveLock.None;
     private bool isDashAble = true;
 
- 
- 
- 
-
-    private Collider2D currentBoard = null;
     CapsuleCollider2D playerCollider;
 
 
@@ -51,15 +40,13 @@ public class PlayerController : MonoBehaviour
     public GameObject shadow;
     private Rigidbody2D rigid;
     private Animator animator;
-    SpriteRenderer spriteRenderer;
+
 
     PlayerCombat playerCombat;
-    TrailRenderer dashTrail;
     AnimatorConverter animCon;
     public UIManager uiManager;
-    public GameObject jumpEffect;
 
-    GameManager gameManager;
+    public PooledObject jumpEffect;
     string currentSceneName;
 
     public AudioClip dashClip;
@@ -79,97 +66,56 @@ public class PlayerController : MonoBehaviour
 
         rigid = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
-        spriteRenderer = GetComponent<SpriteRenderer>();
 
-        gameManager = GameManager.Instance;
         playerCombat = GetComponent<PlayerCombat>();
-        dashTrail = GetComponent<TrailRenderer>();
+        
         animCon = GetComponent<AnimatorConverter>();
         uiManager = GameObject.Find("GameManager").GetComponent<UIManager>();
-        currentScene = SceneManager.GetActiveScene();
-        currentSceneName = currentScene.name;
-
+        currentSceneName = SceneManager.GetActiveScene().name;
         playerCollider = GetComponent<CapsuleCollider2D>();
 
     }
 
+    private MoveLock GetLocks()
+    {
+        MoveLock locks = pauseLocks;
+
+        if (playerCombat.isDied) locks |= MoveLock.Dead;
+        if (playerCombat.isAttacking) locks |= MoveLock.Attacking;
+        if (playerCombat.isKnockedBack) locks |= MoveLock.Knockback;
+        if (isDashing) locks |= MoveLock.Dashing;
+        if (playerCombat.isSkillUsing) locks |= MoveLock.Skill;
+        if (animCon.converting) locks |= MoveLock.Converting;
+
+        return locks;
+    }
+
+    // mask에 적은 이유 중 하나라도 걸려 있는지
+    private static bool Has(MoveLock locks, MoveLock mask) => (locks & mask) != 0;
+
     private void FixedUpdate()
     {
-        float moveDirection = 0;
-        if (playerPaused)
+        MoveLock locks = GetLocks();
+
+        if (Has(locks, MoveLock.Paused))
         {
             rigid.linearVelocity = new Vector2(0, rigid.linearVelocity.y);
-
             playerCollider.sharedMaterial = groundedMat;
             return;
         }
 
-        if (playerCombat.isDied || playerCombat.isAttacking)
+        // 공격, 넉백, 대시, 스킬은 속도를 각자 정하므로 건드리지 않는다
+        if (Has(locks, MoveLock.Dead | MoveLock.Attacking | MoveLock.Knockback | MoveLock.Dashing | MoveLock.Skill)) return;
+
+        if (Has(locks, MoveLock.Converting))
         {
+            rigid.linearVelocity = Vector2.zero;
             return;
         }
 
-
-
-        if (playerCombat.isKnockedBack || isDashing || animCon.converting || playerCombat.isSkillUsing)
-        {
-            if (playerCombat.isKnockedBack || isDashing || playerCombat.isSkillUsing)
-                return;
-            else if (animCon.converting)
-            {
-                rigid.linearVelocity = Vector2.zero;
-                return;
-            }
-        }
-
-
-
-
-        bool isA_Pressed = Input.GetKey(KeyCode.A);
-        bool isD_Pressed = Input.GetKey(KeyCode.D);
-
- 
-        if (isA_Pressed && isD_Pressed) 
-        {
-            isWalking = false;
-            moveDirection = 0;
-            animator.SetBool("isWalking", false);
-        }
-        else if (isA_Pressed) 
-        {
-            isWalking = true;
-            moveDirection = -1;
-            animator.SetBool("isWalking", true);
-        }
-        else if (isD_Pressed) 
-        {
-            isWalking = true;
-            moveDirection = 1;
-            animator.SetBool("isWalking", true);
-        }
-        else 
-        {
-            isWalking = false;
-            moveDirection = 0;
-            animator.SetBool("isWalking", false);
-        }
-        
-
- 
-            float speed = walkSpeed;
-
- 
- 
-        rigid.linearVelocity = new Vector2(moveDirection * speed, rigid.linearVelocity.y);
-
-
- 
-        if (rigid.linearVelocity.x > maxSpeed)
-            rigid.linearVelocity = new Vector2(maxSpeed, rigid.linearVelocity.y);
-        else if (rigid.linearVelocity.x < -maxSpeed)
-            rigid.linearVelocity = new Vector2(-maxSpeed, rigid.linearVelocity.y);
-
-
+        float moveDirection = Input.GetAxisRaw("Horizontal");
+        animator.SetBool("isWalking", moveDirection != 0);
+        rigid.linearVelocity = new Vector2(moveDirection * walkSpeed, rigid.linearVelocity.y);
     }
 
 
@@ -179,62 +125,36 @@ public class PlayerController : MonoBehaviour
     private void Update()
     {
 
-        if (playerCombat.isDied || animCon.converting || playerPaused)
-        {
+        MoveLock locks = GetLocks();
 
-            return;
-        }
-        if (isDashing || playerCombat.isAttacking)
+        if (Has(locks, MoveLock.Paused | MoveLock.Dead | MoveLock.Converting)) return;
+
+        Collider2D ground = CheckGrounded().collider;
+        bool isBoard = ground != null && (platformLayer & (1 << ground.gameObject.layer)) != 0;
+        bool isPassingBoard = isBoard && rigid.linearVelocityY > 0.01f;
+        bool isGrounded = ground != null && !isPassingBoard;
+        shadow.SetActive(isGrounded);
+
+        if (Has(locks, MoveLock.Dashing | MoveLock.Attacking))
         {
             playerCollider.sharedMaterial = groundedMat;
             animator.SetBool("isWalking", false);
             return;
         }
-        if (isDashing)
-        {
-            backLight.gameObject.SetActive(false);
-            shadow.gameObject.SetActive(false);
 
-        }
-        else if (currentSceneName == "Stage07")
-        {
- 
+        if (currentSceneName != "Stage07") backLight.gameObject.SetActive(true);
 
- 
-        }
-        else
+        if (Input.GetKeyDown(KeyCode.Space))
         {
-            backLight.gameObject.SetActive(true);
+            if (Input.GetKey(KeyCode.S)) StartCoroutine(DownJump());
+            else if (jumpCount == 0 && !Has(locks, MoveLock.Skill)) Jump();
         }
-        if (Input.GetKeyDown(KeyCode.Space) && !Input.GetKey(KeyCode.S) && !playerCombat.isSkillUsing) 
+        else if (Input.GetKeyUp(KeyCode.Space) && rigid.linearVelocity.y > 0)
         {
 
-            if (jumpCount == 0)
-            {
-                animator.ResetTrigger("Attack");
-                animator.SetTrigger("Jump");
-
-                jumpCount++;
-                rigid.linearVelocity = Vector2.zero;
-                rigid.AddForce(new Vector2(0, jumpForce));
-                shadow.gameObject.SetActive(false);
-                GameObject jumpeffectobj = Instantiate(jumpEffect, gameObject.transform.position + new Vector3(0, 0.5f, 0), quaternion.identity);
-                Destroy(jumpeffectobj, 1f);
-            }
-
-
+            rigid.linearVelocity *= 0.5f;
         }
-        else if (Input.GetKeyUp(KeyCode.Space) && rigid.linearVelocity.y > 0) 
-        {
-            rigid.linearVelocity = rigid.linearVelocity * 0.5f;
-
-        }
-        if (Input.GetKeyDown(KeyCode.Space) && Input.GetKey(KeyCode.S))
-        {
-            StartCoroutine(DownJump());
-        }
-
-
+        
         if (Input.GetButtonUp("Horizontal"))
         {
             rigid.linearVelocity = new Vector2(rigid.linearVelocity.normalized.x * 0.5f, rigid.linearVelocity.y);
@@ -243,119 +163,54 @@ public class PlayerController : MonoBehaviour
 
         if (Input.GetButton("Horizontal"))
         {
-            if (playerCombat.isSkillUsing) return;
+            if (Has(locks, MoveLock.Skill)) return;
 
-            if (!isDashing)
+            float moveDirection = Input.GetAxisRaw("Horizontal");
+            if (moveDirection != 0)
             {
-                float moveDirection = Input.GetAxisRaw("Horizontal");
-                if (moveDirection != 0)
-                {
-                    transform.localScale = new Vector3(1f * moveDirection, transform.localScale.y, transform.localScale.z);
-
-                }
-                if (moveDirection != 0)
-                {
-                    lastMoveDirc = moveDirection;
-                }
+                lastMoveDirc = moveDirection;
+                transform.localScale = new Vector3(moveDirection, transform.localScale.y, transform.localScale.z);
             }
 
         }
 
-        RaycastHit2D groundHit = CheckGrounded();
-    
- 
-        bool isHitGround = groundHit.collider != null;
-        
- 
-        bool isGoingUp = rigid.linearVelocityY > 0.01f;
-        float verticalBumpAmount = 0.05f;
- 
-        if (isHitGround)
-        {
- 
- 
-            bool hitOneWayPlatform = platformLayer == (platformLayer | (1 << groundHit.collider.gameObject.layer));
+        if (isPassingBoard) rigid.position += Vector2.up * 0.05f;
 
-            if (isGoingUp && hitOneWayPlatform)
-            {
- 
- 
- 
-                isGrounded = false;
-                rigid.position += Vector2.up * verticalBumpAmount;
-            }
-            else
-            {
- 
-                isGrounded = true;
-            }
-        }
-        else
-        {
- 
-            isGrounded = false;
-        }
-
+        playerCollider.sharedMaterial = isGrounded ? groundedMat : slipperyMat;
 
         if (Input.GetKeyUp(KeyCode.A) || Input.GetKeyUp(KeyCode.D))
-        {
-
- 
+        { 
             animator.SetBool("isWalking", false);
 
-            isWalking = false;
  
             gameObject.transform.rotation = Quaternion.Euler(0, 0, 0);
         }
 
-        DashControl(15);
-        isGrounded = CheckGrounded();
-
-        if (isGrounded)
-        {
-            playerCollider.sharedMaterial = groundedMat;
- 
-        }
-        else
-        {
-            playerCollider.sharedMaterial = slipperyMat;
-        }
-
-        
+        TryDash();
     }
-    Scene currentScene;
+    void Jump()
+    {
+        jumpCount++;
+        animator.ResetTrigger("Attack");
+        animator.SetTrigger("Jump");
+
+        rigid.linearVelocity = Vector2.zero;
+        rigid.AddForce(new Vector2(0, jumpForce));
+
+        HitUtility.SpawnEffect(jumpEffect, transform.position + new Vector3(0, 0.5f, 0), 1f, false);
+    }
 
     IEnumerator DownJump()
     {
-        LayerMask boardLayerMask = 1 << LayerMask.NameToLayer("Board");
+        float distance = playerCollider.bounds.extents.y + 0.1f;
+        Collider2D board = Physics2D.Raycast(playerCollider.bounds.center, Vector2.down, distance, platformLayer).collider;
+        if (board == null) yield break;
 
-        Vector2 rayOrigin = playerCollider.bounds.center;
-        float rayDistance = playerCollider.bounds.extents.y + 0.1f; 
-
-        RaycastHit2D hit = Physics2D.Raycast(rayOrigin, Vector2.down, rayDistance, boardLayerMask);
-
- 
-        Debug.DrawRay(rayOrigin, Vector2.down * rayDistance, Color.red, 1.0f);
-
-
-
-        if (hit.collider != null)
-        {
-            
- 
-            Physics2D.IgnoreCollision(playerCollider, hit.collider, true);
-
- 
-            yield return Wait.Seconds(0.3f);
-
- 
-            if (hit.collider != null)
-            {
-                Physics2D.IgnoreCollision(playerCollider, hit.collider, false);
-            }
-        }
-
+        Physics2D.IgnoreCollision(playerCollider, board, true);
+        yield return Wait.Seconds(0.3f);
+        if (board != null) Physics2D.IgnoreCollision(playerCollider, board, false);
     }
+
     public void PlayerDie()
     {
 
@@ -370,8 +225,7 @@ public class PlayerController : MonoBehaviour
         GameManager.Instance.playerInstanceCurrentHP = GameManager.Instance.playerInstanceMaxHP;
         GameManager.Instance.playerInstanceCurrentST = GameManager.Instance.playerInstanceMaxST;
 
-        currentScene = SceneManager.GetActiveScene();
-        string sceneName = currentScene.name;
+        string sceneName = currentSceneName;
         uiManager.FadeOutStart();
         yield return Wait.Seconds(2);
         
@@ -381,59 +235,42 @@ public class PlayerController : MonoBehaviour
 
         GameManager.Instance.MoveScene(RespawnTable.GetScene(sceneName));
     }
-    void DashControl(float dashST)
+    void TryDash()
     {
+        if (!Input.GetKeyDown(KeyCode.LeftShift) || !isDashAble) return;
+        if (!playerCombat.TryUseStamina(DashStamina)) return;
 
-        if (Input.GetKeyDown(KeyCode.LeftShift) && isDashAble && playerCombat.TryUseStamina(dashST))
-        {
-
-            isDashing = true;
-            float moveDirection = Input.GetAxisRaw("Horizontal");
-
-            animator.SetTrigger("Dash");
-            gameObject.transform.rotation = Quaternion.Euler(0, 0, 0);
-
-            gameObject.layer = 9;
-
-            StartCoroutine(Dash(lastMoveDirc));
-            StartCoroutine(DashCoolTimeCheck());
-        }
+        StartCoroutine(Dash(lastMoveDirc));
+        StartCoroutine(DashCoolTimeCheck());
     }
 
-    IEnumerator Dash(float dasDirc)
+    IEnumerator Dash(float direction)
     {
-
         isDashing = true;
+        gameObject.layer = InvincibleLayer;
+        transform.rotation = Quaternion.identity;
+        animator.SetTrigger("Dash");
         SoundManager.Instance.SFXPlay("Dash", dashClip);
-        float dashSpeed = 40f; 
-        float dashTime = 0.23f; 
-        float elapsedTime = 0f; 
 
-        rigid.linearVelocity = Vector2.zero;
+        // 처음엔 빠르게, 끝으로 갈수록 느려진다
         rigid.gravityScale = 0;
-        gameObject.transform.rotation = Quaternion.Euler(0, 0, 0);
-
-        while (elapsedTime < dashTime)
+        float elapsedTime = 0f;
+        while (elapsedTime < DashTime)
         {
-            float t = elapsedTime / dashTime;
-            float currentSpeed = Mathf.Lerp(dashSpeed, 0f, t);
-            rigid.linearVelocity = new Vector2(dasDirc * currentSpeed, 0);
+            float speed = Mathf.Lerp(DashSpeed, 0f, elapsedTime / DashTime);
+            rigid.linearVelocity = new Vector2(direction * speed, 0);
 
             elapsedTime += Time.deltaTime;
-
             yield return null;
-
         }
 
         rigid.gravityScale = originalGravity;
-
+        transform.rotation = Quaternion.identity;
         isDashing = false;
 
-        gameObject.transform.rotation = Quaternion.Euler(0, 0, 0);
-
+        // 대시가 끝나도 잠깐 더 무적
         yield return Wait.Seconds(0.37f);
-        gameObject.layer = 7;
-
+        gameObject.layer = PlayerLayer;
     }
 
     IEnumerator DashCoolTimeCheck()
@@ -449,9 +286,6 @@ public class PlayerController : MonoBehaviour
     {
         if (collision.contacts[0].normal.y > 0.7f)
         {
-            isGrounded = true;
-
-
             jumpCount = 0;
             animator.ResetTrigger("Attack");
             animator.ResetTrigger("Jump");
@@ -460,29 +294,7 @@ public class PlayerController : MonoBehaviour
 
 
     }
-    private void OnCollisionExit2D(Collision2D collision) 
-    {
 
-        isGrounded = false;
-        animator.SetBool("isGrounded", false);
-        shadow.gameObject.SetActive(false);
-        if (collision.collider.CompareTag("Board"))
-        {
-            playerOnBoard = false;
- 
-            currentBoard = null;
-            shadow.gameObject.SetActive(false);
-        }
-    }
-    private void OnCollisionStay2D(Collision2D other)
-    {
-        if (other.collider.CompareTag("Board"))
-        {
- 
-            playerOnBoard = true;
-            currentBoard = other.collider;
-        }
-    }
 
     public void PlayerIdlePlay()
     {
@@ -492,14 +304,12 @@ public class PlayerController : MonoBehaviour
         animator.ResetTrigger("Dash");
         animator.SetInteger("CurrentMode", (int)animCon.currentState);
     }
-    public void PlayerPause()
+    public void Lock(MoveLock reason) => pauseLocks |= reason;
+
+    // 자기가 건 이유만 푼다. 다른 이유가 남아 있으면 계속 멈춰 있다
+    public void Unlock(MoveLock reason)
     {
-        playerPaused = true;
-        PlayerIdlePlay();
-    }
-    public void PlayerResume()
-    {
-        playerPaused = false;
+        pauseLocks &= ~reason;
         animator.SetInteger("CurrentMode", (int)animCon.currentState);
     }
 

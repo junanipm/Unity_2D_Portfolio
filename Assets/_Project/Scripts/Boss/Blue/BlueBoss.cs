@@ -34,7 +34,7 @@ public class BlueBoss : MonoBehaviour
         anim.enabled = true;
         anim.Play("Blue_Boss_OP");
     
-        playerController.playerPaused = true;
+        playerController.Lock(MoveLock.Cutscene);
 
     }
     void FirstShake()
@@ -74,7 +74,8 @@ public class BlueBoss : MonoBehaviour
 
     public void PlayerPause(bool pause)
     {
-        playerController.playerPaused = pause;
+        if (pause) playerController.Lock(MoveLock.Cutscene);
+        else playerController.Unlock(MoveLock.Cutscene);
     }
     
 }

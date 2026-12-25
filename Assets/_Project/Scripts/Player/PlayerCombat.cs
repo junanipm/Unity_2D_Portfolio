@@ -111,7 +111,7 @@ public class PlayerCombat : MonoBehaviour
 
     void Update()
     {
-        if (isDied || playerController.playerPaused || GameManager.Instance.isPaused) return;
+        if (isDied || playerController.IsPaused || GameManager.Instance.isPaused) return;
 
         if (Input.GetKeyDown(KeyCode.Mouse0)) CurrentMode.OnAttackPressed();
         if (Input.GetKeyUp(KeyCode.Mouse0)) CurrentMode.OnAttackReleased();

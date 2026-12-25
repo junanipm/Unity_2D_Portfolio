@@ -29,7 +29,7 @@ public class TextChanger : MonoBehaviour
     }
     protected virtual void Start()
     {
-        playerController.playerPaused = true;
+        playerController.Lock(MoveLock.Dialogue);
         if (speechBubbleUI != null)
             speechBubbleUI.SetActive(true);
 
@@ -73,7 +73,7 @@ public class TextChanger : MonoBehaviour
         speechBubbleUI.SetActive(false);
         dialogueText.gameObject.SetActive(false);
         inter.gameObject.SetActive(false);
-        playerController.playerPaused = false;
+        playerController.Unlock(MoveLock.Dialogue);
         isTalking = false;
         
     }
