@@ -23,9 +23,6 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     float originalGravity = 8;
 
-
-    private bool isGrounded = false;
-    private bool playerOnBoard = false;
     public float lastMoveDirc = 1f;
 
 
@@ -35,7 +32,6 @@ public class PlayerController : MonoBehaviour
     public bool IsPaused => pauseLocks != MoveLock.None;
     private bool isDashAble = true;
 
-    private Collider2D currentBoard = null;
     CapsuleCollider2D playerCollider;
 
 
@@ -44,15 +40,13 @@ public class PlayerController : MonoBehaviour
     public GameObject shadow;
     private Rigidbody2D rigid;
     private Animator animator;
-    SpriteRenderer spriteRenderer;
+
 
     PlayerCombat playerCombat;
-    TrailRenderer dashTrail;
     AnimatorConverter animCon;
     public UIManager uiManager;
     public GameObject jumpEffect;
 
-    GameManager gameManager;
     string currentSceneName;
 
     public AudioClip dashClip;
@@ -72,11 +66,9 @@ public class PlayerController : MonoBehaviour
 
         rigid = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
-        spriteRenderer = GetComponent<SpriteRenderer>();
 
-        gameManager = GameManager.Instance;
         playerCombat = GetComponent<PlayerCombat>();
-        dashTrail = GetComponent<TrailRenderer>();
+        
         animCon = GetComponent<AnimatorConverter>();
         uiManager = GameObject.Find("GameManager").GetComponent<UIManager>();
         currentScene = SceneManager.GetActiveScene();
@@ -139,6 +131,12 @@ public class PlayerController : MonoBehaviour
 
         if (Has(locks, MoveLock.Paused | MoveLock.Dead | MoveLock.Converting)) return;
 
+        Collider2D ground = CheckGrounded().collider;
+        bool isBoard = ground != null && (platformLayer & (1 << ground.gameObject.layer)) != 0;
+        bool isPassingBoard = isBoard && rigid.linearVelocityY > 0.01f;
+        bool isGrounded = ground != null && !isPassingBoard;
+        shadow.SetActive(isGrounded);
+
         if (Has(locks, MoveLock.Dashing | MoveLock.Attacking))
         {
             playerCollider.sharedMaterial = groundedMat;
@@ -159,7 +157,7 @@ public class PlayerController : MonoBehaviour
                 jumpCount++;
                 rigid.linearVelocity = Vector2.zero;
                 rigid.AddForce(new Vector2(0, jumpForce));
-                shadow.gameObject.SetActive(false);
+                
                 GameObject jumpeffectobj = Instantiate(jumpEffect, gameObject.transform.position + new Vector3(0, 0.5f, 0), quaternion.identity);
                 Destroy(jumpeffectobj, 1f);
             }
@@ -203,41 +201,9 @@ public class PlayerController : MonoBehaviour
 
         }
 
-        RaycastHit2D groundHit = CheckGrounded();
-    
- 
-        bool isHitGround = groundHit.collider != null;
-        
- 
-        bool isGoingUp = rigid.linearVelocityY > 0.01f;
-        float verticalBumpAmount = 0.05f;
- 
-        if (isHitGround)
-        {
- 
- 
-            bool hitOneWayPlatform = platformLayer == (platformLayer | (1 << groundHit.collider.gameObject.layer));
+        if (isPassingBoard) rigid.position += Vector2.up * 0.05f;
 
-            if (isGoingUp && hitOneWayPlatform)
-            {
- 
- 
- 
-                isGrounded = false;
-                rigid.position += Vector2.up * verticalBumpAmount;
-            }
-            else
-            {
- 
-                isGrounded = true;
-            }
-        }
-        else
-        {
- 
-            isGrounded = false;
-        }
-
+        playerCollider.sharedMaterial = isGrounded ? groundedMat : slipperyMat;
 
         if (Input.GetKeyUp(KeyCode.A) || Input.GetKeyUp(KeyCode.D))
         { 
@@ -248,19 +214,6 @@ public class PlayerController : MonoBehaviour
         }
 
         DashControl(15);
-        isGrounded = CheckGrounded();
-
-        if (isGrounded)
-        {
-            playerCollider.sharedMaterial = groundedMat;
- 
-        }
-        else
-        {
-            playerCollider.sharedMaterial = slipperyMat;
-        }
-
-        
     }
     Scene currentScene;
 
@@ -388,9 +341,6 @@ public class PlayerController : MonoBehaviour
     {
         if (collision.contacts[0].normal.y > 0.7f)
         {
-            isGrounded = true;
-
-
             jumpCount = 0;
             animator.ResetTrigger("Attack");
             animator.ResetTrigger("Jump");
@@ -399,29 +349,7 @@ public class PlayerController : MonoBehaviour
 
 
     }
-    private void OnCollisionExit2D(Collision2D collision) 
-    {
 
-        isGrounded = false;
-        animator.SetBool("isGrounded", false);
-        shadow.gameObject.SetActive(false);
-        if (collision.collider.CompareTag("Board"))
-        {
-            playerOnBoard = false;
- 
-            currentBoard = null;
-            shadow.gameObject.SetActive(false);
-        }
-    }
-    private void OnCollisionStay2D(Collision2D other)
-    {
-        if (other.collider.CompareTag("Board"))
-        {
- 
-            playerOnBoard = true;
-            currentBoard = other.collider;
-        }
-    }
 
     public void PlayerIdlePlay()
     {
