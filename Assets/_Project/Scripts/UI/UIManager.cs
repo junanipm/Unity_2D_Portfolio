@@ -7,7 +7,6 @@ using UnityEngine.UI;
 public class UIManager : MonoBehaviour
 {
 
-    public Transform canvasTransform;
     PlayerCombat playerCombat;
     public Slider hpSlider;
     public Slider stSlider;
@@ -16,8 +15,7 @@ public class UIManager : MonoBehaviour
     public SkillCoolManager skillCoolManager;
     public PlayerState currentState { get; private set; }
     private Vector2 skillIconPosition;
-    public bool isFadeIn;
-    public bool isFadeOut;
+    
     public Image fadeImage;
     public float fadeDuration = 1.5f;
 
@@ -69,31 +67,11 @@ public class UIManager : MonoBehaviour
         float progress = skillCoolManager.GetCooldownProgress(currentState);
         cooldownImage.fillAmount = progress;
 
-        #if UNITY_EDITOR
-        // 테스트용: 포션 3개
-        if (Input.GetKeyDown(KeyCode.U))
-        {
-            potions.Unlock();
-            potions.Unlock();
-            potions.Refill();
-        }
-        #endif
+        if (toolTipOn && Input.GetKeyDown(KeyCode.F)) CloseToolTip();
 
-        if (toolTipUI != null)
-        {
-            if (Input.GetKeyDown(KeyCode.F))
-            {
-                Color color = toolTipUI.color;
-                color.a = 0;
-                toolTipUI.color = color;
-                toolTipUI.gameObject.SetActive(false);
-                Time.timeScale = 1f;
-                GameManager.Instance.isPaused = false;
-                GameManager.Instance.isToolTipOn = false;
-            }
-
-        }
-        testhamsu();
+    #if UNITY_EDITOR
+        CheckCheatKeys();
+    #endif
     }
 
 
@@ -228,24 +206,15 @@ public class UIManager : MonoBehaviour
         }
     }
 
-    public void ToolTipUIActive()
+        public void ToolTipUIActive()
     {
-        Debug.Log($"[ToolTip] 1. ToolTipUIActive() 호출됨. toolTipOn={toolTipOn}, toolTipUI={toolTipUI != null}");
-        if (!toolTipOn && toolTipUI != null)
-        {
-            toolTipUI.gameObject.SetActive(true);
+        if (toolTipUI == null || GameManager.Instance.isToolTipOn) return;
 
-            Time.timeScale = 0f;         
-            GameManager.Instance.isPaused = true;
-            GameManager.Instance.isToolTipOn = true;
-            StartCoroutine(ToolTipUICoroutine());
-        }
-        else
-        {
-            Debug.LogWarning("[ToolTip] 2. 조건 실패로 코루틴 실행 안 함!");
-        }
-
-
+        toolTipUI.gameObject.SetActive(true);
+        Time.timeScale = 0f;
+        GameManager.Instance.isPaused = true;
+        GameManager.Instance.isToolTipOn = true;
+        StartCoroutine(ToolTipUICoroutine());
     }
 
     IEnumerator ToolTipUICoroutine()
@@ -253,29 +222,54 @@ public class UIManager : MonoBehaviour
         float elapsed = 0;
         float duration = 0.5f;
 
-        Color og = toolTipUI.color;
-
         while (elapsed < duration)
         {
             elapsed += Time.unscaledDeltaTime;
-            float newA = Mathf.Lerp(0, 1, elapsed / duration);
-            toolTipUI.color = new Color(og.r, og.g, og.b, newA);
+            SetToolTipAlpha(elapsed / duration);
             yield return null;
         }
-        toolTipOn = true;
-    }
-    bool testbool = false;
 
-    void testhamsu()
+        toolTipOn = true;   // 다 나타난 뒤부터 F로 닫을 수 있다
+    }
+
+    void CloseToolTip()
     {
-    #if UNITY_EDITOR
-            if (testbool || !Input.GetKey(KeyCode.F3) || !Input.GetKeyDown(KeyCode.F4)) return;
-            testbool = true;
+        toolTipOn = false;
+        SetToolTipAlpha(0f);
+        toolTipUI.gameObject.SetActive(false);
 
-            for (int i = 1; i <= 3; i++)
-            GameManager.Instance.ClearBoss((BossID)i);
-    #endif
+        Time.timeScale = 1f;
+        GameManager.Instance.isPaused = false;
+        GameManager.Instance.isToolTipOn = false;
     }
+
+    void SetToolTipAlpha(float alpha)
+    {
+        Color color = toolTipUI.color;
+        color.a = Mathf.Clamp01(alpha);
+        toolTipUI.color = color;
+    }
+
+#if UNITY_EDITOR
+    // 에디터에서만 되는 테스트용 키
+    void CheckCheatKeys()
+    {
+        // U: 포션 3개
+        if (Input.GetKeyDown(KeyCode.U))
+        {
+            potions.Unlock();
+            potions.Unlock();
+            potions.Refill();
+        }
+
+        // F3을 누른 채 F4: 보스 3마리 클리어
+        if (Input.GetKey(KeyCode.F3) && Input.GetKeyDown(KeyCode.F4))
+        {
+            for (int i = 1; i <= 3; i++)
+                GameManager.Instance.ClearBoss((BossID)i);
+        }
+    }
+    #endif
     private static readonly int[] DecoCounts = { 0, 2, 5, 5 };
 
     public void DecoUIActivate()
