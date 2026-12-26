@@ -21,16 +21,14 @@ public class PurpleBossCombat : YellowBossCombat
 
     public GameObject powerCrystalPurple;
     bool bossCleared;
+    protected override float SpineInterval => 0.3f;
+    protected override float SpineMinDelay => 0.5f;
+    protected override float SpineMaxDelay => 2f;
+
     protected override void Awake()
     {
-        boxCollider = GetComponent<BoxCollider2D>();
-        boxCollider.enabled = false;
+        base.Awake();
         purpleBoss = GetComponent<PurpleBoss>();
-    }
-    protected override void Start()
-    {
-        base.Start();
-        
     }
 
  
@@ -47,15 +45,7 @@ public class PurpleBossCombat : YellowBossCombat
  
         }
     }
-    protected override IEnumerator StartBossFightWithDelay(float delay)
-    {
- 
-        yield return new WaitForSeconds(delay);
-
- 
-        isTeleportable = true;
-        patternCoroutine = StartCoroutine(BossPatternMaster());
-    }
+    
 
     protected override void BossClear()
     {
@@ -98,176 +88,10 @@ public class PurpleBossCombat : YellowBossCombat
         GameObject crystal = Instantiate(powerCrystalPurple, transform.position, transform.rotation);
         purpleBoss.PlayerPause(true);
     }
-          protected override void UpdatePosition()
-    {
- 
-        if (target != null)
-        {
- 
-            playerPosition = target.position;
- 
-        }
-    }
-    protected override IEnumerator BossPatternMaster()
-    {
-        yield return Wait.Seconds(1f);
-
-        while (true)
-        {
- 
-            if (isTeleportable)
-            {
-                Debug.Log("텔포했어요");
-                anim.ResetTrigger("Spine");
-                anim.Play("Y_Boss_Idle");
-                Teleport();
-                GameObject bossTPEffect = Instantiate(bossTeleportEffect, gameObject.transform);
-                Destroy(bossTPEffect, 1f);
-                isTeleportable = false;
-
-            }
-
-            yield return Wait.Seconds(0.5f);
-
-            if (bossLocation == 0)
-            {
- 
-                Spine();
-
- 
-                while (isAttacking)
-                {
-                    yield return null;
-                }
-
- 
-                ForcedSideTeleport();
-                anim.ResetTrigger("Spine");
-                GameObject bossTPEffect = Instantiate(bossTeleportEffect, gameObject.transform);
-                Destroy(bossTPEffect, 1f);
-            }
-            else 
-            {
-                float attackTimer = 0f;
-                while (attackTimer < teleportCoolTime - 0.5f)
-                {
-                    if (!isAttacking)
-                    {
-                        PatternCalculation();
-                    }
-
-                    yield return new WaitForSeconds(attackCoolTime);
-                    attackTimer += attackCoolTime;
-
-                    if (attackTimer >= teleportCoolTime) break;
-                }
-            }
-
- 
-            isTeleportable = true;
-        }
-    }
-    protected override void PatternCalculation()
-    {
-        if (bossLocation != 0) 
-        {
-            int rand = UnityEngine.Random.Range(0, 2); 
-
-            if (rand == 0) 
-            {
- 
-                StartCoroutine(ExecuteAttack(() => Meteor(bossLocation, playerPosition), 0.5f));
-                
-                anim.SetTrigger("Meteor");
-            }
-            else 
-            {
- 
-                StartCoroutine(ExecuteAttack(() => Sphere(bossLocation), 0.5f));
-                anim.SetTrigger("Sphere");
-            }
-        }
-        else if (bossLocation == 0) 
-        {
- 
-            if (!isAttacking)
-            {
-                Spine();
-                anim.SetTrigger("Spine");
-            }
-        }
-    }
-    protected override IEnumerator ExecuteAttack(System.Action attackAction, float duration)
-    {
- 
-        isAttacking = true; 
- 
-        anim.SetBool("isAttacking", true);
-        attackAction.Invoke();
-
- 
-        yield return new WaitForSeconds(duration);
-
-        isAttacking = false; 
-        anim.SetBool("isAttacking", false);
-    }
-    protected override void ThunderPattern()
-    {
-        int patternValue = UnityEngine.Random.Range(0, 3);
-        Debug.Log(patternValue);
-        StartCoroutine(ThunderInstantiate(patternValue));
-    }
-
-    protected override IEnumerator ThunderInstantiate(int pattern)
-    {
-        if (pattern == 0)
-        {
-            GameObject precursor00 = Instantiate(PatternPrecursor[0]);
-            yield return Wait.Seconds(1f);
-            Destroy(precursor00);
-            GameObject ThunderPattern00 = Instantiate(bossThunder[0]);
-            yield return Wait.Seconds(1f);
-            Destroy(ThunderPattern00);
-        }
-        else if (pattern == 1)
-        {
-            GameObject precursor01 = Instantiate(PatternPrecursor[1]);
-            yield return Wait.Seconds(1f);
-            Destroy(precursor01);
-            GameObject ThunderPattern01 = Instantiate(bossThunder[1]);
-            yield return Wait.Seconds(1f);
-            Destroy(ThunderPattern01);
-        }
-        else if (pattern == 2)
-        {
-            GameObject precursor02 = Instantiate(PatternPrecursor[2]);
-            yield return Wait.Seconds(1f);
-            Destroy(precursor02);
-            GameObject ThunderPattern02 = Instantiate(bossThunder[2]);
-            yield return Wait.Seconds(1f);
-            Destroy(ThunderPattern02);
-        }
-    }
     public override void ThunderStart()
     {
-        StartCoroutine(RandomlyThunder());
+        base.ThunderStart();
         StartCoroutine(FireDelay());
-    }
-    protected override IEnumerator RandomlyThunder()
-    {
-        while (true)
-        {
- 
-            float randomDelay = UnityEngine.Random.Range(thunderMinDelay, thunderMaxDelay);
-
-            Debug.Log($"다음 실행까지 {randomDelay:F2}초 대기합니다.");
-
- 
-            yield return new WaitForSeconds(randomDelay);
-
- 
-            ThunderPattern();
-        }
     }
     protected IEnumerator FireDelay()
     {
@@ -295,117 +119,17 @@ public class PurpleBossCombat : YellowBossCombat
         Destroy(fireObject, 1f);
     }
     
-    protected IEnumerator MeteorSecond(int direction)
+
+    protected override void Meteor(int direction, Vector3 targetPosition)
     {
-        yield return Wait.Seconds(1f);
-        Vector3  playerPosition = target.position;
-        if (direction == -1) 
-        {
- 
-            meteorSpawnPosition = new Vector3(4f, 10f, 1f);
-        }
-        else if (direction == 1) 
-        {
- 
-            meteorSpawnPosition = new Vector3(23f, 10f, 1f);
-        }
-
-        Vector3 directionVector = playerPosition - meteorSpawnPosition;
-        float angle = Mathf.Atan2(directionVector.y, directionVector.x) * Mathf.Rad2Deg;
-        Quaternion targetRotation = Quaternion.Euler(0f, 0f, angle);
-
-        GameObject newMeteorObject = Instantiate(bossMeteor, meteorSpawnPosition, targetRotation);
-        soundPlayer.SoundPlay(3);
-        Yellow_Boss_Meteor meteorScript = newMeteorObject.GetComponent<Yellow_Boss_Meteor>();
-        if (meteorScript != null)
-        {
-            meteorScript.SetTarget(playerPosition);
-        }
-  
-    }
-    protected override void Meteor(int direction, Vector3 playerPosition)
-    {
-
-        if (direction == -1) 
-        {
- 
-            meteorSpawnPosition = new Vector3(4f, 10f, 1f);
-        }
-        else if (direction == 1) 
-        {
- 
-            meteorSpawnPosition = new Vector3(23f, 10f, 1f);
-        }
-        Vector3 directionVector = playerPosition - meteorSpawnPosition;
-        float angle = Mathf.Atan2(directionVector.y, directionVector.x) * Mathf.Rad2Deg;
-        Quaternion targetRotation = Quaternion.Euler(0f, 0f, angle);
-
-        GameObject newMeteorObject = Instantiate(bossMeteor, meteorSpawnPosition, targetRotation);
-        soundPlayer.SoundPlay(3);
-        Yellow_Boss_Meteor meteorScript = newMeteorObject.GetComponent<Yellow_Boss_Meteor>();
-        if (meteorScript != null)
-        {
-            meteorScript.SetTarget(playerPosition);
-        }
+        base.Meteor(direction, targetPosition);
         StartCoroutine(MeteorSecond(direction));
     }
 
-    protected override IEnumerator SpineCoroutine()
+    IEnumerator MeteorSecond(int direction)
     {
-        isAttacking = true;
-        anim.SetBool("isAttacking", true);
-        anim.SetTrigger("Spine");
-        activeSpines.Clear();
-        
-
-        for (int i = 0; i < spineAngles.Length; i++)
-        {
-            float targetAngle = spineAngles[i];
-
-            Vector3 spawnPosition = spineSpawnPoint[i];
-
-            GameObject spineObject = Instantiate(bossSpine, spawnPosition, Quaternion.Euler(0f, 0f, targetAngle));
-            soundPlayer.SoundPlay(5);
-            Yellow_Boss_Spine spineScript = spineObject.GetComponent<Yellow_Boss_Spine>();
-            if (spineScript != null)
-            {
-                spineScript.SetTarget(target);
-                activeSpines.Add(spineScript);
-            }
-
-            yield return Wait.Seconds(0.3f);
-        }
-        foreach (var spine in activeSpines)
-        {
-            if (spine != null)
-            {
-                spine.StartAlignment();
-            }
-        }
-        float spineDelay = UnityEngine.Random.Range(0.5f, 2f);
-        yield return new WaitForSeconds(spineDelay);
-
-        for (int i = 0; i < activeSpines.Count; i++)
-        {
-            Yellow_Boss_Spine spine = activeSpines[i];
-
-            if (spine != null)
-            {
-                soundPlayer.SoundPlay(6);
-                spine.Launch();
-            }
-            yield return Wait.Seconds(0.3f);
-        }
-        yield return Wait.Seconds(1.0f); 
-
- 
-        isAttacking = false; 
-        anim.SetBool("isAttacking", false);
- 
-        Debug.Log("Spine Pattern Completed. isAttacking is now FALSE.");
-        
- 
-        activeSpines.Clear(); 
+        yield return Wait.Seconds(1f);
+        base.Meteor(direction, target.position);
     }
 
 }

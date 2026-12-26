@@ -53,7 +53,10 @@ public class YellowBossCombat : BossBase
     protected  GameObject[] bossCrystal;
     protected readonly float[] spineAngles = new float[] { 72f, 36f, 12f, -12f, -36f, -72f };
     protected List<Yellow_Boss_Spine> activeSpines = new List<Yellow_Boss_Spine>();
-
+    protected virtual float SpineInterval => 0.5f;
+    protected virtual float SpineMinDelay => 1f;
+    protected virtual float SpineMaxDelay => 3f;
+    
     protected int bossLocation = 1; 
     
     public int crystalLife = 3;
@@ -357,7 +360,7 @@ public class YellowBossCombat : BossBase
  
                 StartCoroutine(ExecuteAttack(() => Meteor(bossLocation, playerPosition), 0.5f));
                 anim.SetTrigger("Meteor");
-                soundPlayer.SoundPlay(3);
+                
             }
             else 
             {
@@ -391,13 +394,10 @@ public class YellowBossCombat : BossBase
         isAttacking = false; 
         anim.SetBool("isAttacking", false);
     }
-          protected virtual void ThunderPattern()
+    void ThunderPattern()
     {
-        int patternValue = Random.Range(0, 2);
-        Debug.Log(patternValue);
-        StartCoroutine(ThunderInstantiate(patternValue));
+        StartCoroutine(ThunderInstantiate(Random.Range(0, bossThunder.Count)));
     }
-
     protected virtual void Meteor(int direction, Vector3 playerPosition)
     {
 
@@ -417,6 +417,7 @@ public class YellowBossCombat : BossBase
         Quaternion targetRotation = Quaternion.Euler(0f, 0f, angle);
 
         GameObject newMeteorObject = Instantiate(bossMeteor, meteorSpawnPosition, targetRotation);
+        soundPlayer.SoundPlay(3);
 
         Yellow_Boss_Meteor meteorScript = newMeteorObject.GetComponent<Yellow_Boss_Meteor>();
         if (meteorScript != null)
@@ -473,7 +474,7 @@ public class YellowBossCombat : BossBase
                 activeSpines.Add(spineScript);
             }
 
-            yield return Wait.Seconds(0.5f);
+            yield return Wait.Seconds(SpineInterval); 
         }
         foreach (var spine in activeSpines)
         {
@@ -482,7 +483,7 @@ public class YellowBossCombat : BossBase
                 spine.StartAlignment();
             }
         }
-        float spineDelay = Random.Range(1, 3f);
+        float spineDelay = Random.Range(SpineMinDelay, SpineMaxDelay); 
         yield return new WaitForSeconds(spineDelay);
 
         for (int i = 0; i < activeSpines.Count; i++)
@@ -494,7 +495,7 @@ public class YellowBossCombat : BossBase
                 spine.Launch();
                 soundPlayer.SoundPlay(6);
             }
-            yield return Wait.Seconds(0.5f);
+            yield return Wait.Seconds(SpineInterval); 
         }
         yield return Wait.Seconds(1.0f); 
 
@@ -509,29 +510,18 @@ public class YellowBossCombat : BossBase
     }
 
 
-    protected virtual IEnumerator ThunderInstantiate(int pattern)
+    IEnumerator ThunderInstantiate(int pattern)
     {
-        if (pattern == 0)
-        {
-            GameObject precursor00 = Instantiate(PatternPrecursor[0]);
-            yield return Wait.Seconds(1f);
-            Destroy(precursor00);
-            GameObject ThunderPattern00 = Instantiate(bossThunder[0]);
-            soundPlayer.SoundPlay(7);
-            yield return Wait.Seconds(1f);
-            Destroy(ThunderPattern00);
-        }
-        else if (pattern == 1)
-        {
-            GameObject precursor01 = Instantiate(PatternPrecursor[1]);
-            yield return Wait.Seconds(1f);
-            Destroy(precursor01);
-            GameObject ThunderPattern01 = Instantiate(bossThunder[1]);
-            soundPlayer.SoundPlay(7);
-            yield return Wait.Seconds(1f);
-            Destroy(ThunderPattern01);
-        }
+        GameObject precursor = Instantiate(PatternPrecursor[pattern]);
+        yield return Wait.Seconds(1f);
+        Destroy(precursor);
+
+        GameObject thunder = Instantiate(bossThunder[pattern]);
+        soundPlayer.SoundPlay(7);
+        yield return Wait.Seconds(1f);
+        Destroy(thunder);
     }
+
     public virtual void ThunderStart()
     {
         StartCoroutine(RandomlyThunder());

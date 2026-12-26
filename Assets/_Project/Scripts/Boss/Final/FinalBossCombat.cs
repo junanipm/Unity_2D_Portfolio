@@ -99,7 +99,6 @@ public class FinalBossCombat : BossBase
             if (bossCurrentHP <= bossMaxHP / 2)
             {
                 BossPhase = 1;
-                Debug.Log("bossPhase:" + BossPhase);
             }
         }
 
