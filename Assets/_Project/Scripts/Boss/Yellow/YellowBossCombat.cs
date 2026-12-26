@@ -127,70 +127,12 @@ public class YellowBossCombat : BossBase
     }
     public void BossIntro()
     {
-        StartCoroutine(BossIntroCoroutine());
-    }
-
-    private IEnumerator BossIntroCoroutine()
-    {
-        bossInfo.gameObject.SetActive(true);
-        float introDuration = 2f;
-        float elapsed = 0f;
-
-        Color color = bossInfo.color;
-        color.a = 0f;
-        bossInfo.color = color;
-
-        while (elapsed < introDuration)
-        {
-            elapsed += Time.deltaTime;
-            float alpha = Mathf.Clamp01(elapsed / introDuration);
-
-            color.a = alpha;
-            bossInfo.color = color;
-
-            yield return null;
-        }
-
-        color.a = 1;
-        yield return Wait.Seconds(1f);
-
-        isAttacking = false;
-        StartCoroutine(BossUIFadeIn());
-
-
-
-    }
-    IEnumerator BossUIFadeIn()
-    {
-        float introDuration = 2f;
-        float elapsed = 0f;
-
-        Color color = bossInfo.color;
-        color.a = 0f;
-        bossInfo.color = color;
-
-        while (elapsed < introDuration)
-        {
-            elapsed += Time.deltaTime;
-            color.a = 1f - Mathf.Clamp01(elapsed / introDuration);
-            bossInfo.color = color;
-            yield return null;
-        }
-
-        color.a = 0f;
-        bossInfo.color = color;
-        bossInfo.gameObject.SetActive(false);
+        StartCoroutine(BossInfoUI.Show(bossInfo, 1f));
     }
 
     protected override void BossClear()  
     {
-        GameObject[] enemyAttack = GameObject.FindGameObjectsWithTag("BossAttack");
-        
-        foreach (GameObject Attack in enemyAttack)
-        {
- 
-            Destroy(Attack);
-        }
+        ClearAttacks();
         StopAllCoroutines();
         soundPlayer.SoundPlay(9);
 

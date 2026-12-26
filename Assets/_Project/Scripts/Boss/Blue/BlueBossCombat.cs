@@ -91,59 +91,17 @@ public class BlueBossCombat : BossBase
  
         StartCoroutine(blueBossIntro());
     }
+    
     private IEnumerator blueBossIntro()
     {
-        bossInfo.gameObject.SetActive(true);
-        float introDuration = 2f;
-        float elapsed = 0f;
+        yield return BossInfoUI.Appear(bossInfo, 1f);
 
-        Color color = bossInfo.color;
-        color.a = 0f;
-        bossInfo.color = color;
-
-        while (elapsed < introDuration)
-        {
-            elapsed += Time.deltaTime;
-            float alpha = Mathf.Clamp01(elapsed / introDuration);
-
-            color.a = alpha;
-            bossInfo.color = color;
-
-            yield return null;
-        }
-
-        color.a = 1;
-        yield return Wait.Seconds(1f);
         blueBoss.PlayerPause(false);
         isAttacking = false;
         fightBegin = true;
-        StartCoroutine(BossUIFadeIn());
 
-
-
+        yield return BossInfoUI.Disappear(bossInfo);
     }
-    IEnumerator BossUIFadeIn()
-    {
-        float introDuration = 2f;
-        float elapsed = 0f;
-
-        Color color = bossInfo.color;
-        color.a = 0f;
-        bossInfo.color = color;
-
-        while (elapsed < introDuration)
-        {
-            elapsed += Time.deltaTime;
-            color.a = 1f - Mathf.Clamp01(elapsed / introDuration);
-            bossInfo.color = color;
-            yield return null;
-        }
-
-        color.a = 0f;
-        bossInfo.color = color;
-        bossInfo.gameObject.SetActive(false);
-    }
-
  
     void Update()
     {

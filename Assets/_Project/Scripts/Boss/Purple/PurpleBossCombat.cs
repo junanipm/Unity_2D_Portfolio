@@ -59,13 +59,7 @@ public class PurpleBossCombat : YellowBossCombat
 
     protected override void BossClear()
     {
-                  GameObject[] enemyAttack = GameObject.FindGameObjectsWithTag("BossAttack");
-        
-        foreach (GameObject Attack in enemyAttack)
-        {
- 
-            Destroy(Attack);
-        }
+        ClearAttacks();
 
         gameObject.layer = 11;
         boxCollider.enabled = false;

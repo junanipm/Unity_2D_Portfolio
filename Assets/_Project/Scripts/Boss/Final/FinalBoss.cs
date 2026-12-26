@@ -72,7 +72,7 @@ public class FinalBoss : MonoBehaviour
         anim.SetTrigger("OP");
         
         yield return Wait.Seconds(1f);
-        StartCoroutine(BossUIFadeOut());
+        StartCoroutine(BossInfoUI.Show(bossInfo, 2f));
         yield return Wait.Seconds(1f);
         anim.SetTrigger("Teleport");
         playerController.Unlock(MoveLock.Cutscene);
@@ -87,49 +87,5 @@ public class FinalBoss : MonoBehaviour
         yield return Wait.Seconds(1f);
         finalBossCombat.FinalBossCombatStart();
     }
-    IEnumerator BossUIFadeOut()
-    {
-        bossInfo.gameObject.SetActive(true);
-        float introDuration = 2f;
-        float elapsed = 0f;
-
-        Color color = bossInfo.color;
-        color.a = 0f;
-
-        bossInfo.color = color;
-
-        while (elapsed < introDuration)
-        {
-            elapsed += Time.deltaTime;
-            float alpha = Mathf.Clamp01(elapsed / introDuration);
-
-            color.a = alpha;
-            bossInfo.color = color;
-            yield return null;
-        }
-
-        color.a = 1f;
-        bossInfo.color = color;
-        yield return new WaitForSeconds(introDuration);
-        StartCoroutine(FadeIn());
-    }
-    public IEnumerator FadeIn()
-    {
-
-        float elapsed = 0f;
-        float introDuration = 2f;
-        Color color = bossInfo.color;
-        color.a = 1;
-        while (elapsed < introDuration)
-        {
-            elapsed += Time.deltaTime;
-            color.a = 1f - Mathf.Clamp01(elapsed / introDuration);
-            bossInfo.color = color;
-            yield return null;
-        }
-
-        color.a = 0f;
-        bossInfo.color = color;
-        bossInfo.gameObject.SetActive(false);
-    }
+    
 }

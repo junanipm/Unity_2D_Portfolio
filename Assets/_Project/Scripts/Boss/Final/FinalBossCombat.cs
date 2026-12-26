@@ -130,13 +130,7 @@ public class FinalBossCombat : BossBase
 
         CancelInvoke("UpdatePosition");
         CancelInvoke("TrySkillPattern");
-        GameObject[] enemyAttack = GameObject.FindGameObjectsWithTag("BossAttack");
-
-        foreach (GameObject Attack in enemyAttack)
-        {
-
-            Destroy(Attack);
-        }
+        ClearAttacks();
         StartCoroutine(FadeOutStart());
         Invoke("ClearSceneChange", uiManager.fadeDuration+4.5f);
     }
