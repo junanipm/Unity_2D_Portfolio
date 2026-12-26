@@ -490,6 +490,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GameManager
       objectReference: {fileID: 0}
+    - target: {fileID: 7721971293052204425, guid: 591772536339390489fc9ba716bef4fc, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6302,20 +6306,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 45680694cd6e93146993774a227ddbd8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bossCleared01: 0
-  bossCleared02: 0
-  bossCleared03: 0
-  clearedBossesCount: 0
   isPaused: 0
   isToolTipOn: 0
   menuUI: {fileID: 0}
   savedState: 1
-  currentPotionMax: 0
-  currentPotion: 0
   playerInstanceMaxHP: 0
   playerInstanceMaxST: 0
   playerInstanceCurrentHP: 0
   playerInstanceCurrentST: 0
+  playerInstanceAttackPower: 0
   fadeDuration: 0
   fadeImage: {fileID: 0}
   manualSet: {fileID: 0}
@@ -9759,17 +9758,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d3c488272aa1b984cbd6c3680a71b45f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxSpeed: 12
   walkSpeed: 8
   jumpForce: 200
   jumpCount: 0
-  dropDuration: 0.5
-  downForce: 100
   dashCoolDown: 3
   originalGravity: 8
   lastMoveDirc: 1
   isDashing: 0
-  playerPaused: 0
   backLight: {fileID: 0}
   shadow: {fileID: 0}
   uiManager: {fileID: 0}
@@ -9777,6 +9772,9 @@ MonoBehaviour:
   dashClip: {fileID: 0}
   groundedMat: {fileID: 0}
   slipperyMat: {fileID: 0}
+  platformLayer:
+    serializedVersion: 2
+    m_Bits: 0
   groundLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -9951,16 +9949,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   anim: {fileID: 0}
-  playerMaxHP: 100
-  currentHP: 0
-  playerMaxST: 50
-  currentST: 0
+  <playerMaxHP>k__BackingField: 100
+  <playerMaxST>k__BackingField: 50
+  <attackPower>k__BackingField: 10
+  _currentHP: 0
+  _currentST: 0
   stPerSec: 0
-  attackPower: 10
+  skillStaminaCost: 20
   isAttacking: 0
   rangeCheck: {fileID: 0}
   skillRangeCheck: {fileID: 0}
-  slashCoolTime: 3
   strikeEffect: {fileID: 0}
   slashEffect: {fileID: 0}
   isSkillUsing: 0
@@ -9976,6 +9974,7 @@ MonoBehaviour:
   originalGravity: 8
   blueSkillHit: {fileID: 0}
   y_s: {fileID: 0}
+  healClip: {fileID: 0}
 --- !u!1 &973344190
 GameObject:
   m_ObjectHideFlags: 0
@@ -11577,7 +11576,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1247013451
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11590,15 +11589,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b97d66a99859b6448bf217bea54c810d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  canvasTransform: {fileID: 1506334429}
   hpSlider: {fileID: 1794374930}
   stSlider: {fileID: 1017785260}
   stFillImage: {fileID: 0}
   cooldownImage: {fileID: 1955012729}
   skillCoolManager: {fileID: 907142609}
-  currentState: 1
-  isFadeIn: 0
-  isFadeOut: 0
   fadeImage: {fileID: 7162743240443750673}
   fadeDuration: 1.5
   currentIcon: {fileID: 1815747016}
@@ -11607,31 +11602,11 @@ MonoBehaviour:
   skillIcon: {fileID: 0}
   stateFrame: {fileID: 0}
   skillFrame: {fileID: 0}
-  blueIcon: {fileID: 21300000, guid: 398bc7beab0f58d4889eb4c2b279a678, type: 3}
-  yellowIcon: {fileID: 21300000, guid: 290e07a9f22fa51459378e7067bc1155, type: 3}
-  purpleIcon: {fileID: 21300000, guid: 54cebbc657941d948a587061b5be1bb6, type: 3}
-  whiteIcon: {fileID: 21300000, guid: e938771037d4a4f40a5df02b2452488e, type: 3}
   lockedIcon: {fileID: 21300000, guid: c95c7e710c797d348b365d996ae1ef85, type: 3}
-  blueStateFrame: {fileID: 0}
-  blueSkillFrame: {fileID: 0}
-  blueSkillIcon: {fileID: 0}
-  blueStemina: {fileID: 0}
-  yellowStateFrame: {fileID: 0}
-  yellowSkillFrame: {fileID: 0}
-  yellowStemina: {fileID: 0}
-  yellowSkillIcon: {fileID: 0}
-  purpleStateFrame: {fileID: 0}
-  purpleSkillFrame: {fileID: 0}
-  purpleSkillIcon: {fileID: 0}
-  purpleStemina: {fileID: 0}
-  whiteStemina: {fileID: 0}
-  potionCurrent: 0
-  potionMax: 0
   potionSlot: []
   potionEmpty: {fileID: 0}
   potionFull: {fileID: 0}
   toolTipUI: {fileID: 0}
-  healClip: {fileID: 0}
   decoImage: []
 --- !u!4 &1247013452
 Transform:
@@ -14108,7 +14083,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   nextScene: Stage06
   portalSlider: {fileID: 299588045}
-  sceneMover: {fileID: 1247013453}
   interUI: {fileID: 1402558087}
   playerOnPortal: 0
   audioClip: {fileID: 0}

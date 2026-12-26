@@ -5,17 +5,8 @@ using UnityEngine.UI;
 using UnityEngine.Events;
 
 
-public class BlueBossCombat : MonoBehaviour, IDamageable
+public class BlueBossCombat : BossBase
 {
-    public bool IsAlive => bossCurrentHP > 0;
-    public Vector3 Position => transform.position;
-
-    public void TakeDamage(in DamageInfo info)
-    {
-        if (!IsAlive) return;          // 이미 죽었으면 무시
-        OnDamaged(info.Amount);        // 기존 피격 처리 그대로
-    }
-
     Animator anim;
     SpriteRenderer spriteRenderer;
     AnimatorConverter animatorConverter;
@@ -29,11 +20,7 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
     public bool isAttacking;
     public bool isAttackCool;
     bool fightBegin;
-    [SerializeField]
-    float bossMaxHP = 300;
-    [SerializeField]
-    float bossCurrentHP = 300;
-
+    
     [SerializeField]
     GameObject bossPunch;
     [SerializeField]
@@ -59,7 +46,7 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
 
     [SerializeField]
     BossTrigger bossTrigger;
-    public Slider bossHPSlider;
+    
     public Vector3 firePoint;
 
     [SerializeField]
@@ -79,8 +66,9 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
     
 
 
-    protected void Start()
+    protected override void Start()
     {
+        base.Start();
         bossTrigger = GameObject.Find("BossTrigger").GetComponent<BossTrigger>();
         spriteRenderer = GetComponent<SpriteRenderer>();
 
@@ -103,68 +91,21 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
  
         StartCoroutine(blueBossIntro());
     }
+    
     private IEnumerator blueBossIntro()
     {
-        bossInfo.gameObject.SetActive(true);
-        float introDuration = 2f;
-        float elapsed = 0f;
+        yield return BossInfoUI.Appear(bossInfo, 1f);
 
-        Color color = bossInfo.color;
-        color.a = 0f;
-        bossInfo.color = color;
-
-        while (elapsed < introDuration)
-        {
-            elapsed += Time.deltaTime;
-            float alpha = Mathf.Clamp01(elapsed / introDuration);
-
-            color.a = alpha;
-            bossInfo.color = color;
-
-            yield return null;
-        }
-
-        color.a = 1;
-        yield return Wait.Seconds(1f);
         blueBoss.PlayerPause(false);
         isAttacking = false;
         fightBegin = true;
-        StartCoroutine(BossUIFadeIn());
 
-
-
+        yield return BossInfoUI.Disappear(bossInfo);
     }
-    IEnumerator BossUIFadeIn()
-    {
-        float introDuration = 2f;
-        float elapsed = 0f;
-
-        Color color = bossInfo.color;
-        color.a = 0f;
-        bossInfo.color = color;
-
-        while (elapsed < introDuration)
-        {
-            elapsed += Time.deltaTime;
-            color.a = 1f - Mathf.Clamp01(elapsed / introDuration);
-            bossInfo.color = color;
-            yield return null;
-        }
-
-        color.a = 0f;
-        bossInfo.color = color;
-        bossInfo.gameObject.SetActive(false);
-    }
-
  
     void Update()
     {
         if (!isAttacking && !isAttackCool && fightBegin) PatternCalculation(playerDistance);
- 
- 
-        bossHPSlider.maxValue = bossMaxHP;
-        bossHPSlider.value = bossCurrentHP;
-
     }
     void CheckDistance()
     {
@@ -191,16 +132,8 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
         }
 
     }
-    public void OnDamaged(float damage)
-    {
-        bossCurrentHP -= damage;
-        if (bossCurrentHP <= 0)
-        {
-            BossClear();
-        }
-    }
 
-    void BossClear()
+    protected override void BossClear()
     {
 
 

@@ -9,16 +9,8 @@ using Unity.VisualScripting;
   
 using UnityEngine;
 using UnityEngine.UI;
-public class YellowBossCombat : MonoBehaviour, IDamageable
+public class YellowBossCombat : BossBase
 {
-    public bool IsAlive => bossCurrentHP > 0;
-    public Vector3 Position => transform.position;
-
-    public void TakeDamage(in DamageInfo info)
-    {
-        if (!IsAlive) return;          // 이미 죽었으면 무시
-        OnDamaged(info.Amount);        // 기존 피격 처리 그대로
-    }
     protected Animator anim;
     protected SpriteRenderer spriteRenderer;
     protected AnimatorConverter animatorConverter;
@@ -42,10 +34,7 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
     public float thunderMinDelay = 10f;
     public float thunderMaxDelay = 15f;
 
-    [SerializeField]
-    protected float bossMaxHP = 500;
-    [SerializeField]
-    protected float bossCurrentHP = 500;
+    
     [SerializeField]
     protected GameObject bossTeleportEffect;
     [SerializeField]
@@ -64,11 +53,14 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
     protected  GameObject[] bossCrystal;
     protected readonly float[] spineAngles = new float[] { 72f, 36f, 12f, -12f, -36f, -72f };
     protected List<Yellow_Boss_Spine> activeSpines = new List<Yellow_Boss_Spine>();
-
+    protected virtual float SpineInterval => 0.5f;
+    protected virtual float SpineMinDelay => 1f;
+    protected virtual float SpineMaxDelay => 3f;
+    
     protected int bossLocation = 1; 
     
     public int crystalLife = 3;
-    public Slider bossHPSlider;
+
     protected Vector3 meteorSpawnPosition = new Vector3(0,0,0);
     protected Vector3 spherepawnPosition = new Vector3(0,0,0);
 
@@ -84,8 +76,9 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
         boxCollider = GetComponent<BoxCollider2D>();
         boxCollider.enabled = false;
     }
-    protected virtual void Start()
+    protected override void Start()
     {
+        base.Start();
         soundPlayer = GetComponent<YPBossSoundPlayer>();
         spriteRenderer = GetComponent<SpriteRenderer>();
         anim = GetComponent<Animator>();
@@ -113,10 +106,6 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
         {
             StartCoroutine(GroggyCoroutine());
         }
-        bossHPSlider.maxValue = bossMaxHP;
-        bossHPSlider.value = bossCurrentHP;
-
- 
     }
 
     public virtual void StartBossFight()
@@ -141,79 +130,12 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
     }
     public void BossIntro()
     {
-        StartCoroutine(BossIntroCoroutine());
+        StartCoroutine(BossInfoUI.Show(bossInfo, 1f));
     }
 
-    private IEnumerator BossIntroCoroutine()
+    protected override void BossClear()  
     {
-        bossInfo.gameObject.SetActive(true);
-        float introDuration = 2f;
-        float elapsed = 0f;
-
-        Color color = bossInfo.color;
-        color.a = 0f;
-        bossInfo.color = color;
-
-        while (elapsed < introDuration)
-        {
-            elapsed += Time.deltaTime;
-            float alpha = Mathf.Clamp01(elapsed / introDuration);
-
-            color.a = alpha;
-            bossInfo.color = color;
-
-            yield return null;
-        }
-
-        color.a = 1;
-        yield return Wait.Seconds(1f);
-
-        isAttacking = false;
-        StartCoroutine(BossUIFadeIn());
-
-
-
-    }
-    IEnumerator BossUIFadeIn()
-    {
-        float introDuration = 2f;
-        float elapsed = 0f;
-
-        Color color = bossInfo.color;
-        color.a = 0f;
-        bossInfo.color = color;
-
-        while (elapsed < introDuration)
-        {
-            elapsed += Time.deltaTime;
-            color.a = 1f - Mathf.Clamp01(elapsed / introDuration);
-            bossInfo.color = color;
-            yield return null;
-        }
-
-        color.a = 0f;
-        bossInfo.color = color;
-        bossInfo.gameObject.SetActive(false);
-    }
-
-
-    public void OnDamaged(float damage)
-    {
-        bossCurrentHP -= damage;
-        if (bossCurrentHP <= 0)
-        {
-            BossClear();
-        }
-    }
-    protected virtual void BossClear()
-    {
-        GameObject[] enemyAttack = GameObject.FindGameObjectsWithTag("BossAttack");
-        
-        foreach (GameObject Attack in enemyAttack)
-        {
- 
-            Destroy(Attack);
-        }
+        ClearAttacks();
         StopAllCoroutines();
         soundPlayer.SoundPlay(9);
 
@@ -438,7 +360,7 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
  
                 StartCoroutine(ExecuteAttack(() => Meteor(bossLocation, playerPosition), 0.5f));
                 anim.SetTrigger("Meteor");
-                soundPlayer.SoundPlay(3);
+                
             }
             else 
             {
@@ -472,13 +394,10 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
         isAttacking = false; 
         anim.SetBool("isAttacking", false);
     }
-          protected virtual void ThunderPattern()
+    void ThunderPattern()
     {
-        int patternValue = Random.Range(0, 2);
-        Debug.Log(patternValue);
-        StartCoroutine(ThunderInstantiate(patternValue));
+        StartCoroutine(ThunderInstantiate(Random.Range(0, bossThunder.Count)));
     }
-
     protected virtual void Meteor(int direction, Vector3 playerPosition)
     {
 
@@ -498,6 +417,7 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
         Quaternion targetRotation = Quaternion.Euler(0f, 0f, angle);
 
         GameObject newMeteorObject = Instantiate(bossMeteor, meteorSpawnPosition, targetRotation);
+        soundPlayer.SoundPlay(3);
 
         Yellow_Boss_Meteor meteorScript = newMeteorObject.GetComponent<Yellow_Boss_Meteor>();
         if (meteorScript != null)
@@ -554,7 +474,7 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
                 activeSpines.Add(spineScript);
             }
 
-            yield return Wait.Seconds(0.5f);
+            yield return Wait.Seconds(SpineInterval); 
         }
         foreach (var spine in activeSpines)
         {
@@ -563,7 +483,7 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
                 spine.StartAlignment();
             }
         }
-        float spineDelay = Random.Range(1, 3f);
+        float spineDelay = Random.Range(SpineMinDelay, SpineMaxDelay); 
         yield return new WaitForSeconds(spineDelay);
 
         for (int i = 0; i < activeSpines.Count; i++)
@@ -575,7 +495,7 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
                 spine.Launch();
                 soundPlayer.SoundPlay(6);
             }
-            yield return Wait.Seconds(0.5f);
+            yield return Wait.Seconds(SpineInterval); 
         }
         yield return Wait.Seconds(1.0f); 
 
@@ -590,29 +510,18 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
     }
 
 
-    protected virtual IEnumerator ThunderInstantiate(int pattern)
+    IEnumerator ThunderInstantiate(int pattern)
     {
-        if (pattern == 0)
-        {
-            GameObject precursor00 = Instantiate(PatternPrecursor[0]);
-            yield return Wait.Seconds(1f);
-            Destroy(precursor00);
-            GameObject ThunderPattern00 = Instantiate(bossThunder[0]);
-            soundPlayer.SoundPlay(7);
-            yield return Wait.Seconds(1f);
-            Destroy(ThunderPattern00);
-        }
-        else if (pattern == 1)
-        {
-            GameObject precursor01 = Instantiate(PatternPrecursor[1]);
-            yield return Wait.Seconds(1f);
-            Destroy(precursor01);
-            GameObject ThunderPattern01 = Instantiate(bossThunder[1]);
-            soundPlayer.SoundPlay(7);
-            yield return Wait.Seconds(1f);
-            Destroy(ThunderPattern01);
-        }
+        GameObject precursor = Instantiate(PatternPrecursor[pattern]);
+        yield return Wait.Seconds(1f);
+        Destroy(precursor);
+
+        GameObject thunder = Instantiate(bossThunder[pattern]);
+        soundPlayer.SoundPlay(7);
+        yield return Wait.Seconds(1f);
+        Destroy(thunder);
     }
+
     public virtual void ThunderStart()
     {
         StartCoroutine(RandomlyThunder());
