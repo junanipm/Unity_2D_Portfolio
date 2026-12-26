@@ -5,17 +5,8 @@ using UnityEngine.UI;
 using UnityEngine.Events;
 
 
-public class BlueBossCombat : MonoBehaviour, IDamageable
+public class BlueBossCombat : BossBase
 {
-    public bool IsAlive => bossCurrentHP > 0;
-    public Vector3 Position => transform.position;
-
-    public void TakeDamage(in DamageInfo info)
-    {
-        if (!IsAlive) return;          // 이미 죽었으면 무시
-        OnDamaged(info.Amount);        // 기존 피격 처리 그대로
-    }
-
     Animator anim;
     SpriteRenderer spriteRenderer;
     AnimatorConverter animatorConverter;
@@ -29,11 +20,7 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
     public bool isAttacking;
     public bool isAttackCool;
     bool fightBegin;
-    [SerializeField]
-    float bossMaxHP = 300;
-    [SerializeField]
-    float bossCurrentHP = 300;
-
+    
     [SerializeField]
     GameObject bossPunch;
     [SerializeField]
@@ -59,7 +46,7 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
 
     [SerializeField]
     BossTrigger bossTrigger;
-    public Slider bossHPSlider;
+    
     public Vector3 firePoint;
 
     [SerializeField]
@@ -79,8 +66,9 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
     
 
 
-    protected void Start()
+    protected override void Start()
     {
+        base.Start();
         bossTrigger = GameObject.Find("BossTrigger").GetComponent<BossTrigger>();
         spriteRenderer = GetComponent<SpriteRenderer>();
 
@@ -160,11 +148,6 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
     void Update()
     {
         if (!isAttacking && !isAttackCool && fightBegin) PatternCalculation(playerDistance);
- 
- 
-        bossHPSlider.maxValue = bossMaxHP;
-        bossHPSlider.value = bossCurrentHP;
-
     }
     void CheckDistance()
     {
@@ -191,16 +174,8 @@ public class BlueBossCombat : MonoBehaviour, IDamageable
         }
 
     }
-    public void OnDamaged(float damage)
-    {
-        bossCurrentHP -= damage;
-        if (bossCurrentHP <= 0)
-        {
-            BossClear();
-        }
-    }
 
-    void BossClear()
+    protected override void BossClear()
     {
 
 

@@ -2,7 +2,6 @@ using UnityEngine;
 
 using System.Collections;
 using System.Collections.Generic;
-using NUnit.Framework;
 using Unity.Collections;
   
 using Unity.VisualScripting;
@@ -35,11 +34,7 @@ public class PurpleBossCombat : YellowBossCombat
     }
 
  
-    protected override void Update()
-    {
-        bossHPSlider.maxValue = bossMaxHP;
-        bossHPSlider.value = bossCurrentHP;
-    }
+    protected override void Update() {}
     public override void StartBossFight()
     {
         if (patternCoroutine == null)

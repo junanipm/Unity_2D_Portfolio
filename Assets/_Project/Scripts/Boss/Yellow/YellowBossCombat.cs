@@ -9,16 +9,8 @@ using Unity.VisualScripting;
   
 using UnityEngine;
 using UnityEngine.UI;
-public class YellowBossCombat : MonoBehaviour, IDamageable
+public class YellowBossCombat : BossBase
 {
-    public bool IsAlive => bossCurrentHP > 0;
-    public Vector3 Position => transform.position;
-
-    public void TakeDamage(in DamageInfo info)
-    {
-        if (!IsAlive) return;          // 이미 죽었으면 무시
-        OnDamaged(info.Amount);        // 기존 피격 처리 그대로
-    }
     protected Animator anim;
     protected SpriteRenderer spriteRenderer;
     protected AnimatorConverter animatorConverter;
@@ -42,10 +34,7 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
     public float thunderMinDelay = 10f;
     public float thunderMaxDelay = 15f;
 
-    [SerializeField]
-    protected float bossMaxHP = 500;
-    [SerializeField]
-    protected float bossCurrentHP = 500;
+    
     [SerializeField]
     protected GameObject bossTeleportEffect;
     [SerializeField]
@@ -68,7 +57,7 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
     protected int bossLocation = 1; 
     
     public int crystalLife = 3;
-    public Slider bossHPSlider;
+
     protected Vector3 meteorSpawnPosition = new Vector3(0,0,0);
     protected Vector3 spherepawnPosition = new Vector3(0,0,0);
 
@@ -84,8 +73,9 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
         boxCollider = GetComponent<BoxCollider2D>();
         boxCollider.enabled = false;
     }
-    protected virtual void Start()
+    protected override void Start()
     {
+        base.Start();
         soundPlayer = GetComponent<YPBossSoundPlayer>();
         spriteRenderer = GetComponent<SpriteRenderer>();
         anim = GetComponent<Animator>();
@@ -113,10 +103,6 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
         {
             StartCoroutine(GroggyCoroutine());
         }
-        bossHPSlider.maxValue = bossMaxHP;
-        bossHPSlider.value = bossCurrentHP;
-
- 
     }
 
     public virtual void StartBossFight()
@@ -196,16 +182,7 @@ public class YellowBossCombat : MonoBehaviour, IDamageable
         bossInfo.gameObject.SetActive(false);
     }
 
-
-    public void OnDamaged(float damage)
-    {
-        bossCurrentHP -= damage;
-        if (bossCurrentHP <= 0)
-        {
-            BossClear();
-        }
-    }
-    protected virtual void BossClear()
+    protected override void BossClear()  
     {
         GameObject[] enemyAttack = GameObject.FindGameObjectsWithTag("BossAttack");
         

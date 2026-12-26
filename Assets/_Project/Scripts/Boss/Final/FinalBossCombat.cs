@@ -5,16 +5,8 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
-public class FinalBossCombat : MonoBehaviour, IDamageable
+public class FinalBossCombat : BossBase
 {
-    public bool IsAlive => bossCurrentHP > 0;
-    public Vector3 Position => transform.position;
-
-    public void TakeDamage(in DamageInfo info)
-    {
-        if (!IsAlive) return;          // 이미 죽었으면 무시
-        OnDamaged(info.Amount);        // 기존 피격 처리 그대로
-    }
     protected Animator anim;
     protected SpriteRenderer spriteRenderer;
     protected AnimatorConverter animatorConverter;
@@ -36,11 +28,6 @@ public class FinalBossCombat : MonoBehaviour, IDamageable
     [SerializeField]
     float skillCooldown = 5f;
 
-    [SerializeField]
-    protected float bossMaxHP = 500;
-    [SerializeField]
-    protected float bossCurrentHP = 500;
-
     public int BossPhase;
     bool bossCleared = false;
     [SerializeField]
@@ -58,7 +45,7 @@ public class FinalBossCombat : MonoBehaviour, IDamageable
     [SerializeField]
     GameObject arrowRainEffect;
 
-    public Slider bossHPSlider;
+
     [SerializeField]
     protected float moveSpeed = 2.5f;
     [SerializeField]
@@ -66,8 +53,9 @@ public class FinalBossCombat : MonoBehaviour, IDamageable
     [SerializeField]
     protected float maxDistanceToPlayer = 10f;
 
-    void Start()
+    protected override void Start()
     {
+        base.Start();
         boxCollider = GetComponent<BoxCollider2D>();
         boxCollider.enabled = false;
         spriteRenderer = GetComponent<SpriteRenderer>();
@@ -92,8 +80,6 @@ public class FinalBossCombat : MonoBehaviour, IDamageable
 
     void Update()
     {
-        bossHPSlider.maxValue = bossMaxHP;
-        bossHPSlider.value = bossCurrentHP;
         if (!bossCleared)
         {
             if (isAttacking || isOpenning)
@@ -132,17 +118,8 @@ public class FinalBossCombat : MonoBehaviour, IDamageable
         bossHPSlider.gameObject.SetActive(true);
     }
 
-    public void OnDamaged(float damage)
-    {
-        bossCurrentHP -= damage;
-        if (bossCurrentHP <= 0)
-        {
-            BossClear();
-        }
-    }
 
-
-    protected virtual void BossClear()
+    protected override void BossClear()
     {
         bossCleared = true;
         anim.SetTrigger("Die");
