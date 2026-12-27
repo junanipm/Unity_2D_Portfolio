@@ -32,7 +32,7 @@ public class PurpleBossCombat : YellowBossCombat
     }
 
  
-    protected override void Update() {}
+    
     public override void StartBossFight()
     {
         if (patternCoroutine == null)
