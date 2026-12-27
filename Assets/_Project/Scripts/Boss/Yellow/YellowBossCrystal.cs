@@ -1,127 +1,60 @@
 using System.Collections;
 using UnityEngine;
 
-public class YellowBossCrystal : Enemy
+// 옐로 보스의 크리스탈. 맞고 깨지기만 하면 되므로 IDamageable만 구현한다
+public class YellowBossCrystal : MonoBehaviour, IDamageable
 {
- 
-    public YellowBossCombat yellowBossCombat;
-    bool break0;
-    bool break1;
-    bool break2;
-    
-    protected override void Awake()
+    private static readonly string[] BreakTriggers = { "Break00", "Break01", "Break02" };
+
+    [SerializeField] private float hp = 150f;
+    [SerializeField] private float[] breakAt = { 100f, 50f, 0f };   // 이 체력 이하가 되면 금이 간다
+    [SerializeField] private AudioClip audioClip;
+
+    private YellowBossCombat boss;
+    private Animator animator;
+    private int nextBreak;   // 다음에 재생할 금 가는 단계
+
+    public bool IsAlive => hp > 0;
+    public Vector3 Position => transform.position;
+
+    void Awake()
     {
-        rigid = GetComponent<Rigidbody2D>();
-        spriteRenderer = GetComponent<SpriteRenderer>();
         animator = GetComponent<Animator>();
     }
 
-
-    protected override void Start()
+    void Start()
     {
-        playerCombat = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerCombat>();
-        yellowBossCombat = GameObject.Find("YellowBoss").GetComponent<YellowBossCombat>();
-        break0 = false;
-        break1 = false;
-        break2 = false;
+        boss = GameObject.Find("YellowBoss").GetComponent<YellowBossCombat>();
     }
-    protected override void FixedUpdate()
-    {
-        if (enemyDead) return;
 
+    public void TakeDamage(in DamageInfo info)
+    {
+        if (!IsAlive) return;
+
+        hp -= info.Amount;
+        PlayBreakAnimation();
+
+        if (!IsAlive) StartCoroutine(BreakAndRemove());
     }
-    protected override void Update()
-    {
-        if (enemyDead) return;
 
-        if (enemyLife <= 100 && !break0)
+    // 넘어선 단계를 순서대로 한 번씩만 재생한다
+    private void PlayBreakAnimation()
+    {
+        while (nextBreak < breakAt.Length && hp <= breakAt[nextBreak])
         {
-            animator.SetTrigger("Break00");
-            break0 = true;
-        }
-        else if (enemyLife <= 50 && !break1)
-        {
-            animator.SetTrigger("Break01");
-            break1 = true;
-        }
-        else if(enemyLife <=0 && !break2)
-        {
-            animator.SetTrigger("Break02");
-            break2 = true;
+            animator.SetTrigger(BreakTriggers[nextBreak]);
+            nextBreak++;
         }
     }
-    private Coroutine damageEffectCoroutine;
-    public override void EnemyOnDamaged(float damage, float distance)
+
+    private IEnumerator BreakAndRemove()
     {
- 
-        if (damageEffectCoroutine != null)
-            StopCoroutine(damageEffectCoroutine); 
-
-        damageEffectCoroutine = StartCoroutine(DamageEffect(damage, 0));
- 
-
-        if (enemyLife <= 0)
-        {
-            EnemyDieTrigger();
-            
-        }
-        if (enemyLife <= 100)
-        {
-            animator.SetTrigger("Break00");
-        }
-        else if (enemyLife <= 50)
-        {
-            animator.SetTrigger("Break01");
-        }
-        
-    }
-    protected override IEnumerator DamageEffect(float dmg, float distance)
-    {
-
-
- 
-        enemyLife -= dmg;
-        enemyDamaged = true;
-
-
-
-
-
- 
-        yield return Wait.Seconds(0.5f);
-
-
-        enemyDamaged = false;
-    }
-    protected override void EnemyDieTrigger()
-    {
-        if (enemyLife <= 0 && !enemyDead)
-        {
-            StartCoroutine(EnemyDie());
-            enemyDead = true;
-            SoundManager.Instance.SFXPlay("crystal", audioClip);
-        }
-    }
-    protected override IEnumerator EnemyDie()
-    {
- 
-        animator.SetTrigger("Break02");
         gameObject.layer = 11;
-        yield return Wait.Seconds(1f);
-        yellowBossCombat.crystalLife -= 1;
-        Destroy(gameObject);
+        SoundManager.Instance.SFXPlay("crystal", audioClip);
 
-    }
-    protected override void OnTriggerEnter2D(Collider2D other)
-    {
-        if( other.CompareTag("Player"))
-        {
-            PlayerCombat player = other.GetComponent<PlayerCombat>();
-            if(player != null)
-            {
- 
-            }
- 
-        }
+        yield return Wait.Seconds(1f);
+
+        boss.OnCrystalBroken();
+        Destroy(gameObject);
     }
 }

@@ -100,12 +100,11 @@ public class YellowBossCombat : BossBase
     }
 
  
-    protected virtual void Update()
+  
+    public void OnCrystalBroken()
     {
-        if (crystalLife == 0 && !isGroggy)
-        {
-            StartCoroutine(GroggyCoroutine());
-        }
+        crystalLife--;
+        if (crystalLife == 0 && !isGroggy) StartCoroutine(GroggyCoroutine());
     }
 
     public virtual void StartBossFight()
