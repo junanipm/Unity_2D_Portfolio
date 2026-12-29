@@ -36,7 +36,7 @@ public class PurpleBoss : YellowBoss
     {
         soundPlayer = GetComponent<YPBossSoundPlayer>();
         originalOrthoSize = 5.5f;
-        Invoke("BossStart", 1.5f);
+        Invoke(nameof(BossStart), 1.5f);
         bossCamera.Follow = gameObject.transform;
         cineCam.Priority = 0;
         bossCamera.Priority = 1;
@@ -107,7 +107,7 @@ public class PurpleBoss : YellowBoss
         anim.runtimeAnimatorController = basicAnim;
         gameObject.transform.position = new Vector3(14, 0, 0);
         BossIntro();
-        Invoke("BossEntry", 3f);
+        Invoke(nameof(BossEntry), 3f);
     }
 
     public void BossIntro()

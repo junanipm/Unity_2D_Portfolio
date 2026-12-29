@@ -1,4 +1,3 @@
-using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using System.Linq;
@@ -27,8 +26,9 @@ public class GameManager : Singleton<GameManager>
     bool isLoading;
     
     Scene currentScene;
-    public float fadeDuration;
+    private const float FadeInTime = 1.5f;
     public Image fadeImage;
+    private Coroutine fading;
     public GameObject manualSet;
     protected override void OnInitialize()
     {
@@ -40,10 +40,8 @@ public class GameManager : Singleton<GameManager>
         menuUI = GameObject.Find("Settings");
         Transform manualSetTransform = menuUI.transform.Find("ManualSet");
         manualSet = manualSetTransform.gameObject;
-        UIManager uiManager = GameObject.Find("GameManager").GetComponent<UIManager>();
 
         currentScene = SceneManager.GetActiveScene();
-        fadeDuration = uiManager.fadeDuration;
         QualitySettings.vSyncCount = 0; 
         Application.targetFrameRate = 120;
         ResetGameStats();
@@ -75,6 +73,7 @@ public class GameManager : Singleton<GameManager>
     void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
         isLoading = false;
+        if (fading != null) StopCoroutine(fading);   // 이전 씬의 페이드를 멈춘다
 
         currentScene = SceneManager.GetActiveScene();
         string sceneName = currentScene.name;
@@ -113,7 +112,8 @@ public class GameManager : Singleton<GameManager>
             }
         }
 
-        StartCoroutine(FadeIn());
+        fadeImage.gameObject.SetActive(true);
+        fading = StartCoroutine(TimedEffect.Fade(fadeImage, 1f, 0f, FadeInTime));
     }
     public void ResumeGame()
     {
@@ -174,33 +174,6 @@ public class GameManager : Singleton<GameManager>
         SceneManager.LoadScene(sceneName);
     }
 
-    private IEnumerator FadeIn()
-    {
-        fadeDuration = 1.5f;
-        Color fadeColor = fadeImage.color;
-        fadeColor.a = 1f;
-        fadeImage.color = fadeColor;
-        fadeImage.gameObject.SetActive(true);
-        fadeColor.a = 1f;
-
-        float elapsedTime = 0f;
-
-
-        while (elapsedTime < fadeDuration)
-        {
-            elapsedTime += Time.deltaTime;
-
-            float newAlpha = 1.0f - (elapsedTime / fadeDuration); 
-            fadeColor.a = newAlpha;
-            fadeImage.color = fadeColor;
-            yield return null; 
-        }
-
-
-        fadeColor.a = 0f;
-        fadeImage.color = fadeColor;
-    }
-    
     public void ResetGameStats()
     {
         Debug.Log("GameManager 데이터를 초기화합니다.");

@@ -6228,6 +6228,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 812b4ba3ebe6b334bb6b82e1c6dd8080, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  triggerX: -18
   cineCam: {fileID: 1680025283}
   blueBoss: {fileID: 692301654}
   bossArea: {fileID: 999285531}

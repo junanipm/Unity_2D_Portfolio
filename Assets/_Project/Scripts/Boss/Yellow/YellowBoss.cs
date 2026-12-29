@@ -10,7 +10,6 @@ public class YellowBoss : MonoBehaviour
     protected PlayerController playerController;
     protected SpriteRenderer spriteRenderer;
     [Header("카메라 관련")]
-    public YellowBossTrigger yellowBossTrigger;
     public PurpleBossCombat purpleBossCombat;
     public CinemachineCamera cineCam;
     protected CinemachineConfiner2D cineCamConfiner;
@@ -37,7 +36,6 @@ public class YellowBoss : MonoBehaviour
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
         anim = GetComponent<Animator>();
-        yellowBossTrigger = GameObject.Find("BossTrigger").GetComponent<YellowBossTrigger>();
         playerController = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerController>();
         cineCam = GameObject.Find("Virtual Camera").GetComponent<CinemachineCamera>();
         cineCamConfiner = GameObject.Find("Virtual Camera").GetComponent<CinemachineConfiner2D>();
@@ -67,8 +65,8 @@ public class YellowBoss : MonoBehaviour
 
         
         playerController.Lock(MoveLock.Cutscene);
-        Invoke("BossEntry", 5f);
-        Invoke("BossIntro", 1.5f);
+        Invoke(nameof(BossEntry), 5f);
+        Invoke(nameof(BossIntro), 1.5f);
 
     }
     void BossIntro()
@@ -84,7 +82,7 @@ public class YellowBoss : MonoBehaviour
         bossCamera.Priority = 0;
         anim.Play("Idle");
 
-        Invoke("BossTP", 1f);
+        Invoke(nameof(BossTP), 1f);
     }
     public virtual void BossClearCamera()
     {
@@ -98,7 +96,6 @@ public class YellowBoss : MonoBehaviour
     
     protected virtual void BossTP()
     {
-        Debug.Log("1");
         yellowBossCombat.isTeleportable = true;
  
         yellowBossCombat.ThunderStart();

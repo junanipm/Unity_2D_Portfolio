@@ -30,22 +30,14 @@ public class BackGroundColorChanger : MonoBehaviour, IBossClearObserver
 
     IEnumerator FadeIn()
     {
-        float elapsed = 0f;
-
         Color color = spriteRenderer.color;
-        color.a = 0;
-        spriteRenderer.color = color;
 
-        while (elapsed < 2f)
+        yield return TimedEffect.Run(2f, t =>
         {
-            elapsed += Time.deltaTime;
-            float alpha = Mathf.Clamp01(elapsed / 2f);
-
-            color.a = alpha;
+            color.a = t;
             spriteRenderer.color = color;
-            yield return null;
+        });
 
-        }
         this.enabled = false;
     }
 

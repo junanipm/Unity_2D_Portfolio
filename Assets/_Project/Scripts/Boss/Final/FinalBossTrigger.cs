@@ -8,11 +8,10 @@ using TMPro;
 using DG.Tweening;
 using UnityEngine.Rendering;
 
-public class FinalBossTrigger : MonoBehaviour
+public class FinalBossTrigger : PlayerAreaTrigger
 {
     public FinalBoss finalBoss;
     protected PlayerCombat playerCombat;
-    protected PlayerController playerController;
     [SerializeField]
     public GameObject bossWall;
  
@@ -20,7 +19,6 @@ public class FinalBossTrigger : MonoBehaviour
     public Animator pillarAnim;
 
 
-    protected bool hasPaused;
     
     SpriteRenderer wallSpriteRenderer;
  
@@ -44,10 +42,6 @@ public class FinalBossTrigger : MonoBehaviour
     public string[] talkDialogue;
 
     public float backgroundDelay = 3f;
-    protected virtual void Awake()
-    {
-        playerController = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerController>();
-    }
     protected virtual void Start()
     {
 
@@ -58,9 +52,9 @@ public class FinalBossTrigger : MonoBehaviour
         StartTalk(talkDialogue);
     }
 
-    protected virtual void Update()
+    protected override void Update()
     {
-        PlayerPositionFounder();
+        base.Update();
 
         if (isTalking)
         {
@@ -70,21 +64,16 @@ public class FinalBossTrigger : MonoBehaviour
             }
         }
     }
-    protected virtual void PlayerPositionFounder()
+    protected override void OnPlayerEnter()
     {
-        if (playerController.gameObject.transform.position.x >= -7.5f && !hasPaused)
-        {
-            hasPaused = true;
+        playerController.Lock(MoveLock.Cutscene);
+        playerController.PlayerIdlePlay();
+        finalBoss.BossStart();
+        bossWall.SetActive(true);
 
-            playerController.Lock(MoveLock.Cutscene);
-            playerController.PlayerIdlePlay();
-            finalBoss.BossStart();
-            bossWall.SetActive(true);
-
-            Invoke("BackgroundChanger", backgroundDelay);
-
-        }
+        Invoke(nameof(BackgroundChanger), backgroundDelay);
     }
+
     void BackgroundChanger()
     {
         SoundManager.Instance.SFXPlay(mapbreakdown);
@@ -131,31 +120,8 @@ public class FinalBossTrigger : MonoBehaviour
         }
 
 
-        fadeGroup.alpha = 1f;
-
-
-        float elapsedTime = 0f;
-
-
-        float effectiveFadeDuration = fadeDuration;
-        if (effectiveFadeDuration <= 0)
-        {
-            effectiveFadeDuration = 1.0f; 
-        }
-
-        while (elapsedTime < effectiveFadeDuration)
-        {
-            
-            elapsedTime += Time.unscaledDeltaTime;
-
-           
-            fadeGroup.alpha = 1.0f - (elapsedTime / effectiveFadeDuration);
-
-            yield return null; 
-        }
-
-
-        fadeGroup.alpha = 0f;
+        float duration = fadeDuration > 0f ? fadeDuration : 1f;
+        yield return TimedEffect.Run(duration, t => fadeGroup.alpha = 1f - t, unscaled: true);
 
         dialogueText.gameObject.SetActive(false);
         inter.gameObject.SetActive(false);
@@ -167,30 +133,15 @@ public class FinalBossTrigger : MonoBehaviour
 
     IEnumerator UIOpen()
     {
-        float elapsed = 0;
-        float startY_Top = 0;
-        float startY_Bot = 0;
-
         float targetY_Top = topImage.rect.height;
         float targetY_Bot = -bottomImage.rect.height;
 
-        while (elapsed < openDuration)
+        yield return TimedEffect.Run(openDuration, t =>
         {
-            elapsed += Time.deltaTime;
-
-            float t = elapsed / openDuration;
-            t = t * t * (3f - 2f * t);
-
-            float newY_Top = Mathf.Lerp(startY_Top, targetY_Top, t);
-            float newY_Bot = Mathf.Lerp(startY_Bot, targetY_Bot, t);
-
-            topImage.anchoredPosition = new Vector2(topImage.anchoredPosition.x, newY_Top);
-            bottomImage.anchoredPosition = new Vector2(bottomImage.anchoredPosition.x, newY_Bot);
-            yield return null;
-        }
-
-        topImage.anchoredPosition = new Vector2(topImage.anchoredPosition.x, targetY_Top);
-        bottomImage.anchoredPosition = new Vector2(bottomImage.anchoredPosition.x, targetY_Bot);
+            t = t * t * (3f - 2f * t);   // 천천히 시작해서 천천히 끝난다
+            topImage.anchoredPosition = new Vector2(topImage.anchoredPosition.x, targetY_Top * t);
+            bottomImage.anchoredPosition = new Vector2(bottomImage.anchoredPosition.x, targetY_Bot * t);
+        });
 
         topImage.gameObject.SetActive(false);
         bottomImage.gameObject.SetActive(false);

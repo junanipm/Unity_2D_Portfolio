@@ -22,49 +22,22 @@ public class PowerCrystyal : MonoBehaviour
             Destroy(clearEf, 2f);
             GetComponent<Collider2D>().enabled = false;
             GetComponent<SpriteRenderer>().enabled = false;
-            StartCoroutine(FadeOut());
+            StartCoroutine(Flash());
         }
     }
-    
-    protected virtual IEnumerator FadeIn()
+
+    // ── 자식이 바꿀 수 있는 부분 ──
+    protected virtual Image FlashImage => fadeImage;
+    protected virtual void OnFlashEnd() { }
+
+    // 화면이 번쩍 덮였다가 서서히 걷힌다
+    protected IEnumerator Flash()
     {
-        float fadeDuration = 2f;
-        float elapsed = 0f;
-        Color color = fadeImage.color;
-        color.a = 1;
-        while (elapsed < fadeDuration)
-        {
-            elapsed += Time.deltaTime;
-            color.a = 1f - Mathf.Clamp01(elapsed / fadeDuration);
-            fadeImage.color = color;
-            yield return null;
-        }
-
-        color.a = 0f;
-        fadeImage.color = color;
-        fadeImage.gameObject.SetActive(false);
-    }
-    protected virtual IEnumerator FadeOut()
-    {
-        float fadeDuration = 0.3f;
-        float elapsed = 0f;
-
-        Color color = fadeImage.color;
-        color.a = 0f;
-        fadeImage.color = color;
-
-        while (elapsed < fadeDuration)
-        {
-            elapsed += Time.deltaTime;
-            float alpha = Mathf.Clamp01(elapsed / fadeDuration);
-
-            color.a = alpha;
-            fadeImage.color = color;
-
-            yield return null;
-        }
-
+        yield return TimedEffect.Fade(FlashImage, 0f, 1f, 0.3f);
         yield return Wait.Seconds(1f);
-        StartCoroutine(FadeIn());
+        yield return TimedEffect.Fade(FlashImage, 1f, 0f, 2f);
+
+        OnFlashEnd();
+        FlashImage.gameObject.SetActive(false);
     }
 }

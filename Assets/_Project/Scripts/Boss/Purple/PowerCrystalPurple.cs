@@ -1,6 +1,5 @@
 using UnityEngine;
 using UnityEngine.UI;
-using System.Collections;
 
 public class PowerCrystalPurple : PowerCrystyal
 {
@@ -25,7 +24,7 @@ public class PowerCrystalPurple : PowerCrystyal
         isStoped = true;
 
 
-        Invoke("Stop", 1.1f);
+        Invoke(nameof(Stop), 1.1f);
         backGround[0] = GameObject.Find("3_BackGround_M");
         backGround[1] = GameObject.Find("3_BackGround_R");
         backGround[2] = GameObject.Find("3_BackGround_L");
@@ -56,60 +55,20 @@ public class PowerCrystalPurple : PowerCrystyal
             Destroy(clearEf, 2f);
             GetComponent<Collider2D>().enabled = false;
             GetComponent<SpriteRenderer>().enabled = false;
-            StartCoroutine(FadeOut());
+            StartCoroutine(Flash());
         }
     }
 
 
-    void backgroundChangeAndClear()
+    protected override Image FlashImage => targetImage;
+
+    // 화면이 걷히면 배경을 바꾸고 보스 클리어 처리
+    protected override void OnFlashEnd()
     {
         backGround[0].SetActive(true);
         backGround[1].SetActive(true);
         backGround[2].SetActive(true);
         
         purpleBoss.purpleBossClear();
-    }
-    
-    protected override IEnumerator FadeIn()
-    {
-        float fadeDuration = 2f;
-        float elapsed = 0f;
-        Color color = targetImage.color;
-        color.a = 1;
-        while (elapsed < fadeDuration)
-        {
-            elapsed += Time.deltaTime;
-            color.a = 1f - Mathf.Clamp01(elapsed / fadeDuration);
-            targetImage.color = color;
-            yield return null;
-        }
-
-        color.a = 0f;
-        targetImage.color = color;
-        backgroundChangeAndClear();
-        targetImage.gameObject.SetActive(false);
-    }
-    protected override IEnumerator FadeOut()
-    {
-        float fadeDuration = 0.3f;
-        float elapsed = 0f;
-
-        Color color = targetImage.color;
-        color.a = 0f;
-        targetImage.color = color;
-
-        while (elapsed < fadeDuration)
-        {
-            elapsed += Time.deltaTime;
-            float alpha = Mathf.Clamp01(elapsed / fadeDuration);
-
-            color.a = alpha;
-            targetImage.color = color;
-
-            yield return null;
-        }
-
-        yield return Wait.Seconds(1f);
-        StartCoroutine(FadeIn());
     }
 }

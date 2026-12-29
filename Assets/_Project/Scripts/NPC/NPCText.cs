@@ -122,7 +122,6 @@ public class NPCText : TextChanger
                 GameManager.Instance.Potions.Refill();
                 PlayerCombat playerCombat = playerController.gameObject.GetComponent<PlayerCombat>();
                 playerCombat.RestoreAll();
-                Debug.Log("포션");
             }
 
 
@@ -133,7 +132,7 @@ public class NPCText : TextChanger
         {
             uiManager.FadeOutStart();
             playerController.Lock(MoveLock.SceneMove);
-            Invoke("LogoReveal", uiManager.fadeDuration + 1f);
+            Invoke(nameof(LogoReveal), uiManager.fadeDuration + 1f);
         }
     }
     void LogoReveal()
@@ -147,22 +146,7 @@ public class NPCText : TextChanger
     IEnumerator MainLogoReveal()
     {
         logoImage.gameObject.SetActive(true);
-        float elapsed = 0f;
-
-        Color color = logoImage.color;
-        color.a = 0f;
-        logoImage.color = color;
-
-        while (elapsed < 2)
-        {
-            elapsed += Time.deltaTime;
-            float alpha = Mathf.Clamp01(elapsed / 2);
-
-            color.a = alpha;
-            logoImage.color = color;
-
-            yield return null;
-        }
+        yield return TimedEffect.Fade(logoImage, 0f, 1f, 2f);
 
         yield return Wait.Seconds(2f);
         GameManager.Instance.ResetGameStats();

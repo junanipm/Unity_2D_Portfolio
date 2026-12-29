@@ -2,78 +2,44 @@ using UnityEngine;
 using Unity.Cinemachine;
 using System.Collections;
 
-public class PortalBreakDown : MonoBehaviour
+public class PortalBreakDown : PlayerAreaTrigger
 {
     public CinemachineCamera cineCam;
-    private CinemachineBasicMultiChannelPerlin noise;
-    PlayerController playerController;
+    private CameraController cameraController;
     Animator anim;
     public AudioClip audioClip;
-    [SerializeField]
-    private float triggerX;
-    bool hasPaused;
     public float amplitude;
     public float frequency;
     public float duration;
-    void Awake()
+    protected override void Awake()
     {
+        base.Awake();
         anim = GetComponent<Animator>();
     }
     void Start()
     {
-        playerController = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerController>();
-
-        noise = cineCam.GetComponent<CinemachineBasicMultiChannelPerlin>();
+        cameraController = cineCam.GetComponent<CameraController>();
         anim.enabled = false;
     }
 
-    
-    void Update()
+    protected override void OnPlayerEnter()
     {
-        PlayerPositionFounder();
-    }
-    void PlayerPositionFounder()
-    {
-        if (playerController.gameObject.transform.position.x >= -21f && !hasPaused)
-        {
+        playerController.Lock(MoveLock.Cutscene);
+        playerController.PlayerIdlePlay();
+        SoundManager.Instance.SFXPlay(audioClip);
 
-            hasPaused = true;
-            playerController.Lock(MoveLock.Cutscene);
-            playerController.PlayerIdlePlay();
-            SoundManager.Instance.SFXPlay(audioClip);
-
-            StartCoroutine(ShakeCamera());
-        }
+        StartCoroutine(ShakeCamera());
     }
+
     IEnumerator ShakeCamera()
     {
-        noise.AmplitudeGain = amplitude * 0.5f;
-        noise.FrequencyGain = frequency * 0.5f;
+        cameraController.ShakeCamera(amplitude * 0.5f, frequency * 0.5f);
         yield return new WaitForSeconds(duration);
         anim.enabled = true;
-        noise.AmplitudeGain = amplitude;
-        noise.FrequencyGain = frequency;
+        cameraController.ShakeCamera(amplitude, frequency);
         yield return new WaitForSeconds(duration);
-        StartCoroutine(FadeOutNoise(1));
-       
-    }
-    private IEnumerator FadeOutNoise(float duration)
-    {
-        float startAmp = noise.AmplitudeGain;
-        float startFreq = noise.FrequencyGain;
-        float timer = 0f;
-
-        while (timer < duration)
-        {
-            float t = timer / duration;
-            noise.AmplitudeGain = Mathf.Lerp(startAmp, 0f, t);
-            noise.FrequencyGain = Mathf.Lerp(startFreq, 0f, t);
-            timer += Time.deltaTime;
-            yield return null;
-        }
-
-        noise.AmplitudeGain = 0f;
-        noise.FrequencyGain = 0f;
+        cameraController.SmoothStopShake(1f);
+        yield return new WaitForSeconds(1f);
         playerController.Unlock(MoveLock.Cutscene);
     }
 }

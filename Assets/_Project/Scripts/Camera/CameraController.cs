@@ -1,60 +1,58 @@
-using UnityEngine;
-using Unity.Cinemachine;
 using System.Collections;
+using Unity.Cinemachine;
+using UnityEngine;
 
 public class CameraController : MonoBehaviour
 {
-    public CinemachineCamera cineCam;
     private CinemachineBasicMultiChannelPerlin noise;
-    void Start()
-    {   
-        cineCam = GetComponent<CinemachineCamera>();
-        noise = cineCam.GetComponent<CinemachineBasicMultiChannelPerlin>();
-    }
-    
-    public void ShakeCamera(float amplitude, float frequency)
-    {   
-        if (noise == null) 
-        {
-            Debug.Log("Noise is null");
-            return;
-        }
-        noise.AmplitudeGain = amplitude;
-        noise.FrequencyGain = frequency;
+    private Coroutine fading;
 
-        
-        
+    void Awake()
+    {
+        noise = GetComponent<CinemachineBasicMultiChannelPerlin>();
     }
+
+    public void ShakeCamera(float amplitude, float frequency)
+    {
+        StopFading();
+        SetNoise(amplitude, frequency);
+    }
+
     public void StopShake()
     {
-        if (noise == null) return;
-
-        noise.AmplitudeGain = 0f;
-        noise.FrequencyGain = 0f;
+        StopFading();
+        SetNoise(0f, 0f);
     }
 
     public void SmoothStopShake(float fadeTime)
     {
         if (noise == null) return;
-        StartCoroutine(FadeOutNoise(fadeTime));
+
+        StopFading();
+        fading = StartCoroutine(FadeOutNoise(fadeTime));
+    }
+
+    // 줄어드는 중에 새 흔들기가 시작되면 이전 것을 멈춘다
+    private void StopFading()
+    {
+        if (fading != null) StopCoroutine(fading);
+        fading = null;
+    }
+
+    private void SetNoise(float amplitude, float frequency)
+    {
+        if (noise == null) return;
+
+        noise.AmplitudeGain = amplitude;
+        noise.FrequencyGain = frequency;
     }
 
     private IEnumerator FadeOutNoise(float duration)
     {
         float startAmp = noise.AmplitudeGain;
         float startFreq = noise.FrequencyGain;
-        float timer = 0f;
 
-        while (timer < duration)
-        {
-            float t = timer / duration;
-            noise.AmplitudeGain = Mathf.Lerp(startAmp, 0f, t);
-            noise.FrequencyGain = Mathf.Lerp(startFreq, 0f, t);
-            timer += Time.deltaTime;
-            yield return null;
-        }
-
-        noise.AmplitudeGain = 0f;
-        noise.FrequencyGain = 0f;
+        yield return TimedEffect.Run(duration, t =>
+            SetNoise(Mathf.Lerp(startAmp, 0f, t), Mathf.Lerp(startFreq, 0f, t)));
     }
 }
