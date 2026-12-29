@@ -1,64 +1,22 @@
-using System;
 using System.Collections;
-using Unity.Mathematics;
-using Unity.VisualScripting;
 using UnityEngine;
-using Random = UnityEngine.Random;
 
 public class EnemyDash : Enemy
 {
-    bool isDashing;
-    bool isDashAble;
-    protected override void Awake()
-    {
-        base.Awake();
-        isDashing = false;
-        isDashAble = true;
-    }
-    protected override void Start()
-    {
-        playerCombat = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerCombat>();
-        animator.SetBool("isMoving", true);
-        attackCol.enabled = false;
-    }
+    private bool isDashing;
+    private bool isDashAble = true;
+    private int nextMove;
+
+    protected override bool CanMove => base.CanMove && !isDashing;
+    protected override bool HasRunAndHitAnimation => false;
+
+    // 늑대는 추적과 낭떠러지 확인 없이 정해진 구간만 오간다
     protected override void FixedUpdate()
     {
-        if(isDashing || enemyDead ||enemyDamaged)
-            return;
+        if (!CanMove) return;
 
-        if(!isDashing)
-        {
-
-            MovementChange();
-        }
-        if(!enemyDamaged || !isDashing)
-            Move();
-        
-
-        
-    }
-    
-    protected override void Move()
-    {
-        Vector3 moveVelocity = Vector3.zero;
-        string dist = "";
-        if (!isDashing)
-        {
-            if (movementFlag == 1) dist = "Left";
-            else if (movementFlag == 2) dist = "Right";
-        }
-        if (dist == "Left")
-        {
-            moveVelocity = Vector3.left;
-            transform.localScale = new Vector3(1, 1, 1);
-        }
-        else if (dist == "Right")
-        {
-            moveVelocity = Vector3.right;
-            transform.localScale = new Vector3(-1, 1, 1);
-        }
-        Vector2 newPosition = rigid.position + (Vector2)(moveVelocity * enemySpeed * Time.fixedDeltaTime);
-        rigid.MovePosition(newPosition);
+        MovementChange();
+        Move();
     }
 
     public override void OnFindTargetInRange(GameObject gameObject)
@@ -102,22 +60,4 @@ public class EnemyDash : Enemy
         yield return Wait.Seconds(5f);
         isDashAble = true;
     }
-    protected override void OnTriggerEnter2D(Collider2D other)
-    {
-        if(other.CompareTag("Player"))
-        {
-            
-            if(attackCol.enabled && other.CompareTag("Player"))
-            {
-                PlayerCombat player = other.GetComponent<PlayerCombat>();
-                if(player != null)
-                {
-                    player.TakeDamage(gameObject.transform.position, enemyAttackP*2);
-                }
-                Debug.Log("TLQKF");
-            }
-        }
-    }
-
-    
 }

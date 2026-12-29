@@ -1,41 +1,21 @@
-using System.Collections;
 using UnityEngine;
 
 public class Enemy_Lantern : Enemy
 {
     public AudioClip audioClip2;
     protected bool isFireAttacking;
-    protected bool hasFireAttacked;
+    private float nextFireTime;
+    private bool hasFireAttacked => Time.time < nextFireTime;
     public Collider2D fireCol;
     
-    protected override void Awake()
-    {
-        base.Awake();
-        isFireAttacking = false;
-        hasFireAttacked = false;
-    }
     protected override void Start()
     {
         base.Start();
         fireCol.enabled = false;
     }
-    protected override void FixedUpdate()
-    {
-        if(isAttacking || enemyDamaged ||isFireAttacking ||enemyDead) return;
-        if (!isTracing)
-        {
+    protected override bool CanMove => base.CanMove && !isFireAttacking;
+    protected override bool HasRunAndHitAnimation => false;
 
-            if (!IsGroundAhead() &&IsGrounded())
-            {
-                Debug.Log("낭떠러지 감지 → 방향 전환");
-                ChangeDirection();
-            }
-
-            MovementChange();
-        }
-        if(!enemyDamaged || !isAttacking ||!isFireAttacking)
-            Move();
-    }
     protected override void Update()
     {   if(enemyDead) return;
         if(!hasAttacked && traceTarget != null && !enemyDamaged)
@@ -59,69 +39,25 @@ public class Enemy_Lantern : Enemy
         }
         
     }
-    protected override IEnumerator DamageEffect(float dmg, float distance)
+    protected override void CancelAttack()
     {
-        AnimatorConverter playerMode = GameObject.FindGameObjectWithTag("Player").GetComponent<AnimatorConverter>();
-        
-        float playerVec = 0;
-        if(isTracing && traceTarget != null)
-        {
-            if(gameObject.transform.position.x-traceTarget.transform.position.x > 0)
-            {
-                playerVec = 1;
-            }
-            else if(gameObject.transform.position.x-traceTarget.transform.position.x < 0)
-            {
-                playerVec = -1;
-            }
-        }
-        
+        if (!isAttacking && !isFireAttacking) return;
 
-        enemyLife -= dmg;
-        enemyDamaged = true;
-        
-        if (isAttacking || isFireAttacking)
-        {
-            StopCoroutine("EnemyAttackCool"); 
-            StopCoroutine("EnemyFireattackCool");
-            animator.ResetTrigger("EnemyAttack");
-            animator.SetBool("EnemyFire", false);
-            if (animator.GetCurrentAnimatorStateInfo(0).IsName("Lantern_Attack_Anim") ||
-            animator.GetCurrentAnimatorStateInfo(0).IsName("Lantern_FAttack_Anim"))
-            {
-                animator.Play("Lantern_Idle_Anim", 0, 0f);
-            }
-            animator.Rebind();
-            isAttacking = false;
-            hasAttacked = false;
-            isFireAttacking = false;
-            fireCol.enabled = false;
-            attackCol.enabled = false;
-            
-        }
-        
-
-        spriteRenderer.color = Color.red;
-
-        rigid.linearVelocity = new Vector2(playerVec * distance, 10);
-
-        yield return Wait.Seconds(0.5f);
-        
-        spriteRenderer.color = Color.white;
-        enemyDamaged = false;
+        animator.Rebind();   // 애니메이션을 처음 상태로 되돌린다
+        isAttacking = false;
+        isFireAttacking = false;
+        attackCol.enabled = false;
+        fireCol.enabled = false;
+        nextAttackTime = 0f;
     }
-    public override void OnTargetLost()
+
+    // 랜턴은 맞는 동안 빨갛게 변한다
+    protected override void SetHurt(bool hurt)
     {
-        if (isTracing)
-        {
-            isTracing = false;
-            traceTarget = null;
- 
-            firstPoint.x = transform.position.x - 5;
-            secondPoint.x = transform.position.x + 5;
-            StartCoroutine(ChangeMovement(1));
-        }
+        base.SetHurt(hurt);
+        spriteRenderer.color = hurt ? Color.red : Color.white;
     }
+
     protected override void EnemyAttackReady()
     {
         if(isFireAttacking)
@@ -129,11 +65,9 @@ public class Enemy_Lantern : Enemy
             
             isFireAttacking = false;
             fireCol.enabled = false;
-            StopCoroutine(EnemyFireattackCool());
-            StopCoroutine(EnemyAttackCool());
         }
         isAttacking = true;
-        StartCoroutine(EnemyAttackCool());
+        nextAttackTime = Time.time + 2f;
     }
     protected override void EnemyAttack()
     {
@@ -159,8 +93,8 @@ public class Enemy_Lantern : Enemy
         attackCol.enabled = false;
         isFireAttacking = true;
         isAttacking = true;
-        StartCoroutine(EnemyFireattackCool());
-        StartCoroutine(EnemyAttackCool());
+        nextFireTime = Time.time + 4.3f;
+        nextAttackTime = Time.time + 2f;
     }
     protected void EnemyFireAttackEnd()
     {
@@ -168,22 +102,7 @@ public class Enemy_Lantern : Enemy
         isAttacking = false;
         isFireAttacking = false;
     }
-    protected IEnumerator EnemyFireattackCool()
-    {
-        var WaitForSeconds = Wait.Seconds(4.3f);
-        
-        hasFireAttacked = true;
-        yield return WaitForSeconds;
-        hasFireAttacked = false;
-        
-    }
-    protected override IEnumerator EnemyAttackCool()
-    {
-        var WaitForSeconds = Wait.Seconds(2f);
-        hasAttacked = true;
-        yield return WaitForSeconds;
-        hasAttacked = false;
-    }
+    
     public LayerMask playerLayer;
     protected override void OnTriggerEnter2D(Collider2D other)
     {
@@ -194,7 +113,6 @@ public class Enemy_Lantern : Enemy
             {
                 player.TakeDamage(gameObject.transform.position, enemyAttackP * 1.5f);
             }
-            Debug.Log("TLQKF");
         }
         else if (fireCol.enabled && (playerLayer.value & (1 << other.gameObject.layer)) != 0)
         {
@@ -203,7 +121,6 @@ public class Enemy_Lantern : Enemy
             {
                 player.TakeDamage(gameObject.transform.position, enemyAttackP * 3f);
             }
-            Debug.Log("TLQKF2");
         }
     }
 

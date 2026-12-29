@@ -1,10 +1,6 @@
-using System;
 using System.Collections;
-using Unity.Mathematics;
-using Unity.VisualScripting;
 using UnityEngine;
-using UnityEngine.Rendering.Universal;
-using Random = UnityEngine.Random;
+
 public class Enemy : MonoBehaviour, IDamageable
 {
 
@@ -13,21 +9,26 @@ public class Enemy : MonoBehaviour, IDamageable
 
     public void TakeDamage(in DamageInfo info)
     {
-        if (enemyDead) return;                       // 죽은 뒤 다시 맞는 것 차단
-        EnemyOnDamaged(info.Amount, info.Knockback); // 기존 피격 처리 그대로 사용
+        if (enemyDead) return;   // 죽은 뒤 다시 맞는 것 차단
+
+        enemyLife -= info.Amount;
+        CancelAttack();
+
+        if (hurtCoroutine != null) StopCoroutine(hurtCoroutine);
+        hurtCoroutine = StartCoroutine(Hurt(info.Knockback));
+        if (HasRunAndHitAnimation) animator.SetTrigger("EnemyHit");
+
+        if (enemyLife <= 0) EnemyDieTrigger();
     }
 
     protected Rigidbody2D rigid;
     protected SpriteRenderer spriteRenderer;
     protected Animator animator;
-    protected EnemyEffect enemyEffect;
     public int movementFlag = 1; 
-    public PlayerCombat playerCombat;
     public Collider2D attackCol;
     public Vector3 firstPoint;
     public Vector3 secondPoint;
     protected GameObject traceTarget;
-    protected int nextMove;
     [SerializeField]
     protected float enemySpeed = 1f;
     [SerializeField]
@@ -53,7 +54,8 @@ public class Enemy : MonoBehaviour, IDamageable
     protected bool isChanging = false;
     protected bool isTracing = false;
     protected bool isAttacking;
-    protected bool hasAttacked = false;
+    protected float nextAttackTime;
+    protected bool hasAttacked => Time.time < nextAttackTime;
     public int enemyAttackP = 10;
     [Header("오디오")]
     public AudioClip audioClip;
@@ -65,7 +67,6 @@ public class Enemy : MonoBehaviour, IDamageable
         rigid = GetComponent<Rigidbody2D>();
         spriteRenderer = GetComponent<SpriteRenderer>();
         animator = GetComponent<Animator>();
-        enemyEffect = GetComponentInChildren<EnemyEffect>();
         firstPoint.y = gameObject.transform.position.y;
         secondPoint.y = gameObject.transform.position.y;
         firstPoint.x = gameObject.transform.position.x - 5;
@@ -73,27 +74,23 @@ public class Enemy : MonoBehaviour, IDamageable
     }
     protected virtual void Start()
     {
-        playerCombat = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerCombat>();
         animator.SetBool("isMoving", true);
         attackCol.enabled = false;
     }
 
+    protected virtual bool CanMove => !isAttacking && !enemyDamaged && !enemyDead;
+
     protected virtual void FixedUpdate()
     {
-        if (isAttacking || enemyDamaged || enemyDead) return;
+        if (!CanMove) return;
+
         Move();
         if (!isTracing)
         {
-            if (IsGrounded() && !IsGroundAhead())
-            {
-                Debug.Log("낭떠러지 감지 → 방향 전환");
-                ChangeDirection();
-            }
+            if (IsGrounded() && !IsGroundAhead()) ChangeDirection();   // 낭떠러지면 돌아선다
 
             MovementChange();
         }
-
-
     }
     protected virtual void Update()
     {
@@ -118,84 +115,67 @@ public class Enemy : MonoBehaviour, IDamageable
 
         
 
-        if (MathF.Abs(transform.position.x - firstPoint.x) <= 0.1f)
+        if (Mathf.Abs(transform.position.x - firstPoint.x) <= 0.1f)
         {
             StartCoroutine(ChangeMovement(2));
         }
-        else if (MathF.Abs(transform.position.x - secondPoint.x) <= 0.1f)
+        else if (Mathf.Abs(transform.position.x - secondPoint.x) <= 0.1f)
         {
             StartCoroutine(ChangeMovement(1));
         }
     }
-    protected virtual void Move()
+    // 쫓는 중이면 대상 쪽으로, 아니면 순찰 방향으로 움직인다
+    protected void Move()
     {
-        Vector3 moveVelocity = Vector3.zero;
-        string dist = "";
-        
-        bool shouldMove = false; 
+        bool chasing = isTracing && traceTarget != null;
+        int direction = chasing ? GetChaseDirection() : GetPatrolDirection();
 
-        if (isTracing && traceTarget != null)
-        {
-            Vector3 playerPos = traceTarget.transform.position;
-            
-            float distanceToPlayerX = Mathf.Abs(transform.position.x - playerPos.x);
+        SetMoveAnimation(chasing, direction != 0);
 
-            float distanceToPlayerY = Mathf.Abs(transform.position.y - playerPos.y);
+        if (direction != 0) transform.localScale = new Vector3(-direction, 1, 1);
 
-            if (distanceToPlayerY <= maxTraceYDistance && distanceToPlayerX > stopChasingDistance)
-            {
-                shouldMove = true; 
-                dist = (playerPos.x < transform.position.x) ? "Left" : "Right";
-            }
-
-            animator.SetBool("isRunning", shouldMove);
-            animator.SetBool("isMoving", shouldMove); 
-        }
-        else 
-        {
-            if (movementFlag == 1)
-            {
-                dist = "Left";
-                shouldMove = true;
-            }
-            else if (movementFlag == 2)
-            {
-                dist = "Right";
-                shouldMove = true;
-            }
-            animator.SetBool("isMoving", shouldMove);
-            animator.SetBool("isRunning", false);
-        }
-
-
-        if (dist == "Left")
-        {
-            moveVelocity = Vector3.left;
-            transform.localScale = new Vector3(1, 1, 1);
-        }
-        else if (dist == "Right")
-        {
-            moveVelocity = Vector3.right;
-            transform.localScale = new Vector3(-1, 1, 1);
-        }
-        
-        float speed = isTracing ? chasingSpeed : enemySpeed;
-        Vector2 newPosition = rigid.position + (Vector2)(moveVelocity * speed * Time.fixedDeltaTime);
-        rigid.MovePosition(newPosition);
+        float speed = isTracing ? ChaseSpeed : enemySpeed;
+        rigid.MovePosition(rigid.position + Vector2.right * (direction * speed * Time.fixedDeltaTime));
     }
 
-    protected virtual IEnumerator ChangeMovement(int wayPoint)
+    // 방향: -1 왼쪽, 1 오른쪽, 0 정지
+    private int GetChaseDirection()
     {
+        Vector2 toTarget = traceTarget.transform.position - transform.position;
 
+        if (Mathf.Abs(toTarget.y) > maxTraceYDistance) return 0;      // 높이 차가 크면 쫓지 않는다
+        if (Mathf.Abs(toTarget.x) <= stopChasingDistance) return 0;   // 이미 가까우면 멈춘다
+
+        return toTarget.x < 0 ? -1 : 1;
+    }
+
+    private int GetPatrolDirection()
+    {
+        if (movementFlag == 1) return -1;
+        if (movementFlag == 2) return 1;
+        return 0;
+    }
+
+    protected virtual float ChaseSpeed => chasingSpeed;
+
+    // 달리기와 피격 동작이 따로 있는지 (기사, 골렘)
+    protected virtual bool HasRunAndHitAnimation => true;
+
+    protected virtual void SetMoveAnimation(bool chasing, bool moving)
+    {
+        animator.SetBool("isMoving", moving);
+        if (HasRunAndHitAnimation) animator.SetBool("isRunning", chasing && moving);
+    }
+
+    // 잠시 멈췄다가 다음 지점으로 간다. 걷는 동작은 Move가 켜고 끈다
+    protected IEnumerator ChangeMovement(int wayPoint)
+    {
         isChanging = true;
         movementFlag = 0;
-        animator.SetBool("isMoving", false);
         yield return Wait.Seconds(2f);
         isChanging = false;
         yield return Wait.Seconds(0.5f);
         movementFlag = wayPoint;
-
-        animator.SetBool("isMoving", true);
     }
 
     protected virtual bool IsGrounded()
@@ -222,59 +202,39 @@ public class Enemy : MonoBehaviour, IDamageable
         else if (movementFlag == 2) movementFlag = 1;
     }
 
-    private Coroutine damageEffectCoroutine;
-    public virtual void EnemyOnDamaged(float damage, float distance)
+    // ── 자식이 바꿀 수 있는 부분 ──
+    protected virtual float HurtTime => 0.5f;
+    protected virtual void SetHurt(bool hurt) => enemyDamaged = hurt;
+
+    // 맞으면 하던 공격을 취소하고, 바로 다시 공격할 수 있게 한다
+    protected virtual void CancelAttack()
     {
+        if (!isAttacking) return;
 
-        if (damageEffectCoroutine != null)
-            StopCoroutine(damageEffectCoroutine); 
-
-        damageEffectCoroutine = StartCoroutine(DamageEffect(damage, distance));
-        animator.SetTrigger("EnemyHit");
-
-        if (enemyLife <= 0)
-        {
-            EnemyDieTrigger();
-        }
+        animator.ResetTrigger("EnemyAttack");
+        animator.Play("Knight_Idle_Anim");
+        isAttacking = false;
+        attackCol.enabled = false;
+        nextAttackTime = 0f;
     }
-    protected virtual IEnumerator DamageEffect(float dmg, float distance)
-    {
-        AnimatorConverter playerMode = GameObject.FindGameObjectWithTag("Player").GetComponent<AnimatorConverter>();
 
-        float playerVec = 0;
+    private Coroutine hurtCoroutine;
+
+    private IEnumerator Hurt(float knockback)
+    {
+        SetHurt(true);
+
+        // 쫓던 대상의 반대쪽으로 밀려난다
+        float direction = 0f;
         if (isTracing && traceTarget != null)
-        {
-            if (gameObject.transform.position.x - traceTarget.transform.position.x > 0)
-            {
-                playerVec = 1;
-            }
-            else if (gameObject.transform.position.x - traceTarget.transform.position.x < 0)
-            {
-                playerVec = -1;
-            }
-        }
+            direction = Mathf.Sign(transform.position.x - traceTarget.transform.position.x);
 
-        enemyLife -= dmg;
-        enemyDamaged = true;
+        rigid.linearVelocity = new Vector2(direction * knockback, 10);
 
-        if (isAttacking)
-        {
-            StopCoroutine("EnemyAttackCool"); 
-            animator.ResetTrigger("EnemyAttack"); 
-
-            animator.Play("Knight_Idle_Anim"); 
-            isAttacking = false;
-            hasAttacked = false;
-            attackCol.enabled = false;
-        }
-
-
-        rigid.linearVelocity = new Vector2(playerVec * distance, 10);
-  
-        yield return Wait.Seconds(0.5f);
-
-        enemyDamaged = false;
+        yield return Wait.Seconds(HurtTime);
+        SetHurt(false);
     }
+
     protected virtual void EnemyDieTrigger()
     {
         if (enemyLife <= 0)
@@ -292,50 +252,31 @@ public class Enemy : MonoBehaviour, IDamageable
 
     }
 
-    public virtual void OnFindTargetInRange(GameObject gameObject)
+    // FindRange가 범위 안에서 플레이어를 찾을 때마다 부른다
+    public virtual void OnFindTargetInRange(GameObject target)
     {
+        if (isTracing || target.GetComponent<PlayerCombat>() == null) return;
+        if (Mathf.Abs(rigid.position.y - target.transform.position.y) >= 1f) return;   // 높이가 다르면 쫓지 않는다
 
-        var player = gameObject.GetComponent<PlayerCombat>();
-        if (player != null)
-        {
-            if (!isTracing && Mathf.Abs(rigid.position.y - player.transform.position.y) < 1f)
-            {
-                isTracing = true;
-                traceTarget = gameObject;
-                animator.SetBool("isRunning", true);
-
-
-                if (transform.position.x < gameObject.transform.position.x)
-                {
-                    nextMove = 1;
-                }
-                else
-                {
-                    nextMove = -1;
-                }
-
-
-            }
-        }
+        isTracing = true;
+        traceTarget = target;
     }
 
     public virtual void OnTargetLost()
     {
-        if (isTracing )
-        {
-            isTracing = false;
-            traceTarget = null;
-            animator.SetBool("isRunning", false);
-            firstPoint.x = transform.position.x - 5;
-            secondPoint.x = transform.position.x + 5;
-            StartCoroutine(ChangeMovement(1));
-        }
+        if (!isTracing) return;
+
+        isTracing = false;
+        traceTarget = null;
+        firstPoint.x = transform.position.x - 5;
+        secondPoint.x = transform.position.x + 5;
+        StartCoroutine(ChangeMovement(1));
     }
 
     protected virtual void EnemyAttackReady()
     {
         isAttacking = true;
-        StartCoroutine(EnemyAttackCool());
+        nextAttackTime = Time.time + 2f; 
     }
     protected virtual void EnemyAttack()
     {
@@ -362,13 +303,7 @@ public class Enemy : MonoBehaviour, IDamageable
             
         }
     }
-    protected virtual IEnumerator EnemyAttackCool()
-    {
-        var WaitForSeconds = Wait.Seconds(2f);
-        hasAttacked = true;
-        yield return WaitForSeconds;
-        hasAttacked = false;
-    }
+    
     public virtual void EnemySoundPlay()
     {
         SoundManager.Instance.SFXPlay("Attack", audioClip);
