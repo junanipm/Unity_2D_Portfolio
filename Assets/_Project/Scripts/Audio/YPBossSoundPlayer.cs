@@ -14,52 +14,24 @@ public class YPBossSoundPlayer : MonoBehaviour
     public AudioClip teleport;
     public AudioClip clear;
 
+    // 애니메이션 이벤트와 보스 스크립트가 번호로 부른다
     public void SoundPlay(int sound)
     {
+        AudioClip clip = sound switch
+        {
+            0 => fire,
+            1 => crystal,
+            2 => change,
+            3 => meteor,
+            4 => sphere,
+            5 => spinespawn,
+            6 => spinefly,
+            7 => thunder,
+            8 => teleport,
+            9 => clear,
+            _ => null
+        };
 
-
-        if (sound == 0)
-        {
-            SoundManager.Instance.SFXPlay("fire", fire);
-        }
-        else if (sound == 1)
-        {
-            SoundManager.Instance.SFXPlay("crystal", crystal);
-        }
-        else if (sound == 2)
-        {
-            SoundManager.Instance.SFXPlay("change", change);
-        }
-        else if (sound == 3)
-        {
-            SoundManager.Instance.SFXPlay("meteor", meteor);
-        }
-        else if (sound == 4)
-        {
-            SoundManager.Instance.SFXPlay("sphere", sphere);
-        }
-        else if (sound == 5)
-        {
-            SoundManager.Instance.SFXPlay("spinespawn", spinespawn);
-        }
-        else if (sound == 6)
-        {
-            SoundManager.Instance.SFXPlay("spinefly", spinefly);
-        }
-        else if (sound == 7)
-        {
-            SoundManager.Instance.SFXPlay("thunder", thunder);
-        }
-        else if (sound == 8)
-        {
-            SoundManager.Instance.SFXPlay("teleport", teleport);
-        }
-        else if (sound == 9)
-        {
-            SoundManager.Instance.SFXPlay("clear", clear);
-        }
-
-
-
+        SoundManager.Instance.SFXPlay(clip);
     }
 }

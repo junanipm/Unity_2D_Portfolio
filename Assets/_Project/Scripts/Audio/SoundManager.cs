@@ -102,7 +102,7 @@ public class SoundManager : Singleton<SoundManager>
         }
     }
 
-    public void SFXPlay(string sfxName, AudioClip clip)
+    public void SFXPlay(AudioClip clip)
     {
         if (clip == null) return;
 

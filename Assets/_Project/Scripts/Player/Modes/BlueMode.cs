@@ -93,7 +93,7 @@ public class BlueMode : CombatMode
         {
             HitUtility.Hit(target, new DamageInfo(player.attackPower * 2, 3f, player.transform.position), player.strikeEffect);
             HitUtility.SpawnEffect(player.slashEffect, target.Position, 0.5f);
-            SoundManager.Instance.SFXPlay("hit", player.blueSkillHit);
+            SoundManager.Instance.SFXPlay(player.blueSkillHit);
         }
     }
 }

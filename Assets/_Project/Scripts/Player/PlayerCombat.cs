@@ -449,7 +449,7 @@ public class PlayerCombat : MonoBehaviour
         if (currentHP <= 0 || currentHP >= playerMaxHP) return;
         if (!GameManager.Instance.Potions.TryUse()) return;
 
-        SoundManager.Instance.SFXPlay("Heal", healClip);
+        SoundManager.Instance.SFXPlay(healClip);
         healEffectActive();
         Heal(PotionHealAmount);
     }

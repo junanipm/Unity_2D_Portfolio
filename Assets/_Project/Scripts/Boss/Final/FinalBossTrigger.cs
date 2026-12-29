@@ -87,7 +87,7 @@ public class FinalBossTrigger : MonoBehaviour
     }
     void BackgroundChanger()
     {
-        SoundManager.Instance.SFXPlay("mapbreakdown", mapbreakdown);
+        SoundManager.Instance.SFXPlay(mapbreakdown);
         wallAnim.enabled = true;
         pillarAnim.enabled = true;
     }

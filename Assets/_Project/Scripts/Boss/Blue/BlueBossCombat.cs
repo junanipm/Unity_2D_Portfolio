@@ -141,7 +141,7 @@ public class BlueBossCombat : BossBase
         bossTrigger.BossClearCam();
         bossHPSlider.gameObject.SetActive(false);
         gameObject.layer = 11;
-        SoundManager.Instance.SFXPlay("die", die);
+        SoundManager.Instance.SFXPlay(die);
         StartCoroutine(BossClearCoroutine());
         SoundManager.Instance.PlayMusicByName("Stage00");
 
@@ -261,32 +261,18 @@ public class BlueBossCombat : BossBase
 
         blueBoossLaser.FireLaser(startPoint, targetX, 0.4f);
     }
+    // 애니메이션 이벤트가 번호로 부른다
     void SoundPlayLaser(int sound)
     {
+        AudioClip clip = sound switch
+        {
+            0 => laser,
+            1 => op,
+            2 => punch,
+            3 => smash,
+            _ => wind
+        };
 
-
-        if (sound == 0)
-        {
-            SoundManager.Instance.SFXPlay("laser", laser);
-        }
-        else if (sound == 1)
-        {
-            SoundManager.Instance.SFXPlay("op", op);
-        }
-        else if (sound == 2)
-        {
-            SoundManager.Instance.SFXPlay("punch", punch);
-        }
-        else if (sound == 3)
-        {
-            SoundManager.Instance.SFXPlay("smash", smash);
-        }
-        else
-        {
-            SoundManager.Instance.SFXPlay("wind", wind);
-        }
-
-        
+        SoundManager.Instance.SFXPlay(clip);
     }
-    
 }

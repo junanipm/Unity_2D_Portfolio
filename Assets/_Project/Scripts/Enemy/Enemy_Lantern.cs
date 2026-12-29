@@ -43,7 +43,7 @@ public class Enemy_Lantern : Enemy
     {
         if (!isAttacking && !isFireAttacking) return;
 
-        animator.Rebind();   // 애니메이션을 처음 상태로 되돌린다
+        animator.Rebind();   
         isAttacking = false;
         isFireAttacking = false;
         attackCol.enabled = false;
@@ -51,7 +51,7 @@ public class Enemy_Lantern : Enemy
         nextAttackTime = 0f;
     }
 
-    // 랜턴은 맞는 동안 빨갛게 변한다
+
     protected override void SetHurt(bool hurt)
     {
         base.SetHurt(hurt);
@@ -126,6 +126,6 @@ public class Enemy_Lantern : Enemy
 
     public virtual void EnemySoundPlay2()
     {
-        SoundManager.Instance.SFXPlay("Attack2", audioClip2);
+        SoundManager.Instance.SFXPlay(audioClip2);
     }
 }
