@@ -10,6 +10,7 @@ public class ArcherEnemy : Enemy
     [SerializeField] private Transform firePoint;
     [SerializeField] private float arrowSpeed = 10f;
     [SerializeField] private float attackCooldown = 3f;
+    private const float walkToTargetSpeed = 1f;
     public int enemyType = 0;
     private bool playerInRange;
     private bool isReloading;
@@ -24,23 +25,6 @@ public class ArcherEnemy : Enemy
         playerCombat = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerCombat>();
         animator.SetBool("isMoving", false);
     }
-    protected override void FixedUpdate()
-    {
-        if(isAttacking || enemyDamaged || enemyDead) return;
-        if (!isTracing)
-        {
-            if (!IsGroundAhead() && IsGrounded())
-            {
-                Debug.Log("낭떠러지 감지 → 방향 전환");
-                ChangeDirection();
-            }
-
-            MovementChange();
-        }
-        if(!enemyDamaged)
-            Move();
-    }
-
     protected override void Update()
     {
         if(enemyDead) return;
@@ -60,61 +44,15 @@ public class ArcherEnemy : Enemy
         }
 
     }
-    protected override void Move()
+    // 사거리에 들어오면 멈춰 서서 쏜다
+    protected override float ChaseSpeed => playerInRange ? 0f : walkToTargetSpeed;
+
+    // 궁수는 달리는 동작이 없다
+    protected override void SetMoveAnimation(bool chasing, bool moving)
     {
-        Vector3 moveVelocity = Vector3.zero;
-        string dist = "";
-        bool shouldMove = false;
-
-        if (isTracing && traceTarget != null)
-        {
-            Vector3 playerPos = traceTarget.transform.position;
-
-            float distanceToPlayerX = Mathf.Abs(transform.position.x - playerPos.x);
-
-            float distanceToPlayerY = Mathf.Abs(transform.position.y - playerPos.y);
-
-
-            if (distanceToPlayerY <= maxTraceYDistance && distanceToPlayerX > stopChasingDistance)
-            {
-                shouldMove = true; 
-                dist = (playerPos.x < transform.position.x) ? "Left" : "Right";
-            }
-
-
-            animator.SetBool("isMoving", false); 
-        }
-        else
-        {
-            if (movementFlag == 1)
-            {
-                dist = "Left";
-                shouldMove = true;
-            }
-            else if (movementFlag == 2)
-            {
-                dist = "Right";
-                shouldMove = true;
-            }
-            animator.SetBool("isMoving", shouldMove);
-          
-        }
-        if(dist == "Left")
-        {
-            moveVelocity = Vector3.left;
-            transform.localScale = new Vector3(1,1,1);
-        }
-        else if(dist == "Right")
-        {
-            moveVelocity = Vector3.right;
-            transform.localScale = new Vector3(-1,1,1);
-        }
-        float speed = isTracing ? chasingSpeed : enemySpeed;
-        if(playerInRange) chasingSpeed = 0;
-        Vector2 newPosition = rigid.position + (Vector2)(moveVelocity*speed*Time.fixedDeltaTime);
-        rigid.MovePosition(newPosition);
+        animator.SetBool("isMoving", !chasing && moving);
     }
-    
+
     protected override IEnumerator ChangeMovement(int wayPoint)
     {
         Debug.Log("sss");
@@ -180,7 +118,6 @@ public class ArcherEnemy : Enemy
                 
                 if(!playerInRange)
                 {
-                    chasingSpeed = 1;
                     animator.SetBool("isMoving", true);
                 }
                 

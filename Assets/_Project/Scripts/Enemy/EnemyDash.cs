@@ -21,45 +21,19 @@ public class EnemyDash : Enemy
         animator.SetBool("isMoving", true);
         attackCol.enabled = false;
     }
+    protected override bool CanMove => base.CanMove && !isDashing;
+
+    // 늑대는 추적과 낭떠러지 확인 없이 정해진 구간만 오간다
     protected override void FixedUpdate()
     {
-        if(isDashing || enemyDead ||enemyDamaged)
-            return;
+        if (!CanMove) return;
 
-        if(!isDashing)
-        {
-
-            MovementChange();
-        }
-        if(!enemyDamaged || !isDashing)
-            Move();
-        
-
-        
+        MovementChange();
+        Move();
     }
-    
-    protected override void Move()
-    {
-        Vector3 moveVelocity = Vector3.zero;
-        string dist = "";
-        if (!isDashing)
-        {
-            if (movementFlag == 1) dist = "Left";
-            else if (movementFlag == 2) dist = "Right";
-        }
-        if (dist == "Left")
-        {
-            moveVelocity = Vector3.left;
-            transform.localScale = new Vector3(1, 1, 1);
-        }
-        else if (dist == "Right")
-        {
-            moveVelocity = Vector3.right;
-            transform.localScale = new Vector3(-1, 1, 1);
-        }
-        Vector2 newPosition = rigid.position + (Vector2)(moveVelocity * enemySpeed * Time.fixedDeltaTime);
-        rigid.MovePosition(newPosition);
-    }
+
+    // 걷는 동작은 ChangeMovement가 켜고 끈다
+    protected override void SetMoveAnimation(bool chasing, bool moving) { }
 
     public override void OnFindTargetInRange(GameObject gameObject)
     {

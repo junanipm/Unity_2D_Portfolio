@@ -87,9 +87,12 @@ public class Enemy : MonoBehaviour, IDamageable
         attackCol.enabled = false;
     }
 
+    protected virtual bool CanMove => !isAttacking && !enemyDamaged && !enemyDead;
+
     protected virtual void FixedUpdate()
     {
-        if (isAttacking || enemyDamaged || enemyDead) return;
+        if (!CanMove) return;
+
         Move();
         if (!isTracing)
         {
@@ -101,8 +104,6 @@ public class Enemy : MonoBehaviour, IDamageable
 
             MovementChange();
         }
-
-
     }
     protected virtual void Update()
     {
@@ -136,61 +137,44 @@ public class Enemy : MonoBehaviour, IDamageable
             StartCoroutine(ChangeMovement(1));
         }
     }
-    protected virtual void Move()
+    // 쫓는 중이면 대상 쪽으로, 아니면 순찰 방향으로 움직인다
+    protected void Move()
     {
-        Vector3 moveVelocity = Vector3.zero;
-        string dist = "";
-        
-        bool shouldMove = false; 
+        bool chasing = isTracing && traceTarget != null;
+        int direction = chasing ? GetChaseDirection() : GetPatrolDirection();
 
-        if (isTracing && traceTarget != null)
-        {
-            Vector3 playerPos = traceTarget.transform.position;
-            
-            float distanceToPlayerX = Mathf.Abs(transform.position.x - playerPos.x);
+        SetMoveAnimation(chasing, direction != 0);
 
-            float distanceToPlayerY = Mathf.Abs(transform.position.y - playerPos.y);
+        if (direction != 0) transform.localScale = new Vector3(-direction, 1, 1);
 
-            if (distanceToPlayerY <= maxTraceYDistance && distanceToPlayerX > stopChasingDistance)
-            {
-                shouldMove = true; 
-                dist = (playerPos.x < transform.position.x) ? "Left" : "Right";
-            }
+        float speed = isTracing ? ChaseSpeed : enemySpeed;
+        rigid.MovePosition(rigid.position + Vector2.right * (direction * speed * Time.fixedDeltaTime));
+    }
 
-            animator.SetBool("isRunning", shouldMove);
-            animator.SetBool("isMoving", shouldMove); 
-        }
-        else 
-        {
-            if (movementFlag == 1)
-            {
-                dist = "Left";
-                shouldMove = true;
-            }
-            else if (movementFlag == 2)
-            {
-                dist = "Right";
-                shouldMove = true;
-            }
-            animator.SetBool("isMoving", shouldMove);
-            animator.SetBool("isRunning", false);
-        }
+    // 방향: -1 왼쪽, 1 오른쪽, 0 정지
+    private int GetChaseDirection()
+    {
+        Vector2 toTarget = traceTarget.transform.position - transform.position;
 
+        if (Mathf.Abs(toTarget.y) > maxTraceYDistance) return 0;      // 높이 차가 크면 쫓지 않는다
+        if (Mathf.Abs(toTarget.x) <= stopChasingDistance) return 0;   // 이미 가까우면 멈춘다
 
-        if (dist == "Left")
-        {
-            moveVelocity = Vector3.left;
-            transform.localScale = new Vector3(1, 1, 1);
-        }
-        else if (dist == "Right")
-        {
-            moveVelocity = Vector3.right;
-            transform.localScale = new Vector3(-1, 1, 1);
-        }
-        
-        float speed = isTracing ? chasingSpeed : enemySpeed;
-        Vector2 newPosition = rigid.position + (Vector2)(moveVelocity * speed * Time.fixedDeltaTime);
-        rigid.MovePosition(newPosition);
+        return toTarget.x < 0 ? -1 : 1;
+    }
+
+    private int GetPatrolDirection()
+    {
+        if (movementFlag == 1) return -1;
+        if (movementFlag == 2) return 1;
+        return 0;
+    }
+
+    protected virtual float ChaseSpeed => chasingSpeed;
+
+    protected virtual void SetMoveAnimation(bool chasing, bool moving)
+    {
+        animator.SetBool("isMoving", moving);
+        animator.SetBool("isRunning", chasing && moving);
     }
 
     protected virtual IEnumerator ChangeMovement(int wayPoint)
@@ -231,7 +215,7 @@ public class Enemy : MonoBehaviour, IDamageable
         else if (movementFlag == 2) movementFlag = 1;
     }
 
-        // ── 자식이 바꿀 수 있는 부분 ──
+    // ── 자식이 바꿀 수 있는 부분 ──
     protected virtual float HurtTime => 0.5f;
     protected virtual void SetHurt(bool hurt) => enemyDamaged = hurt;
 

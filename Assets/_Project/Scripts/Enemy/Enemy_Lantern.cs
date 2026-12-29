@@ -19,23 +19,8 @@ public class Enemy_Lantern : Enemy
         base.Start();
         fireCol.enabled = false;
     }
-    protected override void FixedUpdate()
-    {
-        if(isAttacking || enemyDamaged ||isFireAttacking ||enemyDead) return;
-        if (!isTracing)
-        {
+    protected override bool CanMove => base.CanMove && !isFireAttacking;
 
-            if (!IsGroundAhead() &&IsGrounded())
-            {
-                Debug.Log("낭떠러지 감지 → 방향 전환");
-                ChangeDirection();
-            }
-
-            MovementChange();
-        }
-        if(!enemyDamaged || !isAttacking ||!isFireAttacking)
-            Move();
-    }
     protected override void Update()
     {   if(enemyDead) return;
         if(!hasAttacked && traceTarget != null && !enemyDamaged)
