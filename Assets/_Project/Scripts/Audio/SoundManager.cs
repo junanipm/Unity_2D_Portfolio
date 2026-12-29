@@ -7,7 +7,11 @@ public class SoundManager : Singleton<SoundManager>
     public AudioMixer mixer;
     public AudioSource bgMusic;
     public AudioClip[] bgList;
-    
+
+    // 효과음 채널. 시작할 때 만들어 두고 계속 돌려 쓴다
+    private const int SfxChannelCount = 32;
+    private readonly AudioSource[] sfxChannels = new AudioSource[SfxChannelCount];
+    private readonly float[] sfxStartTimes = new float[SfxChannelCount];
 
     public const string PREF_KEY_BG_VOLUME = "BG_Volume";
     public const string PREF_KEY_SFX_VOLUME = "SFX_Volume";
@@ -19,6 +23,8 @@ public class SoundManager : Singleton<SoundManager>
         float sfxVol = PlayerPrefs.GetFloat(PREF_KEY_SFX_VOLUME, 1.0f);
         SetVolume("BG", bgVol);
         SetVolume("SFX", sfxVol);
+
+        CreateSfxChannels();
     }
 
     protected override void OnRelease()
@@ -27,30 +33,22 @@ public class SoundManager : Singleton<SoundManager>
     }
     public void PlayMusicByName(string clipName)
     {
-        for (int i = 0; i < bgList.Length; i++)
+        foreach (AudioClip clip in bgList)
         {
-            if (bgList[i].name == clipName)
-            {
-                BGSoundPlay(bgList[i]);
-                return; 
-            }
-        }
+            if (clip.name != clipName) continue;
 
-       
+            BGSoundPlay(clip);
+            return;
+        }
     }
 
-    private void OnSceneLoaded(Scene arg0, LoadSceneMode arg1)
+    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        for (int i = 0; i < bgList.Length; i++)
-        {
-            if (arg0.name == bgList[i].name)
-            {
-                BGSoundPlay(bgList[i]);
-            }
+        foreach (AudioSource channel in sfxChannels) channel.Stop();   // 이전 씬의 효과음을 끊는다
 
-        }
-
+        PlayMusicByName(scene.name);
     }
+
     public void BGVolume(float val)
     {
         SetVolume("BG", val);
@@ -88,18 +86,44 @@ public class SoundManager : Singleton<SoundManager>
         }
     }
 
+    private void CreateSfxChannels()
+    {
+        AudioMixerGroup sfxGroup = mixer.FindMatchingGroups("SFX")[0];
+        GameObject channelObject = new GameObject("SFX Channels");
+        channelObject.transform.SetParent(transform);
+
+        for (int i = 0; i < SfxChannelCount; i++)
+        {
+            AudioSource channel = channelObject.AddComponent<AudioSource>();
+            channel.playOnAwake = false;
+            channel.outputAudioMixerGroup = sfxGroup;
+            channel.volume = 0.75f;
+            sfxChannels[i] = channel;
+        }
+    }
+
     public void SFXPlay(string sfxName, AudioClip clip)
     {
-        GameObject go = new GameObject(sfxName + "Sound");
+        if (clip == null) return;
 
-        AudioSource audioSource = go.AddComponent<AudioSource>();
-
-        audioSource.outputAudioMixerGroup = mixer.FindMatchingGroups("SFX")[0];
-        audioSource.clip = clip;
-        audioSource.volume = 0.75f;
-        audioSource.Play();
-        Destroy(go, clip.length);
+        int index = FindSfxChannel();
+        sfxChannels[index].clip = clip;
+        sfxChannels[index].Play();
+        sfxStartTimes[index] = Time.unscaledTime;
     }
+
+    // 쉬고 있는 채널을 찾고, 없으면 가장 먼저 시작한 채널을 고른다
+    private int FindSfxChannel()
+    {
+        int oldest = 0;
+        for (int i = 0; i < SfxChannelCount; i++)
+        {
+            if (!sfxChannels[i].isPlaying) return i;
+            if (sfxStartTimes[i] < sfxStartTimes[oldest]) oldest = i;
+        }
+        return oldest;
+    }
+
     public void BGSoundPlay(AudioClip clip)
     {
         if (bgMusic.clip == clip && bgMusic.isPlaying)
