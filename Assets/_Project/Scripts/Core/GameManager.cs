@@ -56,7 +56,7 @@ public class GameManager : Singleton<GameManager>
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape) && !isToolTipOn)
+        if (Input.GetKeyDown(KeyCode.Escape) && !isToolTipOn && menuUI != null)
         {
 
             if (isPaused)
@@ -80,7 +80,10 @@ public class GameManager : Singleton<GameManager>
         string sceneName = currentScene.name;
 
 
-        PlayerCombat playerCombat = GameObject.Find("Player").GetComponent<PlayerCombat>();
+        GameObject player = GameObject.Find("Player");
+        if (player == null) return;   // 메인 화면에는 플레이어가 없다
+
+        PlayerCombat playerCombat = player.GetComponent<PlayerCombat>();
 
         menuUI = GameObject.Find("Settings");
         Transform manualSetTransform = menuUI.transform.Find("ManualSet");

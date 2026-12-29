@@ -1588,7 +1588,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1865122994}
-        m_TargetAssemblyTypeName: SoundManagerForMainPage, Assembly-CSharp
+        m_TargetAssemblyTypeName: SoundManager, Assembly-CSharp
         m_MethodName: SFXVolume
         m_Mode: 0
         m_Arguments:
@@ -2184,7 +2184,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1865122994}
-        m_TargetAssemblyTypeName: SoundManagerForMainPage, Assembly-CSharp
+        m_TargetAssemblyTypeName: SoundManager, Assembly-CSharp
         m_MethodName: BGVolume
         m_Mode: 0
         m_Arguments:
@@ -3440,7 +3440,7 @@ GameObject:
   - component: {fileID: 1865122991}
   - component: {fileID: 1865122994}
   m_Layer: 0
-  m_Name: GameObject (2)
+  m_Name: SoundManager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3567,7 +3567,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1865122989}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b6d59d5492f0cd64e955a6f9d830206e, type: 3}
+  m_Script: {fileID: 11500000, guid: 93647cfcb5d24d64a93dcf4842895569, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   mixer: {fileID: 24100000, guid: bb2f6204de49e244c860943f06164886, type: 2}
@@ -3585,6 +3585,7 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 1c78de9565a180d489832f173aee3cc7, type: 3}
   - {fileID: 8300000, guid: 3f8027e9796cfa64aac3402cc0255cd8, type: 3}
   - {fileID: 8300000, guid: 737b59f3995684a499ec9743b195fd99, type: 3}
+  - {fileID: 8300000, guid: 5c8a174538a1fca449bd8d0f97050cac, type: 3}
 --- !u!1 &1915816632
 GameObject:
   m_ObjectHideFlags: 0

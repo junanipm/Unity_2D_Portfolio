@@ -15,16 +15,21 @@ public class SoundManager : Singleton<SoundManager>
 
     public const string PREF_KEY_BG_VOLUME = "BG_Volume";
     public const string PREF_KEY_SFX_VOLUME = "SFX_Volume";
+
+    // 스테이지에서는 GameManager와 같은 오브젝트에 붙어 있어 컴포넌트만 지운다
+    protected override void RemoveDuplicate() => Destroy(this);
+
     protected override void OnInitialize()
     {
         SceneManager.sceneLoaded += OnSceneLoaded;
-
-        float bgVol = PlayerPrefs.GetFloat(PREF_KEY_BG_VOLUME, 1.0f);
-        float sfxVol = PlayerPrefs.GetFloat(PREF_KEY_SFX_VOLUME, 1.0f);
-        SetVolume("BG", bgVol);
-        SetVolume("SFX", sfxVol);
-
         CreateSfxChannels();
+    }
+
+    // 믹서 볼륨은 Awake에서 바꾸면 적용되지 않을 수 있어 Start에서 불러온다
+    private void Start()
+    {
+        BGVolume(PlayerPrefs.GetFloat(PREF_KEY_BG_VOLUME, 1.0f));
+        SFXVolume(PlayerPrefs.GetFloat(PREF_KEY_SFX_VOLUME, 1.0f));
     }
 
     protected override void OnRelease()
@@ -51,39 +56,21 @@ public class SoundManager : Singleton<SoundManager>
 
     public void BGVolume(float val)
     {
-        SetVolume("BG", val);
+        SetVolume("BG", PREF_KEY_BG_VOLUME, val);
     }
     public void SFXVolume(float val)
     {
-        SetVolume("SFX", val);
+        SetVolume("SFX", PREF_KEY_SFX_VOLUME, val);
     }
 
-    private void SetVolume(string channel, float val)
+    // 0~1 값을 데시벨로 바꿔 믹서에 넣고 저장한다
+    private void SetVolume(string channel, string prefKey, float val)
     {
-
-        val = Mathf.Clamp(val, 0.0f, 1.0f);
-
-
-        float dbValue;
-        if (val <= 0.0001f) 
-        {
-            dbValue = -80.0f;
-        }
-        else
-        {
-            dbValue = Mathf.Log10(val) * 20;
-        }
+        val = Mathf.Clamp01(val);
+        float dbValue = val <= 0.0001f ? -80.0f : Mathf.Log10(val) * 20;
 
         mixer.SetFloat(channel, dbValue);
-
-        if (channel == "BG")
-        {
-            PlayerPrefs.SetFloat(PREF_KEY_BG_VOLUME, val);
-        }
-        else if (channel == "SFX")
-        {
-            PlayerPrefs.SetFloat(PREF_KEY_SFX_VOLUME, val);
-        }
+        PlayerPrefs.SetFloat(prefKey, val);
     }
 
     private void CreateSfxChannels()
@@ -134,7 +121,7 @@ public class SoundManager : Singleton<SoundManager>
         bgMusic.outputAudioMixerGroup = mixer.FindMatchingGroups("BG")[0];
         bgMusic.clip = clip;
         bgMusic.loop = true;
-        bgMusic.volume = 1.2f;
+        bgMusic.volume = clip.name == "MainPage" ? 0.1f : 1f;   // 메인 화면 음악은 작게
         bgMusic.Play();
     }
 }

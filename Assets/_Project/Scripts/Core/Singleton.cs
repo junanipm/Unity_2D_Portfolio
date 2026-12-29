@@ -10,7 +10,7 @@ public abstract class Singleton<T> : MonoBehaviour where T : Singleton<T>
     {
         if(Instance != null &&  Instance != this)
         {
-            Destroy(gameObject);
+            RemoveDuplicate();
             return;
         }
 
@@ -27,6 +27,7 @@ public abstract class Singleton<T> : MonoBehaviour where T : Singleton<T>
             Instance = null;
         }
     }
+    protected virtual void RemoveDuplicate() => Destroy(gameObject);
     protected virtual void OnInitialize() {}
     protected virtual void OnRelease() {}
 }
