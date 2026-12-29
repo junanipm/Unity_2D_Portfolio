@@ -2,49 +2,35 @@ using UnityEngine;
 using Unity.Cinemachine;
 using System.Collections;
 
-public class PortalBreakDown : MonoBehaviour
+public class PortalBreakDown : PlayerAreaTrigger
 {
     public CinemachineCamera cineCam;
     private CameraController cameraController;
-    PlayerController playerController;
     Animator anim;
     public AudioClip audioClip;
-    [SerializeField]
-    private float triggerX;
-    bool hasPaused;
     public float amplitude;
     public float frequency;
     public float duration;
-    void Awake()
+    protected override void Awake()
     {
+        base.Awake();
         anim = GetComponent<Animator>();
     }
     void Start()
     {
-        playerController = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerController>();
-
         cameraController = cineCam.GetComponent<CameraController>();
         anim.enabled = false;
     }
 
-    
-    void Update()
+    protected override void OnPlayerEnter()
     {
-        PlayerPositionFounder();
-    }
-    void PlayerPositionFounder()
-    {
-        if (playerController.gameObject.transform.position.x >= -21f && !hasPaused)
-        {
+        playerController.Lock(MoveLock.Cutscene);
+        playerController.PlayerIdlePlay();
+        SoundManager.Instance.SFXPlay(audioClip);
 
-            hasPaused = true;
-            playerController.Lock(MoveLock.Cutscene);
-            playerController.PlayerIdlePlay();
-            SoundManager.Instance.SFXPlay(audioClip);
-
-            StartCoroutine(ShakeCamera());
-        }
+        StartCoroutine(ShakeCamera());
     }
+
     IEnumerator ShakeCamera()
     {
         cameraController.ShakeCamera(amplitude * 0.5f, frequency * 0.5f);

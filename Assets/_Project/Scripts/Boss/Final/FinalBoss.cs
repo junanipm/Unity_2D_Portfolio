@@ -12,7 +12,6 @@ public class FinalBoss : MonoBehaviour
     protected PlayerController playerController;
     protected SpriteRenderer spriteRenderer;
 
-    public FinalBossTrigger finalBossTrigger;
     public CinemachineCamera cineCam;
     protected CinemachineConfiner2D cineCamConfiner;
     public CinemachineCamera bossCamera;
@@ -35,7 +34,6 @@ public class FinalBoss : MonoBehaviour
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
         anim = GetComponent<Animator>();
-        finalBossTrigger = GameObject.Find("BossTrigger").GetComponent<FinalBossTrigger>();
         cineCam = GameObject.Find("Virtual Camera").GetComponent<CinemachineCamera>();
         cineCamConfiner = GameObject.Find("Virtual Camera").GetComponent<CinemachineConfiner2D>();
         playerController = GameObject.Find("Player").GetComponent<PlayerController>();

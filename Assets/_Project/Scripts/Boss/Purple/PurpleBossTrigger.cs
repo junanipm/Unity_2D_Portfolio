@@ -1,29 +1,19 @@
 using UnityEngine;
 
-public class PurpleBossTrigger : YellowBossTrigger
+public class PurpleBossTrigger : PlayerAreaTrigger
 {
- 
     public PurpleBoss purpleBoss;
-    protected override void Start()
+    public GameObject bossWall;
+
+    private void Start()
     {
-        playerController = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerController>();
         purpleBoss = GameObject.Find("PurpleBoss").GetComponent<PurpleBoss>();
     }
 
- 
-    protected override void Update()
+    protected override void OnPlayerEnter()
     {
-        PlayerPositionFounder();
-    }
-    protected override void PlayerPositionFounder()
-    {
-        if (playerController.gameObject.transform.position.x >= 25f && !hasPaused)
-        {
-            hasPaused = true;
-
-            purpleBoss.BossRevival();
-            bossWall.SetActive(true);
-            playerController.PlayerIdlePlay();
-        }
+        purpleBoss.BossRevival();
+        bossWall.SetActive(true);
+        playerController.PlayerIdlePlay();
     }
 }

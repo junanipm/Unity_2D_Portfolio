@@ -24,7 +24,7 @@ public class PowerCrystalPurple : PowerCrystyal
         isStoped = true;
 
 
-        Invoke("Stop", 1.1f);
+        Invoke(nameof(Stop), 1.1f);
         backGround[0] = GameObject.Find("3_BackGround_M");
         backGround[1] = GameObject.Find("3_BackGround_R");
         backGround[2] = GameObject.Find("3_BackGround_L");

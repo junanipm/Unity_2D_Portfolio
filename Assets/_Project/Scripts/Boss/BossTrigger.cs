@@ -1,40 +1,27 @@
 using Unity.Cinemachine;
 using UnityEngine;
 
-public class BossTrigger : MonoBehaviour
+public class BossTrigger : PlayerAreaTrigger
 {
     public CinemachineCamera cineCam;
     public BlueBoss blueBoss;
     public Transform bossArea;
-    PlayerController playerController;
-    [SerializeField]
     public GameObject bossWall;
-    private bool hasPaused = false;
- 
 
-    
-    void Awake()
+    protected override void Awake()
     {
- 
-        playerController = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerController>();
+        base.Awake();
         blueBoss = GameObject.FindGameObjectWithTag("Boss").GetComponent<BlueBoss>();
     }
-    void Update()
+
+    protected override void OnPlayerEnter()
     {
-        PlayerPositionFounder();
-        
+        cineCam.Follow = bossArea;
+        blueBoss.BossStart();
+        bossWall.SetActive(true);
+        playerController.PlayerIdlePlay();
     }
-    void PlayerPositionFounder()
-    {
-        if(playerController.gameObject.transform.position.x >= -18f && !hasPaused)
-        {
-            hasPaused = true;
-            cineCam.Follow = bossArea;
-            blueBoss.BossStart();
-            bossWall.SetActive(true);
-            playerController.PlayerIdlePlay();
-        }
-    }
+
     public void BossClearCam()
     {
         cineCam.Follow = playerController.gameObject.transform;

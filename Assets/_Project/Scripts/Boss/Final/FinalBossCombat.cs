@@ -68,11 +68,11 @@ public class FinalBossCombat : BossBase
         uiManager = GameObject.Find("GameManager").GetComponent<UIManager>();
         animatorConverter = GameObject.Find("Player").GetComponent<AnimatorConverter>();
 
-        InvokeRepeating("UpdatePosition", 0.05f, 0.5f);
+        InvokeRepeating(nameof(UpdatePosition), 0.05f, 0.5f);
         BossPhase = 0;
 
 
-        InvokeRepeating("TrySkillPattern", 0.5f, 2.5f);
+        InvokeRepeating(nameof(TrySkillPattern), 0.5f, 2.5f);
         BossPhase = 0;
         finalBossAudio = GetComponent<FinalBossAudio>();
     }
@@ -110,7 +110,7 @@ public class FinalBossCombat : BossBase
         isOpenning = false;
         boxCollider.enabled = true;
         StartCoroutine(LandingCoroutine());
-        Invoke("SliderActive", 2.5f);
+        Invoke(nameof(SliderActive), 2.5f);
     }
     public void SliderActive()
     {
@@ -127,11 +127,11 @@ public class FinalBossCombat : BossBase
 
         StopAllCoroutines();
 
-        CancelInvoke("UpdatePosition");
-        CancelInvoke("TrySkillPattern");
+        CancelInvoke(nameof(UpdatePosition));
+        CancelInvoke(nameof(TrySkillPattern));
         ClearAttacks();
         StartCoroutine(FadeOutStart());
-        Invoke("ClearSceneChange", uiManager.fadeDuration+4.5f);
+        Invoke(nameof(ClearSceneChange), uiManager.fadeDuration+4.5f);
     }
     IEnumerator FadeOutStart()
     {
@@ -435,10 +435,6 @@ public class FinalBossCombat : BossBase
     void VerSlash()
     {
 
-        if (veriticalSlash == null)
-        {
-            Debug.Log("add");
-        }
         int bossLocation;
         if (transform.position.x > 0)
         {
@@ -505,7 +501,6 @@ public class FinalBossCombat : BossBase
         yield return Wait.Seconds(0.33f);
 
 
-        Debug.Log(playerPosition.x);
 
         gameObject.transform.position = new Vector3(0, 12, 0);
         yield return Wait.Seconds(2f);
@@ -660,7 +655,7 @@ public class FinalBossCombat : BossBase
         isAttacking = false; 
         isBasicAttackCool = true;
 
-        Invoke("OnBasicAttackCooldownFinished", attackCooldown);
+        Invoke(nameof(OnBasicAttackCooldownFinished), attackCooldown);
     }
 
 
@@ -673,7 +668,7 @@ public class FinalBossCombat : BossBase
         isAttacking = false; 
 
 
-        Invoke("OnSkillCooldownFinished", skillCooldown);
+        Invoke(nameof(OnSkillCooldownFinished), skillCooldown);
     }
 
     private void OnSkillCooldownFinished()

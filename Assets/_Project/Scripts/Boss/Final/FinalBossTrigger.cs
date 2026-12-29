@@ -8,11 +8,10 @@ using TMPro;
 using DG.Tweening;
 using UnityEngine.Rendering;
 
-public class FinalBossTrigger : MonoBehaviour
+public class FinalBossTrigger : PlayerAreaTrigger
 {
     public FinalBoss finalBoss;
     protected PlayerCombat playerCombat;
-    protected PlayerController playerController;
     [SerializeField]
     public GameObject bossWall;
  
@@ -20,7 +19,6 @@ public class FinalBossTrigger : MonoBehaviour
     public Animator pillarAnim;
 
 
-    protected bool hasPaused;
     
     SpriteRenderer wallSpriteRenderer;
  
@@ -44,10 +42,6 @@ public class FinalBossTrigger : MonoBehaviour
     public string[] talkDialogue;
 
     public float backgroundDelay = 3f;
-    protected virtual void Awake()
-    {
-        playerController = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerController>();
-    }
     protected virtual void Start()
     {
 
@@ -58,9 +52,9 @@ public class FinalBossTrigger : MonoBehaviour
         StartTalk(talkDialogue);
     }
 
-    protected virtual void Update()
+    protected override void Update()
     {
-        PlayerPositionFounder();
+        base.Update();
 
         if (isTalking)
         {
@@ -70,21 +64,16 @@ public class FinalBossTrigger : MonoBehaviour
             }
         }
     }
-    protected virtual void PlayerPositionFounder()
+    protected override void OnPlayerEnter()
     {
-        if (playerController.gameObject.transform.position.x >= -7.5f && !hasPaused)
-        {
-            hasPaused = true;
+        playerController.Lock(MoveLock.Cutscene);
+        playerController.PlayerIdlePlay();
+        finalBoss.BossStart();
+        bossWall.SetActive(true);
 
-            playerController.Lock(MoveLock.Cutscene);
-            playerController.PlayerIdlePlay();
-            finalBoss.BossStart();
-            bossWall.SetActive(true);
-
-            Invoke("BackgroundChanger", backgroundDelay);
-
-        }
+        Invoke(nameof(BackgroundChanger), backgroundDelay);
     }
+
     void BackgroundChanger()
     {
         SoundManager.Instance.SFXPlay(mapbreakdown);

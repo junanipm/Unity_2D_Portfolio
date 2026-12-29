@@ -13877,6 +13877,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b29b226b3280a934fae98058f5403c5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  triggerX: -7.5
   finalBoss: {fileID: 1547591710}
   bossWall: {fileID: 1340492582}
   wallAnim: {fileID: 1646593789}

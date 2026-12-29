@@ -88,7 +88,7 @@ public class YellowBossCombat : BossBase
         isAttacking = false;
         isAttackCool = false;
         uiManager = GameObject.Find("GameManager").GetComponent<UIManager>();
-        InvokeRepeating("UpdatePosition", 0.5f, 1f);
+        InvokeRepeating(nameof(UpdatePosition), 0.5f, 1f);
 
         isAttacking = false;
         isAttackCool = false;
@@ -111,7 +111,6 @@ public class YellowBossCombat : BossBase
     {
         if (patternCoroutine == null)
         {
-            Debug.Log("보스전 시작 준비: 4초 후 패턴 시작");
             StartCoroutine(StartBossFightWithDelay(0.1f));
             bossHPSlider.gameObject.SetActive(true);
         }
@@ -140,7 +139,7 @@ public class YellowBossCombat : BossBase
 
         uiManager.FadeOutStart();
         yellowBoss.BossClearCamera();
-        Invoke("SceneLoad",2.5f);
+        Invoke(nameof(SceneLoad),2.5f);
     }
     void SceneLoad()
     {
@@ -229,7 +228,6 @@ public class YellowBossCombat : BossBase
  
             if (isTeleportable && !isGroggy)
             {
-                Debug.Log("텔포했어요");
                 anim.ResetTrigger("Spine");
                 anim.Play("Y_Boss_Idle");
                 Teleport();
@@ -325,7 +323,6 @@ public class YellowBossCombat : BossBase
 
     protected virtual void ForcedSideTeleport()
     {
-        Debug.Log("텔레포트 강제");
  
         int randSide = (UnityEngine.Random.Range(0, 2) * 2) - 1;
 
@@ -502,7 +499,6 @@ public class YellowBossCombat : BossBase
         isAttacking = false; 
         anim.SetBool("isAttacking", false);
  
-        Debug.Log("Spine Pattern Completed. isAttacking is now FALSE.");
         
  
         activeSpines.Clear(); 
@@ -532,7 +528,6 @@ public class YellowBossCombat : BossBase
  
             float randomDelay = Random.Range(thunderMinDelay, thunderMaxDelay);
 
-            Debug.Log($"다음 실행까지 {randomDelay:F2}초 대기합니다.");
 
  
             yield return new WaitForSeconds(randomDelay);

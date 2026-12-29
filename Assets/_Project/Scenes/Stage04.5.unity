@@ -20489,6 +20489,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 86d49ccd4aa9abf4ab5a3113c7c35229, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  triggerX: 0.6
   yellowBoss: {fileID: 1547591702}
   bossWall: {fileID: 1340492582}
 --- !u!4 &2122828683
@@ -20518,6 +20519,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d62c59b55b2e6440aeaea6634682f9b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  triggerX: 25
   yellowBoss: {fileID: 1547591702}
   bossWall: {fileID: 1340492582}
   purpleBoss: {fileID: 1547591710}
