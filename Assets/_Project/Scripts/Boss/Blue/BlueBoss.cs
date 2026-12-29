@@ -6,7 +6,7 @@ public class BlueBoss : MonoBehaviour
 
     Animator anim;
     PlayerController playerController;
-    public BossTrigger bossTrigger;
+    CameraController cameraController;
     SpriteRenderer spriteRenderer;
 
     [SerializeField]
@@ -21,7 +21,7 @@ public class BlueBoss : MonoBehaviour
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
         anim = GetComponent<Animator>();
-        bossTrigger = GameObject.Find("BossTrigger").GetComponent<BossTrigger>();
+        cameraController = GameObject.Find("Virtual Camera").GetComponent<CameraController>();
         playerController = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerController>();
     }
     void Start()
@@ -39,24 +39,23 @@ public class BlueBoss : MonoBehaviour
     }
     void FirstShake()
     {
-        bossTrigger.ShakeCamera(0.5f, 0.1f);
+        cameraController.ShakeCamera(0.5f, 0.1f);
     }
     void SecondShake()
     {
-        bossTrigger.ShakeCamera(1.5f, 0.25f);
+        cameraController.ShakeCamera(1.5f, 0.25f);
     }
     void LastShake()
     {
-        bossTrigger.ShakeCamera(5f, 0.25f);
+        cameraController.ShakeCamera(5f, 0.25f);
     }
     void StopShake()
     {
-        bossTrigger.StopShake();
-
+        cameraController.StopShake();
     }
     void SmoothStop()
     {
-        bossTrigger.SmoothStopShake(2f);
+        cameraController.SmoothStopShake(2f);
         
         anim.Play("Idle");
         spriteRenderer.material = bossMat;
