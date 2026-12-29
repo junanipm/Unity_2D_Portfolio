@@ -98,48 +98,13 @@ public class UIManager : MonoBehaviour
     public void FadeOutStart()
     {
         fadeImage.gameObject.SetActive(true);
-        StartCoroutine(FadeOut());
+        StartCoroutine(TimedEffect.Fade(fadeImage, 0f, 1f, fadeDuration));
     }
-
 
     public IEnumerator FadeIn()
     {
-
-        float elapsed = 0f;
-        Color color = fadeImage.color;
-        color.a = 1;
-        while (elapsed < fadeDuration)
-        {
-            elapsed += Time.deltaTime;
-            color.a = 1f - Mathf.Clamp01(elapsed / fadeDuration);
-            fadeImage.color = color;
-            yield return null;
-        }
-
-        color.a = 0f;
-        fadeImage.color = color;
+        yield return TimedEffect.Fade(fadeImage, 1f, 0f, fadeDuration);
         fadeImage.gameObject.SetActive(false);
-    }
-    private IEnumerator FadeOut()
-    {
-
-        float elapsed = 0f;
-
-        Color color = fadeImage.color;
-        color.a = 0f;
-        fadeImage.color = color;
-
-        while (elapsed < fadeDuration)
-        {
-            elapsed += Time.deltaTime;
-            float alpha = Mathf.Clamp01(elapsed / fadeDuration);
-
-            color.a = alpha;
-            fadeImage.color = color;
-
-            yield return null;
-        }
-
     }
 
         public void UpdateStateIcons(PlayerModeData current, PlayerModeData left, PlayerModeData right)
@@ -219,15 +184,7 @@ public class UIManager : MonoBehaviour
 
     IEnumerator ToolTipUICoroutine()
     {
-        float elapsed = 0;
-        float duration = 0.5f;
-
-        while (elapsed < duration)
-        {
-            elapsed += Time.unscaledDeltaTime;
-            SetToolTipAlpha(elapsed / duration);
-            yield return null;
-        }
+        yield return TimedEffect.Run(0.5f, SetToolTipAlpha, unscaled: true);
 
         toolTipOn = true;   // 다 나타난 뒤부터 F로 닫을 수 있다
     }
@@ -246,7 +203,7 @@ public class UIManager : MonoBehaviour
     void SetToolTipAlpha(float alpha)
     {
         Color color = toolTipUI.color;
-        color.a = Mathf.Clamp01(alpha);
+        color.a = alpha;
         toolTipUI.color = color;
     }
 

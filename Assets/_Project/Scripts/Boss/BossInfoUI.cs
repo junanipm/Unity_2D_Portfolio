@@ -17,27 +17,13 @@ public static class BossInfoUI
     public static IEnumerator Appear(Image info, float holdTime)
     {
         info.gameObject.SetActive(true);
-        yield return Fade(info, 0f, 1f);
+        yield return TimedEffect.Fade(info, 0f, 1f, FadeTime);
         yield return Wait.Seconds(holdTime);
     }
 
     public static IEnumerator Disappear(Image info)
     {
-        yield return Fade(info, 1f, 0f);
+        yield return TimedEffect.Fade(info, 1f, 0f, FadeTime);
         info.gameObject.SetActive(false);
-    }
-
-    private static IEnumerator Fade(Image info, float from, float to)
-    {
-        Color color = info.color;
-        float elapsed = 0f;
-
-        while (elapsed < FadeTime)
-        {
-            elapsed += Time.deltaTime;
-            color.a = Mathf.Lerp(from, to, elapsed / FadeTime);
-            info.color = color;
-            yield return null;
-        }
     }
 }

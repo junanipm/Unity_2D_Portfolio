@@ -147,22 +147,7 @@ public class NPCText : TextChanger
     IEnumerator MainLogoReveal()
     {
         logoImage.gameObject.SetActive(true);
-        float elapsed = 0f;
-
-        Color color = logoImage.color;
-        color.a = 0f;
-        logoImage.color = color;
-
-        while (elapsed < 2)
-        {
-            elapsed += Time.deltaTime;
-            float alpha = Mathf.Clamp01(elapsed / 2);
-
-            color.a = alpha;
-            logoImage.color = color;
-
-            yield return null;
-        }
+        yield return TimedEffect.Fade(logoImage, 0f, 1f, 2f);
 
         yield return Wait.Seconds(2f);
         GameManager.Instance.ResetGameStats();

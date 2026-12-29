@@ -51,16 +51,8 @@ public class CameraController : MonoBehaviour
     {
         float startAmp = noise.AmplitudeGain;
         float startFreq = noise.FrequencyGain;
-        float timer = 0f;
 
-        while (timer < duration)
-        {
-            float t = timer / duration;
-            SetNoise(Mathf.Lerp(startAmp, 0f, t), Mathf.Lerp(startFreq, 0f, t));
-            timer += Time.deltaTime;
-            yield return null;
-        }
-
-        SetNoise(0f, 0f);
+        yield return TimedEffect.Run(duration, t =>
+            SetNoise(Mathf.Lerp(startAmp, 0f, t), Mathf.Lerp(startFreq, 0f, t)));
     }
 }
