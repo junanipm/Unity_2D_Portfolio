@@ -13,8 +13,16 @@ public class Enemy : MonoBehaviour, IDamageable
 
     public void TakeDamage(in DamageInfo info)
     {
-        if (enemyDead) return;                       // 죽은 뒤 다시 맞는 것 차단
-        EnemyOnDamaged(info.Amount, info.Knockback); // 기존 피격 처리 그대로 사용
+        if (enemyDead) return;   // 죽은 뒤 다시 맞는 것 차단
+
+        enemyLife -= info.Amount;
+        CancelAttack();
+
+        if (hurtCoroutine != null) StopCoroutine(hurtCoroutine);
+        hurtCoroutine = StartCoroutine(Hurt(info.Knockback));
+        animator.SetTrigger("EnemyHit");
+
+        if (enemyLife <= 0) EnemyDieTrigger();
     }
 
     protected Rigidbody2D rigid;
@@ -53,7 +61,8 @@ public class Enemy : MonoBehaviour, IDamageable
     protected bool isChanging = false;
     protected bool isTracing = false;
     protected bool isAttacking;
-    protected bool hasAttacked = false;
+    protected float nextAttackTime;
+    protected bool hasAttacked => Time.time < nextAttackTime;
     public int enemyAttackP = 10;
     [Header("오디오")]
     public AudioClip audioClip;
@@ -222,59 +231,39 @@ public class Enemy : MonoBehaviour, IDamageable
         else if (movementFlag == 2) movementFlag = 1;
     }
 
-    private Coroutine damageEffectCoroutine;
-    public virtual void EnemyOnDamaged(float damage, float distance)
+        // ── 자식이 바꿀 수 있는 부분 ──
+    protected virtual float HurtTime => 0.5f;
+    protected virtual void SetHurt(bool hurt) => enemyDamaged = hurt;
+
+    // 맞으면 하던 공격을 취소하고, 바로 다시 공격할 수 있게 한다
+    protected virtual void CancelAttack()
     {
+        if (!isAttacking) return;
 
-        if (damageEffectCoroutine != null)
-            StopCoroutine(damageEffectCoroutine); 
-
-        damageEffectCoroutine = StartCoroutine(DamageEffect(damage, distance));
-        animator.SetTrigger("EnemyHit");
-
-        if (enemyLife <= 0)
-        {
-            EnemyDieTrigger();
-        }
+        animator.ResetTrigger("EnemyAttack");
+        animator.Play("Knight_Idle_Anim");
+        isAttacking = false;
+        attackCol.enabled = false;
+        nextAttackTime = 0f;
     }
-    protected virtual IEnumerator DamageEffect(float dmg, float distance)
-    {
-        AnimatorConverter playerMode = GameObject.FindGameObjectWithTag("Player").GetComponent<AnimatorConverter>();
 
-        float playerVec = 0;
+    private Coroutine hurtCoroutine;
+
+    private IEnumerator Hurt(float knockback)
+    {
+        SetHurt(true);
+
+        // 쫓던 대상의 반대쪽으로 밀려난다
+        float direction = 0f;
         if (isTracing && traceTarget != null)
-        {
-            if (gameObject.transform.position.x - traceTarget.transform.position.x > 0)
-            {
-                playerVec = 1;
-            }
-            else if (gameObject.transform.position.x - traceTarget.transform.position.x < 0)
-            {
-                playerVec = -1;
-            }
-        }
+            direction = Mathf.Sign(transform.position.x - traceTarget.transform.position.x);
 
-        enemyLife -= dmg;
-        enemyDamaged = true;
+        rigid.linearVelocity = new Vector2(direction * knockback, 10);
 
-        if (isAttacking)
-        {
-            StopCoroutine("EnemyAttackCool"); 
-            animator.ResetTrigger("EnemyAttack"); 
-
-            animator.Play("Knight_Idle_Anim"); 
-            isAttacking = false;
-            hasAttacked = false;
-            attackCol.enabled = false;
-        }
-
-
-        rigid.linearVelocity = new Vector2(playerVec * distance, 10);
-  
-        yield return Wait.Seconds(0.5f);
-
-        enemyDamaged = false;
+        yield return Wait.Seconds(HurtTime);
+        SetHurt(false);
     }
+
     protected virtual void EnemyDieTrigger()
     {
         if (enemyLife <= 0)
@@ -335,7 +324,7 @@ public class Enemy : MonoBehaviour, IDamageable
     protected virtual void EnemyAttackReady()
     {
         isAttacking = true;
-        StartCoroutine(EnemyAttackCool());
+        nextAttackTime = Time.time + 2f; 
     }
     protected virtual void EnemyAttack()
     {
@@ -362,13 +351,7 @@ public class Enemy : MonoBehaviour, IDamageable
             
         }
     }
-    protected virtual IEnumerator EnemyAttackCool()
-    {
-        var WaitForSeconds = Wait.Seconds(2f);
-        hasAttacked = true;
-        yield return WaitForSeconds;
-        hasAttacked = false;
-    }
+    
     public virtual void EnemySoundPlay()
     {
         SoundManager.Instance.SFXPlay("Attack", audioClip);

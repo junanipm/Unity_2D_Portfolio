@@ -166,44 +166,7 @@ public class ArcherEnemy : Enemy
         }
     }
 
-    protected override IEnumerator DamageEffect(float dmg, float distance)
-    {
-        AnimatorConverter playerMode = GameObject.FindGameObjectWithTag("Player").GetComponent<AnimatorConverter>();
-        
-        float playerVec = 0;
-        if(isTracing && traceTarget != null)
-        {
-            if(gameObject.transform.position.x-traceTarget.transform.position.x > 0)
-            {
-                playerVec = 1;
-            }
-            else if(gameObject.transform.position.x-traceTarget.transform.position.x < 0)
-            {
-                playerVec = -1;
-            }
-        }
-        
-
-        enemyLife -= dmg;
-        enemyDamaged = true;
-
-        if (isAttacking)
-        {
-            StopCoroutine("EnemyAttackCool"); 
-            animator.ResetTrigger("EnemyAttack"); 
-            animator.Play("Enemy_Archer_Idle"); 
-            isAttacking = false;
-            hasAttacked = false;
-            attackCol.enabled = false;
-        }
-
-
-        rigid.linearVelocity = new Vector2(playerVec * distance, 10);
-
-        yield return Wait.Seconds(0.4f);
-
-        enemyDamaged = false;
-    }
+    protected override float HurtTime => 0.4f;
     public override void OnFindTargetInRange(GameObject gameObject)
     {
         var player = gameObject.GetComponent<PlayerCombat>();
