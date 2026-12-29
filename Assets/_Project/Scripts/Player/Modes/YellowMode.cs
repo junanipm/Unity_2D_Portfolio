@@ -40,7 +40,7 @@ public class YellowMode : CombatMode
         Vector3 position = player.transform.position;
         Vector2 launchPoint = new Vector2(position.x + skillDirection * RainDistance, position.y + RainHeight);
 
-        SoundManager.Instance.SFXPlay("Y_s", player.y_s);
+        SoundManager.Instance.SFXPlay(player.y_s);
         GameObject arrowRain = Object.Instantiate(player.y_SkillPrefab, launchPoint, player.transform.rotation);
         arrowRain.GetComponent<YellowSkill>().Init(player.attackPower, 0.15f);
     }

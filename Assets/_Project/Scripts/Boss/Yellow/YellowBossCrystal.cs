@@ -50,7 +50,7 @@ public class YellowBossCrystal : MonoBehaviour, IDamageable
     private IEnumerator BreakAndRemove()
     {
         gameObject.layer = 11;
-        SoundManager.Instance.SFXPlay("crystal", audioClip);
+        SoundManager.Instance.SFXPlay(audioClip);
 
         yield return Wait.Seconds(1f);
 

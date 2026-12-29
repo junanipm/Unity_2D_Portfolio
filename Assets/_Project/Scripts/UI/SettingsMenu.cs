@@ -7,80 +7,19 @@ public class SettingsMenu : MonoBehaviour
     public Slider bgSlider;
     public Slider sfxSlider;
 
-    public const string PREF_KEY_BG_VOLUME = "BG_Volume";
-    public const string PREF_KEY_SFX_VOLUME = "SFX_Volume";
-   
-    void Awake()
-    {
-
-        
-
-    }
     void Start()
     {
+        bgSlider.value = PlayerPrefs.GetFloat(SoundManager.PREF_KEY_BG_VOLUME, 1.0f);
+        sfxSlider.value = PlayerPrefs.GetFloat(SoundManager.PREF_KEY_SFX_VOLUME, 1.0f);
 
-  
-        if (bgSlider != null)
+        if (SoundManager.Instance == null)
         {
-            bgSlider.value = PlayerPrefs.GetFloat(PREF_KEY_BG_VOLUME, 1.0f);
-        }
-        if (sfxSlider != null)
-        {
-            sfxSlider.value = PlayerPrefs.GetFloat(PREF_KEY_SFX_VOLUME, 1.0f);
+            Debug.LogError("SettingsMenu: SoundManager를 찾을 수 없습니다!");
+            return;
         }
 
-
-        if (bgSlider != null)
-        {
-            bgSlider.onValueChanged.RemoveAllListeners();
-        }
-        if (sfxSlider != null)
-        {
-            sfxSlider.onValueChanged.RemoveAllListeners();
-        }
-
-
-        SoundManager soundInstance = SoundManager.Instance;
-
-        if (soundInstance != null)
-        {
-
-            Debug.Log("SettingsMenu: GameManager.Instance에 연결합니다.");
-
-            if (bgSlider != null)
-            {
-                bgSlider.onValueChanged.AddListener(soundInstance.BGVolume);
-            }
-            if (sfxSlider != null)
-            {
-                sfxSlider.onValueChanged.AddListener(soundInstance.SFXVolume);
-            }
-        }
-        else
-        {
-
-            SoundManagerForMainPage mainPageSoundManager = FindAnyObjectByType<SoundManagerForMainPage>();
-
-            if (mainPageSoundManager != null)
-            {
-                Debug.Log("SettingsMenu: SoundManagerForMainPage에 연결합니다.");
-
-                if (bgSlider != null)
-                {
-                    bgSlider.onValueChanged.AddListener(mainPageSoundManager.BGVolume);
-                }
-                if (sfxSlider != null)
-                {
-                    sfxSlider.onValueChanged.AddListener(mainPageSoundManager.SFXVolume);
-                }
-            }
-            else
-            {
-
-                Debug.LogError("SettingsMenu: 어떤 사운드 매니저도 찾을 수 없습니다!");
-            }
-        }
-        
+        bgSlider.onValueChanged.AddListener(SoundManager.Instance.BGVolume);
+        sfxSlider.onValueChanged.AddListener(SoundManager.Instance.SFXVolume);
     }
 
     public void ResumeButton()

@@ -17,57 +17,25 @@ public class FinalBossAudio : MonoBehaviour
     public AudioClip swordAura;
     
 
+    // 애니메이션 이벤트와 보스 스크립트가 번호로 부른다
     public void SoundPlay(int sound)
     {
+        AudioClip clip = sound switch
+        {
+            0 => a1,
+            1 => a2,
+            2 => hor,
+            3 => swordAura,
+            4 => ham,
+            5 => arrow,
+            6 => dash,
+            7 => arrowrain,
+            8 => intro,
+            9 => landing,
+            10 => mapbreakdown,
+            _ => null
+        };
 
-
-        if (sound == 0)
-        {
-            SoundManager.Instance.SFXPlay("a1", a1);
-        }
-        else if (sound == 1)
-        {
-            SoundManager.Instance.SFXPlay("a2", a2);
-        }
-        else if (sound == 2)
-        {
-            SoundManager.Instance.SFXPlay("hor", hor);
-        }
-        else if (sound == 3)
-        {
-            SoundManager.Instance.SFXPlay("swordAura", swordAura);
-        }
-        else if (sound == 4)
-        {
-            SoundManager.Instance.SFXPlay("ham", ham);
-        }
-        else if (sound == 5)
-        {
-            SoundManager.Instance.SFXPlay("arrow", arrow);
-        }
-        else if (sound == 6)
-        {
-            SoundManager.Instance.SFXPlay("dash", dash);
-        }
-        else if (sound == 7)
-        {
-            SoundManager.Instance.SFXPlay("arrowrain", arrowrain);
-        }
-        else if (sound == 8)
-        {
-            SoundManager.Instance.SFXPlay("intro", intro);
-        }
-        else if (sound == 9)
-        {
-            SoundManager.Instance.SFXPlay("landing", landing);
-        }
-        else if (sound == 10)
-        {
-            SoundManager.Instance.SFXPlay("mapbreakdown", mapbreakdown);
-        }
-
-
-
-
+        SoundManager.Instance.SFXPlay(clip);
     }
 }

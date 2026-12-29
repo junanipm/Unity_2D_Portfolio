@@ -250,7 +250,7 @@ public class PlayerController : MonoBehaviour
         gameObject.layer = InvincibleLayer;
         transform.rotation = Quaternion.identity;
         animator.SetTrigger("Dash");
-        SoundManager.Instance.SFXPlay("Dash", dashClip);
+        SoundManager.Instance.SFXPlay(dashClip);
 
         // 처음엔 빠르게, 끝으로 갈수록 느려진다
         rigid.gravityScale = 0;

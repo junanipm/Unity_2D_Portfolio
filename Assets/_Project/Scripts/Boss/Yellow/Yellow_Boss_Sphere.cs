@@ -18,7 +18,7 @@ public class Yellow_Boss_Sphere : Yellow_Boss_Projectile
 
     void Explode()
     {
-        SoundManager.Instance.SFXPlay("Explode", audioClip);
+        SoundManager.Instance.SFXPlay(audioClip);
         GameObject spExplosion = Instantiate(explosion, transform.position, Quaternion.identity);
         Destroy(spExplosion, 1f);
         Destroy(gameObject);
