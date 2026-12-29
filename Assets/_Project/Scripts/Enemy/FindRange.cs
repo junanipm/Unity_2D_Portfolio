@@ -17,13 +17,11 @@ public class FindRange : MonoBehaviour
 
         StartCoroutine(Co_FindTargetInRange());
     }
-    void Update()
-    {
-       
-    }
 
     private IEnumerator Co_FindTargetInRange()
     {
+        if (enemy == null) yield break;
+
         var waitForSeconds = new WaitForSeconds(Random.Range(0.05f, 0.08f));
         
         while(true)
@@ -32,11 +30,11 @@ public class FindRange : MonoBehaviour
 
             if(circleCastResult.collider != null) 
             {
-                enemy?.OnFindTargetInRange(circleCastResult.collider.gameObject);
+                enemy.OnFindTargetInRange(circleCastResult.collider.gameObject);
             }
             else
             {
-                enemy?.OnTargetLost();
+                enemy.OnTargetLost();
             }
             yield return waitForSeconds;
         }

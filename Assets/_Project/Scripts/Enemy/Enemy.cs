@@ -1,10 +1,6 @@
-using System;
 using System.Collections;
-using Unity.Mathematics;
-using Unity.VisualScripting;
 using UnityEngine;
-using UnityEngine.Rendering.Universal;
-using Random = UnityEngine.Random;
+
 public class Enemy : MonoBehaviour, IDamageable
 {
 
@@ -20,7 +16,7 @@ public class Enemy : MonoBehaviour, IDamageable
 
         if (hurtCoroutine != null) StopCoroutine(hurtCoroutine);
         hurtCoroutine = StartCoroutine(Hurt(info.Knockback));
-        animator.SetTrigger("EnemyHit");
+        if (HasRunAndHitAnimation) animator.SetTrigger("EnemyHit");
 
         if (enemyLife <= 0) EnemyDieTrigger();
     }
@@ -28,14 +24,11 @@ public class Enemy : MonoBehaviour, IDamageable
     protected Rigidbody2D rigid;
     protected SpriteRenderer spriteRenderer;
     protected Animator animator;
-    protected EnemyEffect enemyEffect;
     public int movementFlag = 1; 
-    public PlayerCombat playerCombat;
     public Collider2D attackCol;
     public Vector3 firstPoint;
     public Vector3 secondPoint;
     protected GameObject traceTarget;
-    protected int nextMove;
     [SerializeField]
     protected float enemySpeed = 1f;
     [SerializeField]
@@ -74,7 +67,6 @@ public class Enemy : MonoBehaviour, IDamageable
         rigid = GetComponent<Rigidbody2D>();
         spriteRenderer = GetComponent<SpriteRenderer>();
         animator = GetComponent<Animator>();
-        enemyEffect = GetComponentInChildren<EnemyEffect>();
         firstPoint.y = gameObject.transform.position.y;
         secondPoint.y = gameObject.transform.position.y;
         firstPoint.x = gameObject.transform.position.x - 5;
@@ -82,7 +74,6 @@ public class Enemy : MonoBehaviour, IDamageable
     }
     protected virtual void Start()
     {
-        playerCombat = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerCombat>();
         animator.SetBool("isMoving", true);
         attackCol.enabled = false;
     }
@@ -96,11 +87,7 @@ public class Enemy : MonoBehaviour, IDamageable
         Move();
         if (!isTracing)
         {
-            if (IsGrounded() && !IsGroundAhead())
-            {
-                Debug.Log("낭떠러지 감지 → 방향 전환");
-                ChangeDirection();
-            }
+            if (IsGrounded() && !IsGroundAhead()) ChangeDirection();   // 낭떠러지면 돌아선다
 
             MovementChange();
         }
@@ -128,11 +115,11 @@ public class Enemy : MonoBehaviour, IDamageable
 
         
 
-        if (MathF.Abs(transform.position.x - firstPoint.x) <= 0.1f)
+        if (Mathf.Abs(transform.position.x - firstPoint.x) <= 0.1f)
         {
             StartCoroutine(ChangeMovement(2));
         }
-        else if (MathF.Abs(transform.position.x - secondPoint.x) <= 0.1f)
+        else if (Mathf.Abs(transform.position.x - secondPoint.x) <= 0.1f)
         {
             StartCoroutine(ChangeMovement(1));
         }
@@ -171,24 +158,24 @@ public class Enemy : MonoBehaviour, IDamageable
 
     protected virtual float ChaseSpeed => chasingSpeed;
 
+    // 달리기와 피격 동작이 따로 있는지 (기사, 골렘)
+    protected virtual bool HasRunAndHitAnimation => true;
+
     protected virtual void SetMoveAnimation(bool chasing, bool moving)
     {
         animator.SetBool("isMoving", moving);
-        animator.SetBool("isRunning", chasing && moving);
+        if (HasRunAndHitAnimation) animator.SetBool("isRunning", chasing && moving);
     }
 
-    protected virtual IEnumerator ChangeMovement(int wayPoint)
+    // 잠시 멈췄다가 다음 지점으로 간다. 걷는 동작은 Move가 켜고 끈다
+    protected IEnumerator ChangeMovement(int wayPoint)
     {
-
         isChanging = true;
         movementFlag = 0;
-        animator.SetBool("isMoving", false);
         yield return Wait.Seconds(2f);
         isChanging = false;
         yield return Wait.Seconds(0.5f);
         movementFlag = wayPoint;
-
-        animator.SetBool("isMoving", true);
     }
 
     protected virtual bool IsGrounded()
@@ -265,44 +252,25 @@ public class Enemy : MonoBehaviour, IDamageable
 
     }
 
-    public virtual void OnFindTargetInRange(GameObject gameObject)
+    // FindRange가 범위 안에서 플레이어를 찾을 때마다 부른다
+    public virtual void OnFindTargetInRange(GameObject target)
     {
+        if (isTracing || target.GetComponent<PlayerCombat>() == null) return;
+        if (Mathf.Abs(rigid.position.y - target.transform.position.y) >= 1f) return;   // 높이가 다르면 쫓지 않는다
 
-        var player = gameObject.GetComponent<PlayerCombat>();
-        if (player != null)
-        {
-            if (!isTracing && Mathf.Abs(rigid.position.y - player.transform.position.y) < 1f)
-            {
-                isTracing = true;
-                traceTarget = gameObject;
-                animator.SetBool("isRunning", true);
-
-
-                if (transform.position.x < gameObject.transform.position.x)
-                {
-                    nextMove = 1;
-                }
-                else
-                {
-                    nextMove = -1;
-                }
-
-
-            }
-        }
+        isTracing = true;
+        traceTarget = target;
     }
 
     public virtual void OnTargetLost()
     {
-        if (isTracing )
-        {
-            isTracing = false;
-            traceTarget = null;
-            animator.SetBool("isRunning", false);
-            firstPoint.x = transform.position.x - 5;
-            secondPoint.x = transform.position.x + 5;
-            StartCoroutine(ChangeMovement(1));
-        }
+        if (!isTracing) return;
+
+        isTracing = false;
+        traceTarget = null;
+        firstPoint.x = transform.position.x - 5;
+        secondPoint.x = transform.position.x + 5;
+        StartCoroutine(ChangeMovement(1));
     }
 
     protected virtual void EnemyAttackReady()

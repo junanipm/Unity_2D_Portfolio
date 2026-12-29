@@ -1,4 +1,3 @@
-using System.Collections;
 using UnityEngine;
 
 public class Enemy_Lantern : Enemy
@@ -9,17 +8,13 @@ public class Enemy_Lantern : Enemy
     private bool hasFireAttacked => Time.time < nextFireTime;
     public Collider2D fireCol;
     
-    protected override void Awake()
-    {
-        base.Awake();
-        isFireAttacking = false;
-    }
     protected override void Start()
     {
         base.Start();
         fireCol.enabled = false;
     }
     protected override bool CanMove => base.CanMove && !isFireAttacking;
+    protected override bool HasRunAndHitAnimation => false;
 
     protected override void Update()
     {   if(enemyDead) return;
@@ -62,18 +57,7 @@ public class Enemy_Lantern : Enemy
         base.SetHurt(hurt);
         spriteRenderer.color = hurt ? Color.red : Color.white;
     }
-    public override void OnTargetLost()
-    {
-        if (isTracing)
-        {
-            isTracing = false;
-            traceTarget = null;
- 
-            firstPoint.x = transform.position.x - 5;
-            secondPoint.x = transform.position.x + 5;
-            StartCoroutine(ChangeMovement(1));
-        }
-    }
+
     protected override void EnemyAttackReady()
     {
         if(isFireAttacking)
@@ -129,7 +113,6 @@ public class Enemy_Lantern : Enemy
             {
                 player.TakeDamage(gameObject.transform.position, enemyAttackP * 1.5f);
             }
-            Debug.Log("TLQKF");
         }
         else if (fireCol.enabled && (playerLayer.value & (1 << other.gameObject.layer)) != 0)
         {
@@ -138,7 +121,6 @@ public class Enemy_Lantern : Enemy
             {
                 player.TakeDamage(gameObject.transform.position, enemyAttackP * 3f);
             }
-            Debug.Log("TLQKF2");
         }
     }
 
