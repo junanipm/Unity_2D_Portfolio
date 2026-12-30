@@ -1375,7 +1375,8 @@ MonoBehaviour:
   npcCanvas: {fileID: 37672259}
   interUI: {fileID: 1141325907}
   uiManager: {fileID: 1152939723}
-  npcType: 1
+  startOnTouch: 1
+  afterTalk: 4
   logoImage: {fileID: 0}
 --- !u!61 &294859411
 BoxCollider2D:
