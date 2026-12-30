@@ -1,27 +1,17 @@
 using UnityEngine;
-using Unity.Cinemachine;
-using Unity.Mathematics;
 using System.Collections;
 
 using UnityEngine.UI;
 using TMPro;
-using DG.Tweening;
-using UnityEngine.Rendering;
 
 public class FinalBossTrigger : PlayerAreaTrigger
 {
     public FinalBoss finalBoss;
-    protected PlayerCombat playerCombat;
     [SerializeField]
     public GameObject bossWall;
  
     public Animator wallAnim;
     public Animator pillarAnim;
-
-
-    
-    SpriteRenderer wallSpriteRenderer;
- 
 
     public CanvasGroup fadeGroup;
     public RectTransform topImage;
@@ -32,38 +22,35 @@ public class FinalBossTrigger : PlayerAreaTrigger
     public AudioClip mapbreakdown;
 
     [Header("보스 다이얼로그")]
-    public TMP_Text dialogueText;
     public TextMeshProUGUI text;
-    public string[] dialogues;
-    protected bool isTalking;
     public TMP_Text inter;
-    public int talkNum;
     [Header("대사적는곳")]
     public string[] talkDialogue;
 
     public float backgroundDelay = 3f;
+
+    private DialogueTyper typer;
+
+    protected override void Awake()
+    {
+        base.Awake();
+        typer = new DialogueTyper(text, EndTalk);
+    }
+
     protected virtual void Start()
     {
-
         finalBoss = GameObject.Find("FinalBoss").GetComponent<FinalBoss>();
         
         playerController.Lock(MoveLock.Dialogue);
-        isTalking = true;
-        StartTalk(talkDialogue);
+        typer.Play(talkDialogue);
     }
 
     protected override void Update()
     {
         base.Update();
-
-        if (isTalking)
-        {
-            if (Input.GetKeyDown(KeyCode.F))
-            {
-                NextTalk();
-            }
-        }
+        typer.Update();
     }
+
     protected override void OnPlayerEnter()
     {
         playerController.Lock(MoveLock.Cutscene);
@@ -81,36 +68,11 @@ public class FinalBossTrigger : PlayerAreaTrigger
         pillarAnim.enabled = true;
     }
 
-    protected void StartTalk(string[] talks)
+    void EndTalk()
     {
-        dialogues = talks;
-
-        StartCoroutine(Typing(dialogues[talkNum]));
-        isTalking = true;
-    }
-
-    protected void NextTalk()
-    {
-        dialogueText.text = null;
-
-        talkNum++;
-        if (talkNum == dialogues.Length)
-        {
-            EndTalk();
-            return;
-        }
-        StartCoroutine(Typing(dialogues[talkNum]));
-    }
-
-    public virtual void EndTalk()
-    {
-        talkNum = 0;
-
-        
-        
-        isTalking = false;
         StartCoroutine(EndTalkCoroutine());
     }
+
     IEnumerator EndTalkCoroutine()
     {
         if (fadeGroup == null)
@@ -123,7 +85,7 @@ public class FinalBossTrigger : PlayerAreaTrigger
         float duration = fadeDuration > 0f ? fadeDuration : 1f;
         yield return TimedEffect.Run(duration, t => fadeGroup.alpha = 1f - t, unscaled: true);
 
-        dialogueText.gameObject.SetActive(false);
+        text.gameObject.SetActive(false);
         inter.gameObject.SetActive(false);
         fadeGroup.gameObject.SetActive(false);
 
@@ -147,24 +109,4 @@ public class FinalBossTrigger : PlayerAreaTrigger
         bottomImage.gameObject.SetActive(false);
         playerController.Unlock(MoveLock.Dialogue);
     }
-
-    public static void TMPDOText(TextMeshProUGUI text, float duration)
-    {
-        text.maxVisibleCharacters = 0;
-        DOTween.To(x => text.maxVisibleCharacters = (int)x, 0f, text.text.Length, duration);
-
-    }
-    protected IEnumerator Typing(string talk)
-    {
-
-
-        if (talk.Contains("  ")) talk = talk.Replace("  ", "\n");
-        text.text = talk;
-        TMPDOText(text, 1);
-
-        yield return Wait.Seconds(1.5f);
-        
-    }
-    
-
 }

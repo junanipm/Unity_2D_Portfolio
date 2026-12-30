@@ -1,9 +1,6 @@
 
 using UnityEngine;
 using UnityEngine.UI;
-using TMPro;
-using DG.Tweening;
-using Unity.VisualScripting;
 using UnityEngine.SceneManagement;
 using System.Collections;
 public class NPCText : TextChanger
@@ -34,17 +31,13 @@ public class NPCText : TextChanger
     }
     protected override void Update()
     {
-        if (isTalking)
+        if (typer.IsPlaying)
         {
-            if (Input.GetKeyDown(KeyCode.F))
-            {
-                NextTalk();
-            }
+            typer.Update();
         }
-        else if (Input.GetKeyDown(KeyCode.F) && !isTalking && talkInt == 0 && npcType != 1 && playerIsInRange)
+        else if (Input.GetKeyDown(KeyCode.F) && talkInt == 0 && npcType != 1 && playerIsInRange)
         {
             interUI.gameObject.SetActive(false);
-            isTalking = true;
             playerController.Lock(MoveLock.Dialogue);
             if (npcCanvas != null)
             {
@@ -52,18 +45,17 @@ public class NPCText : TextChanger
 
             }
 
-            StartTalk(talkDialogue);
+            typer.Play(talkDialogue);
             playerController.PlayerIdlePlay();
         }
     }
 
     protected void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("Player") && !isTalking && talkInt == 0)
+        if (other.CompareTag("Player") && !typer.IsPlaying && talkInt == 0)
         {
             if (npcType >= 1)
             {
-                isTalking = true;
                 playerController.Lock(MoveLock.Dialogue);
                 if (npcCanvas != null)
                 {
@@ -71,7 +63,7 @@ public class NPCText : TextChanger
 
                 }
 
-                StartTalk(talkDialogue);
+                typer.Play(talkDialogue);
                 playerController.PlayerIdlePlay();
             }
             else
@@ -93,12 +85,10 @@ public class NPCText : TextChanger
         }
     }
 
-    public override void EndTalk()
+    protected override void EndTalk()
     {
-        talkNum = 0;
         npcCanvas.gameObject.SetActive(false);
         playerController.Unlock(MoveLock.Dialogue);
-        isTalking = false;
         talkInt++;
         if (npcType == 1)
         {
