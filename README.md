@@ -24,7 +24,7 @@
 | 영상 | [플레이 영상](https://youtu.be/TjwIxO0GERE) |
 | 다운로드 | [Google Drive](https://drive.google.com/file/d/14C9ZRfjmuWxwsIqsy7G-Xf4BqqQzjwn9/view?usp=sharing) |
 
-## 플레이 영상
+## 트레일러
 
 https://github.com/user-attachments/assets/374db197-5e83-4456-84c6-760bcdece79e
 
